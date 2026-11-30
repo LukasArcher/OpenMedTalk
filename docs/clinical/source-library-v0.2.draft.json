@@ -80,17 +80,6 @@
       "referenceIds": []
     },
     {
-      "id": "pain",
-      "label": {
-        "da": "Smerter og symptomforløb",
-        "en": "Pain and symptom course"
-      },
-      "referenceIds": [
-        "dk_chest",
-        "dk_abdomen"
-      ]
-    },
-    {
       "id": "airway",
       "label": {
         "da": "Luftveje, mund og svælg",
@@ -102,21 +91,13 @@
       ]
     },
     {
-      "id": "head",
+      "id": "lungs",
       "label": {
-        "da": "Hoved, ansigt og sanser",
-        "en": "Head, face and senses"
-      },
-      "referenceIds": []
-    },
-    {
-      "id": "thorax",
-      "label": {
-        "da": "Brystkasse",
-        "en": "Chest wall and thorax"
+        "da": "Lunger og vejrtrækning",
+        "en": "Lungs and breathing"
       },
       "referenceIds": [
-        "dk_chest"
+        "dk_dyspnea"
       ]
     },
     {
@@ -131,16 +112,6 @@
       ]
     },
     {
-      "id": "lungs",
-      "label": {
-        "da": "Lunger og vejrtrækning",
-        "en": "Lungs and breathing"
-      },
-      "referenceIds": [
-        "dk_dyspnea"
-      ]
-    },
-    {
       "id": "neuro",
       "label": {
         "da": "Neurologi og bevidsthed",
@@ -149,6 +120,43 @@
       "referenceIds": [
         "who_bec"
       ]
+    },
+    {
+      "id": "thorax",
+      "label": {
+        "da": "Brystkasse",
+        "en": "Chest wall and thorax"
+      },
+      "referenceIds": [
+        "dk_chest"
+      ]
+    },
+    {
+      "id": "head",
+      "label": {
+        "da": "Hoved, ansigt og sanser",
+        "en": "Head, face and senses"
+      },
+      "referenceIds": []
+    },
+    {
+      "id": "pain",
+      "label": {
+        "da": "Smerter og symptomforløb",
+        "en": "Pain and symptom course"
+      },
+      "referenceIds": [
+        "dk_chest",
+        "dk_abdomen"
+      ]
+    },
+    {
+      "id": "skin",
+      "label": {
+        "da": "Hud, hævelser og allergiske symptomer",
+        "en": "Skin, swelling and allergic symptoms"
+      },
+      "referenceIds": []
     },
     {
       "id": "abdomen",
@@ -193,10 +201,21 @@
       "referenceIds": []
     },
     {
-      "id": "skin",
+      "id": "trauma",
       "label": {
-        "da": "Hud, hævelser og allergiske symptomer",
-        "en": "Skin, swelling and allergic symptoms"
+        "da": "Traume og ulykke",
+        "en": "Trauma and injury"
+      },
+      "referenceIds": [
+        "who_bec",
+        "who_toolkit"
+      ]
+    },
+    {
+      "id": "metabolic",
+      "label": {
+        "da": "Blodsukker og stofskifte",
+        "en": "Blood glucose and metabolism"
       },
       "referenceIds": []
     },
@@ -248,25 +267,6 @@
       },
       "referenceIds": [
         "who_bec"
-      ]
-    },
-    {
-      "id": "metabolic",
-      "label": {
-        "da": "Blodsukker og stofskifte",
-        "en": "Blood glucose and metabolism"
-      },
-      "referenceIds": []
-    },
-    {
-      "id": "trauma",
-      "label": {
-        "da": "Traume og ulykke",
-        "en": "Trauma and injury"
-      },
-      "referenceIds": [
-        "who_bec",
-        "who_toolkit"
       ]
     },
     {
@@ -16119,7 +16119,12 @@
         "timePrecision": "Preserve patient-reported precision, units and approximate flag; do not convert uncertain time to exact timestamp.",
         "addressee": "witness"
       },
-      "presentationPriority": "primary"
+      "presentationPriority": "primary",
+      "allowedUnits": [
+        "s",
+        "min",
+        "h"
+      ]
     },
     {
       "id": "witness_008",

@@ -24,6 +24,7 @@ export interface ClinicalItem {
   sourceVersion: number;
   categories: string[];
   responseType: string;
+  allowedUnits?: string[];
   summaryTargets: string[];
   source: Record<Locale, { text: string; reviewStatus: string }>;
   releaseStatus: string;

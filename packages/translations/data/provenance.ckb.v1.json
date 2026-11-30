@@ -1,0 +1,1879 @@
+{
+  "version": "1.0.0-draft",
+  "locale": "ckb",
+  "status": "ai_generated",
+  "sourceHash": "b78a5847631a11e09b4651ea5300d7541b89a65fce37a964e22419c6756b3467",
+  "translatedSourceHash": "19438fbaedc1b64005046613c87317e5e1afbabb19777ea02242fcf99b81ca2e",
+  "humanReviewed": false,
+  "clinicalValidation": false,
+  "batches": [
+    {
+      "batchId": "00-shared-01",
+      "candidateSha256": "8442576c5094ec9efafdb4786d17738ffd8c9205f9e0f9468fed3a47f4c907ea",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Central Kurdish / Sorani (کوردیی ناوەندی), Arabic-based Sorani orthography, polite/formal patient-facing register (ئێوە) with concise verbal-noun UI labels and natural first-person patient response labels (نازانم / تێناگەم).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "patient:/responseTypes/body/regions/2/label",
+          "type": "source_nuance",
+          "explanation": "English 'Neck' and Danish 'Hals/nakke' (anterior neck and nape) both map naturally to Sorani 'مل', which denotes the entire neck."
+        },
+        {
+          "entryId": "patient:/responseTypes/body/regions/8/label",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'Pelvis' as 'حەوز', which is standard in Iraqi Sorani clinical usage; Eastern/Iranian Sorani and standard Kurdish medical glossaries also use 'لەگەنە' or 'لەگەن'. Recommend native Sorani clinician review for the target population."
+        },
+        {
+          "entryId": "patient:/responseTypes/body/regions/9/label",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'Groin' as 'بنڕان'. Recommend native Sorani clinician review to verify lay patient comprehension across Sorani dialects."
+        },
+        {
+          "entryId": "patient:/responseTypes/body/regions/16/label",
+          "type": "terminology_uncertainty",
+          "explanation": "Sorani lacks a single unambiguous lay word distinguishing lateral 'hip' from 'pelvis' ('حەوز'), 'buttock' ('سمت'), or 'flank' ('کەلەکە'). Used 'لای ڕاستی حەوز' ('right side of pelvis/hip') for clarity alongside the body map; recommend native Sorani clinician review."
+        },
+        {
+          "entryId": "patient:/responseTypes/body/regions/28/label",
+          "type": "terminology_uncertainty",
+          "explanation": "Same terminology note as Right hip: used 'لای چەپی حەوز' ('left side of pelvis/hip') to distinguish from pelvis, buttock, and flank; recommend native Sorani clinician review."
+        },
+        {
+          "entryId": "patient:/responseTypes/onset_interval/options/1/label",
+          "type": "orthography_note",
+          "explanation": "Preserved Western digits '1–6' with en-dash for consistent numeric anchor display; confirm whether Eastern Arabic-Indic digits ('١–٦') are preferred for the target Sorani audience."
+        },
+        {
+          "entryId": "patient:/responseTypes/onset_interval/options/2/label",
+          "type": "orthography_note",
+          "explanation": "Preserved Western digits '6–24' with en-dash for consistent numeric anchor display; confirm whether Eastern Arabic-Indic digits ('٦–٢٤') are preferred for the target Sorani audience."
+        },
+        {
+          "entryId": "ui:system",
+          "type": "source_discrepancy",
+          "explanation": "Minor source difference: English is 'System' whereas Danish is 'Følg system' ('Follow system'). Translated canonical English concisely as 'سیستەم'."
+        }
+      ]
+    },
+    {
+      "batchId": "00-shared-02",
+      "candidateSha256": "ca0f8fc483b7c116427e3242621c4935f5a704e57c3e13759a2e79e1536bbf3e",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Central Kurdish / Sorani (کوردیی ناوەندی), Arabic-based Sorani orthography, polite/formal patient-facing register (ئێوە) with concise verbal-noun UI labels and natural first-person patient response labels (نازانم / تێناگەم).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "ui:merge",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English is 'Merge answers' while Danish is 'Tilføj svar' ('Add answers'). Translated canonical English as 'یەکخستنی وەڵامەکان'."
+        },
+        {
+          "entryId": "ui:importWarning",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: English refers to 'Conflicting event IDs' whereas Danish refers to 'Modstridende svar-id'er' ('Conflicting answer IDs'). Translated canonical English ('ناسنامە ناکۆکەکانی ڕووداو')."
+        },
+        {
+          "entryId": "ui:transferError",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: English says 'scan a different transfer' whereas Danish says 'scanne et andet forløb' ('scan a different session'). Translated canonical English ('گواستنەوەیەکی تر')."
+        },
+        {
+          "entryId": "navigation:general",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English is 'General symptoms' while Danish is 'Alment' ('General'). Translated canonical English ('نیشانە گشتییەکان')."
+        },
+        {
+          "entryId": "navigation:urinary",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: English is 'Urinary symptoms' while Danish is 'Urinveje' ('Urinary tract'). Translated canonical English ('نیشانەکانی میزکردن')."
+        },
+        {
+          "entryId": "navigation:allergy",
+          "type": "terminology_uncertainty",
+          "explanation": "Used standard Sorani term 'هەستیارییەکان' for 'Allergies'; in colloquial Iraqi Sorani, patients also frequently use the loanword 'حەساسییەت'. Recommend native Sorani clinician review."
+        },
+        {
+          "entryId": "navigation:history",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English is 'Medical history' while Danish is 'Tidligere sygdomme' ('Previous illnesses'). Translated canonical English ('مێژووی پزیشکی')."
+        },
+        {
+          "entryId": "navigation:toxic",
+          "type": "source_discrepancy",
+          "explanation": "Source specificity discrepancy: English is broad ('Substances') while Danish is narrower ('Rusmidler', i.e., intoxicants/recreational substances). Translated canonical English neutrally as 'ماددەکان' without narrowing clinical scope."
+        },
+        {
+          "entryId": "navigation:psych",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English is 'Mental health' while Danish is 'Psykisk tilstand' ('Mental state'). Translated canonical English ('تەندروستیی دەروونی')."
+        },
+        {
+          "entryId": "navigation:safety",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English is 'Safety' while Danish is 'Tryghed' ('Security/reassurance'). Translated canonical English ('سەلامەتی')."
+        },
+        {
+          "entryId": "group:ABCDE.D",
+          "type": "terminology_uncertainty",
+          "explanation": "Source discrepancy / ABCDE clinical jargon: English 'Disability' is the ABCDE neurological/consciousness assessment domain (reflected in Danish 'Bevidsthed' = 'Consciousness'), not general physical disability ('کەمئەندامی'). Rendered as 'D  هۆشیاری' to avoid clinical mistranslation; recommend native Sorani clinician review."
+        },
+        {
+          "entryId": "group:ABCDE.E",
+          "type": "terminology_uncertainty",
+          "explanation": "ABCDE 'Exposure' encompasses both physical exposure for examination and environmental exposure; rendered concisely as 'E  بەرکەوتن'. Recommend native Sorani clinician review."
+        },
+        {
+          "entryId": "group:SAMPLER.A",
+          "type": "terminology_uncertainty",
+          "explanation": "Same terminology note as navigation:allergy: used standard Sorani 'هەستیارییەکان' (colloquial variant 'حەساسییەت'). Recommend native Sorani clinician review."
+        }
+      ]
+    },
+    {
+      "batchId": "00-shared-03",
+      "candidateSha256": "98c8665d54bbf3108985efb57298266582048ddd69aac5dade6d3ee55548ac9b",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Central Kurdish / Sorani (کوردیی ناوەندی), Arabic-based Sorani orthography, polite/formal patient-facing register (ئێوە) with concise verbal-noun UI labels and natural first-person patient response labels (نازانم / تێناگەم).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "group:SAMPLER.P",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English is 'Past medical history' while Danish is 'Tidligere sygdomme' ('Previous illnesses'). Translated canonical English ('مێژووی پزیشکیی پێشوو')."
+        },
+        {
+          "entryId": "group:SAMPLER.L",
+          "type": "terminology_uncertainty",
+          "explanation": "Sorani lacks a single concise noun for clinical oral 'intake'; rendered as 'L  دوایین خواردن و خواردنەوە' ('Last food and drink') to preserve the clinical SAMPLER meaning clearly. Recommend native Sorani clinician review."
+        },
+        {
+          "entryId": "group:OPQRST.P",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated OPQRST 'Provocation' concisely as 'P  ورووژاندن'. Recommend native Sorani clinician review to confirm clarity as an OPQRST pain-aggravation heading."
+        },
+        {
+          "entryId": "group:OPQRST.Q",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated OPQRST 'Quality' as 'Q  چۆنیەتی' (nature/character of symptom/pain rather than product quality). Recommend native Sorani clinician review."
+        },
+        {
+          "entryId": "group:OTHER.care_preferences",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English is 'Care preferences' while Danish is 'Ønsker til behandling' ('Treatment wishes'). Translated canonical English ('خواستەکانی چاودێری')."
+        },
+        {
+          "entryId": "group:OTHER.safety",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English is 'Safety' while Danish is 'Tryghed' ('Security/reassurance'). Translated canonical English ('سەلامەتی'), consistent with navigation:safety."
+        }
+      ]
+    },
+    {
+      "batchId": "01-clinical",
+      "candidateSha256": "eeeecc4d257c83719167c2c4c2c430c4fab804b7361205465837432c10948694",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Central Kurdish / Sorani (کوردیی ناوەندی), Arabic-based Sorani orthography, polite/formal patient-facing register (ئێوە) with concise verbal-noun UI labels and natural first-person patient response labels (نازانم / تێناگەم).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "general_001",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English is 'Do you feel unwell?' while Danish is 'Føler du dig syg?' ('Do you feel ill/sick?'). Used 'ناساغی' ('unwell/not well') to match canonical English accurately while keeping positive yes/no polarity."
+        },
+        {
+          "entryId": "pain_010",
+          "type": "terminology_uncertainty",
+          "explanation": "Used 'نۆرە' for clinical 'episodes' (bouts/attacks of pain). Recommend native Sorani clinician review for patient comprehension across regions."
+        },
+        {
+          "entryId": "pain_011",
+          "type": "terminology_uncertainty",
+          "explanation": "Used 'نۆرە' for 'episode', consistent with pain_010. Recommend native Sorani clinician review."
+        },
+        {
+          "entryId": "pain_023",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English has 'sharp or stabbing' while Danish has only 'stikkende' ('stabbing'). Preserved both English qualities ('تیژە یان چەقێنەرە')."
+        },
+        {
+          "entryId": "airway_002",
+          "type": "terminology_uncertainty",
+          "explanation": "Rendered English idiom 'go down the wrong way' / Danish 'galt i halsen' explicitly as 'بە هەڵە چووەتە بۆریی هەناسەتانەوە' (went down the airway by mistake) to keep it clinically clear and distinct from airway_003 (stuck in throat). Recommend native Sorani clinician review for idiomatic lay phrasing."
+        }
+      ]
+    },
+    {
+      "batchId": "02-clinical",
+      "candidateSha256": "50b0719b242e88cb2b2cdd34fd3d45453d79b91dadf0ff9067f544b762e92c09",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Central Kurdish / Sorani (کوردیی ناوەندی), Arabic-based Sorani orthography, polite/formal patient-facing register (ئێوە) with concise verbal-noun UI labels and natural first-person patient response labels (نازانم / تێناگەم).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "heart_010",
+          "type": "terminology_uncertainty",
+          "explanation": "Used 'سستبوونی دڵ' for 'heart failure'; alternative Sorani medical terms include 'پەککەوتنی دڵ' and 'شکستی دڵ'. Recommend native Sorani clinician review."
+        },
+        {
+          "entryId": "heart_013",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'pacemaker' as 'ئامێری ڕێکخەری لێدانی دڵ'. Some Sorani patients may more readily recognize the loanword 'پەیسمەیکەر' or colloquial 'پاتریی دڵ'; recommend native Sorani clinician review."
+        },
+        {
+          "entryId": "heart_014",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'implanted defibrillator' as 'ئامێری چێنراوی شۆکی دڵ'. Recommend native Sorani clinician review to verify lay patient comprehension (vs. ICD/loanword phrasing)."
+        },
+        {
+          "entryId": "heart_015",
+          "type": "terminology_uncertainty",
+          "explanation": "Same device terminology note as heart_014 ('ئامێرە چێنراوەکەی شۆکی دڵ'). Recommend native Sorani clinician review."
+        },
+        {
+          "entryId": "heart_017",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'heart bypass surgery' as 'نەشتەرگەریی بایپاسی دڵ'. Recommend native Sorani clinician review to check patient comprehension of 'بایپاس' vs. descriptive phrasing ('گۆڕینی بۆرییەکانی خوێنی دڵ')."
+        },
+        {
+          "entryId": "lungs_014",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'chronic obstructive pulmonary disease (COPD)' as 'نەخۆشیی درێژخایەنی گیرانی سییەکان (COPD)', preserving the international abbreviation '(COPD)' from canonical English (Danish uses 'KOL'). Recommend native Sorani clinician review."
+        },
+        {
+          "entryId": "lungs_015",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'a blood clot in your lungs' literally and plainly as 'کڵۆی خوێن لە سییەکانتاندا'. Clinicians in Sorani also use 'جەڵتەی سییەکان' or 'مەینی خوێن لە سییەکاندا'; recommend native Sorani clinician review."
+        },
+        {
+          "entryId": "lungs_017",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'inhaled medicine' broadly as 'دەرمانی هەڵمژین' to cover both inhalers and nebulizers; patients often refer to inhalers colloquially as 'پەمپ' or 'بەخاخ'. Recommend native Sorani clinician review."
+        },
+        {
+          "entryId": "neuro_020",
+          "type": "terminology_uncertainty",
+          "explanation": "Used 'گەشکە' for 'seizure'. Recommend native Sorani clinician review to confirm clear lay distinction from epilepsy (neuro_024)."
+        },
+        {
+          "entryId": "neuro_024",
+          "type": "terminology_uncertainty",
+          "explanation": "Used 'نەخۆشیی گەشکە' for 'epilepsy' (distinguishing the chronic condition from an acute seizure in neuro_020); 'نەخۆشیی فێ' is also a traditional Sorani term for epilepsy. Recommend native Sorani clinician review."
+        },
+        {
+          "entryId": "abdomen_018",
+          "type": "terminology_uncertainty",
+          "explanation": "Rendered 'keep fluids down' as 'شلەمەنی لە گەدەتاندا ڕابگرن' ('retain fluids in your stomach') to keep positive yes/no polarity and avoid adding extra symptom clauses. Recommend native Sorani clinician review for natural patient comprehension."
+        }
+      ]
+    },
+    {
+      "batchId": "03-clinical",
+      "candidateSha256": "feb42d4df4d531285d749bd0114a90a5b9fabf3c75c714d70fd726d55b7e9334",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Central Kurdish / Sorani (کوردیی ناوەندی), Arabic-based Sorani orthography, polite/formal patient-facing register (ئێوە) with concise verbal-noun UI labels and natural first-person patient response labels (نازانم / تێناگەم).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "urinary_010",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'urinary catheter' as 'سۆندەی میز' (widely used clinical and patient-facing term in Sorani). Recommend native Sorani clinician review."
+        },
+        {
+          "entryId": "urinary_012",
+          "type": "terminology_uncertainty",
+          "explanation": "Used standard Sorani anatomical term 'گون' for 'testicle'. Recommend native Sorani clinician review to confirm respectful patient-facing register."
+        },
+        {
+          "entryId": "urinary_013",
+          "type": "terminology_uncertainty",
+          "explanation": "Used standard Sorani anatomical term 'تورەکەی گون' for 'scrotum'. Recommend native Sorani clinician review to confirm respectful patient-facing register."
+        },
+        {
+          "entryId": "pregnancy_011",
+          "type": "terminology_uncertainty",
+          "explanation": "Used 'ژانی منداڵبوون' for 'contractions' (labor contractions, matching Danish 'veer'). For non-labor/early contractions, 'گرژبوونی منداڵدان' may also be used; recommend native Sorani obstetric clinician review."
+        },
+        {
+          "entryId": "pregnancy_014",
+          "type": "terminology_uncertainty",
+          "explanation": "Rendered 'Have your waters broken?' as 'ئایا کیسی ئاوی منداڵەکەتان تەقیوە؟'. Recommend native Sorani clinician review to verify natural phrasing across Sorani regions."
+        },
+        {
+          "entryId": "pregnancy_017",
+          "type": "terminology_uncertainty",
+          "explanation": "Rendered 'Do you feel the urge to push?' as 'ئایا هەست بە پێویستیی پاڵنان دەکەن؟'. Recommend native Sorani obstetric clinician review for natural clinical phrasing during labor."
+        },
+        {
+          "entryId": "back_007",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English specifies 'bladder' while Danish uses 'vandladning' ('urination'). Translated canonical English ('میزڵدان')."
+        },
+        {
+          "entryId": "back_010",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'slipped disc' as 'خزانی دیسکی پشت' (clear across Iraqi and Iranian Sorani). In Iraqi Sorani, patients also frequently use the loanword 'ئینزیلاق'; recommend native Sorani clinician review."
+        },
+        {
+          "entryId": "skin_001",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'rash' as 'لیر' to keep it distinct from 'spots' ('پەڵە' in skin_005_red/purple). Because 'لیر' can specifically denote hives/raised rash in some Sorani areas, native Sorani clinician review is recommended."
+        },
+        {
+          "entryId": "skin_010",
+          "type": "terminology_uncertainty",
+          "explanation": "Same terminology note as skin_001 ('لیر' for 'rash'). Recommend native Sorani clinician review."
+        },
+        {
+          "entryId": "allergy_004",
+          "type": "source_discrepancy",
+          "explanation": "Source naming difference: English uses 'aspirin' whereas Danish uses the generic chemical name 'acetylsalicylsyre'. Translated canonical English as 'ئەسپرین'."
+        }
+      ]
+    },
+    {
+      "batchId": "04-clinical",
+      "candidateSha256": "44b02b5cecbe8dd89ab918ac4abddc91f1cb307db8c2a14359021759194767ed",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Central Kurdish / Sorani (کوردیی ناوەندی), Arabic-based Sorani orthography, polite/formal patient-facing register (ئێوە) with concise verbal-noun UI labels and natural first-person patient response labels (نازانم / تێناگەم).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "allergy_010",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'adrenaline auto-injector' as 'دەرزیی خۆکاری ئەدریناڵین'. Patients may also recognize 'قەڵەمی ئەدریناڵین' or brand names like EpiPen; recommend native Sorani clinician review."
+        },
+        {
+          "entryId": "allergy_011",
+          "type": "terminology_uncertainty",
+          "explanation": "Same terminology note as allergy_010 ('دەرزیی خۆکاری ئەدریناڵین'). Recommend native Sorani clinician review."
+        },
+        {
+          "entryId": "allergy_012",
+          "type": "terminology_uncertainty",
+          "explanation": "Same terminology note as allergy_010 ('دەرزیی خۆکاری ئەدریناڵین'). Recommend native Sorani clinician review."
+        },
+        {
+          "entryId": "medication_004",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated canonical English 'medication to reduce blood clotting' literally as 'دەرمان ... بۆ کەمکردنەوەی مەینی خوێن' (Danish uses 'blodfortyndende medicin' / blood thinners). Note that Sorani patients also commonly say 'دەرمانی شلکردنەوەی خوێن'; recommend native Sorani clinician review."
+        },
+        {
+          "entryId": "medication_011",
+          "type": "terminology_uncertainty",
+          "explanation": "Rendered 'sleepy or sedated' as 'خەواڵوو یان سستتان دەکات'. Recommend native Sorani clinician review to verify lay comprehension of 'سست' for 'sedated'."
+        },
+        {
+          "entryId": "medication_014",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English uses 'missed' (broader than forgetting) whereas Danish uses 'glemt at tage' ('forgotten to take'). Rendered naturally in Sorani as 'لەبیر چووە وەریبگرن'; recommend native Sorani clinician review if non-forgetfulness omissions need distinct wording."
+        },
+        {
+          "entryId": "history_006",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'dialysis' as 'شۆردنی گورچیلە' (universally understood clinical and lay Sorani term); 'دیالیز' is also used in medical settings. Recommend native Sorani clinician review."
+        },
+        {
+          "entryId": "history_007",
+          "type": "terminology_uncertainty",
+          "explanation": "Same terminology note as history_006 ('شۆردنی گورچیلە' for 'dialysis'). Recommend native Sorani clinician review."
+        },
+        {
+          "entryId": "intake_008",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'fasting' as 'بەڕۆژوو بوون', which is standard Sorani for fasting but commonly carries a religious connotation; recommend native Sorani clinician review to confirm it is clear for both medical/non-religious and religious fasting."
+        },
+        {
+          "entryId": "metabolic_011",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'glucose sensor' as 'هەستەوەری پێوانی شەکری خوێن'. Patients may also recognize the loanword 'سێنسەر'; recommend native Sorani clinician review."
+        }
+      ]
+    },
+    {
+      "batchId": "05-clinical",
+      "candidateSha256": "b8f30db88786e85526364e7e06ebca80e3db5fd82d5bb3531e62a78f08535c63",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Central Kurdish / Sorani (کوردیی ناوەندی), Arabic-based Sorani orthography, polite/formal patient-facing register (ئێوە) with concise verbal-noun UI labels and natural first-person patient response labels (نازانم / تێناگەم).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "trauma_009",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'vehicle' as 'ئۆتۆمبێل', the natural everyday Sorani term for motor vehicles (cars, vans, trucks, buses); note it is slightly narrower than English 'vehicle' (which can also include bicycles/motorcycles). Recommend native Sorani clinician review."
+        },
+        {
+          "entryId": "trauma_010",
+          "type": "terminology_uncertainty",
+          "explanation": "Same terminology note as trauma_009 ('ئۆتۆمبێل' for 'vehicle'). Also minor source nuance: English uses 'crash' ('پێکدادان') whereas Danish uses 'ulykken' ('accident')."
+        },
+        {
+          "entryId": "trauma_013",
+          "type": "terminology_uncertainty",
+          "explanation": "Same terminology note as trauma_009 ('ئۆتۆمبێل' for 'vehicle')."
+        },
+        {
+          "entryId": "toxic_005",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'recreational drugs' as 'ماددەی هۆشبەر' (standard clinical Sorani term for non-medical/narcotic drugs; Danish uses 'rusmidler'). Recommend native Sorani clinician review."
+        },
+        {
+          "entryId": "psych_005_sounds",
+          "type": "terminology_uncertainty",
+          "explanation": "In Sorani, 'دەنگ' covers both 'sound' and 'voice'. Rendered 'sounds' as 'دەنگگەلێک' here and 'voices' as 'دەنگی قسەکردن' in psych_005_voices to preserve the clinical distinction between non-verbal sounds and verbal voices. Recommend native Sorani clinician review."
+        },
+        {
+          "entryId": "psych_005_voices",
+          "type": "terminology_uncertainty",
+          "explanation": "Rendered 'voices' as 'دەنگی قسەکردن' ('speaking voices') to keep it clearly distinct from non-verbal 'sounds' in psych_005_sounds. Recommend native Sorani clinician review."
+        },
+        {
+          "entryId": "pediatric_021_nappy",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'nappy' as 'دایبی' (universal in Iraqi Sorani); note Eastern/Iranian Sorani speakers often use 'پۆشەک'. Recommend native Sorani clinician review for target audience."
+        },
+        {
+          "entryId": "pediatric_022",
+          "type": "terminology_uncertainty",
+          "explanation": "Same regional terminology note as pediatric_021_nappy ('دایبی' vs. Eastern Sorani 'پۆشەک')."
+        }
+      ]
+    },
+    {
+      "batchId": "06-clinical",
+      "candidateSha256": "45106b9fb46ff06d77b58100a6e4f155e86ecd76e2fa3237131b898f528fe7a8",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Central Kurdish / Sorani (کوردیی ناوەندی), Arabic-based Sorani orthography, polite/formal patient-facing register (ئێوە) with concise verbal-noun UI labels and natural first-person patient response labels (نازانم / تێناگەم).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "witness_006",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'uncontrolled jerking movements' as 'جووڵەی تەکانی کۆنترۆڵنەکراو' to distinguish jerking from fine tremor. Recommend native Sorani clinician review for natural lay phrasing."
+        },
+        {
+          "entryId": "witness_007",
+          "type": "terminology_uncertainty",
+          "explanation": "Same terminology note as witness_006 ('جووڵە تەکانییە کۆنترۆڵنەکراوەکان'). Recommend native Sorani clinician review."
+        },
+        {
+          "entryId": "witness_012",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'usual level of functioning' as 'ئاستی توانای ئاسایی' ('usual level of ability/functioning') to avoid ambiguity with workplace 'working' ('کارکردن'). Recommend native Sorani clinician review."
+        },
+        {
+          "entryId": "treatment_001",
+          "type": "terminology_uncertainty",
+          "explanation": "Used 'کانیۆلا' for 'cannula' (widely recognized in Sorani clinical settings). Recommend native Sorani clinician review for target patient comprehension."
+        },
+        {
+          "entryId": "treatment_010",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'splint' descriptively as 'تەختەی جێگیرکەر' ('stabilizing splint') to avoid confusion with plaster casts ('جەبیرە'). Recommend native Sorani clinician review."
+        },
+        {
+          "entryId": "transport_001",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'stretcher' descriptively as 'تەختی گواستنەوە' so it is universally understood across both Iraqi Sorani (where 'سەددییە' is common) and Iranian Sorani (where 'برانکارد' is common). Recommend native Sorani clinician review."
+        }
+      ]
+    }
+  ],
+  "aiReview": {
+    "reviewer": {
+      "provider": "OpenAI",
+      "humanReviewed": false,
+      "clinicalValidation": false
+    },
+    "scope": "Complete AI semantic entry and issue review; source/candidate provenance preserved. Independent human/clinical validation incomplete.",
+    "corrections": [
+      {
+        "locale": "ckb",
+        "entryId": "urinary_002",
+        "before": "ئایا لە ئاسایی زیاتر پێویستتان بە میزکردن دەبێت؟",
+        "after": "ئایا پێویستتانە بە جارە زۆرتر لە ئاسایی میز بکەن؟",
+        "reasons": [
+          "Final AI semantic review; see review-ckb.json for rationale."
+        ]
+      },
+      {
+        "locale": "ckb",
+        "entryId": "limbs_009",
+        "before": "ئایا ئازارتان لە پووزتاندا هەیە؟",
+        "after": "ئایا ئازارتان لە پشتی بەشی خوارەوەی قاچتاندا هەیە؟",
+        "reasons": [
+          "Final AI semantic review; see review-ckb.json for rationale."
+        ]
+      },
+      {
+        "locale": "ckb",
+        "entryId": "medication_014",
+        "before": "ئایا هیچ کام لە دەرمانە ئاساییەکانتان لەبیر چووە وەریبگرن؟",
+        "after": "ئایا هەبووە کە دەرمانێک لە دەرمانە ئاساییەکانتان وەرنەگرن؟",
+        "reasons": [
+          "Final AI semantic review; see review-ckb.json for rationale."
+        ]
+      },
+      {
+        "locale": "ckb",
+        "entryId": "intake_008",
+        "before": "ئایا بەڕۆژوو بوون؟",
+        "after": "ئایا بەڕۆژوو یان بەناشتا بوون؟",
+        "reasons": [
+          "Final AI semantic review; see review-ckb.json for rationale."
+        ]
+      },
+      {
+        "locale": "ckb",
+        "entryId": "trauma_009",
+        "before": "ئایا ئۆتۆمبێلێک لێی داون؟",
+        "after": "ئایا ئامرازێکی گواستنەوە لێی داون؟",
+        "reasons": [
+          "Final AI semantic review; see review-ckb.json for rationale."
+        ]
+      },
+      {
+        "locale": "ckb",
+        "entryId": "trauma_010",
+        "before": "ئایا کاتێک ڕووداوی پێکدادانەکە ڕووی دا، لەناو ئۆتۆمبێلێکدا بوون؟",
+        "after": "ئایا کاتێک ڕووداوی پێکدادانەکە ڕووی دا، لەناو ئامرازێکی گواستنەوەدا بوون؟",
+        "reasons": [
+          "Final AI semantic review; see review-ckb.json for rationale."
+        ]
+      },
+      {
+        "locale": "ckb",
+        "entryId": "trauma_013",
+        "before": "ئایا لە ئۆتۆمبێلەکە فڕێ درانە دەرەوە؟",
+        "after": "ئایا لە ئامرازەکەی گواستنەوە فڕێ درانە دەرەوە؟",
+        "reasons": [
+          "Final AI semantic review; see review-ckb.json for rationale."
+        ]
+      }
+    ],
+    "issueDecisions": [
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 0,
+        "entryId": "patient:/responseTypes/body/regions/2/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/body/regions/2/label",
+          "type": "source_nuance",
+          "explanation": "English 'Neck' and Danish 'Hals/nakke' (anterior neck and nape) both map naturally to Sorani 'مل', which denotes the entire neck."
+        },
+        "decision": "retain",
+        "reason": "Retain the concrete wording because it follows canonical English in this entry; the Danish co-reference does not override that meaning.",
+        "rationale": "Retain the concrete wording because it follows canonical English in this entry; the Danish co-reference does not override that meaning.",
+        "literalDisplay": "مل",
+        "finalDisplayedText": "مل",
+        "residualUncertainty": null
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 1,
+        "entryId": "patient:/responseTypes/body/regions/8/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/body/regions/8/label",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'Pelvis' as 'حەوز', which is standard in Iraqi Sorani clinical usage; Eastern/Iranian Sorani and standard Kurdish medical glossaries also use 'لەگەنە' or 'لەگەن'. Recommend native Sorani clinician review for the target population."
+        },
+        "decision": "retain",
+        "reason": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "rationale": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "literalDisplay": "حەوز",
+        "finalDisplayedText": "حەوز",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 2,
+        "entryId": "patient:/responseTypes/body/regions/9/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/body/regions/9/label",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'Groin' as 'بنڕان'. Recommend native Sorani clinician review to verify lay patient comprehension across Sorani dialects."
+        },
+        "decision": "retain",
+        "reason": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "rationale": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "literalDisplay": "بنڕان",
+        "finalDisplayedText": "بنڕان",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 3,
+        "entryId": "patient:/responseTypes/body/regions/16/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/body/regions/16/label",
+          "type": "terminology_uncertainty",
+          "explanation": "Sorani lacks a single unambiguous lay word distinguishing lateral 'hip' from 'pelvis' ('حەوز'), 'buttock' ('سمت'), or 'flank' ('کەلەکە'). Used 'لای ڕاستی حەوز' ('right side of pelvis/hip') for clarity alongside the body map; recommend native Sorani clinician review."
+        },
+        "decision": "retain",
+        "reason": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "rationale": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "literalDisplay": "لای ڕاستی حەوز",
+        "finalDisplayedText": "لای ڕاستی حەوز",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 4,
+        "entryId": "patient:/responseTypes/body/regions/28/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/body/regions/28/label",
+          "type": "terminology_uncertainty",
+          "explanation": "Same terminology note as Right hip: used 'لای چەپی حەوز' ('left side of pelvis/hip') to distinguish from pelvis, buttock, and flank; recommend native Sorani clinician review."
+        },
+        "decision": "retain",
+        "reason": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "rationale": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "literalDisplay": "لای چەپی حەوز",
+        "finalDisplayedText": "لای چەپی حەوز",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 5,
+        "entryId": "patient:/responseTypes/onset_interval/options/1/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/onset_interval/options/1/label",
+          "type": "orthography_note",
+          "explanation": "Preserved Western digits '1–6' with en-dash for consistent numeric anchor display; confirm whether Eastern Arabic-Indic digits ('١–٦') are preferred for the target Sorani audience."
+        },
+        "decision": "retain",
+        "reason": "Retain the explicit numeric interval and its bounds; digit localization is not a reason to change clinical meaning.",
+        "rationale": "Retain the explicit numeric interval and its bounds; digit localization is not a reason to change clinical meaning.",
+        "literalDisplay": "1–6 کاتژمێر لەمەوبەر",
+        "finalDisplayedText": "1–6 کاتژمێر لەمەوبەر",
+        "residualUncertainty": null
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 6,
+        "entryId": "patient:/responseTypes/onset_interval/options/2/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/onset_interval/options/2/label",
+          "type": "orthography_note",
+          "explanation": "Preserved Western digits '6–24' with en-dash for consistent numeric anchor display; confirm whether Eastern Arabic-Indic digits ('٦–٢٤') are preferred for the target Sorani audience."
+        },
+        "decision": "retain",
+        "reason": "Retain the explicit numeric interval and its bounds; digit localization is not a reason to change clinical meaning.",
+        "rationale": "Retain the explicit numeric interval and its bounds; digit localization is not a reason to change clinical meaning.",
+        "literalDisplay": "6–24 کاتژمێر لەمەوبەر",
+        "finalDisplayedText": "6–24 کاتژمێر لەمەوبەر",
+        "residualUncertainty": null
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 7,
+        "entryId": "ui:system",
+        "originalIssue": {
+          "entryId": "ui:system",
+          "type": "source_discrepancy",
+          "explanation": "Minor source difference: English is 'System' whereas Danish is 'Følg system' ('Follow system'). Translated canonical English concisely as 'سیستەم'."
+        },
+        "decision": "retain",
+        "reason": "Retain the concrete wording because it follows canonical English in this entry; the Danish co-reference does not override that meaning.",
+        "rationale": "Retain the concrete wording because it follows canonical English in this entry; the Danish co-reference does not override that meaning.",
+        "literalDisplay": "سیستەم",
+        "finalDisplayedText": "سیستەم",
+        "residualUncertainty": null
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 0,
+        "entryId": "ui:merge",
+        "originalIssue": {
+          "entryId": "ui:merge",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English is 'Merge answers' while Danish is 'Tilføj svar' ('Add answers'). Translated canonical English as 'یەکخستنی وەڵامەکان'."
+        },
+        "decision": "retain",
+        "reason": "Retain the concrete wording because it follows canonical English in this entry; the Danish co-reference does not override that meaning.",
+        "rationale": "Retain the concrete wording because it follows canonical English in this entry; the Danish co-reference does not override that meaning.",
+        "literalDisplay": "یەکخستنی وەڵامەکان",
+        "finalDisplayedText": "یەکخستنی وەڵامەکان",
+        "residualUncertainty": null
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 1,
+        "entryId": "ui:importWarning",
+        "originalIssue": {
+          "entryId": "ui:importWarning",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: English refers to 'Conflicting event IDs' whereas Danish refers to 'Modstridende svar-id'er' ('Conflicting answer IDs'). Translated canonical English ('ناسنامە ناکۆکەکانی ڕووداو')."
+        },
+        "decision": "retain",
+        "reason": "Retain the concrete wording because it follows canonical English in this entry; the Danish co-reference does not override that meaning.",
+        "rationale": "Retain the concrete wording because it follows canonical English in this entry; the Danish co-reference does not override that meaning.",
+        "literalDisplay": "دڵنیا بنەوە کە ئەم وەڵامانە پەیوەندییان بە هەمان نەخۆشەوە هەیە. جێگرتنەوە وەڵامەکانی ئێستا پاک دەکاتەوە. ناسنامە ناکۆکەکانی ڕووداو ناتوانرێت یەکبخرێن.",
+        "finalDisplayedText": "دڵنیا بنەوە کە ئەم وەڵامانە پەیوەندییان بە هەمان نەخۆشەوە هەیە. جێگرتنەوە وەڵامەکانی ئێستا پاک دەکاتەوە. ناسنامە ناکۆکەکانی ڕووداو ناتوانرێت یەکبخرێن.",
+        "residualUncertainty": null
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 2,
+        "entryId": "ui:transferError",
+        "originalIssue": {
+          "entryId": "ui:transferError",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: English says 'scan a different transfer' whereas Danish says 'scanne et andet forløb' ('scan a different session'). Translated canonical English ('گواستنەوەیەکی تر')."
+        },
+        "decision": "retain",
+        "reason": "Retain the concrete wording because it follows canonical English in this entry; the Danish co-reference does not override that meaning.",
+        "rationale": "Retain the concrete wording because it follows canonical English in this entry; the Danish co-reference does not override that meaning.",
+        "literalDisplay": "گواستنەوە ڕەتکرایەوە. وەشان، بەشەکان و بەهاکان بپشکنن؛ سفری بکەنەوە بۆ سکانکردنی گواستنەوەیەکی تر.",
+        "finalDisplayedText": "گواستنەوە ڕەتکرایەوە. وەشان، بەشەکان و بەهاکان بپشکنن؛ سفری بکەنەوە بۆ سکانکردنی گواستنەوەیەکی تر.",
+        "residualUncertainty": null
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 3,
+        "entryId": "navigation:general",
+        "originalIssue": {
+          "entryId": "navigation:general",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English is 'General symptoms' while Danish is 'Alment' ('General'). Translated canonical English ('نیشانە گشتییەکان')."
+        },
+        "decision": "retain",
+        "reason": "Retain the concrete wording because it follows canonical English in this entry; the Danish co-reference does not override that meaning.",
+        "rationale": "Retain the concrete wording because it follows canonical English in this entry; the Danish co-reference does not override that meaning.",
+        "literalDisplay": "نیشانە گشتییەکان",
+        "finalDisplayedText": "نیشانە گشتییەکان",
+        "residualUncertainty": null
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 4,
+        "entryId": "navigation:urinary",
+        "originalIssue": {
+          "entryId": "navigation:urinary",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: English is 'Urinary symptoms' while Danish is 'Urinveje' ('Urinary tract'). Translated canonical English ('نیشانەکانی میزکردن')."
+        },
+        "decision": "retain",
+        "reason": "Retain the concrete wording because it follows canonical English in this entry; the Danish co-reference does not override that meaning.",
+        "rationale": "Retain the concrete wording because it follows canonical English in this entry; the Danish co-reference does not override that meaning.",
+        "literalDisplay": "نیشانەکانی میزکردن",
+        "finalDisplayedText": "نیشانەکانی میزکردن",
+        "residualUncertainty": null
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 5,
+        "entryId": "navigation:allergy",
+        "originalIssue": {
+          "entryId": "navigation:allergy",
+          "type": "terminology_uncertainty",
+          "explanation": "Used standard Sorani term 'هەستیارییەکان' for 'Allergies'; in colloquial Iraqi Sorani, patients also frequently use the loanword 'حەساسییەت'. Recommend native Sorani clinician review."
+        },
+        "decision": "retain",
+        "reason": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "rationale": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "literalDisplay": "هەستیارییەکان",
+        "finalDisplayedText": "هەستیارییەکان",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 6,
+        "entryId": "navigation:history",
+        "originalIssue": {
+          "entryId": "navigation:history",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English is 'Medical history' while Danish is 'Tidligere sygdomme' ('Previous illnesses'). Translated canonical English ('مێژووی پزیشکی')."
+        },
+        "decision": "retain",
+        "reason": "Retain the concrete wording because it follows canonical English in this entry; the Danish co-reference does not override that meaning.",
+        "rationale": "Retain the concrete wording because it follows canonical English in this entry; the Danish co-reference does not override that meaning.",
+        "literalDisplay": "مێژووی پزیشکی",
+        "finalDisplayedText": "مێژووی پزیشکی",
+        "residualUncertainty": null
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 7,
+        "entryId": "navigation:toxic",
+        "originalIssue": {
+          "entryId": "navigation:toxic",
+          "type": "source_discrepancy",
+          "explanation": "Source specificity discrepancy: English is broad ('Substances') while Danish is narrower ('Rusmidler', i.e., intoxicants/recreational substances). Translated canonical English neutrally as 'ماددەکان' without narrowing clinical scope."
+        },
+        "decision": "retain",
+        "reason": "Retain the concrete wording because it follows canonical English in this entry; the Danish co-reference does not override that meaning.",
+        "rationale": "Retain the concrete wording because it follows canonical English in this entry; the Danish co-reference does not override that meaning.",
+        "literalDisplay": "ماددەکان",
+        "finalDisplayedText": "ماددەکان",
+        "residualUncertainty": null
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 8,
+        "entryId": "navigation:psych",
+        "originalIssue": {
+          "entryId": "navigation:psych",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English is 'Mental health' while Danish is 'Psykisk tilstand' ('Mental state'). Translated canonical English ('تەندروستیی دەروونی')."
+        },
+        "decision": "retain",
+        "reason": "Retain the concrete wording because it follows canonical English in this entry; the Danish co-reference does not override that meaning.",
+        "rationale": "Retain the concrete wording because it follows canonical English in this entry; the Danish co-reference does not override that meaning.",
+        "literalDisplay": "تەندروستیی دەروونی",
+        "finalDisplayedText": "تەندروستیی دەروونی",
+        "residualUncertainty": null
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 9,
+        "entryId": "navigation:safety",
+        "originalIssue": {
+          "entryId": "navigation:safety",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English is 'Safety' while Danish is 'Tryghed' ('Security/reassurance'). Translated canonical English ('سەلامەتی')."
+        },
+        "decision": "retain",
+        "reason": "Retain the concrete wording because it follows canonical English in this entry; the Danish co-reference does not override that meaning.",
+        "rationale": "Retain the concrete wording because it follows canonical English in this entry; the Danish co-reference does not override that meaning.",
+        "literalDisplay": "سەلامەتی",
+        "finalDisplayedText": "سەلامەتی",
+        "residualUncertainty": null
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 10,
+        "entryId": "group:ABCDE.D",
+        "originalIssue": {
+          "entryId": "group:ABCDE.D",
+          "type": "terminology_uncertainty",
+          "explanation": "Source discrepancy / ABCDE clinical jargon: English 'Disability' is the ABCDE neurological/consciousness assessment domain (reflected in Danish 'Bevidsthed' = 'Consciousness'), not general physical disability ('کەمئەندامی'). Rendered as 'D  هۆشیاری' to avoid clinical mistranslation; recommend native Sorani clinician review."
+        },
+        "decision": "retain",
+        "reason": "Retain this contextual ABCDE heading as a draft clinical-domain term; no general disability diagnosis or finding is inferred.",
+        "rationale": "Retain this contextual ABCDE heading as a draft clinical-domain term; no general disability diagnosis or finding is inferred.",
+        "literalDisplay": "D  هۆشیاری",
+        "finalDisplayedText": "D  هۆشیاری",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 11,
+        "entryId": "group:ABCDE.E",
+        "originalIssue": {
+          "entryId": "group:ABCDE.E",
+          "type": "terminology_uncertainty",
+          "explanation": "ABCDE 'Exposure' encompasses both physical exposure for examination and environmental exposure; rendered concisely as 'E  بەرکەوتن'. Recommend native Sorani clinician review."
+        },
+        "decision": "retain",
+        "reason": "Retain this contextual ABCDE heading as a draft clinical-domain term; no general disability diagnosis or finding is inferred.",
+        "rationale": "Retain this contextual ABCDE heading as a draft clinical-domain term; no general disability diagnosis or finding is inferred.",
+        "literalDisplay": "E  بەرکەوتن",
+        "finalDisplayedText": "E  بەرکەوتن",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 12,
+        "entryId": "group:SAMPLER.A",
+        "originalIssue": {
+          "entryId": "group:SAMPLER.A",
+          "type": "terminology_uncertainty",
+          "explanation": "Same terminology note as navigation:allergy: used standard Sorani 'هەستیارییەکان' (colloquial variant 'حەساسییەت'). Recommend native Sorani clinician review."
+        },
+        "decision": "retain",
+        "reason": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "rationale": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "literalDisplay": "A  هەستیارییەکان",
+        "finalDisplayedText": "A  هەستیارییەکان",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 0,
+        "entryId": "group:SAMPLER.P",
+        "originalIssue": {
+          "entryId": "group:SAMPLER.P",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English is 'Past medical history' while Danish is 'Tidligere sygdomme' ('Previous illnesses'). Translated canonical English ('مێژووی پزیشکیی پێشوو')."
+        },
+        "decision": "retain",
+        "reason": "Retain the concrete wording because it follows canonical English in this entry; the Danish co-reference does not override that meaning.",
+        "rationale": "Retain the concrete wording because it follows canonical English in this entry; the Danish co-reference does not override that meaning.",
+        "literalDisplay": "P  مێژووی پزیشکیی پێشوو",
+        "finalDisplayedText": "P  مێژووی پزیشکیی پێشوو",
+        "residualUncertainty": null
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 1,
+        "entryId": "group:SAMPLER.L",
+        "originalIssue": {
+          "entryId": "group:SAMPLER.L",
+          "type": "terminology_uncertainty",
+          "explanation": "Sorani lacks a single concise noun for clinical oral 'intake'; rendered as 'L  دوایین خواردن و خواردنەوە' ('Last food and drink') to preserve the clinical SAMPLER meaning clearly. Recommend native Sorani clinician review."
+        },
+        "decision": "retain",
+        "reason": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "rationale": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "literalDisplay": "L  دوایین خواردن و خواردنەوە",
+        "finalDisplayedText": "L  دوایین خواردن و خواردنەوە",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 2,
+        "entryId": "group:OPQRST.P",
+        "originalIssue": {
+          "entryId": "group:OPQRST.P",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated OPQRST 'Provocation' concisely as 'P  ورووژاندن'. Recommend native Sorani clinician review to confirm clarity as an OPQRST pain-aggravation heading."
+        },
+        "decision": "retain",
+        "reason": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "rationale": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "literalDisplay": "P  ورووژاندن",
+        "finalDisplayedText": "P  ورووژاندن",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 3,
+        "entryId": "group:OPQRST.Q",
+        "originalIssue": {
+          "entryId": "group:OPQRST.Q",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated OPQRST 'Quality' as 'Q  چۆنیەتی' (nature/character of symptom/pain rather than product quality). Recommend native Sorani clinician review."
+        },
+        "decision": "retain",
+        "reason": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "rationale": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "literalDisplay": "Q  چۆنیەتی",
+        "finalDisplayedText": "Q  چۆنیەتی",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 4,
+        "entryId": "group:OTHER.care_preferences",
+        "originalIssue": {
+          "entryId": "group:OTHER.care_preferences",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English is 'Care preferences' while Danish is 'Ønsker til behandling' ('Treatment wishes'). Translated canonical English ('خواستەکانی چاودێری')."
+        },
+        "decision": "retain",
+        "reason": "Retain the concrete wording because it follows canonical English in this entry; the Danish co-reference does not override that meaning.",
+        "rationale": "Retain the concrete wording because it follows canonical English in this entry; the Danish co-reference does not override that meaning.",
+        "literalDisplay": "خواستەکانی چاودێری",
+        "finalDisplayedText": "خواستەکانی چاودێری",
+        "residualUncertainty": null
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 5,
+        "entryId": "group:OTHER.safety",
+        "originalIssue": {
+          "entryId": "group:OTHER.safety",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English is 'Safety' while Danish is 'Tryghed' ('Security/reassurance'). Translated canonical English ('سەلامەتی'), consistent with navigation:safety."
+        },
+        "decision": "retain",
+        "reason": "Retain the concrete wording because it follows canonical English in this entry; the Danish co-reference does not override that meaning.",
+        "rationale": "Retain the concrete wording because it follows canonical English in this entry; the Danish co-reference does not override that meaning.",
+        "literalDisplay": "سەلامەتی",
+        "finalDisplayedText": "سەلامەتی",
+        "residualUncertainty": null
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 0,
+        "entryId": "general_001",
+        "originalIssue": {
+          "entryId": "general_001",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English is 'Do you feel unwell?' while Danish is 'Føler du dig syg?' ('Do you feel ill/sick?'). Used 'ناساغی' ('unwell/not well') to match canonical English accurately while keeping positive yes/no polarity."
+        },
+        "decision": "retain",
+        "reason": "Retain the concrete wording because it follows canonical English in this entry; the Danish co-reference does not override that meaning.",
+        "rationale": "Retain the concrete wording because it follows canonical English in this entry; the Danish co-reference does not override that meaning.",
+        "literalDisplay": "ئایا هەست بە ناساغی دەکەن؟",
+        "finalDisplayedText": "ئایا هەست بە ناساغی دەکەن؟",
+        "residualUncertainty": null
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 1,
+        "entryId": "pain_010",
+        "originalIssue": {
+          "entryId": "pain_010",
+          "type": "terminology_uncertainty",
+          "explanation": "Used 'نۆرە' for clinical 'episodes' (bouts/attacks of pain). Recommend native Sorani clinician review for patient comprehension across regions."
+        },
+        "decision": "retain",
+        "reason": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "rationale": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "literalDisplay": "ئایا ئازارەکە بە شێوەی نۆرە دێت؟",
+        "finalDisplayedText": "ئایا ئازارەکە بە شێوەی نۆرە دێت؟",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 2,
+        "entryId": "pain_011",
+        "originalIssue": {
+          "entryId": "pain_011",
+          "type": "terminology_uncertainty",
+          "explanation": "Used 'نۆرە' for 'episode', consistent with pain_010. Recommend native Sorani clinician review."
+        },
+        "decision": "retain",
+        "reason": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "rationale": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "literalDisplay": "هەر نۆرەیەک بە گشتی چەندە دەخایەنێت؟",
+        "finalDisplayedText": "هەر نۆرەیەک بە گشتی چەندە دەخایەنێت؟",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 3,
+        "entryId": "pain_023",
+        "originalIssue": {
+          "entryId": "pain_023",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English has 'sharp or stabbing' while Danish has only 'stikkende' ('stabbing'). Preserved both English qualities ('تیژە یان چەقێنەرە')."
+        },
+        "decision": "retain",
+        "reason": "Retain the concrete wording because it follows canonical English in this entry; the Danish co-reference does not override that meaning.",
+        "rationale": "Retain the concrete wording because it follows canonical English in this entry; the Danish co-reference does not override that meaning.",
+        "literalDisplay": "ئایا هەست دەکەن ئازارەکە تیژە یان چەقێنەرە؟",
+        "finalDisplayedText": "ئایا هەست دەکەن ئازارەکە تیژە یان چەقێنەرە؟",
+        "residualUncertainty": null
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 4,
+        "entryId": "airway_002",
+        "originalIssue": {
+          "entryId": "airway_002",
+          "type": "terminology_uncertainty",
+          "explanation": "Rendered English idiom 'go down the wrong way' / Danish 'galt i halsen' explicitly as 'بە هەڵە چووەتە بۆریی هەناسەتانەوە' (went down the airway by mistake) to keep it clinically clear and distinct from airway_003 (stuck in throat). Recommend native Sorani clinician review for idiomatic lay phrasing."
+        },
+        "decision": "retain",
+        "reason": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "rationale": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "literalDisplay": "ئایا شتێک بە هەڵە چووەتە بۆریی هەناسەتانەوە؟",
+        "finalDisplayedText": "ئایا شتێک بە هەڵە چووەتە بۆریی هەناسەتانەوە؟",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 0,
+        "entryId": "heart_010",
+        "originalIssue": {
+          "entryId": "heart_010",
+          "type": "terminology_uncertainty",
+          "explanation": "Used 'سستبوونی دڵ' for 'heart failure'; alternative Sorani medical terms include 'پەککەوتنی دڵ' and 'شکستی دڵ'. Recommend native Sorani clinician review."
+        },
+        "decision": "retain",
+        "reason": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "rationale": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "literalDisplay": "ئایا سستبوونی دڵتان بۆ دەستنیشان کراوە؟",
+        "finalDisplayedText": "ئایا سستبوونی دڵتان بۆ دەستنیشان کراوە؟",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 1,
+        "entryId": "heart_013",
+        "originalIssue": {
+          "entryId": "heart_013",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'pacemaker' as 'ئامێری ڕێکخەری لێدانی دڵ'. Some Sorani patients may more readily recognize the loanword 'پەیسمەیکەر' or colloquial 'پاتریی دڵ'; recommend native Sorani clinician review."
+        },
+        "decision": "retain",
+        "reason": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "rationale": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "literalDisplay": "ئایا ئامێری ڕێکخەری لێدانی دڵتان هەیە؟",
+        "finalDisplayedText": "ئایا ئامێری ڕێکخەری لێدانی دڵتان هەیە؟",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 2,
+        "entryId": "heart_014",
+        "originalIssue": {
+          "entryId": "heart_014",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'implanted defibrillator' as 'ئامێری چێنراوی شۆکی دڵ'. Recommend native Sorani clinician review to verify lay patient comprehension (vs. ICD/loanword phrasing)."
+        },
+        "decision": "retain",
+        "reason": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "rationale": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "literalDisplay": "ئایا ئامێری چێنراوی شۆکی دڵتان هەیە؟",
+        "finalDisplayedText": "ئایا ئامێری چێنراوی شۆکی دڵتان هەیە؟",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 3,
+        "entryId": "heart_015",
+        "originalIssue": {
+          "entryId": "heart_015",
+          "type": "terminology_uncertainty",
+          "explanation": "Same device terminology note as heart_014 ('ئامێرە چێنراوەکەی شۆکی دڵ'). Recommend native Sorani clinician review."
+        },
+        "decision": "retain",
+        "reason": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "rationale": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "literalDisplay": "ئایا ئامێرە چێنراوەکەی شۆکی دڵتان شۆکی پێ داون؟",
+        "finalDisplayedText": "ئایا ئامێرە چێنراوەکەی شۆکی دڵتان شۆکی پێ داون؟",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 4,
+        "entryId": "heart_017",
+        "originalIssue": {
+          "entryId": "heart_017",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'heart bypass surgery' as 'نەشتەرگەریی بایپاسی دڵ'. Recommend native Sorani clinician review to check patient comprehension of 'بایپاس' vs. descriptive phrasing ('گۆڕینی بۆرییەکانی خوێنی دڵ')."
+        },
+        "decision": "retain",
+        "reason": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "rationale": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "literalDisplay": "ئایا پێشتر نەشتەرگەریی بایپاسی دڵتان بۆ کراوە؟",
+        "finalDisplayedText": "ئایا پێشتر نەشتەرگەریی بایپاسی دڵتان بۆ کراوە؟",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 5,
+        "entryId": "lungs_014",
+        "originalIssue": {
+          "entryId": "lungs_014",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'chronic obstructive pulmonary disease (COPD)' as 'نەخۆشیی درێژخایەنی گیرانی سییەکان (COPD)', preserving the international abbreviation '(COPD)' from canonical English (Danish uses 'KOL'). Recommend native Sorani clinician review."
+        },
+        "decision": "retain",
+        "reason": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "rationale": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "literalDisplay": "ئایا نەخۆشیی درێژخایەنی گیرانی سییەکانتان (COPD) بۆ دەستنیشان کراوە؟",
+        "finalDisplayedText": "ئایا نەخۆشیی درێژخایەنی گیرانی سییەکانتان (COPD) بۆ دەستنیشان کراوە؟",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 6,
+        "entryId": "lungs_015",
+        "originalIssue": {
+          "entryId": "lungs_015",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'a blood clot in your lungs' literally and plainly as 'کڵۆی خوێن لە سییەکانتاندا'. Clinicians in Sorani also use 'جەڵتەی سییەکان' or 'مەینی خوێن لە سییەکاندا'; recommend native Sorani clinician review."
+        },
+        "decision": "retain",
+        "reason": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "rationale": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "literalDisplay": "ئایا پێشتر کڵۆی خوێنتان لە سییەکانتاندا هەبووە؟",
+        "finalDisplayedText": "ئایا پێشتر کڵۆی خوێنتان لە سییەکانتاندا هەبووە؟",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 7,
+        "entryId": "lungs_017",
+        "originalIssue": {
+          "entryId": "lungs_017",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'inhaled medicine' broadly as 'دەرمانی هەڵمژین' to cover both inhalers and nebulizers; patients often refer to inhalers colloquially as 'پەمپ' or 'بەخاخ'. Recommend native Sorani clinician review."
+        },
+        "decision": "retain",
+        "reason": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "rationale": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "literalDisplay": "ئایا دەرمانی هەڵمژین بەکار دەهێنن؟",
+        "finalDisplayedText": "ئایا دەرمانی هەڵمژین بەکار دەهێنن؟",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 8,
+        "entryId": "neuro_020",
+        "originalIssue": {
+          "entryId": "neuro_020",
+          "type": "terminology_uncertainty",
+          "explanation": "Used 'گەشکە' for 'seizure'. Recommend native Sorani clinician review to confirm clear lay distinction from epilepsy (neuro_024)."
+        },
+        "decision": "retain",
+        "reason": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "rationale": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "literalDisplay": "ئایا ئەمڕۆ تووشی گەشکە بوون؟",
+        "finalDisplayedText": "ئایا ئەمڕۆ تووشی گەشکە بوون؟",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 9,
+        "entryId": "neuro_024",
+        "originalIssue": {
+          "entryId": "neuro_024",
+          "type": "terminology_uncertainty",
+          "explanation": "Used 'نەخۆشیی گەشکە' for 'epilepsy' (distinguishing the chronic condition from an acute seizure in neuro_020); 'نەخۆشیی فێ' is also a traditional Sorani term for epilepsy. Recommend native Sorani clinician review."
+        },
+        "decision": "retain",
+        "reason": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "rationale": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "literalDisplay": "ئایا نەخۆشیی گەشکەتان بۆ دەستنیشان کراوە؟",
+        "finalDisplayedText": "ئایا نەخۆشیی گەشکەتان بۆ دەستنیشان کراوە؟",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 10,
+        "entryId": "abdomen_018",
+        "originalIssue": {
+          "entryId": "abdomen_018",
+          "type": "terminology_uncertainty",
+          "explanation": "Rendered 'keep fluids down' as 'شلەمەنی لە گەدەتاندا ڕابگرن' ('retain fluids in your stomach') to keep positive yes/no polarity and avoid adding extra symptom clauses. Recommend native Sorani clinician review for natural patient comprehension."
+        },
+        "decision": "retain",
+        "reason": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "rationale": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "literalDisplay": "ئایا توانیوتانە شلەمەنی لە گەدەتاندا ڕابگرن؟",
+        "finalDisplayedText": "ئایا توانیوتانە شلەمەنی لە گەدەتاندا ڕابگرن؟",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 0,
+        "entryId": "urinary_010",
+        "originalIssue": {
+          "entryId": "urinary_010",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'urinary catheter' as 'سۆندەی میز' (widely used clinical and patient-facing term in Sorani). Recommend native Sorani clinician review."
+        },
+        "decision": "retain",
+        "reason": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "rationale": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "literalDisplay": "ئایا سۆندەی میزتان هەیە؟",
+        "finalDisplayedText": "ئایا سۆندەی میزتان هەیە؟",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 1,
+        "entryId": "urinary_012",
+        "originalIssue": {
+          "entryId": "urinary_012",
+          "type": "terminology_uncertainty",
+          "explanation": "Used standard Sorani anatomical term 'گون' for 'testicle'. Recommend native Sorani clinician review to confirm respectful patient-facing register."
+        },
+        "decision": "retain",
+        "reason": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "rationale": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "literalDisplay": "ئایا لەناکاو ئازار لە یەکێک لە گونەکانتاندا دروست بووە؟",
+        "finalDisplayedText": "ئایا لەناکاو ئازار لە یەکێک لە گونەکانتاندا دروست بووە؟",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 2,
+        "entryId": "urinary_013",
+        "originalIssue": {
+          "entryId": "urinary_013",
+          "type": "terminology_uncertainty",
+          "explanation": "Used standard Sorani anatomical term 'تورەکەی گون' for 'scrotum'. Recommend native Sorani clinician review to confirm respectful patient-facing register."
+        },
+        "decision": "retain",
+        "reason": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "rationale": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "literalDisplay": "ئایا تورەکەی گونەکانتان ئاوساوە؟",
+        "finalDisplayedText": "ئایا تورەکەی گونەکانتان ئاوساوە؟",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 3,
+        "entryId": "pregnancy_011",
+        "originalIssue": {
+          "entryId": "pregnancy_011",
+          "type": "terminology_uncertainty",
+          "explanation": "Used 'ژانی منداڵبوون' for 'contractions' (labor contractions, matching Danish 'veer'). For non-labor/early contractions, 'گرژبوونی منداڵدان' may also be used; recommend native Sorani obstetric clinician review."
+        },
+        "decision": "retain",
+        "reason": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "rationale": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "literalDisplay": "ئایا ژانی منداڵبوونتان هەیە؟",
+        "finalDisplayedText": "ئایا ژانی منداڵبوونتان هەیە؟",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 4,
+        "entryId": "pregnancy_014",
+        "originalIssue": {
+          "entryId": "pregnancy_014",
+          "type": "terminology_uncertainty",
+          "explanation": "Rendered 'Have your waters broken?' as 'ئایا کیسی ئاوی منداڵەکەتان تەقیوە؟'. Recommend native Sorani clinician review to verify natural phrasing across Sorani regions."
+        },
+        "decision": "retain",
+        "reason": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "rationale": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "literalDisplay": "ئایا کیسی ئاوی منداڵەکەتان تەقیوە؟",
+        "finalDisplayedText": "ئایا کیسی ئاوی منداڵەکەتان تەقیوە؟",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 5,
+        "entryId": "pregnancy_017",
+        "originalIssue": {
+          "entryId": "pregnancy_017",
+          "type": "terminology_uncertainty",
+          "explanation": "Rendered 'Do you feel the urge to push?' as 'ئایا هەست بە پێویستیی پاڵنان دەکەن؟'. Recommend native Sorani obstetric clinician review for natural clinical phrasing during labor."
+        },
+        "decision": "retain",
+        "reason": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "rationale": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "literalDisplay": "ئایا هەست بە پێویستیی پاڵنان دەکەن؟",
+        "finalDisplayedText": "ئایا هەست بە پێویستیی پاڵنان دەکەن؟",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 6,
+        "entryId": "back_007",
+        "originalIssue": {
+          "entryId": "back_007",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English specifies 'bladder' while Danish uses 'vandladning' ('urination'). Translated canonical English ('میزڵدان')."
+        },
+        "decision": "retain",
+        "reason": "Retain the concrete wording because it follows canonical English in this entry; the Danish co-reference does not override that meaning.",
+        "rationale": "Retain the concrete wording because it follows canonical English in this entry; the Danish co-reference does not override that meaning.",
+        "literalDisplay": "ئایا لەم دواییانەدا کۆنترۆڵی میزڵدانتان لەدەست داوە؟",
+        "finalDisplayedText": "ئایا لەم دواییانەدا کۆنترۆڵی میزڵدانتان لەدەست داوە؟",
+        "residualUncertainty": null
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 7,
+        "entryId": "back_010",
+        "originalIssue": {
+          "entryId": "back_010",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'slipped disc' as 'خزانی دیسکی پشت' (clear across Iraqi and Iranian Sorani). In Iraqi Sorani, patients also frequently use the loanword 'ئینزیلاق'; recommend native Sorani clinician review."
+        },
+        "decision": "retain",
+        "reason": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "rationale": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "literalDisplay": "ئایا پێشتر خزانی دیسکی پشتتان هەبووە؟",
+        "finalDisplayedText": "ئایا پێشتر خزانی دیسکی پشتتان هەبووە؟",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 8,
+        "entryId": "skin_001",
+        "originalIssue": {
+          "entryId": "skin_001",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'rash' as 'لیر' to keep it distinct from 'spots' ('پەڵە' in skin_005_red/purple). Because 'لیر' can specifically denote hives/raised rash in some Sorani areas, native Sorani clinician review is recommended."
+        },
+        "decision": "retain",
+        "reason": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "rationale": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "literalDisplay": "ئایا لیرتان لە پێستدا دەرکەوتووە؟",
+        "finalDisplayedText": "ئایا لیرتان لە پێستدا دەرکەوتووە؟",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 9,
+        "entryId": "skin_010",
+        "originalIssue": {
+          "entryId": "skin_010",
+          "type": "terminology_uncertainty",
+          "explanation": "Same terminology note as skin_001 ('لیر' for 'rash'). Recommend native Sorani clinician review."
+        },
+        "decision": "retain",
+        "reason": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "rationale": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "literalDisplay": "ئایا لیرەکە لەناکاو دەرکەوت؟",
+        "finalDisplayedText": "ئایا لیرەکە لەناکاو دەرکەوت؟",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 10,
+        "entryId": "allergy_004",
+        "originalIssue": {
+          "entryId": "allergy_004",
+          "type": "source_discrepancy",
+          "explanation": "Source naming difference: English uses 'aspirin' whereas Danish uses the generic chemical name 'acetylsalicylsyre'. Translated canonical English as 'ئەسپرین'."
+        },
+        "decision": "retain",
+        "reason": "Retain the concrete wording because it follows canonical English in this entry; the Danish co-reference does not override that meaning.",
+        "rationale": "Retain the concrete wording because it follows canonical English in this entry; the Danish co-reference does not override that meaning.",
+        "literalDisplay": "ئایا هەستیاریتان بە ئەسپرین هەیە؟",
+        "finalDisplayedText": "ئایا هەستیاریتان بە ئەسپرین هەیە؟",
+        "residualUncertainty": null
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 0,
+        "entryId": "allergy_010",
+        "originalIssue": {
+          "entryId": "allergy_010",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'adrenaline auto-injector' as 'دەرزیی خۆکاری ئەدریناڵین'. Patients may also recognize 'قەڵەمی ئەدریناڵین' or brand names like EpiPen; recommend native Sorani clinician review."
+        },
+        "decision": "retain",
+        "reason": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "rationale": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "literalDisplay": "ئایا دەرزیی خۆکاری ئەدریناڵینتان هەیە بۆ کاردانەوەکانی هەستیاری؟",
+        "finalDisplayedText": "ئایا دەرزیی خۆکاری ئەدریناڵینتان هەیە بۆ کاردانەوەکانی هەستیاری؟",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 1,
+        "entryId": "allergy_011",
+        "originalIssue": {
+          "entryId": "allergy_011",
+          "type": "terminology_uncertainty",
+          "explanation": "Same terminology note as allergy_010 ('دەرزیی خۆکاری ئەدریناڵین'). Recommend native Sorani clinician review."
+        },
+        "decision": "retain",
+        "reason": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "rationale": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "literalDisplay": "ئایا ئەمڕۆ دەرزیی خۆکاری ئەدریناڵینتان بەکار هێناوە؟",
+        "finalDisplayedText": "ئایا ئەمڕۆ دەرزیی خۆکاری ئەدریناڵینتان بەکار هێناوە؟",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 2,
+        "entryId": "allergy_012",
+        "originalIssue": {
+          "entryId": "allergy_012",
+          "type": "terminology_uncertainty",
+          "explanation": "Same terminology note as allergy_010 ('دەرزیی خۆکاری ئەدریناڵین'). Recommend native Sorani clinician review."
+        },
+        "decision": "retain",
+        "reason": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "rationale": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "literalDisplay": "ئەمڕۆ دوایین جار کەی دەرزیی خۆکاری ئەدریناڵینتان بەکار هێنا؟",
+        "finalDisplayedText": "ئەمڕۆ دوایین جار کەی دەرزیی خۆکاری ئەدریناڵینتان بەکار هێنا؟",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 3,
+        "entryId": "medication_004",
+        "originalIssue": {
+          "entryId": "medication_004",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated canonical English 'medication to reduce blood clotting' literally as 'دەرمان ... بۆ کەمکردنەوەی مەینی خوێن' (Danish uses 'blodfortyndende medicin' / blood thinners). Note that Sorani patients also commonly say 'دەرمانی شلکردنەوەی خوێن'; recommend native Sorani clinician review."
+        },
+        "decision": "retain",
+        "reason": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "rationale": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "literalDisplay": "ئایا دەرمان وەردەگرن بۆ کەمکردنەوەی مەینی خوێن؟",
+        "finalDisplayedText": "ئایا دەرمان وەردەگرن بۆ کەمکردنەوەی مەینی خوێن؟",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 4,
+        "entryId": "medication_011",
+        "originalIssue": {
+          "entryId": "medication_011",
+          "type": "terminology_uncertainty",
+          "explanation": "Rendered 'sleepy or sedated' as 'خەواڵوو یان سستتان دەکات'. Recommend native Sorani clinician review to verify lay comprehension of 'سست' for 'sedated'."
+        },
+        "decision": "retain",
+        "reason": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "rationale": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "literalDisplay": "ئایا دەرمانێک وەردەگرن کە خەواڵوو یان سستتان دەکات؟",
+        "finalDisplayedText": "ئایا دەرمانێک وەردەگرن کە خەواڵوو یان سستتان دەکات؟",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 5,
+        "entryId": "medication_014",
+        "originalIssue": {
+          "entryId": "medication_014",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English uses 'missed' (broader than forgetting) whereas Danish uses 'glemt at tage' ('forgotten to take'). Rendered naturally in Sorani as 'لەبیر چووە وەریبگرن'; recommend native Sorani clinician review if non-forgetfulness omissions need distinct wording."
+        },
+        "decision": "corrected",
+        "reason": "Preserve missed medication for any reason, rather than only forgotten medication.",
+        "rationale": "Preserve missed medication for any reason, rather than only forgotten medication.",
+        "literalDisplay": "ئایا هەبووە کە دەرمانێک لە دەرمانە ئاساییەکانتان وەرنەگرن؟",
+        "finalDisplayedText": "ئایا هەبووە کە دەرمانێک لە دەرمانە ئاساییەکانتان وەرنەگرن؟",
+        "residualUncertainty": null
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 6,
+        "entryId": "history_006",
+        "originalIssue": {
+          "entryId": "history_006",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'dialysis' as 'شۆردنی گورچیلە' (universally understood clinical and lay Sorani term); 'دیالیز' is also used in medical settings. Recommend native Sorani clinician review."
+        },
+        "decision": "retain",
+        "reason": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "rationale": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "literalDisplay": "ئایا شۆردنی گورچیلەتان بۆ دەکرێت؟",
+        "finalDisplayedText": "ئایا شۆردنی گورچیلەتان بۆ دەکرێت؟",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 7,
+        "entryId": "history_007",
+        "originalIssue": {
+          "entryId": "history_007",
+          "type": "terminology_uncertainty",
+          "explanation": "Same terminology note as history_006 ('شۆردنی گورچیلە' for 'dialysis'). Recommend native Sorani clinician review."
+        },
+        "decision": "retain",
+        "reason": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "rationale": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "literalDisplay": "ئایا چارەسەرێکی دیاریکراوی شۆردنی گورچیلەتان لەدەست چووە؟",
+        "finalDisplayedText": "ئایا چارەسەرێکی دیاریکراوی شۆردنی گورچیلەتان لەدەست چووە؟",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 8,
+        "entryId": "intake_008",
+        "originalIssue": {
+          "entryId": "intake_008",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'fasting' as 'بەڕۆژوو بوون', which is standard Sorani for fasting but commonly carries a religious connotation; recommend native Sorani clinician review to confirm it is clear for both medical/non-religious and religious fasting."
+        },
+        "decision": "corrected",
+        "reason": "Cover medical/general as well as religious fasting.",
+        "rationale": "Cover medical/general as well as religious fasting.",
+        "literalDisplay": "ئایا بەڕۆژوو یان بەناشتا بوون؟",
+        "finalDisplayedText": "ئایا بەڕۆژوو یان بەناشتا بوون؟",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 9,
+        "entryId": "metabolic_011",
+        "originalIssue": {
+          "entryId": "metabolic_011",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'glucose sensor' as 'هەستەوەری پێوانی شەکری خوێن'. Patients may also recognize the loanword 'سێنسەر'; recommend native Sorani clinician review."
+        },
+        "decision": "retain",
+        "reason": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "rationale": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "literalDisplay": "ئایا هەستەوەری پێوانی شەکری خوێن بەکار دەهێنن؟",
+        "finalDisplayedText": "ئایا هەستەوەری پێوانی شەکری خوێن بەکار دەهێنن؟",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 0,
+        "entryId": "trauma_009",
+        "originalIssue": {
+          "entryId": "trauma_009",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'vehicle' as 'ئۆتۆمبێل', the natural everyday Sorani term for motor vehicles (cars, vans, trucks, buses); note it is slightly narrower than English 'vehicle' (which can also include bicycles/motorcycles). Recommend native Sorani clinician review."
+        },
+        "decision": "corrected",
+        "reason": "Preserve vehicle scope beyond cars.",
+        "rationale": "Preserve vehicle scope beyond cars.",
+        "literalDisplay": "ئایا ئامرازێکی گواستنەوە لێی داون؟",
+        "finalDisplayedText": "ئایا ئامرازێکی گواستنەوە لێی داون؟",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 1,
+        "entryId": "trauma_010",
+        "originalIssue": {
+          "entryId": "trauma_010",
+          "type": "terminology_uncertainty",
+          "explanation": "Same terminology note as trauma_009 ('ئۆتۆمبێل' for 'vehicle'). Also minor source nuance: English uses 'crash' ('پێکدادان') whereas Danish uses 'ulykken' ('accident')."
+        },
+        "decision": "corrected",
+        "reason": "Preserve vehicle scope and the crash context.",
+        "rationale": "Preserve vehicle scope and the crash context.",
+        "literalDisplay": "ئایا کاتێک ڕووداوی پێکدادانەکە ڕووی دا، لەناو ئامرازێکی گواستنەوەدا بوون؟",
+        "finalDisplayedText": "ئایا کاتێک ڕووداوی پێکدادانەکە ڕووی دا، لەناو ئامرازێکی گواستنەوەدا بوون؟",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 2,
+        "entryId": "trauma_013",
+        "originalIssue": {
+          "entryId": "trauma_013",
+          "type": "terminology_uncertainty",
+          "explanation": "Same terminology note as trauma_009 ('ئۆتۆمبێل' for 'vehicle')."
+        },
+        "decision": "corrected",
+        "reason": "Preserve vehicle scope beyond cars.",
+        "rationale": "Preserve vehicle scope beyond cars.",
+        "literalDisplay": "ئایا لە ئامرازەکەی گواستنەوە فڕێ درانە دەرەوە؟",
+        "finalDisplayedText": "ئایا لە ئامرازەکەی گواستنەوە فڕێ درانە دەرەوە؟",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 3,
+        "entryId": "toxic_005",
+        "originalIssue": {
+          "entryId": "toxic_005",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'recreational drugs' as 'ماددەی هۆشبەر' (standard clinical Sorani term for non-medical/narcotic drugs; Danish uses 'rusmidler'). Recommend native Sorani clinician review."
+        },
+        "decision": "retain",
+        "reason": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "rationale": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "literalDisplay": "ئایا ئەمڕۆ ماددەی هۆشبەرتان بەکار هێناوە؟",
+        "finalDisplayedText": "ئایا ئەمڕۆ ماددەی هۆشبەرتان بەکار هێناوە؟",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 4,
+        "entryId": "psych_005_sounds",
+        "originalIssue": {
+          "entryId": "psych_005_sounds",
+          "type": "terminology_uncertainty",
+          "explanation": "In Sorani, 'دەنگ' covers both 'sound' and 'voice'. Rendered 'sounds' as 'دەنگگەلێک' here and 'voices' as 'دەنگی قسەکردن' in psych_005_voices to preserve the clinical distinction between non-verbal sounds and verbal voices. Recommend native Sorani clinician review."
+        },
+        "decision": "retain",
+        "reason": "Retain the wording distinction between general sounds and speaking voices without adding an interpretation.",
+        "rationale": "Retain the wording distinction between general sounds and speaking voices without adding an interpretation.",
+        "literalDisplay": "ئایا دەنگگەلێک دەبیستن کە کەسانی تر نایانبیستن؟",
+        "finalDisplayedText": "ئایا دەنگگەلێک دەبیستن کە کەسانی تر نایانبیستن؟",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 5,
+        "entryId": "psych_005_voices",
+        "originalIssue": {
+          "entryId": "psych_005_voices",
+          "type": "terminology_uncertainty",
+          "explanation": "Rendered 'voices' as 'دەنگی قسەکردن' ('speaking voices') to keep it clearly distinct from non-verbal 'sounds' in psych_005_sounds. Recommend native Sorani clinician review."
+        },
+        "decision": "retain",
+        "reason": "Retain the wording distinction between general sounds and speaking voices without adding an interpretation.",
+        "rationale": "Retain the wording distinction between general sounds and speaking voices without adding an interpretation.",
+        "literalDisplay": "ئایا دەنگی قسەکردن دەبیستن کە کەسانی تر نایبیستن؟",
+        "finalDisplayedText": "ئایا دەنگی قسەکردن دەبیستن کە کەسانی تر نایبیستن؟",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 6,
+        "entryId": "pediatric_021_nappy",
+        "originalIssue": {
+          "entryId": "pediatric_021_nappy",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'nappy' as 'دایبی' (universal in Iraqi Sorani); note Eastern/Iranian Sorani speakers often use 'پۆشەک'. Recommend native Sorani clinician review for target audience."
+        },
+        "decision": "retain",
+        "reason": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "rationale": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "literalDisplay": "دوایین جار کەی دایبیی منداڵەکە تەڕ بوو؟",
+        "finalDisplayedText": "دوایین جار کەی دایبیی منداڵەکە تەڕ بوو؟",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 7,
+        "entryId": "pediatric_022",
+        "originalIssue": {
+          "entryId": "pediatric_022",
+          "type": "terminology_uncertainty",
+          "explanation": "Same regional terminology note as pediatric_021_nappy ('دایبی' vs. Eastern Sorani 'پۆشەک')."
+        },
+        "decision": "retain",
+        "reason": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "rationale": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "literalDisplay": "ئایا منداڵەکە لە ئاسایی کەمتر دایبیی تەڕی هەبووە؟",
+        "finalDisplayedText": "ئایا منداڵەکە لە ئاسایی کەمتر دایبیی تەڕی هەبووە؟",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 0,
+        "entryId": "witness_006",
+        "originalIssue": {
+          "entryId": "witness_006",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'uncontrolled jerking movements' as 'جووڵەی تەکانی کۆنترۆڵنەکراو' to distinguish jerking from fine tremor. Recommend native Sorani clinician review for natural lay phrasing."
+        },
+        "decision": "retain",
+        "reason": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "rationale": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "literalDisplay": "ئایا جووڵەی تەکانی کۆنترۆڵنەکراوتان لە جەستەی کەسەکەدا بینی؟",
+        "finalDisplayedText": "ئایا جووڵەی تەکانی کۆنترۆڵنەکراوتان لە جەستەی کەسەکەدا بینی؟",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 1,
+        "entryId": "witness_007",
+        "originalIssue": {
+          "entryId": "witness_007",
+          "type": "terminology_uncertainty",
+          "explanation": "Same terminology note as witness_006 ('جووڵە تەکانییە کۆنترۆڵنەکراوەکان'). Recommend native Sorani clinician review."
+        },
+        "decision": "retain",
+        "reason": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "rationale": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "literalDisplay": "جووڵە تەکانییە کۆنترۆڵنەکراوەکان چەندەیان خایاند؟",
+        "finalDisplayedText": "جووڵە تەکانییە کۆنترۆڵنەکراوەکان چەندەیان خایاند؟",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 2,
+        "entryId": "witness_012",
+        "originalIssue": {
+          "entryId": "witness_012",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'usual level of functioning' as 'ئاستی توانای ئاسایی' ('usual level of ability/functioning') to avoid ambiguity with workplace 'working' ('کارکردن'). Recommend native Sorani clinician review."
+        },
+        "decision": "retain",
+        "reason": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "rationale": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "literalDisplay": "ئایا ئاستی توانای ئاسایی کەسەکە دەزانن؟",
+        "finalDisplayedText": "ئایا ئاستی توانای ئاسایی کەسەکە دەزانن؟",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 3,
+        "entryId": "treatment_001",
+        "originalIssue": {
+          "entryId": "treatment_001",
+          "type": "terminology_uncertainty",
+          "explanation": "Used 'کانیۆلا' for 'cannula' (widely recognized in Sorani clinical settings). Recommend native Sorani clinician review for target patient comprehension."
+        },
+        "decision": "retain",
+        "reason": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "rationale": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "literalDisplay": "دەمەوێت کانیۆلایەکی بچووکی پلاستیکی لە خوێنهێنەرێکتاندا دابنێم.",
+        "finalDisplayedText": "دەمەوێت کانیۆلایەکی بچووکی پلاستیکی لە خوێنهێنەرێکتاندا دابنێم.",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 4,
+        "entryId": "treatment_010",
+        "originalIssue": {
+          "entryId": "treatment_010",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'splint' descriptively as 'تەختەی جێگیرکەر' ('stabilizing splint') to avoid confusion with plaster casts ('جەبیرە'). Recommend native Sorani clinician review."
+        },
+        "decision": "retain",
+        "reason": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "rationale": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "literalDisplay": "دەمەوێت بەشی پێکراوی جەستەتان بە تەختەی جێگیرکەر پشتگیری بکەم.",
+        "finalDisplayedText": "دەمەوێت بەشی پێکراوی جەستەتان بە تەختەی جێگیرکەر پشتگیری بکەم.",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 5,
+        "entryId": "transport_001",
+        "originalIssue": {
+          "entryId": "transport_001",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'stretcher' descriptively as 'تەختی گواستنەوە' so it is universally understood across both Iraqi Sorani (where 'سەددییە' is common) and Iranian Sorani (where 'برانکارد' is common). Recommend native Sorani clinician review."
+        },
+        "decision": "retain",
+        "reason": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "rationale": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "literalDisplay": "دەمانەوێت یارمەتیتان بدەین بچنە سەر تەختی گواستنەوەکە.",
+        "finalDisplayedText": "دەمانەوێت یارمەتیتان بدەین بچنە سەر تەختی گواستنەوەکە.",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      }
+    ],
+    "residualUncertainty": [
+      "AI wording review only; all generator provenance and draft/release statuses are preserved. Patient comprehension and clinical safety require independent human review.",
+      "Sorani pelvic/hip, seizure, rash (لیر), exposure, cannula and splint terminology remains region-dependent. Retained draft strings are concrete decisions, not claims of clinical validation."
+    ],
+    "displayDecisionDate": "2026-11-30",
+    "displayDecision": "Use reviewed wording without inline uncertainty markers; internal limitations retained."
+  },
+  "additionalCopy": {
+    "provider": "OpenAI",
+    "humanReviewed": false,
+    "clinicalValidation": false,
+    "date": "2026-11-28",
+    "keys": [
+      "aboutPurpose",
+      "aboutTranslations",
+      "noResults",
+      "introLanguage",
+      "introExplanation",
+      "introLanguageName"
+    ]
+  }
+}

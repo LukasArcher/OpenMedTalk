@@ -1,0 +1,13 @@
+{
+  "locale": "kl",
+  "status": "archived",
+  "available": false,
+  "decisionDate": "2026-11-30",
+  "decisionBy": "Maintainer",
+  "reason": "Reliable complete Greenlandic translation unavailable; manual translation deferred by maintainer.",
+  "missingCandidateFields": 500,
+  "humanReviewed": false,
+  "clinicalValidation": false,
+  "archiveFile": "artifacts/translation-archive/greenlandic-2026-11-30.zip",
+  "archiveSha256": "45c8046a45d31cd9fc734101ee590a20bab2231011216544fc2b0c5937d0f04b"
+}

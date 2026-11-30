@@ -2,10 +2,10 @@ import { it, expect } from 'vitest';
 import { bodyRegionAt, bodyPointPosition } from '../packages/schema/body';
 import { catalog } from '../packages/clinical/catalog';
 it('maps body taps to literal regions with anatomical laterality independent of RTL', () => {
-  expect(bodyRegionAt('front', 24, 218)).toBe('right_hand');
-  expect(bodyRegionAt('back', 176, 218)).toBe('right_hand');
-  expect(bodyPointPosition('front', 'left_hand')).toEqual([176, 218]);
-  expect(bodyPointPosition('back', 'left_hand')).toEqual([24, 218]);
+  expect(bodyRegionAt('front', 24, 232)).toBe('right_hand');
+  expect(bodyRegionAt('back', 176, 232)).toBe('right_hand');
+  expect(bodyPointPosition('front', 'left_hand')).toEqual([176, 232]);
+  expect(bodyPointPosition('back', 'left_hand')).toEqual([24, 232]);
   expect(bodyRegionAt('front', 0, 0)).toBeUndefined();
   expect(bodyRegionAt('back', 100, 120)).toBe('upper_back');
   for (const region of catalog.responseTypes.body!.regions!) {

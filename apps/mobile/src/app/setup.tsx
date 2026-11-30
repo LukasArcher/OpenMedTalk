@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { Image } from 'react-native';
 import { router } from 'expo-router';
 import { useApp } from '../state/app-state';
-import { Button, Notice, Page } from '../components/ui';
+import { Button, Page } from '../components/ui';
 import { UiLanguages, Themes } from '../components/settings-controls';
 import { LanguageList } from '../components/language-list';
 import brandImage from '../../../../assets/brand/exports/horizontal-1x.png';
@@ -31,7 +31,6 @@ export default function Setup() {
         <>
           <Image source={brandImage} style={{ width: '100%', height: 100 }} resizeMode="contain" />
           <UiLanguages />
-          <Notice text={t.draft} />
         </>
       )}
       {step === 1 && <Themes />}

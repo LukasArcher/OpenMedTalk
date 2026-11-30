@@ -2,6 +2,8 @@
 
 Current seed: [source-library-v0.2.draft.json](source-library-v0.2.draft.json). Original v0.1 is retained unchanged for provenance, not runtime consumption.
 
+Maintainer refinement 2026-11-27: reordered category presentation to start Communication, General, Airway, Breathing, Heart and Neurology; added `allowedUnits: ["s", "min", "h"]` to witness_007. Item wording, IDs, source-text versions and shared response types are unchanged. UI, event creation and QR validation enforce the item restriction. The translated bundle retains every translation and now records the current source hash. Existing candidate packets record the prior source hash and must be refreshed before further import; the strict hash checks remain in place. This metadata change does not represent linguistic or clinical approval.
+
 ## What changed
 
 - 579 items (521 questions, 58 instructions); 30 categories, 478 yes/no questions. Previous: 561 items, 505 questions, 56 instructions, 463 yes/no.

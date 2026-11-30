@@ -1,0 +1,591 @@
+{
+  "version": "1.0.0-draft",
+  "locale": "it",
+  "status": "ai_generated",
+  "sourceHash": "b78a5847631a11e09b4651ea5300d7541b89a65fce37a964e22419c6756b3467",
+  "translatedSourceHash": "19438fbaedc1b64005046613c87317e5e1afbabb19777ea02242fcf99b81ca2e",
+  "humanReviewed": false,
+  "clinicalValidation": false,
+  "batches": [
+    {
+      "batchId": "00-shared-01",
+      "candidateSha256": "77be42d26bf5b290442e0b1cecdd2ea72a3c6d4094ca89e0575cf873fe988dcf",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Italian (Italiano), Latin script (ltr), clear, respectful, polite patient-facing register (formal 'Lei' for patient-directed sentences; concise standard UI labels)",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "patient:/responseTypes/body/regions/2/label",
+          "type": "source_nuance",
+          "explanation": "English is 'Neck' whereas Danish is 'Hals/nakke' (anterior neck/throat and posterior neck/nape). Translated from canonical English as 'Collo' (external neck)."
+        },
+        {
+          "entryId": "ui:system",
+          "type": "source_discrepancy",
+          "explanation": "English is 'System' whereas Danish is 'Følg system' ('Follow system'). Translated from canonical English as 'Sistema'."
+        }
+      ]
+    },
+    {
+      "batchId": "00-shared-02",
+      "candidateSha256": "1d4d5c5bdd6f0057794a1d22cd48594ac0395fb28e75e1939adf5460142058e0",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Italian (Italiano), Latin script (ltr), clear, respectful, polite patient-facing register (formal 'Lei' for patient-directed sentences; concise standard UI labels)",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "ui:merge",
+          "type": "source_discrepancy",
+          "explanation": "English is 'Merge answers' whereas Danish is 'Tilføj svar' ('Add answers'). Translated from canonical English as 'Unisci risposte'."
+        },
+        {
+          "entryId": "ui:importWarning",
+          "type": "source_discrepancy",
+          "explanation": "English refers to 'Conflicting event IDs' whereas Danish refers to 'Modstridende svar-id'er' ('Conflicting answer IDs'). Translated from canonical English as 'ID evento in conflitto'."
+        },
+        {
+          "entryId": "navigation:urinary",
+          "type": "source_discrepancy",
+          "explanation": "English is 'Urinary symptoms' whereas Danish is 'Urinveje' ('Urinary tract'). Translated from canonical English as 'Sintomi urinari'."
+        },
+        {
+          "entryId": "navigation:toxic",
+          "type": "source_discrepancy",
+          "explanation": "English is 'Substances' (neutral) whereas Danish is 'Rusmidler' ('Intoxicants/recreational drugs'). Translated from canonical English as 'Sostanze'."
+        },
+        {
+          "entryId": "group:ABCDE.D",
+          "type": "source_discrepancy",
+          "explanation": "English is 'D  Disability' whereas Danish is 'D  Bevidsthed' ('D  Consciousness'). Translated as 'D  Disabilità neurologica' because bare 'Disabilità' in Italian typically denotes chronic disability rather than acute neurological deficit in ABCDE assessment."
+        }
+      ]
+    },
+    {
+      "batchId": "00-shared-03",
+      "candidateSha256": "baac9fe72aa614cca1d450529fe47ef6694cafa8d4e822a5c32083982d616db9",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Italian (Italiano), Latin script (ltr), clear, respectful, polite patient-facing register (formal 'Lei' for patient-directed sentences; concise standard UI labels)",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "group:OPQRST.S",
+          "type": "source_discrepancy",
+          "explanation": "English is 'S  Severity' whereas Danish is 'S  Intensitet' ('S  Intensity'). Translated from canonical English as 'S  Gravità'."
+        },
+        {
+          "entryId": "group:OTHER.exam_response",
+          "type": "source_nuance",
+          "explanation": "English 'Examination response' is slightly ambiguous between physiological response to examination and patient's logged answers during examination; Danish 'Svar ved undersøgelse' clarifies it as answers during examination. Translated as 'Risposte durante l'esame'."
+        }
+      ]
+    },
+    {
+      "batchId": "01-clinical",
+      "candidateSha256": "7d564facf91574be9f1b6f41849d1b72a03d0ae08e0e4232299420ebe1b9491d",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Italian (Italiano), Latin script (ltr), clear, respectful, polite patient-facing register (formal 'Lei' for patient-directed sentences; concise standard UI labels)",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "intro_004",
+          "type": "linguistic_gender_note",
+          "explanation": "Italian nouns for 'nurse' are grammatically gendered ('infermiere' / 'infermiera'). Used 'Sono infermiere/a.' to keep it concise and gender-inclusive."
+        },
+        {
+          "entryId": "general_001",
+          "type": "source_nuance",
+          "explanation": "English is 'Do you feel unwell?' whereas Danish is 'Føler du dig syg?' ('Do you feel sick/ill?'). Translated from canonical English as 'Si sente poco bene?'."
+        }
+      ]
+    },
+    {
+      "batchId": "02-clinical",
+      "candidateSha256": "d343178faf8f6a58cea253331778d22d257cfdf8999c71b733a3b12caacd480f",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Italian (Italiano), Latin script (ltr), clear, respectful, polite patient-facing register (formal 'Lei' for patient-directed sentences; concise standard UI labels)",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "lungs_014",
+          "type": "acronym_localization",
+          "explanation": "Localized standard Italian acronym 'BPCO' for 'broncopneumopatia cronica ostruttiva' corresponding to English 'COPD' and Danish 'KOL'."
+        }
+      ]
+    },
+    {
+      "batchId": "03-clinical",
+      "candidateSha256": "13b1f87504bd7898991ce609559a8a75e72ef0e191867dc0181895531cc45500",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Italian (Italiano), Latin script (ltr), clear, respectful, polite patient-facing register (formal 'Lei' for patient-directed sentences; concise standard UI labels)",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "allergy_004",
+          "type": "source_nuance",
+          "explanation": "English uses the common name 'aspirin' whereas Danish uses the generic chemical name 'acetylsalicylsyre'. Translated from canonical English as 'aspirina', which is widely understood by Italian patients."
+        }
+      ]
+    },
+    {
+      "batchId": "04-clinical",
+      "candidateSha256": "20461ecdeaa21b761f9981dca871882083ed727eba91c8a0d72b497b900cd5a7",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Italian (Italiano), Latin script (ltr), clear, respectful, polite patient-facing register (formal 'Lei' for patient-directed sentences; concise standard UI labels)",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "medication_004",
+          "type": "source_nuance",
+          "explanation": "English uses the plain-language phrase 'medication to reduce blood clotting' whereas Danish uses 'blodfortyndende medicin' ('blood-thinning medicine'). Translated from canonical English as 'farmaci per ridurre la coagulazione del sangue'."
+        },
+        {
+          "entryId": "medication_014",
+          "type": "source_discrepancy",
+          "explanation": "English uses 'missed' (neutral as to reason) whereas Danish uses 'glemt' ('forgotten'). Translated from canonical English as 'saltato'."
+        }
+      ]
+    },
+    {
+      "batchId": "05-clinical",
+      "candidateSha256": "060d3ed0f1a977b71abbd88e66557d2aaa15bd103df299feb85d1b5d7f914b17",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Italian (Italiano), Latin script (ltr), clear, respectful, polite patient-facing register (formal 'Lei' for patient-directed sentences; concise standard UI labels)",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "toxic_005",
+          "type": "source_nuance",
+          "explanation": "English is 'recreational drugs' whereas Danish is 'rusmidler' (broader term for intoxicants/substances). Translated from canonical English as 'droghe ricreative'."
+        },
+        {
+          "entryId": "pediatric_014",
+          "type": "source_discrepancy",
+          "explanation": "English uses singular 'a seizure' whereas Danish uses plural 'kramper'. Translated from canonical English as 'una crisi convulsiva'."
+        }
+      ]
+    },
+    {
+      "batchId": "06-clinical",
+      "candidateSha256": "45ea48d26a5890a14859a5c5e79644395a017aafa017889f7586b193899c9fb7",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Italian (Italiano), Latin script (ltr), clear, respectful, polite patient-facing register (formal 'Lei' for patient-directed sentences; concise standard UI labels)",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "witness_008",
+          "type": "source_nuance",
+          "explanation": "English uses 'since the event' whereas Danish uses 'efter hændelsen' ('after the event'). Translated as 'dopo l'accaduto' which is natural in Italian in this context."
+        },
+        {
+          "entryId": "transport_016",
+          "type": "source_nuance",
+          "explanation": "English uses 'what happens next' whereas Danish uses 'hvad der sker nu' ('what happens now'). Translated from canonical English as 'cosa succede dopo'."
+        }
+      ]
+    }
+  ],
+  "aiReview": {
+    "reviewer": {
+      "provider": "OpenAI",
+      "humanReviewed": false,
+      "clinicalValidation": false
+    },
+    "scope": "Complete AI semantic entry and issue review; source/candidate provenance preserved. Independent human/clinical validation incomplete.",
+    "corrections": [
+      {
+        "locale": "it",
+        "entryId": "history_010",
+        "before": "Ha un tumore?",
+        "after": "Ha un cancro?",
+        "reasons": [
+          "Final AI semantic review; see review-it.json for rationale."
+        ]
+      },
+      {
+        "locale": "it",
+        "entryId": "history_011",
+        "before": "Sta ricevendo attualmente cure per un tumore?",
+        "after": "Sta ricevendo attualmente cure per un cancro?",
+        "reasons": [
+          "Final AI semantic review; see review-it.json for rationale."
+        ]
+      },
+      {
+        "locale": "it",
+        "entryId": "trauma_010",
+        "before": "Si trovava all'interno di un veicolo quando è avvenuto l'incidente?",
+        "after": "Si trovava all'interno di un veicolo quando è avvenuta la collisione?",
+        "reasons": [
+          "Final AI semantic review; see review-it.json for rationale."
+        ]
+      },
+      {
+        "locale": "it",
+        "entryId": "trauma_017",
+        "before": "Le hanno sparato?",
+        "after": "È stato/a colpito/a da un colpo d'arma da fuoco?",
+        "reasons": [
+          "Final AI semantic review; see review-it.json for rationale."
+        ]
+      },
+      {
+        "locale": "it",
+        "entryId": "witness_008",
+        "before": "La persona è stata confusa dopo l'accaduto?",
+        "after": "La persona è stata confusa da quando si è verificato l'accaduto?",
+        "reasons": [
+          "Final AI semantic review; see review-it.json for rationale."
+        ]
+      },
+      {
+        "locale": "it",
+        "entryId": "exam_013",
+        "before": "Faccia un respiro profondo.",
+        "after": "Inspiri profondamente.",
+        "reasons": [
+          "Final AI semantic review; see review-it.json for rationale."
+        ]
+      },
+      {
+        "locale": "it",
+        "entryId": "treatment_017",
+        "before": "Si è sentito/a meglio dopo il trattamento?",
+        "after": "Si è sentito/a meglio da quando ha ricevuto il trattamento?",
+        "reasons": [
+          "Final AI semantic review; see review-it.json for rationale."
+        ]
+      },
+      {
+        "locale": "it",
+        "entryId": "treatment_018",
+        "before": "Si è sentito/a peggio dopo il trattamento?",
+        "after": "Si è sentito/a peggio da quando ha ricevuto il trattamento?",
+        "reasons": [
+          "Final AI semantic review; see review-it.json for rationale."
+        ]
+      }
+    ],
+    "issueDecisions": [
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 0,
+        "entryId": "patient:/responseTypes/body/regions/2/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/body/regions/2/label",
+          "type": "source_nuance",
+          "explanation": "English is 'Neck' whereas Danish is 'Hals/nakke' (anterior neck/throat and posterior neck/nape). Translated from canonical English as 'Collo' (external neck)."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "Collo"
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 1,
+        "entryId": "ui:system",
+        "originalIssue": {
+          "entryId": "ui:system",
+          "type": "source_discrepancy",
+          "explanation": "English is 'System' whereas Danish is 'Følg system' ('Follow system'). Translated from canonical English as 'Sistema'."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "Sistema"
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 0,
+        "entryId": "ui:merge",
+        "originalIssue": {
+          "entryId": "ui:merge",
+          "type": "source_discrepancy",
+          "explanation": "English is 'Merge answers' whereas Danish is 'Tilføj svar' ('Add answers'). Translated from canonical English as 'Unisci risposte'."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "Unisci risposte"
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 1,
+        "entryId": "ui:importWarning",
+        "originalIssue": {
+          "entryId": "ui:importWarning",
+          "type": "source_discrepancy",
+          "explanation": "English refers to 'Conflicting event IDs' whereas Danish refers to 'Modstridende svar-id'er' ('Conflicting answer IDs'). Translated from canonical English as 'ID evento in conflitto'."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "Verificare che queste risposte riguardino lo stesso paziente. Sostituisci cancella le risposte attuali. Gli ID evento in conflitto non possono essere uniti."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 2,
+        "entryId": "navigation:urinary",
+        "originalIssue": {
+          "entryId": "navigation:urinary",
+          "type": "source_discrepancy",
+          "explanation": "English is 'Urinary symptoms' whereas Danish is 'Urinveje' ('Urinary tract'). Translated from canonical English as 'Sintomi urinari'."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "Sintomi urinari"
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 3,
+        "entryId": "navigation:toxic",
+        "originalIssue": {
+          "entryId": "navigation:toxic",
+          "type": "source_discrepancy",
+          "explanation": "English is 'Substances' (neutral) whereas Danish is 'Rusmidler' ('Intoxicants/recreational drugs'). Translated from canonical English as 'Sostanze'."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "Sostanze"
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 4,
+        "entryId": "group:ABCDE.D",
+        "originalIssue": {
+          "entryId": "group:ABCDE.D",
+          "type": "source_discrepancy",
+          "explanation": "English is 'D  Disability' whereas Danish is 'D  Bevidsthed' ('D  Consciousness'). Translated as 'D  Disabilità neurologica' because bare 'Disabilità' in Italian typically denotes chronic disability rather than acute neurological deficit in ABCDE assessment."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "D  Disabilità neurologica"
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 0,
+        "entryId": "group:OPQRST.S",
+        "originalIssue": {
+          "entryId": "group:OPQRST.S",
+          "type": "source_discrepancy",
+          "explanation": "English is 'S  Severity' whereas Danish is 'S  Intensitet' ('S  Intensity'). Translated from canonical English as 'S  Gravità'."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "S  Gravità"
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 1,
+        "entryId": "group:OTHER.exam_response",
+        "originalIssue": {
+          "entryId": "group:OTHER.exam_response",
+          "type": "source_nuance",
+          "explanation": "English 'Examination response' is slightly ambiguous between physiological response to examination and patient's logged answers during examination; Danish 'Svar ved undersøgelse' clarifies it as answers during examination. Translated as 'Risposte durante l'esame'."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "Risposte durante l'esame"
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 0,
+        "entryId": "intro_004",
+        "originalIssue": {
+          "entryId": "intro_004",
+          "type": "linguistic_gender_note",
+          "explanation": "Italian nouns for 'nurse' are grammatically gendered ('infermiere' / 'infermiera'). Used 'Sono infermiere/a.' to keep it concise and gender-inclusive."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete wording: it preserves the source concept in the chosen register without adding a clinical finding. Regional comprehension and grammatical conventions remain unvalidated.",
+        "literalDisplay": "Sono infermiere/a."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 1,
+        "entryId": "general_001",
+        "originalIssue": {
+          "entryId": "general_001",
+          "type": "source_nuance",
+          "explanation": "English is 'Do you feel unwell?' whereas Danish is 'Føler du dig syg?' ('Do you feel sick/ill?'). Translated from canonical English as 'Si sente poco bene?'."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "Si sente poco bene?"
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 0,
+        "entryId": "lungs_014",
+        "originalIssue": {
+          "entryId": "lungs_014",
+          "type": "acronym_localization",
+          "explanation": "Localized standard Italian acronym 'BPCO' for 'broncopneumopatia cronica ostruttiva' corresponding to English 'COPD' and Danish 'KOL'."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "Le è stata diagnosticata la broncopneumopatia cronica ostruttiva (BPCO)?"
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 0,
+        "entryId": "allergy_004",
+        "originalIssue": {
+          "entryId": "allergy_004",
+          "type": "source_nuance",
+          "explanation": "English uses the common name 'aspirin' whereas Danish uses the generic chemical name 'acetylsalicylsyre'. Translated from canonical English as 'aspirina', which is widely understood by Italian patients."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "È allergico/a all'aspirina?"
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 0,
+        "entryId": "medication_004",
+        "originalIssue": {
+          "entryId": "medication_004",
+          "type": "source_nuance",
+          "explanation": "English uses the plain-language phrase 'medication to reduce blood clotting' whereas Danish uses 'blodfortyndende medicin' ('blood-thinning medicine'). Translated from canonical English as 'farmaci per ridurre la coagulazione del sangue'."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "Prende farmaci per ridurre la coagulazione del sangue?"
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 1,
+        "entryId": "medication_014",
+        "originalIssue": {
+          "entryId": "medication_014",
+          "type": "source_discrepancy",
+          "explanation": "English uses 'missed' (neutral as to reason) whereas Danish uses 'glemt' ('forgotten'). Translated from canonical English as 'saltato'."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "Ha saltato qualcuno dei suoi farmaci abituali?"
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 0,
+        "entryId": "toxic_005",
+        "originalIssue": {
+          "entryId": "toxic_005",
+          "type": "source_nuance",
+          "explanation": "English is 'recreational drugs' whereas Danish is 'rusmidler' (broader term for intoxicants/substances). Translated from canonical English as 'droghe ricreative'."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "Ha assunto droghe ricreative oggi?"
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 1,
+        "entryId": "pediatric_014",
+        "originalIssue": {
+          "entryId": "pediatric_014",
+          "type": "source_discrepancy",
+          "explanation": "English uses singular 'a seizure' whereas Danish uses plural 'kramper'. Translated from canonical English as 'una crisi convulsiva'."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "Il bambino ha avuto una crisi convulsiva?"
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 0,
+        "entryId": "witness_008",
+        "originalIssue": {
+          "entryId": "witness_008",
+          "type": "source_nuance",
+          "explanation": "English uses 'since the event' whereas Danish uses 'efter hændelsen' ('after the event'). Translated as 'dopo l'accaduto' which is natural in Italian in this context."
+        },
+        "decision": "revise",
+        "reason": "Preserve since the event rather than only after the event; canonical English governs the Danish nuance.",
+        "literalDisplay": "La persona è stata confusa da quando si è verificato l'accaduto?"
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 1,
+        "entryId": "transport_016",
+        "originalIssue": {
+          "entryId": "transport_016",
+          "type": "source_nuance",
+          "explanation": "English uses 'what happens next' whereas Danish uses 'hvad der sker nu' ('what happens now'). Translated from canonical English as 'cosa succede dopo'."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "Desidera che le spieghiamo cosa succede dopo?"
+      }
+    ],
+    "residualUncertainty": [
+      "AI-only semantic and linguistic review; patient comprehension, regional usage, grammatical gender conventions and clinical terminology remain unvalidated by human reviewers."
+    ],
+    "displayDecisionDate": "2026-11-30",
+    "displayDecision": "Use reviewed wording without inline uncertainty markers; internal limitations retained."
+  },
+  "additionalCopy": {
+    "provider": "OpenAI",
+    "humanReviewed": false,
+    "clinicalValidation": false,
+    "date": "2026-11-28",
+    "keys": [
+      "aboutPurpose",
+      "aboutTranslations",
+      "noResults",
+      "introLanguage",
+      "introExplanation",
+      "introLanguageName"
+    ]
+  }
+}

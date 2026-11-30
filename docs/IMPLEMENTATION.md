@@ -63,7 +63,39 @@ Audit all screen copy in both light and dark modes and translated layouts. Remov
 
 ## UI revision 2026-11-27
 - Removed optional-question toggle; secondary items remain excluded from the default list.
-- Added a 0–10 integer pain slider with neutral face illustrations and existing localized anchors. No answer is recorded before explicit selection and confirmation. Illustrations require clinical/usability review.
+- Added a 0â€“10 integer pain slider with neutral face illustrations and existing localized anchors. No answer is recorded before explicit selection and confirmation. Illustrations require clinical/usability review.
 - Added Questions / Log / Favorites bottom navigation and bordered literal Q/A/time entries. Long press opens edit/delete actions; delete confirmation remains.
 - Lint, typecheck and 22 unit tests passed before the final illustration change; final checks recorded below. Native/UI smoke testing and release review remain outstanding. Draft release gating retained.
 - Final pnpm check: lint and typecheck passed; all 22 unit tests passed. UI smoke tests were not run.
+
+
+## Android 0.2.1 - 2026-11-30
+
+### Languages and content
+
+- 44 selectable languages: English/Danish source and 42 complete translated sets. Greenlandic is archived pending reliable manual translation.
+- AI review covered 33,516 candidate entries and 1,409 reported issues. Concrete display decisions and remaining limitations are recorded per locale. Human linguistic and clinical validation remain incomplete; About discloses this accurately.
+- Language selection now opens two localized introduction screens with source-language toggling. These screens create no log entries, and changing language preserves the active session.
+- Import validates source snapshots, packet hashes, exact IDs and complete coverage before writing data. Historical packets are accepted only after checking the documented category-order and duration-unit migration. Review states and clinical release gates remain unchanged.
+
+### Interface and responses
+
+- Compact Questions/Log/Favorites navigation, consistent header actions and responsive headings with native syllabic hyphenation.
+- Equal neutral Yes/No buttons with 120dp minimum height and 32dp separation from nonanswers.
+- Integer pain slider with localized anchors, explicit initial selection and accessible adjustment buttons.
+- Revised front/back anatomical SVG and corrected point locations; independent anatomical review remains open.
+- Literal log entries distinguish questions, answers and timestamps. ABCDE/SAMPLER/OPQRST use their English expansions in the log and export.
+- Categories begin Communication, General, Airway, Breathing, Heart and Neurology. Witnessed-jerking duration permits only seconds, minutes and hours in input, event validation and QR correction history.
+- Offline country map with pinch zoom, pan, country selection and localized search. Natural Earth 5.1.2 and CLDR 48 data, source hashes and licenses are bundled; no map SDK, online tiles or location permission. Country selection offers available languages without choosing one automatically.
+
+### Verification and delivery
+
+- Lint, strict TypeScript and 41 unit tests passed. After repository cleanup, these checks passed again, along with eight relevant UI scenarios and Expo export for Android, iOS and web. The export is a bundle check, not a native iOS build. The complete 57-scenario browser suite passed, followed by three additional map reruns with explicit finite-coordinate and pan assertions. Browser checks cover all 42 translated target languages, introductions, RTL, narrow layouts, literal logs and transfer flows.
+- Android 0.2.1/code 7 assembled locally. Signature, upgrade-compatible certificate, non-debuggable manifest, ZIP integrity, 16KB ZIP/ELF alignment for all 29 native libraries, embedded source/content hashes and current source-map contents were verified.
+- APK: `OpenMedTalk-0.2.1-arm64.apk`, 58,464,939 bytes. SHA-256: `4329046d128bcb3b119c0349f0d8825bff1efc2e6d57c989d806136af77514d8`. Original and versioned artifacts are retained locally; APK and checksum copies in Dropbox have matching hashes.
+- The maintainer confirmed that scanning and importing the synthetic two-answer QR log works on the installed app.
+- The minimatch override fixes GHSA-g3hv-75wg-m249; the production dependency audit reported no known vulnerabilities.
+
+### Remaining work
+
+Physical-device coverage is still needed for map/slider gestures, native font scaling and hyphenation, RTL, offline cold start, process death, camera and privacy behavior. QR import confirmation covers that tested handoff only. Human linguistic, clinical and artwork validation remain open. Final store signing/packages, publication and iOS builds are deferred.

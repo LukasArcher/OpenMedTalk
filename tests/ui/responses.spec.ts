@@ -1,3 +1,4 @@
+import { completeIntroduction } from './introduction-helper';
 import { test, expect, type Page } from '@playwright/test';
 import seed from '../../docs/clinical/source-library-v0.2.draft.json';
 import { encodeTransfer } from '../../packages/transfer/index';
@@ -9,16 +10,23 @@ async function setup(page: Page) {
   await page.getByRole('button', { name: 'Continue', exact: true }).click();
   await page.getByRole('button', { name: 'Done', exact: true }).click();
 }
-test('every v0.2 response template requires explicit input and logs no instruction acknowledgement', async ({
+test('primary response templates require explicit input and log no instruction acknowledgement', async ({
   page,
 }) => {
   test.setTimeout(180000);
   await setup(page);
   await page.getByRole('button', { name: 'English — English', exact: true }).last().click();
+  await completeIntroduction(page, 'en');
   await page.getByRole('button', { name: 'Search', exact: true }).click();
-  await page.getByRole('button', { name: 'Optional questions', exact: true }).click();
+  await expect(page.getByRole('button', { name: 'Optional questions', exact: true })).toHaveCount(
+    0,
+  );
+  let expectedAnswers = 0;
   for (const type of Object.keys(seed.responseTypes)) {
-    const item = seed.items.find((i) => i.responseType === type)!;
+    const item = seed.items.find(
+      (i) => i.responseType === type && i.presentationPriority !== 'optional_secondary',
+    );
+    if (!item) continue;
     await page.getByRole('textbox', { name: 'Search', exact: true }).fill(item.source.en.text);
     await page.getByRole('button', { name: item.source.en.text, exact: true }).click();
     if (type === 'info') {
@@ -28,6 +36,7 @@ test('every v0.2 response template requires explicit input and logs no instructi
     }
     if (type === 'bool') {
       await page.getByRole('button', { name: 'Yes', exact: true }).click();
+      expectedAnswers++;
       continue;
     }
     await page.getByRole('button', { name: 'Confirm', exact: true }).click();
@@ -35,12 +44,16 @@ test('every v0.2 response template requires explicit input and logs no instructi
       page.getByText('Invalid value. Check the value and unit.', { exact: true }),
     ).toBeVisible();
     if (type === 'body') {
-      await page.getByTestId('body-map').click({ position: { x: 24, y: 218 } });
+      await page
+        .getByTestId('body-map')
+        .screenshot({ path: 'test-results/screens/body-front.png' });
+      await page.getByTestId('body-map').click({ position: { x: 24, y: 232 } });
       await page.getByRole('button', { name: 'Back', exact: true }).last().click();
-      await page.getByTestId('body-map').click({ position: { x: 176, y: 218 } });
+      await page.getByTestId('body-map').screenshot({ path: 'test-results/screens/body-back.png' });
+      await page.getByTestId('body-map').click({ position: { x: 176, y: 232 } });
       await expect(page.getByText('Back: Right hand', { exact: true })).toBeVisible();
     } else if (type === 'nrs') {
-      await page.getByRole('button', { name: '7', exact: true }).click();
+      await page.getByRole('slider').press('End');
     } else if (type === 'onset_interval') {
       await page.getByRole('button', { name: '1–6 hours ago', exact: true }).click();
     } else if (type === 'date') {
@@ -58,6 +71,7 @@ test('every v0.2 response template requires explicit input and logs no instructi
     if (['body', 'nrs', 'onset_interval', 'count'].includes(type))
       await page.screenshot({ path: `test-results/screens/response-${type}.png`, fullPage: true });
     await page.getByRole('button', { name: 'Confirm', exact: true }).click();
+    expectedAnswers++;
     await expect(page.getByRole('textbox', { name: 'Search', exact: true })).toBeVisible();
   }
   const timed = seed.items.find((i) => i.responseType === 'elapsed')!;
@@ -68,12 +82,12 @@ test('every v0.2 response template requires explicit input and logs no instructi
     .getByRole('textbox', { name: 'Local date/time (YYYY-MM-DDTHH:mm)', exact: true })
     .fill('2026-01-01T10:30');
   await page.getByRole('button', { name: 'Confirm', exact: true }).click();
-  await page.getByRole('button', { name: 'Log', exact: true }).click();
+  await page.getByRole('tab', { name: 'Log', exact: true }).click();
   await page.getByRole('button', { name: 'Chronological', exact: true }).click();
-  await expect(page.getByRole('button', { name: 'Edit', exact: true })).toHaveCount(16);
+  await expect(page.getByTestId('log-event')).toHaveCount(expectedAnswers + 1);
   await expect(page.getByText('2026-01-01T10:30', { exact: true })).toBeVisible();
   await page.getByRole('button', { name: 'Undo last answer', exact: true }).click();
-  await expect(page.getByRole('button', { name: 'Edit', exact: true })).toHaveCount(15);
+  await expect(page.getByTestId('log-event')).toHaveCount(expectedAnswers);
   const first = seed.items.find((i) => i.responseType === 'info')!;
   await expect(page.getByText(first.source.en.text, { exact: true })).toHaveCount(0);
   await page.getByRole('button', { name: 'End session', exact: true }).click();
@@ -85,7 +99,12 @@ test('camera denial has manual offline transfer preview, import, correction and 
 }) => {
   await setup(page);
   await page.getByRole('button', { name: 'Scan QR', exact: true }).click();
-  await page.getByRole('button', { name: 'Scan QR', exact: true }).click();
+  await expect(page.getByRole('heading', { name: 'Transfer', exact: true })).toBeVisible();
+  await page
+    .getByTestId('screen')
+    .last()
+    .getByRole('button', { name: 'Scan QR', exact: true })
+    .click();
   const cameraPolicy = await page.context().newCDPSession(page);
   const { targetInfo } = await cameraPolicy.send('Target.getTargetInfo');
   await cameraPolicy.send('Browser.setPermission', {
@@ -127,10 +146,12 @@ test('camera denial has manual offline transfer preview, import, correction and 
   await expect(page.getByText('Do you have chest pain?', { exact: true })).toBeVisible();
   await page.getByRole('button', { name: 'Replace session', exact: true }).click();
   await page.getByRole('button', { name: 'Chronological', exact: true }).click();
+  await page.getByTestId('log-event').click({ delay: 650 });
   await page.getByRole('button', { name: 'Edit', exact: true }).click();
   await expect(page.getByRole('button', { name: 'Ja', exact: true })).toBeVisible();
   await page.getByRole('button', { name: 'Ja', exact: true }).click();
   await expect(page.getByText('Yes', { exact: true })).toBeVisible();
+  await page.getByTestId('log-event').click({ delay: 650 });
   await page.getByRole('button', { name: 'Delete', exact: true }).click();
   await page.getByRole('button', { name: 'Confirm', exact: true }).click();
   await expect(page.getByText('No answers', { exact: true })).toBeVisible();

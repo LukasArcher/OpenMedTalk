@@ -1,0 +1,463 @@
+{
+  "version": "1.0.0-draft",
+  "locale": "bn",
+  "status": "ai_generated",
+  "sourceHash": "b78a5847631a11e09b4651ea5300d7541b89a65fce37a964e22419c6756b3467",
+  "translatedSourceHash": "19438fbaedc1b64005046613c87317e5e1afbabb19777ea02242fcf99b81ca2e",
+  "humanReviewed": false,
+  "clinicalValidation": false,
+  "batches": [
+    {
+      "batchId": "00-shared-01",
+      "candidateSha256": "ab7333ef40436f139869e3432fb9337c74e9034fc80b91be30cd73c8f80d85ff",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Bengali (বাংলা) in Bengali script, polite/respectful (আপনি)",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": []
+    },
+    {
+      "batchId": "00-shared-02",
+      "candidateSha256": "0cc9903ab8da5531cc1ce4a71324252f53d1c454d7b2fddb5095fa4f5002880f",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Bengali (বাংলা) in Bengali script, polite/respectful (আপনি)",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "ui:merge",
+          "type": "source_discrepancy",
+          "explanation": "EN uses 'Merge answers' while DA uses 'Tilføj svar' ('Add answers'). Translated from canonical EN ('উত্তরগুলো একত্রিত করুন')."
+        },
+        {
+          "entryId": "ui:importWarning",
+          "type": "source_discrepancy",
+          "explanation": "EN refers to 'Conflicting event IDs' whereas DA refers to 'Modstridende svar-id'er' ('Conflicting answer IDs'). Translated from canonical EN ('ইভেন্ট আইডি')."
+        },
+        {
+          "entryId": "navigation:toxic",
+          "type": "source_discrepancy",
+          "explanation": "EN uses the broad term 'Substances' while DA uses 'Rusmidler' ('intoxicants'). Translated as 'নেশাজাতীয় দ্রব্য' aligning with the intoxicants/substance-use sense; please verify if broader toxic exposures/chemicals are intended."
+        },
+        {
+          "entryId": "group:ABCDE.D",
+          "type": "source_discrepancy",
+          "explanation": "EN uses 'D  Disability' (ABCDE neurological status) while DA uses 'D  Bevidsthed' ('Consciousness'). Translated as 'D  স্নায়বিক অবস্থা' to avoid misinterpretation as general physical disability ('অক্ষমতা')."
+        }
+      ]
+    },
+    {
+      "batchId": "00-shared-03",
+      "candidateSha256": "bb74ed777423f803c4654803fb17122f72b69de43b219fee7b5de22664ae8362",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Bengali (বাংলা) in Bengali script, polite/respectful (আপনি)",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "group:OTHER.care_preferences",
+          "type": "source_discrepancy",
+          "explanation": "EN uses 'Care preferences' whereas DA uses 'Ønsker til behandling' ('Treatment wishes'). Translated from canonical EN ('যত্ন-সংক্রান্ত পছন্দ')."
+        },
+        {
+          "entryId": "group:OTHER.exam_response",
+          "type": "source_discrepancy",
+          "explanation": "EN uses 'Examination response' whereas DA uses 'Svar ved undersøgelse' ('Answers during examination'). Translated from canonical EN ('পরীক্ষা-নিরীক্ষাকালীন প্রতিক্রিয়া')."
+        }
+      ]
+    },
+    {
+      "batchId": "01-clinical",
+      "candidateSha256": "e855bb43656777bbdde2bdb1ba1e1e30da72bfc022521b3d68ebbd5f1306a3f5",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Bengali (বাংলা) in Bengali script, polite/respectful (আপনি)",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "general_001",
+          "type": "source_discrepancy",
+          "explanation": "EN uses 'Do you feel unwell?' while DA uses 'Føler du dig syg?' ('Do you feel sick/ill?'). Translated from canonical EN ('অসুস্থ বোধ করছেন')."
+        },
+        {
+          "entryId": "pain_023",
+          "type": "source_discrepancy",
+          "explanation": "EN specifies 'sharp or stabbing' while DA only uses 'stikkende' ('stabbing/pricking'). Translated from canonical EN ('তীক্ষ্ণ বা খোঁচা দেওয়ার মতো')."
+        }
+      ]
+    },
+    {
+      "batchId": "02-clinical",
+      "candidateSha256": "9e87c920316bd1e5088df26dbe66ab5101a702c283643bb4734a67101a88e86e",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Bengali (বাংলা) in Bengali script, polite/respectful (আপনি)",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "heart_009",
+          "type": "source_discrepancy",
+          "explanation": "EN uses 'heart attack' whereas DA uses 'blodprop i hjertet' ('blood clot in the heart'). Translated from canonical EN ('হার্ট অ্যাটাক')."
+        }
+      ]
+    },
+    {
+      "batchId": "03-clinical",
+      "candidateSha256": "9ae6cfdc2827a5d67d979b3675b51481f75bb8b200632b2d507f57b546094e37",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Bengali (বাংলা) in Bengali script, polite/respectful (আপনি)",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "allergy_004",
+          "type": "source_discrepancy",
+          "explanation": "EN uses 'aspirin' (common/brand name) whereas DA uses 'acetylsalicylsyre' (generic chemical name). Translated from canonical EN ('অ্যাসপিরিন')."
+        }
+      ]
+    },
+    {
+      "batchId": "04-clinical",
+      "candidateSha256": "2ae090368e1e7749583fda73d64afa1ccfa80d3a762e35b07a86aa8d17b03952",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Bengali (বাংলা) in Bengali script, polite/respectful (আপনি)",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "medication_004",
+          "type": "source_discrepancy",
+          "explanation": "EN specifies 'medication to reduce blood clotting' while DA uses the colloquial 'blodfortyndende medicin' ('blood-thinning medicine'). Translated from canonical EN ('রক্ত জমাট বাঁধা কমানোর ওষুধ')."
+        }
+      ]
+    },
+    {
+      "batchId": "05-clinical",
+      "candidateSha256": "41c8ca1bbb0b9a71112d9b2d76e991fd96b6fc9db9e503f9e00b5621cb1da1e5",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Bengali (বাংলা) in Bengali script, polite/respectful (আপনি)",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": []
+    },
+    {
+      "batchId": "06-clinical",
+      "candidateSha256": "175b5a0bb8ace9f8f2b83848f7287ed50061c3a063bbf910bc798673cdb78e76",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Bengali (বাংলা) in Bengali script, polite/respectful (আপনি)",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "witness_010",
+          "type": "terminology_uncertainty",
+          "explanation": "EN uses the abbreviation 'CPR' whereas DA uses 'hjertelungeredning' ('cardiopulmonary resuscitation'). Transliterated as 'সিপিআর', which may be unfamiliar to lay Bengali speakers without clinical review/expansion."
+        },
+        {
+          "entryId": "transport_016",
+          "type": "source_discrepancy",
+          "explanation": "EN uses 'what happens next' while DA uses 'hvad der sker nu' ('what happens now'). Translated from canonical EN ('এরপর কী হবে')."
+        }
+      ]
+    }
+  ],
+  "aiReview": {
+    "reviewer": {
+      "provider": "OpenAI",
+      "humanReviewed": false,
+      "clinicalValidation": false
+    },
+    "scope": "Complete AI semantic entry and issue review; source/candidate provenance preserved. Independent human/clinical validation incomplete.",
+    "corrections": [
+      {
+        "locale": "bn",
+        "entryId": "patient:/responseTypes/body/regions/20/label",
+        "before": "ডান পা",
+        "after": "ডান পায়ের পাতা",
+        "reasons": [
+          "Final AI semantic review; see review-bn.json for rationale."
+        ]
+      },
+      {
+        "locale": "bn",
+        "entryId": "patient:/responseTypes/body/regions/32/label",
+        "before": "বাম পা",
+        "after": "বাম পায়ের পাতা",
+        "reasons": [
+          "Final AI semantic review; see review-bn.json for rationale."
+        ]
+      },
+      {
+        "locale": "bn",
+        "entryId": "navigation:toxic",
+        "before": "নেশাজাতীয় দ্রব্য",
+        "after": "পদার্থ",
+        "reasons": [
+          "Final AI semantic review; see review-bn.json for rationale."
+        ]
+      },
+      {
+        "locale": "bn",
+        "entryId": "limbs_010_foot",
+        "before": "আক্রান্ত পা-টি কি স্বাভাবিকের চেয়ে বেশি ঠান্ডা লাগছে?",
+        "after": "আক্রান্ত পায়ের পাতা কি স্বাভাবিকের চেয়ে বেশি ঠান্ডা লাগছে?",
+        "reasons": [
+          "Final AI semantic review; see review-bn.json for rationale."
+        ]
+      },
+      {
+        "locale": "bn",
+        "entryId": "limbs_011_foot",
+        "before": "আক্রান্ত পায়ে কি অনুভূতির কোনো পরিবর্তন হয়েছে?",
+        "after": "আক্রান্ত পায়ের পাতায় কি অনুভূতির কোনো পরিবর্তন হয়েছে?",
+        "reasons": [
+          "Final AI semantic review; see review-bn.json for rationale."
+        ]
+      },
+      {
+        "locale": "bn",
+        "entryId": "skin_009",
+        "before": "আপনার কি এমন কোনো ক্ষত আছে যা শুকাচ্ছে না?",
+        "after": "আপনার কি এমন কোনো ক্ষত আছে যা সারছে না?",
+        "reasons": [
+          "Final AI semantic review; see review-bn.json for rationale."
+        ]
+      }
+    ],
+    "issueDecisions": [
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 0,
+        "entryId": "ui:merge",
+        "originalIssue": {
+          "entryId": "ui:merge",
+          "type": "source_discrepancy",
+          "explanation": "EN uses 'Merge answers' while DA uses 'Tilføj svar' ('Add answers'). Translated from canonical EN ('উত্তরগুলো একত্রিত করুন')."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "উত্তরগুলো একত্রিত করুন"
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 1,
+        "entryId": "ui:importWarning",
+        "originalIssue": {
+          "entryId": "ui:importWarning",
+          "type": "source_discrepancy",
+          "explanation": "EN refers to 'Conflicting event IDs' whereas DA refers to 'Modstridende svar-id'er' ('Conflicting answer IDs'). Translated from canonical EN ('ইভেন্ট আইডি')."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "নিশ্চিত করুন যে এই উত্তরগুলো একই রোগীর। প্রতিস্থাপন করলে বর্তমান উত্তরগুলো মুছে যাবে। পরস্পরবিরোধী ইভেন্ট আইডি একত্রিত করা যাবে না।"
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 2,
+        "entryId": "navigation:toxic",
+        "originalIssue": {
+          "entryId": "navigation:toxic",
+          "type": "source_discrepancy",
+          "explanation": "EN uses the broad term 'Substances' while DA uses 'Rusmidler' ('intoxicants'). Translated as 'নেশাজাতীয় দ্রব্য' aligning with the intoxicants/substance-use sense; please verify if broader toxic exposures/chemicals are intended."
+        },
+        "decision": "revise",
+        "reason": "Preserve canonical broad substances; the section also contains toxic/chemical exposures, so intoxicants alone is too narrow.",
+        "literalDisplay": "পদার্থ"
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 3,
+        "entryId": "group:ABCDE.D",
+        "originalIssue": {
+          "entryId": "group:ABCDE.D",
+          "type": "source_discrepancy",
+          "explanation": "EN uses 'D  Disability' (ABCDE neurological status) while DA uses 'D  Bevidsthed' ('Consciousness'). Translated as 'D  স্নায়বিক অবস্থা' to avoid misinterpretation as general physical disability ('অক্ষমতা')."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "D  স্নায়বিক অবস্থা"
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 0,
+        "entryId": "group:OTHER.care_preferences",
+        "originalIssue": {
+          "entryId": "group:OTHER.care_preferences",
+          "type": "source_discrepancy",
+          "explanation": "EN uses 'Care preferences' whereas DA uses 'Ønsker til behandling' ('Treatment wishes'). Translated from canonical EN ('যত্ন-সংক্রান্ত পছন্দ')."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "যত্ন-সংক্রান্ত পছন্দ"
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 1,
+        "entryId": "group:OTHER.exam_response",
+        "originalIssue": {
+          "entryId": "group:OTHER.exam_response",
+          "type": "source_discrepancy",
+          "explanation": "EN uses 'Examination response' whereas DA uses 'Svar ved undersøgelse' ('Answers during examination'). Translated from canonical EN ('পরীক্ষা-নিরীক্ষাকালীন প্রতিক্রিয়া')."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "পরীক্ষা-নিরীক্ষাকালীন প্রতিক্রিয়া"
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 0,
+        "entryId": "general_001",
+        "originalIssue": {
+          "entryId": "general_001",
+          "type": "source_discrepancy",
+          "explanation": "EN uses 'Do you feel unwell?' while DA uses 'Føler du dig syg?' ('Do you feel sick/ill?'). Translated from canonical EN ('অসুস্থ বোধ করছেন')."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "আপনি কি অসুস্থ বোধ করছেন?"
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 1,
+        "entryId": "pain_023",
+        "originalIssue": {
+          "entryId": "pain_023",
+          "type": "source_discrepancy",
+          "explanation": "EN specifies 'sharp or stabbing' while DA only uses 'stikkende' ('stabbing/pricking'). Translated from canonical EN ('তীক্ষ্ণ বা খোঁচা দেওয়ার মতো')."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "ব্যথাটি কি তীক্ষ্ণ বা খোঁচা দেওয়ার মতো অনুভূত হয়?"
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 0,
+        "entryId": "heart_009",
+        "originalIssue": {
+          "entryId": "heart_009",
+          "type": "source_discrepancy",
+          "explanation": "EN uses 'heart attack' whereas DA uses 'blodprop i hjertet' ('blood clot in the heart'). Translated from canonical EN ('হার্ট অ্যাটাক')."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "আপনার কি আগে কখনো হার্ট অ্যাটাক হয়েছে?"
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 0,
+        "entryId": "allergy_004",
+        "originalIssue": {
+          "entryId": "allergy_004",
+          "type": "source_discrepancy",
+          "explanation": "EN uses 'aspirin' (common/brand name) whereas DA uses 'acetylsalicylsyre' (generic chemical name). Translated from canonical EN ('অ্যাসপিরিন')."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "আপনার কি অ্যাসপিরিনে অ্যালার্জি আছে?"
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 0,
+        "entryId": "medication_004",
+        "originalIssue": {
+          "entryId": "medication_004",
+          "type": "source_discrepancy",
+          "explanation": "EN specifies 'medication to reduce blood clotting' while DA uses the colloquial 'blodfortyndende medicin' ('blood-thinning medicine'). Translated from canonical EN ('রক্ত জমাট বাঁধা কমানোর ওষুধ')."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "আপনি কি রক্ত জমাট বাঁধা কমানোর ওষুধ নেন?"
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 0,
+        "entryId": "witness_010",
+        "originalIssue": {
+          "entryId": "witness_010",
+          "type": "terminology_uncertainty",
+          "explanation": "EN uses the abbreviation 'CPR' whereas DA uses 'hjertelungeredning' ('cardiopulmonary resuscitation'). Transliterated as 'সিপিআর', which may be unfamiliar to lay Bengali speakers without clinical review/expansion."
+        },
+        "decision": "accept",
+        "reason": "Retain the Bengali transliteration of the source CPR abbreviation; do not substitute a different procedure or add instructions. Lay comprehension remains unvalidated.",
+        "literalDisplay": "কেউ কি ব্যক্তিটিকে সিপিআর দিয়েছেন?"
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 1,
+        "entryId": "transport_016",
+        "originalIssue": {
+          "entryId": "transport_016",
+          "type": "source_discrepancy",
+          "explanation": "EN uses 'what happens next' while DA uses 'hvad der sker nu' ('what happens now'). Translated from canonical EN ('এরপর কী হবে')."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "এরপর কী হবে তা কি আপনি চান আমরা ব্যাখ্যা করি?"
+      }
+    ],
+    "residualUncertainty": [
+      "CPR is retained as a Bengali transliteration of the source abbreviation; lay comprehension remains unvalidated.",
+      "Clinical and anatomical terminology remain independently unvalidated."
+    ],
+    "displayDecisionDate": "2026-11-30",
+    "displayDecision": "Use reviewed wording without inline uncertainty markers; internal limitations retained."
+  },
+  "additionalCopy": {
+    "provider": "OpenAI",
+    "humanReviewed": false,
+    "clinicalValidation": false,
+    "date": "2026-11-28",
+    "keys": [
+      "aboutPurpose",
+      "aboutTranslations",
+      "noResults",
+      "introLanguage",
+      "introExplanation"
+    ]
+  }
+}

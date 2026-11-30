@@ -1,0 +1,1383 @@
+{
+  "version": "1.0.0-draft",
+  "locale": "kmr",
+  "status": "ai_generated",
+  "sourceHash": "b78a5847631a11e09b4651ea5300d7541b89a65fce37a964e22419c6756b3467",
+  "translatedSourceHash": "19438fbaedc1b64005046613c87317e5e1afbabb19777ea02242fcf99b81ca2e",
+  "humanReviewed": false,
+  "clinicalValidation": false,
+  "batches": [
+    {
+      "batchId": "00-shared-01",
+      "candidateSha256": "e117c894608308f8ce94da55980c10fc54c342f46e08235ae957b7ea8dee5cd3",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Polite/formal Northern Kurdish (Kurmanji / Kurmancî) in Hawar Latin script, using second-person polite register (hûn) for imperative UI controls and plain, respectful patient-facing language.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "patient:/responseTypes/body/regions/5/label",
+          "type": "source_discrepancy_and_terminology",
+          "explanation": "English uses 'Lower back' while Danish uses 'Lænd' (lumbar/loin). Rendered transparently as 'Pişta jêrîn' (lower back); colloquial Kurmanji also uses 'kemer' or 'navteng', which can overlap with waist. Native clinical review recommended."
+        },
+        {
+          "entryId": "patient:/responseTypes/body/regions/8/label",
+          "type": "terminology_uncertainty",
+          "explanation": "Rendered with the standard Kurmanji anatomical term 'Hewz' for pelvis. Regional/medical alternatives include 'Legen' (or 'Hestiyê legenê') and 'Pelvîs'; lay patient comprehension should be verified by a native Kurmanji clinician."
+        },
+        {
+          "entryId": "patient:/responseTypes/body/regions/9/label",
+          "type": "terminology_uncertainty",
+          "explanation": "Rendered as 'Navran' (standard Kurmanji for groin/inguinal area). Regional variants (e.g. 'berrûk' or colloquial loanwords) exist; verify lay patient comprehension across Kurmanji regions."
+        },
+        {
+          "entryId": "patient:/responseTypes/body/regions/12/label",
+          "type": "terminology_note",
+          "explanation": "Upper arm and forearm (entries 12, 14, 24, 26) are rendered transparently as 'Baskê jorîn' and 'Baskê jêrîn' with right/left modifiers to avoid dialectal ambiguity in 'mil' (shoulder vs. arm) and 'zend' (forearm vs. wrist). Native Kurmanji review recommended."
+        },
+        {
+          "entryId": "patient:/responseTypes/body/regions/16/label",
+          "type": "terminology_uncertainty",
+          "explanation": "Hip (entries 16, 28) is rendered as 'Kelek' and flank (entries 22, 34) as 'Tenişt'. Because 'kelek' overlaps with flank/side in some Kurmanji subdialects (where 'qorik' may be used for hip), native clinical review of this pair is recommended."
+        },
+        {
+          "entryId": "patient:/responseTypes/elapsed/units/0/label",
+          "type": "terminology_note",
+          "explanation": "Time units use widely understood patient-facing Kurmanji terms ('Saniye', 'Deqîqe', 'Saet') rather than purist/literary alternatives ('Çirke', 'Xulek', 'Demjimêr') for maximum comprehensibility across dialects."
+        },
+        {
+          "entryId": "ui:system",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English is 'System' whereas Danish is 'Følg system' ('Follow system'). Translated from canonical English as 'Sîstem'."
+        }
+      ]
+    },
+    {
+      "batchId": "00-shared-02",
+      "candidateSha256": "f3d316c9d7296db6200692b0fbd9ca71c126864e09337b315882c6de911560e0",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Polite/formal Northern Kurdish (Kurmanji / Kurmancî) in Hawar Latin script, using second-person polite register (hûn) for imperative UI controls and plain, respectful patient-facing language.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "ui:merge",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English uses \"Merge answers\" whereas Danish uses \"Tilføj svar\" (\"Add answers\"). Translated from canonical English (\"Bersivan bikin yek\")."
+        },
+        {
+          "entryId": "ui:importWarning",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English refers to \"Conflicting event IDs\" whereas Danish refers to \"Modstridende svar-id'er\" (\"Conflicting answer IDs\"). Translated from canonical English (\"Nasnameyên bûyeran\")."
+        },
+        {
+          "entryId": "ui:transferError",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English ends with \"to scan a different transfer\" whereas Danish uses \"for at scanne et andet forløb\" (\"to scan a different session\"). Translated from canonical English."
+        },
+        {
+          "entryId": "ui:sourceToggle",
+          "type": "terminology_uncertainty",
+          "explanation": "Terminology note: \"klînîsyen\" is used for \"clinician\" to cover non-physician clinicians as well as doctors, though it is a loanword that may be less familiar to lay patients."
+        },
+        {
+          "entryId": "navigation:general",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English uses \"General symptoms\" whereas Danish uses \"Alment\" (\"General\"). Translated from canonical English."
+        },
+        {
+          "entryId": "navigation:urinary",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English uses \"Urinary symptoms\" whereas Danish uses \"Urinveje\" (\"Urinary tract\"). Translated from canonical English."
+        },
+        {
+          "entryId": "navigation:history",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English uses \"Medical history\" whereas Danish uses \"Tidligere sygdomme\" (\"Previous illnesses\"). Translated from canonical English."
+        },
+        {
+          "entryId": "navigation:toxic",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy and terminology note: English uses \"Substances\" whereas Danish uses \"Rusmidler\" (\"Intoxicants\"). Translated literally from canonical English as \"Made\", which without context is broad and homographic with some dialectal words."
+        },
+        {
+          "entryId": "navigation:psych",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English uses \"Mental health\" whereas Danish uses \"Psykisk tilstand\" (\"Mental state\"). Translated from canonical English."
+        },
+        {
+          "entryId": "group:ABCDE.D",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy and clinical terminology uncertainty: English uses \"Disability\" (ABCDE neurological status) whereas Danish uses \"Bevidsthed\" (\"Consciousness\"). Translated from canonical English as \"Astengdarî\", which in general Kurmanji can also suggest chronic disability rather than acute neurological deficit."
+        },
+        {
+          "entryId": "group:ABCDE.E",
+          "type": "terminology_uncertainty",
+          "explanation": "Terminology uncertainty: \"Rûberbûn\" literally denotes exposure (e.g., environmental exposure), which may not clearly convey undressing/exposing the body for examination in the ABCDE context."
+        }
+      ]
+    },
+    {
+      "batchId": "00-shared-03",
+      "candidateSha256": "109cd8bb9e24be270070c2433f2fa818bd12f3a2cc365dbfd63b0ee13bb3d6ed",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Polite/formal Northern Kurdish (Kurmanji / Kurmancî) in Hawar Latin script, using second-person polite register (hûn) for imperative UI controls and plain, respectful patient-facing language.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "group:SAMPLER.P",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English uses \"Past medical history\" whereas Danish uses \"Tidligere sygdomme\" (\"Previous illnesses\"). Translated from canonical English (\"Dîroka bijîşkî ya berê\")."
+        },
+        {
+          "entryId": "group:SAMPLER.L",
+          "type": "terminology_uncertainty",
+          "explanation": "Terminology note: \"Wergirtina dawî\" literally translates \"Last intake\", which is broad in Kurmanji and does not explicitly specify oral food/fluid intake without adding context not present in the source heading."
+        },
+        {
+          "entryId": "group:OPQRST.P",
+          "type": "terminology_uncertainty",
+          "explanation": "Terminology uncertainty: Used adapted clinical loanword \"Provokasyon\" to mirror English \"Provocation\" and Danish \"Provokation\" because Kurmanji lacks a single unambiguous native noun for symptom provocation without expanding into a phrase."
+        },
+        {
+          "entryId": "group:OPQRST.R",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English uses \"Region / radiation\" whereas Danish uses \"Placering / udstråling\" (\"Location / radiation\"). Translated from canonical English (\"Herêm / belavbûn\")."
+        },
+        {
+          "entryId": "group:OPQRST.S",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English uses \"Severity\" whereas Danish uses \"Intensitet\" (\"Intensity\"). \"Tundî\" covers severity/intensity in Kurmanji."
+        },
+        {
+          "entryId": "group:OTHER.care_preferences",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English uses \"Care preferences\" whereas Danish uses \"Ønsker til behandling\" (\"Treatment wishes\"). Translated from canonical English (\"Bijarteyên lênêrînê\")."
+        }
+      ]
+    },
+    {
+      "batchId": "01-clinical",
+      "candidateSha256": "4afd39b6b03800d0ef3ca5a15346b82ba039b59e4c515c09b5bd11cf7d8968c6",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Polite/formal Northern Kurdish (Kurmanji / Kurmancî) in Hawar Latin script, using second-person polite register (hûn) for imperative UI controls and plain, respectful patient-facing language.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "intro_004",
+          "type": "terminology_uncertainty",
+          "explanation": "Terminology note: \"hemşîre\" is used for \"nurse\", which is widely understood across Northern Kurdish, though \"perestar\" is also used in some regions."
+        },
+        {
+          "entryId": "general_001",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English uses \"unwell\" whereas Danish uses \"syg\" (\"sick\"). Translated as \"nexweş\" to cover both while preserving positive question polarity."
+        },
+        {
+          "entryId": "general_008",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English uses \"more than usual\" whereas Danish uses \"usædvanligt meget\" (\"unusually much\"). Translated from canonical English (\"ji ya asayî bêhtir\")."
+        },
+        {
+          "entryId": "pain_010",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy and terminology note: English uses \"in episodes\" whereas Danish uses \"i anfald\" (\"in attacks/bouts\"). Translated as \"bi pêlan\" (\"in waves/bouts\"); also reflected in pain_011 (\"Pêlek\")."
+        },
+        {
+          "entryId": "pain_023",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English asks \"sharp or stabbing\" whereas Danish asks only \"stikkende\" (\"stabbing/pricking\"). Translated from canonical English (\"tûj an wekî çikandinê\")."
+        },
+        {
+          "entryId": "airway_002",
+          "type": "idiom_or_ambiguity",
+          "explanation": "Idiomatic expression: \"Did something go down the wrong way?\" is translated literally/semi-idiomatically as \"Ma tiştek şaş çûye qirika we?\" to avoid expanding into an anatomical explanation of aspiration."
+        },
+        {
+          "entryId": "airway_009",
+          "type": "terminology_uncertainty",
+          "explanation": "Terminology note: \"dengê we girtî bûye\" is used for \"voice become hoarse\"; regional Kurmanji expressions for hoarseness vary (e.g., \"qelişiye\", \"ketiye\")."
+        }
+      ]
+    },
+    {
+      "batchId": "02-clinical",
+      "candidateSha256": "a31df0471ee723794f9caea988f2d8594d9a3e5b324c7c5c2b7989bb9aba0abb",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Polite/formal Northern Kurdish (Kurmanji / Kurmancî) in Hawar Latin script, using second-person polite register (hûn) for imperative UI controls and plain, respectful patient-facing language.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "thorax_005",
+          "type": "terminology_uncertainty",
+          "explanation": "Terminology note: \"bask\" is used for \"arm\" throughout this batch (distinct from \"mil\" for shoulder and \"dest\" for hand), though regional Kurmanji usage varies between \"bask\", \"mil\", and \"zend\"."
+        },
+        {
+          "entryId": "heart_003",
+          "type": "idiom_or_ambiguity",
+          "explanation": "Idiomatic phrasing: \"dilê we hin lêdanan derbas dike\" translates \"heart is skipping beats\" literally; patients may describe this differently in colloquial speech."
+        },
+        {
+          "entryId": "heart_012",
+          "type": "terminology_uncertainty",
+          "explanation": "Terminology note: \"fişara bilind a xwînê\" is used for high blood pressure; in some Kurmanji regions \"tansiyona bilind\" or \"zexta bilind\" is more common colloquially."
+        },
+        {
+          "entryId": "heart_013",
+          "type": "terminology_uncertainty",
+          "explanation": "Terminology note: Retained \"pacemaker\" as the device name; some patients may only recognize the colloquial phrase \"pîla dil\"."
+        },
+        {
+          "entryId": "heart_014",
+          "type": "terminology_uncertainty",
+          "explanation": "Terminology note: \"defîbrîlatorekî çandî\" translates \"implanted defibrillator\"; patients may be unfamiliar with the technical loanword \"defîbrîlator\" compared to Danish's plain-language \"indopereret hjertestarter\"."
+        },
+        {
+          "entryId": "lungs_017",
+          "type": "terminology_uncertainty",
+          "explanation": "Terminology note: \"dermanê bêhnkêşanê\" is used for \"inhaled medicine\" (also in lungs_018 and lungs_019); patients may colloquially refer to inhalers as \"sprey\" or \"înhalator\"."
+        },
+        {
+          "entryId": "neuro_011",
+          "type": "terminology_uncertainty",
+          "explanation": "Terminology note: \"tevizîn\" is used for \"tingling\" to keep it distinct from \"bêhestî\" (\"numbness\" in neuro_010), though in some Kurmanji dialects \"tevizîn\" can overlap with numbness."
+        },
+        {
+          "entryId": "neuro_020",
+          "type": "terminology_uncertainty",
+          "explanation": "Terminology note: \"krîza girjbûnê\" is used for \"seizure\" (matching Danish \"krampeanfald\"); traditional/regional terms such as \"fê\" or \"teşenc\" also exist."
+        },
+        {
+          "entryId": "abdomen_019",
+          "type": "terminology_uncertainty",
+          "explanation": "Terminology note: \"şewata aşikê\" is used for \"heartburn\"; colloquial phrasing in Kurmanji also includes \"şewata ber dil\"."
+        }
+      ]
+    },
+    {
+      "batchId": "03-clinical",
+      "candidateSha256": "fbbab2887b6a62920f1027be6e5e26addcad78cbbd51712ab73070b8c73b3382",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Polite/formal Northern Kurdish (Kurmanji / Kurmancî) in Hawar Latin script, using second-person polite register (hûn) for imperative UI controls and plain, respectful patient-facing language.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "urinary_008",
+          "type": "terminology_uncertainty",
+          "explanation": "Terminology note: \"navran\" is used for \"groin\"; regional Kurmanji vocabulary for the groin/inguinal area varies."
+        },
+        {
+          "entryId": "urinary_010",
+          "type": "terminology_uncertainty",
+          "explanation": "Terminology note: \"katetera mîzê\" translates \"urinary catheter\"; some patients may know it colloquially as \"sonda mîzê\"."
+        },
+        {
+          "entryId": "urinary_012",
+          "type": "terminology_uncertainty",
+          "explanation": "Terminology note: \"testîs\" (clinical loanword) is used for \"testicle\" to keep a respectful medical register; regional vernacular terms vary."
+        },
+        {
+          "entryId": "urinary_016",
+          "type": "terminology_uncertainty",
+          "explanation": "Terminology note: \"mehane\" is used for \"period / menstruation\" (also in pregnancy_004); regional Kurmanji terms vary (e.g., \"heyvok\", \"regl\")."
+        },
+        {
+          "entryId": "pregnancy_011",
+          "type": "terminology_uncertainty",
+          "explanation": "Terminology note: \"janên zayînê\" is used for labor contractions (also in pregnancy_012 and pregnancy_013); regional terms include \"êşên zayînê\"."
+        },
+        {
+          "entryId": "back_006_anus",
+          "type": "terminology_uncertainty",
+          "explanation": "Terminology note: \"anus\" is retained as an adapted clinical term to stay respectful and anatomically precise, though some lay patients may not recognize the Latin-derived term."
+        },
+        {
+          "entryId": "back_007",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English uses \"your bladder\" whereas Danish uses \"din vandladning\" (\"your urination\"). Translated from canonical English (\"mîzdanka xwe\")."
+        },
+        {
+          "entryId": "limbs_009",
+          "type": "terminology_uncertainty",
+          "explanation": "Terminology uncertainty: \"paşiya çîpê\" (back of the lower leg) is used for \"calf\" because Kurmanji lacks a single pan-dialectal non-loanword term for calf distinct from shin (\"çîp\")."
+        },
+        {
+          "entryId": "skin_001",
+          "type": "terminology_uncertainty",
+          "explanation": "Terminology uncertainty: \"derketinên li ser çerm\" (skin eruptions) is used for \"rash\" (also in skin_010) because Kurmanji lacks a single pan-dialectal native term for medical rash without narrowing to pimples (\"pizrik\") or measles (\"sorik\")."
+        },
+        {
+          "entryId": "skin_008",
+          "type": "terminology_uncertainty",
+          "explanation": "Terminology note: \"îltîhab\" is used for \"pus\" because the native word \"kêm\" is homographic with \"little/less\" and could confuse patients, though \"îltîhab\" is broader (inflammation/infection/pus)."
+        },
+        {
+          "entryId": "allergy_004",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English uses the brand/common name \"aspirin\" whereas Danish uses the generic compound \"acetylsalicylsyre\". Translated from canonical English using Hawar orthography (\"aspîrîn\")."
+        }
+      ]
+    },
+    {
+      "batchId": "04-clinical",
+      "candidateSha256": "8f69651bcceae926c57ff2995e81246fd532e6f7e43e0d6d2b471393eb037aa9",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Polite/formal Northern Kurdish (Kurmanji / Kurmancî) in Hawar Latin script, using second-person polite register (hûn) for imperative UI controls and plain, respectful patient-facing language.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "allergy_010",
+          "type": "terminology_uncertainty",
+          "explanation": "Terminology note: \"derziya xweber a adrenalînê\" is used for \"adrenaline auto-injector\" (also in allergy_011 and allergy_012); patients may also know it colloquially as \"qelema adrenalînê\" or by brand names."
+        },
+        {
+          "entryId": "medication_006",
+          "type": "terminology_uncertainty",
+          "explanation": "Terminology note: \"diyabet\" is used for \"diabetes\" (also in history_002–004), though lay patients often refer to it colloquially as \"nexweşiya şekir\"."
+        },
+        {
+          "entryId": "medication_014",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English uses \"missed\" whereas Danish uses \"glemt at tage\" (\"forgotten to take\"). Translated from canonical English (\"derbas kirine\") without assuming forgetting as the cause."
+        },
+        {
+          "entryId": "history_008",
+          "type": "terminology_uncertainty",
+          "explanation": "Terminology note: \"kezeb\" is used for \"liver\"; in everyday Kurmanji some speakers say \"kezeba reş\" to distinguish the liver from the lungs (\"kezeba spî\" / \"pişik\")."
+        },
+        {
+          "entryId": "history_010",
+          "type": "terminology_uncertainty",
+          "explanation": "Terminology note: \"penceşêr\" is used for \"cancer\" (also in history_011); the loanword \"kanser\" is also widely used colloquially."
+        },
+        {
+          "entryId": "intake_008",
+          "type": "idiom_or_ambiguity",
+          "explanation": "Cultural/clinical ambiguity: \"bi rojî bûne\" literally translates \"fasting\", but in Kurmanji strongly connotes religious fasting rather than clinical pre-procedure or involuntary fasting."
+        }
+      ]
+    },
+    {
+      "batchId": "05-clinical",
+      "candidateSha256": "e694bc7bd05f24a218e81417f7300a4319c53b9f64d7f0233049d5dd184c60d8",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Polite/formal Northern Kurdish (Kurmanji / Kurmancî) in Hawar Latin script, using second-person polite register (hûn) for imperative UI controls and plain, respectful patient-facing language.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "toxic_005",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy and terminology note: English uses \"recreational drugs\" whereas Danish uses \"rusmidler\" (\"intoxicants\"). Translated as \"madeyên hişber\" (standard Kurmanji term for psychoactive/illicit drugs), which may not clearly include legal recreational substances."
+        },
+        {
+          "entryId": "toxic_007",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English specifies \"swallowed\" whereas Danish uses \"indtaget\" (\"taken/ingested\"). Translated from canonical English (\"daqurtandiye\")."
+        },
+        {
+          "entryId": "psych_005_voices",
+          "type": "terminology_uncertainty",
+          "explanation": "Terminology note: Kurmanji \"deng\" covers both \"sound\" and \"voice\"; used \"dengên axaftinê\" (\"spoken voices\") here to keep psych_005_voices distinct from psych_005_sounds (\"deng\")."
+        },
+        {
+          "entryId": "pediatric_021_nappy",
+          "type": "terminology_uncertainty",
+          "explanation": "Terminology note: \"bez\" is used for \"nappy/diaper\" (also in pediatric_022); regional Kurmanji terms vary (e.g., \"pêç\", \"xirq\")."
+        }
+      ]
+    },
+    {
+      "batchId": "06-clinical",
+      "candidateSha256": "1db6fbf887cbe33fed41a7007b5c4c50c70afb971946a5bbdb1561dcca890fb2",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Polite/formal Northern Kurdish (Kurmanji / Kurmancî) in Hawar Latin script, using second-person polite register (hûn) for imperative UI controls and plain, respectful patient-facing language.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "witness_010",
+          "type": "terminology_uncertainty",
+          "explanation": "Terminology note: Retained \"(CPR)\" alongside \"vejandina dil û pişikê\" because lay witnesses may recognize either the Kurmanji description or the international acronym CPR."
+        },
+        {
+          "entryId": "treatment_010",
+          "type": "terminology_uncertainty",
+          "explanation": "Terminology note: \"atel\" is used for \"splint\", which is an adapted clinical loanword and may vary regionally in Kurmanji."
+        },
+        {
+          "entryId": "transport_001",
+          "type": "terminology_uncertainty",
+          "explanation": "Terminology note: \"sedye\" is used for \"stretcher\"; regional terms in Kurmanji also include \"tezkere\" and \"hilgir\"."
+        },
+        {
+          "entryId": "transport_016",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English uses \"what happens next\" whereas Danish uses \"hvad der sker nu\" (\"what happens now\"). Translated from canonical English (\"piştre çi dibe\")."
+        }
+      ]
+    }
+  ],
+  "aiReview": {
+    "reviewer": {
+      "provider": "OpenAI",
+      "humanReviewed": false,
+      "clinicalValidation": false
+    },
+    "scope": "Complete AI semantic entry and issue review; source/candidate provenance preserved. Independent human/clinical validation incomplete.",
+    "corrections": [
+      {
+        "locale": "kmr",
+        "entryId": "group:ABCDE.D",
+        "before": "D  Astengdarî",
+        "after": "D  Hiş",
+        "reasons": [
+          "Final AI semantic review; see review-kmr.json for rationale."
+        ]
+      },
+      {
+        "locale": "kmr",
+        "entryId": "group:ABCDE.E",
+        "before": "E  Rûberbûn",
+        "after": "E  Vekirina laş",
+        "reasons": [
+          "Final AI semantic review; see review-kmr.json for rationale."
+        ]
+      },
+      {
+        "locale": "kmr",
+        "entryId": "group:SAMPLER.L",
+        "before": "L  Wergirtina dawî",
+        "after": "L  Xwarin û vexwarina dawî",
+        "reasons": [
+          "Final AI semantic review; see review-kmr.json for rationale."
+        ]
+      },
+      {
+        "locale": "kmr",
+        "entryId": "skin_008",
+        "before": "Ma îltîhab ji birînekê tê?",
+        "after": "Ma kêm ji birînekê tê?",
+        "reasons": [
+          "Final AI semantic review; see review-kmr.json for rationale."
+        ]
+      }
+    ],
+    "issueDecisions": [
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 0,
+        "entryId": "patient:/responseTypes/body/regions/5/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/body/regions/5/label",
+          "type": "source_discrepancy_and_terminology",
+          "explanation": "English uses 'Lower back' while Danish uses 'Lænd' (lumbar/loin). Rendered transparently as 'Pişta jêrîn' (lower back); colloquial Kurmanji also uses 'kemer' or 'navteng', which can overlap with waist. Native clinical review recommended."
+        },
+        "decision": "accept",
+        "reason": "Retain the concrete Kurmanji wording in context: it preserves the source concept without adding a clinical finding. Regional usage and comprehension remain unvalidated.",
+        "literalDisplay": "Pişta jêrîn"
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 1,
+        "entryId": "patient:/responseTypes/body/regions/8/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/body/regions/8/label",
+          "type": "terminology_uncertainty",
+          "explanation": "Rendered with the standard Kurmanji anatomical term 'Hewz' for pelvis. Regional/medical alternatives include 'Legen' (or 'Hestiyê legenê') and 'Pelvîs'; lay patient comprehension should be verified by a native Kurmanji clinician."
+        },
+        "decision": "accept",
+        "reason": "Retain the concrete Kurmanji wording in context: it preserves the source concept without adding a clinical finding. Regional usage and comprehension remain unvalidated.",
+        "literalDisplay": "Hewz"
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 2,
+        "entryId": "patient:/responseTypes/body/regions/9/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/body/regions/9/label",
+          "type": "terminology_uncertainty",
+          "explanation": "Rendered as 'Navran' (standard Kurmanji for groin/inguinal area). Regional variants (e.g. 'berrûk' or colloquial loanwords) exist; verify lay patient comprehension across Kurmanji regions."
+        },
+        "decision": "accept",
+        "reason": "Retain the concrete Kurmanji wording in context: it preserves the source concept without adding a clinical finding. Regional usage and comprehension remain unvalidated.",
+        "literalDisplay": "Navran"
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 3,
+        "entryId": "patient:/responseTypes/body/regions/12/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/body/regions/12/label",
+          "type": "terminology_note",
+          "explanation": "Upper arm and forearm (entries 12, 14, 24, 26) are rendered transparently as 'Baskê jorîn' and 'Baskê jêrîn' with right/left modifiers to avoid dialectal ambiguity in 'mil' (shoulder vs. arm) and 'zend' (forearm vs. wrist). Native Kurmanji review recommended."
+        },
+        "decision": "accept",
+        "reason": "Retain the concrete Kurmanji wording in context: it preserves the source concept without adding a clinical finding. Regional usage and comprehension remain unvalidated.",
+        "literalDisplay": "Baskê jorîn ê rastê"
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 4,
+        "entryId": "patient:/responseTypes/body/regions/16/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/body/regions/16/label",
+          "type": "terminology_uncertainty",
+          "explanation": "Hip (entries 16, 28) is rendered as 'Kelek' and flank (entries 22, 34) as 'Tenişt'. Because 'kelek' overlaps with flank/side in some Kurmanji subdialects (where 'qorik' may be used for hip), native clinical review of this pair is recommended."
+        },
+        "decision": "accept",
+        "reason": "Retain the concrete Kurmanji wording in context: it preserves the source concept without adding a clinical finding. Regional usage and comprehension remain unvalidated.",
+        "literalDisplay": "Keleka rastê"
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 5,
+        "entryId": "patient:/responseTypes/elapsed/units/0/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/elapsed/units/0/label",
+          "type": "terminology_note",
+          "explanation": "Time units use widely understood patient-facing Kurmanji terms ('Saniye', 'Deqîqe', 'Saet') rather than purist/literary alternatives ('Çirke', 'Xulek', 'Demjimêr') for maximum comprehensibility across dialects."
+        },
+        "decision": "accept",
+        "reason": "Retain the concrete Kurmanji wording in context: it preserves the source concept without adding a clinical finding. Regional usage and comprehension remain unvalidated.",
+        "literalDisplay": "Deqîqe"
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 6,
+        "entryId": "ui:system",
+        "originalIssue": {
+          "entryId": "ui:system",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English is 'System' whereas Danish is 'Følg system' ('Follow system'). Translated from canonical English as 'Sîstem'."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "Sîstem"
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 0,
+        "entryId": "ui:merge",
+        "originalIssue": {
+          "entryId": "ui:merge",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English uses \"Merge answers\" whereas Danish uses \"Tilføj svar\" (\"Add answers\"). Translated from canonical English (\"Bersivan bikin yek\")."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "Bersivan bikin yek"
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 1,
+        "entryId": "ui:importWarning",
+        "originalIssue": {
+          "entryId": "ui:importWarning",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English refers to \"Conflicting event IDs\" whereas Danish refers to \"Modstridende svar-id'er\" (\"Conflicting answer IDs\"). Translated from canonical English (\"Nasnameyên bûyeran\")."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "Piştrast bikin ku ev bersiv têkildarî heman nexweşî ne. Li şûnêdanîn bersivên heyî paqij dike. Nasnameyên bûyeran ên nakok nikarin bên yekkirin."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 2,
+        "entryId": "ui:transferError",
+        "originalIssue": {
+          "entryId": "ui:transferError",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English ends with \"to scan a different transfer\" whereas Danish uses \"for at scanne et andet forløb\" (\"to scan a different session\"). Translated from canonical English."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "Veguhestin hate redkirin. Guherto, perçe û nirxan kontrol bikin; ji bo skenkirina veguhestineke din sifir bikin."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 3,
+        "entryId": "ui:sourceToggle",
+        "originalIssue": {
+          "entryId": "ui:sourceToggle",
+          "type": "terminology_uncertainty",
+          "explanation": "Terminology note: \"klînîsyen\" is used for \"clinician\" to cover non-physician clinicians as well as doctors, though it is a loanword that may be less familiar to lay patients."
+        },
+        "decision": "accept",
+        "reason": "Retain the concrete Kurmanji wording in context: it preserves the source concept without adding a clinical finding. Regional usage and comprehension remain unvalidated.",
+        "literalDisplay": "Wergera klînîsyen nîşan bidin"
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 4,
+        "entryId": "navigation:general",
+        "originalIssue": {
+          "entryId": "navigation:general",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English uses \"General symptoms\" whereas Danish uses \"Alment\" (\"General\"). Translated from canonical English."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "Nîşaneyên giştî"
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 5,
+        "entryId": "navigation:urinary",
+        "originalIssue": {
+          "entryId": "navigation:urinary",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English uses \"Urinary symptoms\" whereas Danish uses \"Urinveje\" (\"Urinary tract\"). Translated from canonical English."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "Nîşaneyên mîzê"
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 6,
+        "entryId": "navigation:history",
+        "originalIssue": {
+          "entryId": "navigation:history",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English uses \"Medical history\" whereas Danish uses \"Tidligere sygdomme\" (\"Previous illnesses\"). Translated from canonical English."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "Dîroka bijîşkî"
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 7,
+        "entryId": "navigation:toxic",
+        "originalIssue": {
+          "entryId": "navigation:toxic",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy and terminology note: English uses \"Substances\" whereas Danish uses \"Rusmidler\" (\"Intoxicants\"). Translated literally from canonical English as \"Made\", which without context is broad and homographic with some dialectal words."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "Made"
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 8,
+        "entryId": "navigation:psych",
+        "originalIssue": {
+          "entryId": "navigation:psych",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English uses \"Mental health\" whereas Danish uses \"Psykisk tilstand\" (\"Mental state\"). Translated from canonical English."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "Tenduristiya derûnî"
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 9,
+        "entryId": "group:ABCDE.D",
+        "originalIssue": {
+          "entryId": "group:ABCDE.D",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy and clinical terminology uncertainty: English uses \"Disability\" (ABCDE neurological status) whereas Danish uses \"Bevidsthed\" (\"Consciousness\"). Translated from canonical English as \"Astengdarî\", which in general Kurmanji can also suggest chronic disability rather than acute neurological deficit."
+        },
+        "decision": "revise",
+        "reason": "Use consciousness as the Danish co-reference and acute ABCDE meaning; avoid chronic-disability wording.",
+        "literalDisplay": "D  Hiş"
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 10,
+        "entryId": "group:ABCDE.E",
+        "originalIssue": {
+          "entryId": "group:ABCDE.E",
+          "type": "terminology_uncertainty",
+          "explanation": "Terminology uncertainty: \"Rûberbûn\" literally denotes exposure (e.g., environmental exposure), which may not clearly convey undressing/exposing the body for examination in the ABCDE context."
+        },
+        "decision": "revise",
+        "reason": "Preserve uncovering/exposing the body for examination rather than encountering an environmental exposure.",
+        "literalDisplay": "E  Vekirina laş"
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 0,
+        "entryId": "group:SAMPLER.P",
+        "originalIssue": {
+          "entryId": "group:SAMPLER.P",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English uses \"Past medical history\" whereas Danish uses \"Tidligere sygdomme\" (\"Previous illnesses\"). Translated from canonical English (\"Dîroka bijîşkî ya berê\")."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "P  Dîroka bijîşkî ya berê"
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 1,
+        "entryId": "group:SAMPLER.L",
+        "originalIssue": {
+          "entryId": "group:SAMPLER.L",
+          "type": "terminology_uncertainty",
+          "explanation": "Terminology note: \"Wergirtina dawî\" literally translates \"Last intake\", which is broad in Kurmanji and does not explicitly specify oral food/fluid intake without adding context not present in the source heading."
+        },
+        "decision": "revise",
+        "reason": "In SAMPLER context intake refers to food and fluids; use a concrete heading rather than generic taking/receiving.",
+        "literalDisplay": "L  Xwarin û vexwarina dawî"
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 2,
+        "entryId": "group:OPQRST.P",
+        "originalIssue": {
+          "entryId": "group:OPQRST.P",
+          "type": "terminology_uncertainty",
+          "explanation": "Terminology uncertainty: Used adapted clinical loanword \"Provokasyon\" to mirror English \"Provocation\" and Danish \"Provokation\" because Kurmanji lacks a single unambiguous native noun for symptom provocation without expanding into a phrase."
+        },
+        "decision": "accept",
+        "reason": "Retain the concrete Kurmanji wording in context: it preserves the source concept without adding a clinical finding. Regional usage and comprehension remain unvalidated.",
+        "literalDisplay": "P  Provokasyon"
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 3,
+        "entryId": "group:OPQRST.R",
+        "originalIssue": {
+          "entryId": "group:OPQRST.R",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English uses \"Region / radiation\" whereas Danish uses \"Placering / udstråling\" (\"Location / radiation\"). Translated from canonical English (\"Herêm / belavbûn\")."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "R  Herêm / belavbûn"
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 4,
+        "entryId": "group:OPQRST.S",
+        "originalIssue": {
+          "entryId": "group:OPQRST.S",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English uses \"Severity\" whereas Danish uses \"Intensitet\" (\"Intensity\"). \"Tundî\" covers severity/intensity in Kurmanji."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "S  Tundî"
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 5,
+        "entryId": "group:OTHER.care_preferences",
+        "originalIssue": {
+          "entryId": "group:OTHER.care_preferences",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English uses \"Care preferences\" whereas Danish uses \"Ønsker til behandling\" (\"Treatment wishes\"). Translated from canonical English (\"Bijarteyên lênêrînê\")."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "Bijarteyên lênêrînê"
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 0,
+        "entryId": "intro_004",
+        "originalIssue": {
+          "entryId": "intro_004",
+          "type": "terminology_uncertainty",
+          "explanation": "Terminology note: \"hemşîre\" is used for \"nurse\", which is widely understood across Northern Kurdish, though \"perestar\" is also used in some regions."
+        },
+        "decision": "accept",
+        "reason": "Retain the concrete Kurmanji wording in context: it preserves the source concept without adding a clinical finding. Regional usage and comprehension remain unvalidated.",
+        "literalDisplay": "Ez hemşîre me."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 1,
+        "entryId": "general_001",
+        "originalIssue": {
+          "entryId": "general_001",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English uses \"unwell\" whereas Danish uses \"syg\" (\"sick\"). Translated as \"nexweş\" to cover both while preserving positive question polarity."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "Ma hûn xwe nexweş hîs dikin?"
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 2,
+        "entryId": "general_008",
+        "originalIssue": {
+          "entryId": "general_008",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English uses \"more than usual\" whereas Danish uses \"usædvanligt meget\" (\"unusually much\"). Translated from canonical English (\"ji ya asayî bêhtir\")."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "Ma we ji ya asayî bêhtir xwê daye?"
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 3,
+        "entryId": "pain_010",
+        "originalIssue": {
+          "entryId": "pain_010",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy and terminology note: English uses \"in episodes\" whereas Danish uses \"i anfald\" (\"in attacks/bouts\"). Translated as \"bi pêlan\" (\"in waves/bouts\"); also reflected in pain_011 (\"Pêlek\")."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "Ma êş bi pêlan tê?"
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 4,
+        "entryId": "pain_023",
+        "originalIssue": {
+          "entryId": "pain_023",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English asks \"sharp or stabbing\" whereas Danish asks only \"stikkende\" (\"stabbing/pricking\"). Translated from canonical English (\"tûj an wekî çikandinê\")."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "Ma êş tûj an wekî çikandinê tê hîskirin?"
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 5,
+        "entryId": "airway_002",
+        "originalIssue": {
+          "entryId": "airway_002",
+          "type": "idiom_or_ambiguity",
+          "explanation": "Idiomatic expression: \"Did something go down the wrong way?\" is translated literally/semi-idiomatically as \"Ma tiştek şaş çûye qirika we?\" to avoid expanding into an anatomical explanation of aspiration."
+        },
+        "decision": "accept",
+        "reason": "Retain the concrete Kurmanji wording in context: it preserves the source concept without adding a clinical finding. Regional usage and comprehension remain unvalidated.",
+        "literalDisplay": "Ma tiştek şaş çûye qirika we?"
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 6,
+        "entryId": "airway_009",
+        "originalIssue": {
+          "entryId": "airway_009",
+          "type": "terminology_uncertainty",
+          "explanation": "Terminology note: \"dengê we girtî bûye\" is used for \"voice become hoarse\"; regional Kurmanji expressions for hoarseness vary (e.g., \"qelişiye\", \"ketiye\")."
+        },
+        "decision": "accept",
+        "reason": "Retain the concrete Kurmanji wording in context: it preserves the source concept without adding a clinical finding. Regional usage and comprehension remain unvalidated.",
+        "literalDisplay": "Ma dengê we girtî bûye?"
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 0,
+        "entryId": "thorax_005",
+        "originalIssue": {
+          "entryId": "thorax_005",
+          "type": "terminology_uncertainty",
+          "explanation": "Terminology note: \"bask\" is used for \"arm\" throughout this batch (distinct from \"mil\" for shoulder and \"dest\" for hand), though regional Kurmanji usage varies between \"bask\", \"mil\", and \"zend\"."
+        },
+        "decision": "accept",
+        "reason": "Retain the concrete Kurmanji wording in context: it preserves the source concept without adding a clinical finding. Regional usage and comprehension remain unvalidated.",
+        "literalDisplay": "Ma êş li baskekî belav dibe?"
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 1,
+        "entryId": "heart_003",
+        "originalIssue": {
+          "entryId": "heart_003",
+          "type": "idiom_or_ambiguity",
+          "explanation": "Idiomatic phrasing: \"dilê we hin lêdanan derbas dike\" translates \"heart is skipping beats\" literally; patients may describe this differently in colloquial speech."
+        },
+        "decision": "accept",
+        "reason": "Retain the concrete Kurmanji wording in context: it preserves the source concept without adding a clinical finding. Regional usage and comprehension remain unvalidated.",
+        "literalDisplay": "Ma wisa tê hîskirin ku dilê we hin lêdanan derbas dike?"
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 2,
+        "entryId": "heart_012",
+        "originalIssue": {
+          "entryId": "heart_012",
+          "type": "terminology_uncertainty",
+          "explanation": "Terminology note: \"fişara bilind a xwînê\" is used for high blood pressure; in some Kurmanji regions \"tansiyona bilind\" or \"zexta bilind\" is more common colloquially."
+        },
+        "decision": "accept",
+        "reason": "Retain the concrete Kurmanji wording in context: it preserves the source concept without adding a clinical finding. Regional usage and comprehension remain unvalidated.",
+        "literalDisplay": "Ma teşxîsa fişara bilind a xwînê li we hatiye danîn?"
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 3,
+        "entryId": "heart_013",
+        "originalIssue": {
+          "entryId": "heart_013",
+          "type": "terminology_uncertainty",
+          "explanation": "Terminology note: Retained \"pacemaker\" as the device name; some patients may only recognize the colloquial phrase \"pîla dil\"."
+        },
+        "decision": "accept",
+        "reason": "Retain the concrete Kurmanji wording in context: it preserves the source concept without adding a clinical finding. Regional usage and comprehension remain unvalidated.",
+        "literalDisplay": "Ma pacemaker li we heye?"
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 4,
+        "entryId": "heart_014",
+        "originalIssue": {
+          "entryId": "heart_014",
+          "type": "terminology_uncertainty",
+          "explanation": "Terminology note: \"defîbrîlatorekî çandî\" translates \"implanted defibrillator\"; patients may be unfamiliar with the technical loanword \"defîbrîlator\" compared to Danish's plain-language \"indopereret hjertestarter\"."
+        },
+        "decision": "accept",
+        "reason": "Retain the concrete Kurmanji wording in context: it preserves the source concept without adding a clinical finding. Regional usage and comprehension remain unvalidated.",
+        "literalDisplay": "Ma defîbrîlatorekî çandî li we heye?"
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 5,
+        "entryId": "lungs_017",
+        "originalIssue": {
+          "entryId": "lungs_017",
+          "type": "terminology_uncertainty",
+          "explanation": "Terminology note: \"dermanê bêhnkêşanê\" is used for \"inhaled medicine\" (also in lungs_018 and lungs_019); patients may colloquially refer to inhalers as \"sprey\" or \"înhalator\"."
+        },
+        "decision": "accept",
+        "reason": "Retain the concrete Kurmanji wording in context: it preserves the source concept without adding a clinical finding. Regional usage and comprehension remain unvalidated.",
+        "literalDisplay": "Ma hûn dermanê bêhnkêşanê bi kar tînin?"
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 6,
+        "entryId": "neuro_011",
+        "originalIssue": {
+          "entryId": "neuro_011",
+          "type": "terminology_uncertainty",
+          "explanation": "Terminology note: \"tevizîn\" is used for \"tingling\" to keep it distinct from \"bêhestî\" (\"numbness\" in neuro_010), though in some Kurmanji dialects \"tevizîn\" can overlap with numbness."
+        },
+        "decision": "accept",
+        "reason": "Retain the concrete Kurmanji wording in context: it preserves the source concept without adding a clinical finding. Regional usage and comprehension remain unvalidated.",
+        "literalDisplay": "Ma di laşê we de tevizîneke nû heye?"
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 7,
+        "entryId": "neuro_020",
+        "originalIssue": {
+          "entryId": "neuro_020",
+          "type": "terminology_uncertainty",
+          "explanation": "Terminology note: \"krîza girjbûnê\" is used for \"seizure\" (matching Danish \"krampeanfald\"); traditional/regional terms such as \"fê\" or \"teşenc\" also exist."
+        },
+        "decision": "accept",
+        "reason": "Retain the concrete Kurmanji wording in context: it preserves the source concept without adding a clinical finding. Regional usage and comprehension remain unvalidated.",
+        "literalDisplay": "Ma îro krîza girjbûnê bi we re çêbûye?"
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 8,
+        "entryId": "abdomen_019",
+        "originalIssue": {
+          "entryId": "abdomen_019",
+          "type": "terminology_uncertainty",
+          "explanation": "Terminology note: \"şewata aşikê\" is used for \"heartburn\"; colloquial phrasing in Kurmanji also includes \"şewata ber dil\"."
+        },
+        "decision": "accept",
+        "reason": "Retain the concrete Kurmanji wording in context: it preserves the source concept without adding a clinical finding. Regional usage and comprehension remain unvalidated.",
+        "literalDisplay": "Ma şewata aşikê bi we re hebûye?"
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 0,
+        "entryId": "urinary_008",
+        "originalIssue": {
+          "entryId": "urinary_008",
+          "type": "terminology_uncertainty",
+          "explanation": "Terminology note: \"navran\" is used for \"groin\"; regional Kurmanji vocabulary for the groin/inguinal area varies."
+        },
+        "decision": "accept",
+        "reason": "Retain the concrete Kurmanji wording in context: it preserves the source concept without adding a clinical finding. Regional usage and comprehension remain unvalidated.",
+        "literalDisplay": "Ma êş ber bi navrana we ve belav dibe?"
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 1,
+        "entryId": "urinary_010",
+        "originalIssue": {
+          "entryId": "urinary_010",
+          "type": "terminology_uncertainty",
+          "explanation": "Terminology note: \"katetera mîzê\" translates \"urinary catheter\"; some patients may know it colloquially as \"sonda mîzê\"."
+        },
+        "decision": "accept",
+        "reason": "Retain the concrete Kurmanji wording in context: it preserves the source concept without adding a clinical finding. Regional usage and comprehension remain unvalidated.",
+        "literalDisplay": "Ma katetera we ya mîzê heye?"
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 2,
+        "entryId": "urinary_012",
+        "originalIssue": {
+          "entryId": "urinary_012",
+          "type": "terminology_uncertainty",
+          "explanation": "Terminology note: \"testîs\" (clinical loanword) is used for \"testicle\" to keep a respectful medical register; regional vernacular terms vary."
+        },
+        "decision": "accept",
+        "reason": "Retain the concrete Kurmanji wording in context: it preserves the source concept without adding a clinical finding. Regional usage and comprehension remain unvalidated.",
+        "literalDisplay": "Ma ji nişka ve êş di testîseke we de çêbûye?"
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 3,
+        "entryId": "urinary_016",
+        "originalIssue": {
+          "entryId": "urinary_016",
+          "type": "terminology_uncertainty",
+          "explanation": "Terminology note: \"mehane\" is used for \"period / menstruation\" (also in pregnancy_004); regional Kurmanji terms vary (e.g., \"heyvok\", \"regl\")."
+        },
+        "decision": "accept",
+        "reason": "Retain the concrete Kurmanji wording in context: it preserves the source concept without adding a clinical finding. Regional usage and comprehension remain unvalidated.",
+        "literalDisplay": "Ma xwînberbûna ji vajînayê ji mehaneya we ya asayî zêdetir e?"
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 4,
+        "entryId": "pregnancy_011",
+        "originalIssue": {
+          "entryId": "pregnancy_011",
+          "type": "terminology_uncertainty",
+          "explanation": "Terminology note: \"janên zayînê\" is used for labor contractions (also in pregnancy_012 and pregnancy_013); regional terms include \"êşên zayînê\"."
+        },
+        "decision": "accept",
+        "reason": "Retain the concrete Kurmanji wording in context: it preserves the source concept without adding a clinical finding. Regional usage and comprehension remain unvalidated.",
+        "literalDisplay": "Ma janên we yên zayînê hene?"
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 5,
+        "entryId": "back_006_anus",
+        "originalIssue": {
+          "entryId": "back_006_anus",
+          "type": "terminology_uncertainty",
+          "explanation": "Terminology note: \"anus\" is retained as an adapted clinical term to stay respectful and anatomically precise, though some lay patients may not recognize the Latin-derived term."
+        },
+        "decision": "accept",
+        "reason": "Retain the concrete Kurmanji wording in context: it preserves the source concept without adding a clinical finding. Regional usage and comprehension remain unvalidated.",
+        "literalDisplay": "Ma li dora anusê we bêhestiyeke nû heye?"
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 6,
+        "entryId": "back_007",
+        "originalIssue": {
+          "entryId": "back_007",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English uses \"your bladder\" whereas Danish uses \"din vandladning\" (\"your urination\"). Translated from canonical English (\"mîzdanka xwe\")."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "Ma we di demên dawî de kontrola li ser mîzdanka xwe winda kiriye?"
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 7,
+        "entryId": "limbs_009",
+        "originalIssue": {
+          "entryId": "limbs_009",
+          "type": "terminology_uncertainty",
+          "explanation": "Terminology uncertainty: \"paşiya çîpê\" (back of the lower leg) is used for \"calf\" because Kurmanji lacks a single pan-dialectal non-loanword term for calf distinct from shin (\"çîp\")."
+        },
+        "decision": "accept",
+        "reason": "Retain the concrete Kurmanji wording in context: it preserves the source concept without adding a clinical finding. Regional usage and comprehension remain unvalidated.",
+        "literalDisplay": "Ma di paşiya çîpa we de êş heye?"
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 8,
+        "entryId": "skin_001",
+        "originalIssue": {
+          "entryId": "skin_001",
+          "type": "terminology_uncertainty",
+          "explanation": "Terminology uncertainty: \"derketinên li ser çerm\" (skin eruptions) is used for \"rash\" (also in skin_010) because Kurmanji lacks a single pan-dialectal native term for medical rash without narrowing to pimples (\"pizrik\") or measles (\"sorik\")."
+        },
+        "decision": "accept",
+        "reason": "Retain the concrete Kurmanji wording in context: it preserves the source concept without adding a clinical finding. Regional usage and comprehension remain unvalidated.",
+        "literalDisplay": "Ma li ser çermê we derketin çêbûne?"
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 9,
+        "entryId": "skin_008",
+        "originalIssue": {
+          "entryId": "skin_008",
+          "type": "terminology_uncertainty",
+          "explanation": "Terminology note: \"îltîhab\" is used for \"pus\" because the native word \"kêm\" is homographic with \"little/less\" and could confuse patients, though \"îltîhab\" is broader (inflammation/infection/pus)."
+        },
+        "decision": "revise",
+        "reason": "Ask specifically about pus rather than inflammation or infection.",
+        "literalDisplay": "Ma kêm ji birînekê tê?"
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 10,
+        "entryId": "allergy_004",
+        "originalIssue": {
+          "entryId": "allergy_004",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English uses the brand/common name \"aspirin\" whereas Danish uses the generic compound \"acetylsalicylsyre\". Translated from canonical English using Hawar orthography (\"aspîrîn\")."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "Ma alerjiya we li hemberî aspîrînê heye?"
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 0,
+        "entryId": "allergy_010",
+        "originalIssue": {
+          "entryId": "allergy_010",
+          "type": "terminology_uncertainty",
+          "explanation": "Terminology note: \"derziya xweber a adrenalînê\" is used for \"adrenaline auto-injector\" (also in allergy_011 and allergy_012); patients may also know it colloquially as \"qelema adrenalînê\" or by brand names."
+        },
+        "decision": "accept",
+        "reason": "Retain the concrete Kurmanji wording in context: it preserves the source concept without adding a clinical finding. Regional usage and comprehension remain unvalidated.",
+        "literalDisplay": "Ma ji bo reaksiyonên alerjîk derziyeke we ya xweber a adrenalînê heye?"
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 1,
+        "entryId": "medication_006",
+        "originalIssue": {
+          "entryId": "medication_006",
+          "type": "terminology_uncertainty",
+          "explanation": "Terminology note: \"diyabet\" is used for \"diabetes\" (also in history_002–004), though lay patients often refer to it colloquially as \"nexweşiya şekir\"."
+        },
+        "decision": "accept",
+        "reason": "Retain the concrete Kurmanji wording in context: it preserves the source concept without adding a clinical finding. Regional usage and comprehension remain unvalidated.",
+        "literalDisplay": "Ma hûn ji bo diyabetê heban bi kar tînin?"
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 2,
+        "entryId": "medication_014",
+        "originalIssue": {
+          "entryId": "medication_014",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English uses \"missed\" whereas Danish uses \"glemt at tage\" (\"forgotten to take\"). Translated from canonical English (\"derbas kirine\") without assuming forgetting as the cause."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "Ma we hin ji dermanên xwe yên asayî derbas kirine?"
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 3,
+        "entryId": "history_008",
+        "originalIssue": {
+          "entryId": "history_008",
+          "type": "terminology_uncertainty",
+          "explanation": "Terminology note: \"kezeb\" is used for \"liver\"; in everyday Kurmanji some speakers say \"kezeba reş\" to distinguish the liver from the lungs (\"kezeba spî\" / \"pişik\")."
+        },
+        "decision": "accept",
+        "reason": "Retain the concrete Kurmanji wording in context: it preserves the source concept without adding a clinical finding. Regional usage and comprehension remain unvalidated.",
+        "literalDisplay": "Ma teşxîsa nexweşiya kezebê li we hatiye danîn?"
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 4,
+        "entryId": "history_010",
+        "originalIssue": {
+          "entryId": "history_010",
+          "type": "terminology_uncertainty",
+          "explanation": "Terminology note: \"penceşêr\" is used for \"cancer\" (also in history_011); the loanword \"kanser\" is also widely used colloquially."
+        },
+        "decision": "accept",
+        "reason": "Retain the concrete Kurmanji wording in context: it preserves the source concept without adding a clinical finding. Regional usage and comprehension remain unvalidated.",
+        "literalDisplay": "Ma penceşêra we heye?"
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 5,
+        "entryId": "intake_008",
+        "originalIssue": {
+          "entryId": "intake_008",
+          "type": "idiom_or_ambiguity",
+          "explanation": "Cultural/clinical ambiguity: \"bi rojî bûne\" literally translates \"fasting\", but in Kurmanji strongly connotes religious fasting rather than clinical pre-procedure or involuntary fasting."
+        },
+        "decision": "accept",
+        "reason": "Retain the concrete Kurmanji wording in context: it preserves the source concept without adding a clinical finding. Regional usage and comprehension remain unvalidated.",
+        "literalDisplay": "Ma hûn bi rojî bûne?"
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 0,
+        "entryId": "toxic_005",
+        "originalIssue": {
+          "entryId": "toxic_005",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy and terminology note: English uses \"recreational drugs\" whereas Danish uses \"rusmidler\" (\"intoxicants\"). Translated as \"madeyên hişber\" (standard Kurmanji term for psychoactive/illicit drugs), which may not clearly include legal recreational substances."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "Ma we îro madeyên hişber bi kar anîne?"
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 1,
+        "entryId": "toxic_007",
+        "originalIssue": {
+          "entryId": "toxic_007",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English specifies \"swallowed\" whereas Danish uses \"indtaget\" (\"taken/ingested\"). Translated from canonical English (\"daqurtandiye\")."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "Ma we madeyek ku dibe jehrî be daqurtandiye?"
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 2,
+        "entryId": "psych_005_voices",
+        "originalIssue": {
+          "entryId": "psych_005_voices",
+          "type": "terminology_uncertainty",
+          "explanation": "Terminology note: Kurmanji \"deng\" covers both \"sound\" and \"voice\"; used \"dengên axaftinê\" (\"spoken voices\") here to keep psych_005_voices distinct from psych_005_sounds (\"deng\")."
+        },
+        "decision": "accept",
+        "reason": "Retain the concrete Kurmanji wording in context: it preserves the source concept without adding a clinical finding. Regional usage and comprehension remain unvalidated.",
+        "literalDisplay": "Ma hûn dengên axaftinê yên ku kesên din nabihîzin dibihîzin?"
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 3,
+        "entryId": "pediatric_021_nappy",
+        "originalIssue": {
+          "entryId": "pediatric_021_nappy",
+          "type": "terminology_uncertainty",
+          "explanation": "Terminology note: \"bez\" is used for \"nappy/diaper\" (also in pediatric_022); regional Kurmanji terms vary (e.g., \"pêç\", \"xirq\")."
+        },
+        "decision": "accept",
+        "reason": "Retain the concrete Kurmanji wording in context: it preserves the source concept without adding a clinical finding. Regional usage and comprehension remain unvalidated.",
+        "literalDisplay": "Herî dawî kengî bezê zarokê şil bû?"
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 0,
+        "entryId": "witness_010",
+        "originalIssue": {
+          "entryId": "witness_010",
+          "type": "terminology_uncertainty",
+          "explanation": "Terminology note: Retained \"(CPR)\" alongside \"vejandina dil û pişikê\" because lay witnesses may recognize either the Kurmanji description or the international acronym CPR."
+        },
+        "decision": "accept",
+        "reason": "Retain the concrete Kurmanji wording in context: it preserves the source concept without adding a clinical finding. Regional usage and comprehension remain unvalidated.",
+        "literalDisplay": "Ma kesekî vejandina dil û pişikê (CPR) li wî/wê kesî kiriye?"
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 1,
+        "entryId": "treatment_010",
+        "originalIssue": {
+          "entryId": "treatment_010",
+          "type": "terminology_uncertainty",
+          "explanation": "Terminology note: \"atel\" is used for \"splint\", which is an adapted clinical loanword and may vary regionally in Kurmanji."
+        },
+        "decision": "accept",
+        "reason": "Retain the concrete Kurmanji wording in context: it preserves the source concept without adding a clinical finding. Regional usage and comprehension remain unvalidated.",
+        "literalDisplay": "Ez dixwazim beşê birîndar ê laşê we bi atelê piştgirî bikim."
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 2,
+        "entryId": "transport_001",
+        "originalIssue": {
+          "entryId": "transport_001",
+          "type": "terminology_uncertainty",
+          "explanation": "Terminology note: \"sedye\" is used for \"stretcher\"; regional terms in Kurmanji also include \"tezkere\" and \"hilgir\"."
+        },
+        "decision": "accept",
+        "reason": "Retain the concrete Kurmanji wording in context: it preserves the source concept without adding a clinical finding. Regional usage and comprehension remain unvalidated.",
+        "literalDisplay": "Em dixwazin alîkariya we bikin ku hûn derbasî ser sedyeyê bibin."
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 3,
+        "entryId": "transport_016",
+        "originalIssue": {
+          "entryId": "transport_016",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English uses \"what happens next\" whereas Danish uses \"hvad der sker nu\" (\"what happens now\"). Translated from canonical English (\"piştre çi dibe\")."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "Ma hûn dixwazin em rave bikin ku piştre çi dibe?"
+      }
+    ],
+    "residualUncertainty": [
+      "Kurmanji has substantial regional anatomical and clinical terminology variation. Hewz/Navran/Kelek retain candidate regional terminology; lay comprehension and hip/flank distinction remain unvalidated.",
+      "Clinical device loanwords and idioms remain draft wording, with no independent linguistic validation."
+    ],
+    "displayDecisionDate": "2026-11-30",
+    "displayDecision": "Use reviewed wording without inline uncertainty markers; internal limitations retained."
+  },
+  "additionalCopy": {
+    "provider": "OpenAI",
+    "humanReviewed": false,
+    "clinicalValidation": false,
+    "date": "2026-11-28",
+    "keys": [
+      "aboutPurpose",
+      "aboutTranslations",
+      "noResults",
+      "introLanguage",
+      "introExplanation"
+    ]
+  }
+}

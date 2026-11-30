@@ -1,0 +1,449 @@
+{
+  "version": "1.0.0-draft",
+  "locale": "yue-Hant",
+  "status": "ai_generated",
+  "sourceHash": "b78a5847631a11e09b4651ea5300d7541b89a65fce37a964e22419c6756b3467",
+  "translatedSourceHash": "19438fbaedc1b64005046613c87317e5e1afbabb19777ea02242fcf99b81ca2e",
+  "humanReviewed": false,
+  "clinicalValidation": false,
+  "batches": [
+    {
+      "batchId": "00-shared-01",
+      "candidateSha256": "29ead90a76cd05847660623f48185904cabae2b867a7862cd18cd4afb16a54b9",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Polite, clear, patient-facing written Cantonese in Traditional Chinese (Hong Kong / Cantonese clinical communication style; concise functional UI labels in Traditional Chinese HK conventions, everyday Cantonese anatomical and temporal vocabulary such as 係/唔係, 冇痛, 膊頭, 手踭, 大髀, 膝頭, 日, 星期, 歲, 唔知道/唔明白).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": []
+    },
+    {
+      "batchId": "00-shared-02",
+      "candidateSha256": "34e9f5c3518fde101b5ef294847600f762095c7e67a6a127e0282a927c94f430",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Polite, clear, patient-facing written Cantonese in Traditional Chinese (Hong Kong / Cantonese clinical communication style; concise functional UI labels in Traditional Chinese HK conventions, everyday Cantonese anatomical and temporal vocabulary such as 係/唔係, 冇痛, 膊頭, 手踭, 大髀, 膝頭, 日, 星期, 歲, 唔知道/唔明白).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "ui:merge",
+          "type": "source_discrepancy",
+          "explanation": "Minor EN/DA source nuance: EN uses 'Merge answers' while DA uses 'Tilføj svar' ('Add answers'), though ui:importWarning uses 'flettes' ('merged') in DA. Translated following canonical EN ('合併回答')."
+        },
+        {
+          "entryId": "ui:importWarning",
+          "type": "source_discrepancy",
+          "explanation": "Minor EN/DA source discrepancy: EN refers to 'Conflicting event IDs', whereas DA refers to 'Modstridende svar-id'er' ('Conflicting answer IDs'). Translated following canonical EN ('事件 ID')."
+        },
+        {
+          "entryId": "ui:transferError",
+          "type": "source_discrepancy",
+          "explanation": "Minor EN/DA source discrepancy: EN ends with 'scan a different transfer', whereas DA ends with 'scanne et andet forløb' ('scan a different session'). Translated following canonical EN ('轉移資料')."
+        },
+        {
+          "entryId": "navigation:toxic",
+          "type": "source_discrepancy",
+          "explanation": "EN 'Substances' is broader than DA 'Rusmidler' ('Intoxicants'). Translated as '成癮物質' to reflect the clinical toxicology/substance-use context without adding unlisted examples."
+        },
+        {
+          "entryId": "group:ABCDE.D",
+          "type": "source_discrepancy",
+          "explanation": "EN uses ABCDE term 'Disability' (neurological status), while DA uses 'Bevidsthed' ('Consciousness'). Translated as 'D  意識及神經狀況' to cover both without expanding clinical claims."
+        }
+      ]
+    },
+    {
+      "batchId": "00-shared-03",
+      "candidateSha256": "4f4edb406a0fc32c9a7af9151d543c57bc5f76e1697b32aa4d5f28bd4299d836",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Polite, clear, patient-facing written Cantonese in Traditional Chinese (Hong Kong / Cantonese clinical communication style; concise functional UI labels in Traditional Chinese HK conventions, everyday Cantonese anatomical and temporal vocabulary such as 係/唔係, 冇痛, 膊頭, 手踭, 大髀, 膝頭, 日, 星期, 歲, 唔知道/唔明白).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "group:OTHER.care_preferences",
+          "type": "source_discrepancy",
+          "explanation": "Minor EN/DA source nuance: EN uses 'Care preferences', while DA uses 'Ønsker til behandling' ('Treatment preferences'). Translated following canonical EN ('護理意願')."
+        },
+        {
+          "entryId": "group:OTHER.exam_response",
+          "type": "ambiguity",
+          "explanation": "Minor ambiguity in EN 'Examination response' (could mean verbal answer or clinical/physical reaction), while DA 'Svar ved undersøgelse' specifies answers during examination. Translated as '檢查回答' consistent with the question/answer log context."
+        }
+      ]
+    },
+    {
+      "batchId": "01-clinical",
+      "candidateSha256": "0256ad5498da5f7cbf3a2df5cf81ec94a31da15103b06912cc92fb7722ee90f2",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Polite, clear, patient-facing written Cantonese in Traditional Chinese (Hong Kong / Cantonese clinical communication style; concise functional UI labels in Traditional Chinese HK conventions, everyday Cantonese anatomical and temporal vocabulary such as 係/唔係, 冇痛, 膊頭, 手踭, 大髀, 膝頭, 日, 星期, 歲, 唔知道/唔明白).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "pain_023",
+          "type": "source_discrepancy",
+          "explanation": "Minor EN/DA source nuance: EN asks 'sharp or stabbing', whereas DA asks only 'stikkende' ('stabbing/pricking'). Translated as '痛楚係咪刺痛（好似俾嘢拮咁）？' following canonical EN."
+        }
+      ]
+    },
+    {
+      "batchId": "02-clinical",
+      "candidateSha256": "8d35378b0f20edab89adc1c3860d680379e86e7ce94f6fe6645aa0f3a71e5835",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Polite, clear, patient-facing written Cantonese in Traditional Chinese (Hong Kong / Cantonese clinical communication style; concise functional UI labels in Traditional Chinese HK conventions, everyday Cantonese anatomical and temporal vocabulary such as 係/唔係, 冇痛, 膊頭, 手踭, 大髀, 膝頭, 日, 星期, 歲, 唔知道/唔明白).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": []
+    },
+    {
+      "batchId": "03-clinical",
+      "candidateSha256": "f0536a5ec6032336ab217b5e55e1d10baf367264c583c6968a4dabb00cfcba4f",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Polite, clear, patient-facing written Cantonese in Traditional Chinese (Hong Kong / Cantonese clinical communication style; concise functional UI labels in Traditional Chinese HK conventions, everyday Cantonese anatomical and temporal vocabulary such as 係/唔係, 冇痛, 膊頭, 手踭, 大髀, 膝頭, 日, 星期, 歲, 唔知道/唔明白).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": []
+    },
+    {
+      "batchId": "04-clinical",
+      "candidateSha256": "20090002e114dd6b828779e0914c27ec481b85bf9cb3ea8f11ddf40b7493b8f8",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Polite, clear, patient-facing written Cantonese in Traditional Chinese (Hong Kong / Cantonese clinical communication style; concise functional UI labels in Traditional Chinese HK conventions, everyday Cantonese anatomical and temporal vocabulary such as 係/唔係, 冇痛, 膊頭, 手踭, 大髀, 膝頭, 日, 星期, 歲, 唔知道/唔明白).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": []
+    },
+    {
+      "batchId": "05-clinical",
+      "candidateSha256": "a96434bdac84a25d7b839d59e5b5d6cc1ffd4d34c446ef7718d78275e1070013",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Polite, clear, patient-facing written Cantonese in Traditional Chinese (Hong Kong / Cantonese clinical communication style; concise functional UI labels in Traditional Chinese HK conventions, everyday Cantonese anatomical and temporal vocabulary such as 係/唔係, 冇痛, 膊頭, 手踭, 大髀, 膝頭, 日, 星期, 歲, 唔知道/唔明白).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "trauma_010",
+          "type": "source_discrepancy",
+          "explanation": "Minor EN/DA source nuance: EN uses 'crash', whereas DA uses 'ulykken' ('the accident'). Translated as '碰撞意外' to remain faithful to canonical EN while remaining natural in Cantonese."
+        }
+      ]
+    },
+    {
+      "batchId": "06-clinical",
+      "candidateSha256": "f6929e47f194b5c91a6d174101be1ff69991406f0b654da838a70f111b412017",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Polite, clear, patient-facing written Cantonese in Traditional Chinese (Hong Kong / Cantonese clinical communication style; concise functional UI labels in Traditional Chinese HK conventions, everyday Cantonese anatomical and temporal vocabulary such as 係/唔係, 冇痛, 膊頭, 手踭, 大髀, 膝頭, 日, 星期, 歲, 唔知道/唔明白).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "transport_016",
+          "type": "source_discrepancy",
+          "explanation": "Minor EN/DA source nuance: EN asks 'what happens next', whereas DA asks 'hvad der sker nu' ('what happens now'). Translated as '你想唔想我哋解釋吓跟住落嚟會發生咩事？' following canonical EN."
+        }
+      ]
+    }
+  ],
+  "aiReview": {
+    "reviewer": {
+      "provider": "OpenAI",
+      "humanReviewed": false,
+      "clinicalValidation": false
+    },
+    "scope": "Complete AI semantic entry and issue review; source/candidate provenance preserved. Independent human/clinical validation incomplete.",
+    "corrections": [
+      {
+        "locale": "yue-Hant",
+        "entryId": "navigation:toxic",
+        "before": "成癮物質",
+        "after": "物質",
+        "reasons": [
+          "Final AI semantic review; see review-yue-Hant.json for rationale."
+        ]
+      },
+      {
+        "locale": "yue-Hant",
+        "entryId": "airway_002",
+        "before": "你有冇濁親或者哽親？",
+        "after": "你有冇嗆親？",
+        "reasons": [
+          "Final AI semantic review; see review-yue-Hant.json for rationale."
+        ]
+      },
+      {
+        "locale": "yue-Hant",
+        "entryId": "heart_009",
+        "before": "你以前有冇試過心臟病發？",
+        "after": "你以前有冇試過心肌梗塞（心臟病發）？",
+        "reasons": [
+          "Final AI semantic review; see review-yue-Hant.json for rationale."
+        ]
+      },
+      {
+        "locale": "yue-Hant",
+        "entryId": "medication_011",
+        "before": "你有冇食會令人眼瞓或者昏睡嘅藥物？",
+        "after": "你有冇食會令人眼瞓或者有鎮靜作用嘅藥物？",
+        "reasons": [
+          "Final AI semantic review; see review-yue-Hant.json for rationale."
+        ]
+      },
+      {
+        "locale": "yue-Hant",
+        "entryId": "trauma_019_submersion",
+        "before": "喺事件發生期間，你有冇浸喺水入面？",
+        "after": "喺事件發生期間，你有冇浸喺水面之下？",
+        "reasons": [
+          "Final AI semantic review; see review-yue-Hant.json for rationale."
+        ]
+      },
+      {
+        "locale": "yue-Hant",
+        "entryId": "exam_004",
+        "before": "我想幫你度血液含氧量（血氧飽和度）。",
+        "after": "我想幫你度血氧飽和度。",
+        "reasons": [
+          "Final AI semantic review; see review-yue-Hant.json for rationale."
+        ]
+      },
+      {
+        "locale": "yue-Hant",
+        "entryId": "treatment_001",
+        "before": "我想喺你血管放一條細膠管。",
+        "after": "我想喺你靜脈入面放一條細膠管。",
+        "reasons": [
+          "Final AI semantic review; see review-yue-Hant.json for rationale."
+        ]
+      }
+    ],
+    "issueDecisions": [
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 0,
+        "entryId": "ui:merge",
+        "originalIssue": {
+          "entryId": "ui:merge",
+          "type": "source_discrepancy",
+          "explanation": "Minor EN/DA source nuance: EN uses 'Merge answers' while DA uses 'Tilføj svar' ('Add answers'), though ui:importWarning uses 'flettes' ('merged') in DA. Translated following canonical EN ('合併回答')."
+        },
+        "decision": "accept",
+        "rationale": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "reason": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "finalDisplayedText": "合併回答",
+        "literalDisplay": "合併回答",
+        "residualNote": "AI wording review only; independent linguistic and clinical validation remains incomplete."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 1,
+        "entryId": "ui:importWarning",
+        "originalIssue": {
+          "entryId": "ui:importWarning",
+          "type": "source_discrepancy",
+          "explanation": "Minor EN/DA source discrepancy: EN refers to 'Conflicting event IDs', whereas DA refers to 'Modstridende svar-id'er' ('Conflicting answer IDs'). Translated following canonical EN ('事件 ID')."
+        },
+        "decision": "accept",
+        "rationale": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "reason": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "finalDisplayedText": "請核實呢啲回答係屬於同一位病人。「取代」會清除目前嘅回答。有衝突嘅事件 ID 無法合併。",
+        "literalDisplay": "請核實呢啲回答係屬於同一位病人。「取代」會清除目前嘅回答。有衝突嘅事件 ID 無法合併。",
+        "residualNote": "AI wording review only; independent linguistic and clinical validation remains incomplete."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 2,
+        "entryId": "ui:transferError",
+        "originalIssue": {
+          "entryId": "ui:transferError",
+          "type": "source_discrepancy",
+          "explanation": "Minor EN/DA source discrepancy: EN ends with 'scan a different transfer', whereas DA ends with 'scanne et andet forløb' ('scan a different session'). Translated following canonical EN ('轉移資料')."
+        },
+        "decision": "accept",
+        "rationale": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "reason": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "finalDisplayedText": "轉移被拒。請檢查版本、分段同數值；重設即可掃描另一個轉移資料。",
+        "literalDisplay": "轉移被拒。請檢查版本、分段同數值；重設即可掃描另一個轉移資料。",
+        "residualNote": "AI wording review only; independent linguistic and clinical validation remains incomplete."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 3,
+        "entryId": "navigation:toxic",
+        "originalIssue": {
+          "entryId": "navigation:toxic",
+          "type": "source_discrepancy",
+          "explanation": "EN 'Substances' is broader than DA 'Rusmidler' ('Intoxicants'). Translated as '成癮物質' to reflect the clinical toxicology/substance-use context without adding unlisted examples."
+        },
+        "decision": "correct",
+        "rationale": "Preserve broad canonical Substances rather than restricting to addictive substances.",
+        "reason": "Preserve broad canonical Substances rather than restricting to addictive substances.",
+        "finalDisplayedText": "物質",
+        "literalDisplay": "物質",
+        "residualNote": "AI wording review only; independent linguistic and clinical validation remains incomplete."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 4,
+        "entryId": "group:ABCDE.D",
+        "originalIssue": {
+          "entryId": "group:ABCDE.D",
+          "type": "source_discrepancy",
+          "explanation": "EN uses ABCDE term 'Disability' (neurological status), while DA uses 'Bevidsthed' ('Consciousness'). Translated as 'D  意識及神經狀況' to cover both without expanding clinical claims."
+        },
+        "decision": "accept",
+        "rationale": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "reason": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "finalDisplayedText": "D  意識及神經狀況",
+        "literalDisplay": "D  意識及神經狀況",
+        "residualNote": "AI wording review only; independent linguistic and clinical validation remains incomplete."
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 0,
+        "entryId": "group:OTHER.care_preferences",
+        "originalIssue": {
+          "entryId": "group:OTHER.care_preferences",
+          "type": "source_discrepancy",
+          "explanation": "Minor EN/DA source nuance: EN uses 'Care preferences', while DA uses 'Ønsker til behandling' ('Treatment preferences'). Translated following canonical EN ('護理意願')."
+        },
+        "decision": "accept",
+        "rationale": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "reason": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "finalDisplayedText": "護理意願",
+        "literalDisplay": "護理意願",
+        "residualNote": "AI wording review only; independent linguistic and clinical validation remains incomplete."
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 1,
+        "entryId": "group:OTHER.exam_response",
+        "originalIssue": {
+          "entryId": "group:OTHER.exam_response",
+          "type": "ambiguity",
+          "explanation": "Minor ambiguity in EN 'Examination response' (could mean verbal answer or clinical/physical reaction), while DA 'Svar ved undersøgelse' specifies answers during examination. Translated as '檢查回答' consistent with the question/answer log context."
+        },
+        "decision": "accept",
+        "rationale": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "reason": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "finalDisplayedText": "檢查回答",
+        "literalDisplay": "檢查回答",
+        "residualNote": "AI wording review only; independent linguistic and clinical validation remains incomplete."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 0,
+        "entryId": "pain_023",
+        "originalIssue": {
+          "entryId": "pain_023",
+          "type": "source_discrepancy",
+          "explanation": "Minor EN/DA source nuance: EN asks 'sharp or stabbing', whereas DA asks only 'stikkende' ('stabbing/pricking'). Translated as '痛楚係咪刺痛（好似俾嘢拮咁）？' following canonical EN."
+        },
+        "decision": "accept",
+        "rationale": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "reason": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "finalDisplayedText": "痛楚係咪刺痛（好似俾嘢拮咁）？",
+        "literalDisplay": "痛楚係咪刺痛（好似俾嘢拮咁）？",
+        "residualNote": "AI wording review only; independent linguistic and clinical validation remains incomplete."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 0,
+        "entryId": "trauma_010",
+        "originalIssue": {
+          "entryId": "trauma_010",
+          "type": "source_discrepancy",
+          "explanation": "Minor EN/DA source nuance: EN uses 'crash', whereas DA uses 'ulykken' ('the accident'). Translated as '碰撞意外' to remain faithful to canonical EN while remaining natural in Cantonese."
+        },
+        "decision": "accept",
+        "rationale": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "reason": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "finalDisplayedText": "發生碰撞意外嗰陣，你係咪喺車輛入面？",
+        "literalDisplay": "發生碰撞意外嗰陣，你係咪喺車輛入面？",
+        "residualNote": "AI wording review only; independent linguistic and clinical validation remains incomplete."
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 0,
+        "entryId": "transport_016",
+        "originalIssue": {
+          "entryId": "transport_016",
+          "type": "source_discrepancy",
+          "explanation": "Minor EN/DA source nuance: EN asks 'what happens next', whereas DA asks 'hvad der sker nu' ('what happens now'). Translated as '你想唔想我哋解釋吓跟住落嚟會發生咩事？' following canonical EN."
+        },
+        "decision": "accept",
+        "rationale": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "reason": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "finalDisplayedText": "你想唔想我哋解釋吓跟住落嚟會發生咩事？",
+        "literalDisplay": "你想唔想我哋解釋吓跟住落嚟會發生咩事？",
+        "residualNote": "AI wording review only; independent linguistic and clinical validation remains incomplete."
+      }
+    ],
+    "residualUncertainty": [
+      "All clinical source and translated wording remains draft and requires independent linguistic, clinical and patient-comprehension review.",
+      "Seizure/convulsion terms follow conventional patient wording and Danish convulsion co-reference; the broader English seizure scope, including nonconvulsive events, needs qualified source/translation review.",
+      "Clinical category Substances remains broad in accordance with canonical English; navigation terminology and local patient comprehension require contextual review.",
+      "Traditional-script Cantonese wording retained; shared concise written UI labels coexist with colloquial Cantonese patient questions. Hong Kong regional terminology is unvalidated."
+    ],
+    "displayDecisionDate": "2026-11-30",
+    "displayDecision": "Use reviewed wording without inline uncertainty markers; internal limitations retained."
+  },
+  "additionalCopy": {
+    "provider": "OpenAI",
+    "humanReviewed": false,
+    "clinicalValidation": false,
+    "date": "2026-11-28",
+    "keys": [
+      "aboutPurpose",
+      "aboutTranslations",
+      "noResults",
+      "introLanguage",
+      "introExplanation",
+      "introLanguageName"
+    ]
+  }
+}

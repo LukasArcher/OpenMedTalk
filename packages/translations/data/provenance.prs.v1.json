@@ -1,0 +1,1495 @@
+{
+  "version": "1.0.0-draft",
+  "locale": "prs",
+  "status": "ai_generated",
+  "sourceHash": "b78a5847631a11e09b4651ea5300d7541b89a65fce37a964e22419c6756b3467",
+  "translatedSourceHash": "19438fbaedc1b64005046613c87317e5e1afbabb19777ea02242fcf99b81ca2e",
+  "humanReviewed": false,
+  "clinicalValidation": false,
+  "batches": [
+    {
+      "batchId": "00-shared-01",
+      "candidateSha256": "f57fd33389b59acbf88e697cd72617e3e2882e8a2aff244b2bfb8330d515c5e9",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Afghan Dari (دری) in Perso-Arabic script, polite/formal register (شما), using plain Afghan clinical and everyday vocabulary.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "patient:/responseTypes/body/regions/5/label",
+          "type": "regional_vocabulary",
+          "explanation": "Used 'قسمت پایین پشت' to pair clearly with 'قسمت بالای پشت' (Upper back); in everyday Afghan Dari, 'کمر' is also widely used for the lower back / lumbar region (Danish 'Lænd'). Native Afghan clinical review recommended."
+        },
+        {
+          "entryId": "patient:/responseTypes/body/regions/8/label",
+          "type": "regional_vocabulary",
+          "explanation": "Used 'لگن خاصره' for Pelvis rather than the Afghan clinical term 'حوصله' to avoid patient confusion with everyday Dari 'حوصله' (patience)."
+        },
+        {
+          "entryId": "patient:/responseTypes/body/regions/9/label",
+          "type": "regional_vocabulary",
+          "explanation": "Used polite anatomical term 'کشاله ران' for Groin; colloquial Afghan Dari also uses 'بیخ ران'."
+        },
+        {
+          "entryId": "patient:/responseTypes/body/regions/13/label",
+          "type": "regional_vocabulary",
+          "explanation": "Used standard Dari 'آرنج راست' for Right elbow; verify comprehension across Afghan dialects alongside colloquial variants."
+        },
+        {
+          "entryId": "patient:/responseTypes/body/regions/14/label",
+          "type": "regional_vocabulary",
+          "explanation": "Used standard anatomical Dari 'ساعد راست' for Right forearm; low-literacy patients may be less familiar with 'ساعد'."
+        },
+        {
+          "entryId": "patient:/responseTypes/body/regions/16/label",
+          "type": "regional_vocabulary",
+          "explanation": "Used 'لگن راست' for Right hip; in Afghan Dari, 'مفصل ران راست' (right hip joint) or 'سرین راست' (right hip/buttock) are alternatives depending on the exact body-map region."
+        },
+        {
+          "entryId": "patient:/responseTypes/body/regions/25/label",
+          "type": "regional_vocabulary",
+          "explanation": "Used standard Dari 'آرنج چپ' for Left elbow; verify comprehension across Afghan dialects alongside colloquial variants."
+        },
+        {
+          "entryId": "patient:/responseTypes/body/regions/26/label",
+          "type": "regional_vocabulary",
+          "explanation": "Used standard anatomical Dari 'ساعد چپ' for Left forearm; low-literacy patients may be less familiar with 'ساعد'."
+        },
+        {
+          "entryId": "patient:/responseTypes/body/regions/28/label",
+          "type": "regional_vocabulary",
+          "explanation": "Used 'لگن چپ' for Left hip; in Afghan Dari, 'مفصل ران چپ' (left hip joint) or 'سرین چپ' (left hip/buttock) are alternatives depending on the exact body-map region."
+        },
+        {
+          "entryId": "patient:/commonNonanswers/1/label",
+          "type": "regional_ambiguity",
+          "explanation": "Used 'نمی‌فهمم' for 'Do not understand' to keep it plain and distinct from 'نمی‌دانم' ('Do not know'). In colloquial Kabul Dari, 'نمی‌فهمم' is sometimes also used to mean 'I do not know'; clinical review should confirm whether 'نمی‌فهمم' alongside 'نمی‌دانم' is sufficiently distinct or whether 'درک نمی‌کنم' is preferred."
+        },
+        {
+          "entryId": "ui:system",
+          "type": "source_discrepancy",
+          "explanation": "English source says 'System' while Danish co-reference says 'Følg system' ('Follow system'). Translated concisely from canonical English as 'سیستم'."
+        },
+        {
+          "entryId": "ui:not_understood",
+          "type": "regional_ambiguity",
+          "explanation": "Used 'نمی‌فهمم' consistently with patient:/commonNonanswers/1/label; note colloquial Kabul Dari overlap with 'I do not know' when not contrasted directly with 'نمی‌دانم'."
+        }
+      ]
+    },
+    {
+      "batchId": "00-shared-02",
+      "candidateSha256": "1d70d301dc40fe44a400d292c6a995ec7d7c17b3ada015a858af38cf7dd4759b",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Afghan Dari (دری) in Perso-Arabic script, polite/formal register (شما), using plain Afghan clinical and everyday vocabulary.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "ui:merge",
+          "type": "source_discrepancy",
+          "explanation": "English source says 'Merge answers' while Danish co-reference says 'Tilføj svar' ('Add answers'). Translated from canonical English as 'ادغام پاسخ‌ها'."
+        },
+        {
+          "entryId": "ui:importWarning",
+          "type": "source_discrepancy",
+          "explanation": "English source says 'Conflicting event IDs' while Danish co-reference says 'Modstridende svar-id'er' ('Conflicting answer IDs'). Translated from canonical English as 'شناسه‌های متضاد رویداد'."
+        },
+        {
+          "entryId": "ui:transferError",
+          "type": "source_discrepancy",
+          "explanation": "English source says 'scan a different transfer' while Danish co-reference says 'scanne et andet forløb' ('scan another session'). Translated from canonical English as 'اسکن یک انتقال دیگر'."
+        },
+        {
+          "entryId": "navigation:urinary",
+          "type": "source_discrepancy",
+          "explanation": "English source says 'Urinary symptoms' while Danish co-reference says 'Urinveje' ('Urinary tract'). Translated from canonical English as 'علایم ادراری'."
+        },
+        {
+          "entryId": "navigation:allergy",
+          "type": "regional_vocabulary",
+          "explanation": "Used plain Dari 'حساسیت‌ها'; 'الرجی' is also widely used in spoken Afghan Dari."
+        },
+        {
+          "entryId": "navigation:toxic",
+          "type": "source_discrepancy",
+          "explanation": "English source says 'Substances' while Danish co-reference says 'Rusmidler' ('Intoxicants'). Literal 'مواد' is too vague in Dari UI, so translated as 'مواد نشه‌آور' aligning with the intoxicants/substances sense; clinical review should confirm if broader toxicological coverage is intended."
+        },
+        {
+          "entryId": "group:ABCDE.D",
+          "type": "clinical_terminology",
+          "explanation": "In ABCDE emergency assessment, English 'Disability' refers to neurological status/consciousness (Danish 'Bevidsthed'). Translated as 'D  هوشیاری' rather than literal 'معلولیت' (physical disability) to avoid clinical mistranslation; clinical review recommended."
+        },
+        {
+          "entryId": "group:ABCDE.E",
+          "type": "clinical_terminology",
+          "explanation": "Translated ABCDE 'Exposure' as 'E  معروضیت'. In emergency ABCDE protocols, Exposure covers both environmental exposure and body inspection; Afghan clinical reviewers should confirm whether 'معروضیت' or 'بررسی ظاهری' is preferred."
+        }
+      ]
+    },
+    {
+      "batchId": "00-shared-03",
+      "candidateSha256": "a73246723fc3ad5c0743da95d06882cc19e0beee4363c32214982091d35eaa2d",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Afghan Dari (دری) in Perso-Arabic script, polite/formal register (شما), using plain Afghan clinical and everyday vocabulary.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "group:OPQRST.P",
+          "type": "clinical_terminology",
+          "explanation": "Translated OPQRST 'Provocation' as 'P  عوامل تحریک‌کننده' (provoking/triggering factors) rather than bare 'تحریک' to preserve clinical clarity in Afghan Dari."
+        },
+        {
+          "entryId": "group:OPQRST.Q",
+          "type": "clinical_terminology",
+          "explanation": "Translated OPQRST 'Quality' as 'Q  نوعیت' (character/nature of symptoms) rather than literal 'کیفیت' to reflect standard Afghan clinical phrasing for symptom quality."
+        },
+        {
+          "entryId": "group:OTHER.care_preferences",
+          "type": "source_discrepancy",
+          "explanation": "English source says 'Care preferences' while Danish co-reference says 'Ønsker til behandling' ('Treatment wishes'). Translated from canonical English as 'ترجیحات مراقبت'."
+        }
+      ]
+    },
+    {
+      "batchId": "01-clinical",
+      "candidateSha256": "b60295f4d39aa974bc69fd2d0ca135a7092d6726ed79dea7c741d48e248d60fc",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Afghan Dari (دری) in Perso-Arabic script, polite/formal register (شما), using plain Afghan clinical and everyday vocabulary.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "general_001",
+          "type": "source_discrepancy",
+          "explanation": "English source says 'Do you feel unwell?' while Danish co-reference says 'Føler du dig syg?' ('Do you feel sick?'). Translated from canonical English as 'آیا احساس ناخوشی می‌کنید؟'."
+        },
+        {
+          "entryId": "general_006",
+          "type": "regional_vocabulary",
+          "explanation": "Used 'درجه سانتی‌گراد' for degrees Celsius as it is the everyday term understood by Afghan patients and clinicians for °C; 'درجه سلسیوس' is the literal academic alternative."
+        },
+        {
+          "entryId": "general_011",
+          "type": "source_discrepancy",
+          "explanation": "English source says 'without trying' while Danish says 'uden at ville det' ('without wanting to'). Translated faithfully from canonical English as 'بدون اینکه کوشش کرده باشید'."
+        },
+        {
+          "entryId": "pain_023",
+          "type": "source_discrepancy",
+          "explanation": "English source says 'sharp or stabbing' while Danish says only 'stikkende' ('stabbing'). Translated both terms from canonical English as 'تیز یا خنجری'."
+        },
+        {
+          "entryId": "pain_026",
+          "type": "regional_vocabulary",
+          "explanation": "Translated 'cramping' as 'گرفتگی' to cover both muscular and visceral cramps; note that in Afghan Dari, abdominal cramping is often also described as 'پیچش'."
+        },
+        {
+          "entryId": "airway_002",
+          "type": "idiom_adaptation",
+          "explanation": "Adapted the English/Danish choking/aspiration idiom ('go down the wrong way' / 'galt i halsen') into plain clinical Dari ('به اشتباه وارد مجرای تنفسی‌تان شده است') to avoid literal idiom failure while keeping it distinct from airway_003 ('stuck in your throat')."
+        },
+        {
+          "entryId": "airway_004",
+          "type": "regional_vocabulary",
+          "explanation": "Used 'قورت دادن' for 'swallowing' across airway_004, airway_005, and airway_010; formal Dari also uses 'فرو بردن' and colloquial Kabul Dari uses 'تیر کردن'. Clinical review recommended for patient comprehension."
+        },
+        {
+          "entryId": "head_015",
+          "type": "regional_vocabulary",
+          "explanation": "Used 'تار' for blurred vision for broad cross-dialect clarity across Afghanistan; colloquial Kabul Dari also commonly uses 'خیره'."
+        }
+      ]
+    },
+    {
+      "batchId": "02-clinical",
+      "candidateSha256": "6d814e2aa7cf6cac3d23180d5077c5dae0515c4e79a23b05c64e31238ab51f43",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Afghan Dari (دری) in Perso-Arabic script, polite/formal register (شما), using plain Afghan clinical and everyday vocabulary.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "thorax_006",
+          "type": "regional_vocabulary",
+          "explanation": "Used formal pan-Dari 'فک' for jaw; note that colloquial Kabul Dari commonly uses 'الاشه'."
+        },
+        {
+          "entryId": "heart_010",
+          "type": "regional_vocabulary",
+          "explanation": "Used Afghan clinical Dari 'عدم کفایه قلب' for heart failure; 'نارسایی قلب' is an alternative also understood in Dari. Clinical review recommended."
+        },
+        {
+          "entryId": "heart_013",
+          "type": "regional_vocabulary",
+          "explanation": "Translated 'pacemaker' as 'دستگاه پیس‌میکر قلب'; note that in colloquial Afghan Dari patients also sometimes refer to a pacemaker as 'بطری قلب'."
+        },
+        {
+          "entryId": "lungs_011",
+          "type": "regional_vocabulary",
+          "explanation": "Used standard Dari 'صدای سوت‌مانند' for 'whistling sound'; colloquial Kabul Dari also uses 'اشپلاق'."
+        },
+        {
+          "entryId": "neuro_020",
+          "type": "regional_vocabulary",
+          "explanation": "Used 'تشنج' for seizure for broad patient comprehension; Afghan medical Dari also uses 'اختلاج'."
+        },
+        {
+          "entryId": "neuro_024",
+          "type": "regional_vocabulary",
+          "explanation": "Used formal clinical Dari 'صرع' for epilepsy; colloquial Afghan Dari also uses 'میرگی'."
+        },
+        {
+          "entryId": "abdomen_010",
+          "type": "cultural_comprehension",
+          "explanation": "Translated 'coffee grounds' faithfully as 'تفاله قهوه'; note that coffee grounds may be less culturally familiar to some rural Afghan patients."
+        }
+      ]
+    },
+    {
+      "batchId": "03-clinical",
+      "candidateSha256": "9916c72a6575a5709afaefdd60bba216c1bbfc721451321dffd7c092577bf6c1",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Afghan Dari (دری) in Perso-Arabic script, polite/formal register (شما), using plain Afghan clinical and everyday vocabulary.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "urinary_010",
+          "type": "regional_vocabulary",
+          "explanation": "Used 'کتیتر ادراری' for urinary catheter; plain Afghan Dari patients may also know it as 'نل ادرار'. Clinical review recommended."
+        },
+        {
+          "entryId": "pregnancy_016_brown",
+          "type": "regional_vocabulary",
+          "explanation": "Used formal pan-Dari 'قهوه‌ای رنگ' for brown; everyday Afghan Dari also commonly uses 'نصواری'."
+        },
+        {
+          "entryId": "pregnancy_021",
+          "type": "regional_vocabulary",
+          "explanation": "Used plain Dari 'عوارض' for complications; Afghan medical Dari also uses 'اختلاطات'."
+        },
+        {
+          "entryId": "skin_001",
+          "type": "regional_vocabulary",
+          "explanation": "Used 'دانه‌های پوستی' for rash across skin_001 and skin_010 to keep distinct from blisters ('آبله') and flat spots ('لکه'); colloquial Kabul Dari also uses 'بخار پوستی'."
+        },
+        {
+          "entryId": "skin_004",
+          "type": "regional_vocabulary",
+          "explanation": "Used Afghan Dari 'آبله' for blisters; note that in some contexts 'آبله' can also refer to pox/smallpox, though 'روی پوست‌تان آبله پیدا شده است' is standard Afghan Dari for skin blisters. Clinical review recommended."
+        },
+        {
+          "entryId": "allergy_004",
+          "type": "source_discrepancy",
+          "explanation": "English source says 'aspirin' while Danish co-reference uses the chemical name 'acetylsalicylsyre'. Translated from canonical English as 'اسپرین'."
+        }
+      ]
+    },
+    {
+      "batchId": "04-clinical",
+      "candidateSha256": "31482e8d22a6a0e486e49ae1f10d013d287bf754f5f531114278de0c79d2eabd",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Afghan Dari (دری) in Perso-Arabic script, polite/formal register (شما), using plain Afghan clinical and everyday vocabulary.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "medication_014",
+          "type": "source_discrepancy",
+          "explanation": "English source says 'missed' while Danish co-reference says 'glemt' ('forgotten'). Translated from canonical English using 'از دست داده‌اید' to cover any missed dose rather than only forgotten doses."
+        },
+        {
+          "entryId": "intake_008",
+          "type": "cultural_comprehension",
+          "explanation": "Translated 'fasting' as 'روزه بوده‌اید'; note that in Afghan Dari 'روزه' strongly evokes religious fasting, whereas clinical fasting may also be non-religious. Native Afghan clinical review recommended."
+        },
+        {
+          "entryId": "metabolic_014",
+          "type": "regional_vocabulary",
+          "explanation": "Used 'شکر' for both blood glucose ('شکر خون') and consumed sugar ('شکر'); note that everyday Afghan Dari also uses 'بوره' specifically for granular table sugar. Clinical review recommended."
+        }
+      ]
+    },
+    {
+      "batchId": "05-clinical",
+      "candidateSha256": "7bcd30acf6c2dcdd5ab026208b2199c2f2f9e6d6d9675350928ccac4e758e25d",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Afghan Dari (دری) in Perso-Arabic script, polite/formal register (شما), using plain Afghan clinical and everyday vocabulary.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "trauma_017",
+          "type": "regional_vocabulary",
+          "explanation": "Used authentic Afghan Dari 'مرمی خورده‌اید' ('been hit by a bullet/shot'); 'گلوله' is also understood in formal Dari."
+        },
+        {
+          "entryId": "toxic_011",
+          "type": "regional_vocabulary",
+          "explanation": "Used standard clinical Dari 'تزریق' for injected; colloquial Afghan Dari also uses 'پیچکاری'."
+        },
+        {
+          "entryId": "psych_005_voices",
+          "type": "lexical_distinction",
+          "explanation": "Translated 'voices' as 'صدای صحبت‌هایی' to keep it strictly distinct from non-verbal 'sounds' ('صداهایی') in psych_005_sounds."
+        },
+        {
+          "entryId": "psych_017",
+          "type": "regional_vocabulary",
+          "explanation": "Translated 'psychiatric ward' as 'بخش صحت روانی' to avoid conflating psychiatry with neurology; note that Afghan hospitals also commonly refer to psychiatric departments as 'بخش عقلی و عصبی'."
+        },
+        {
+          "entryId": "pediatric_021_nappy",
+          "type": "regional_vocabulary",
+          "explanation": "Used non-branded standard Dari 'پوشک' for nappy across pediatric_021_nappy and pediatric_022 (paired with Afghan Dari 'تر' for wet); note that everyday Afghan Dari widely uses 'دایپر' or the genericized brand 'پمپرس' (avoided here). Clinical review recommended."
+        }
+      ]
+    },
+    {
+      "batchId": "06-clinical",
+      "candidateSha256": "1223feeeb63eb8bf0dd15d785274c4b3a1f381dc0913ae439be7df128a1278f6",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Afghan Dari (دری) in Perso-Arabic script, polite/formal register (شما), using plain Afghan clinical and everyday vocabulary.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "treatment_010",
+          "type": "regional_vocabulary",
+          "explanation": "Used standard Dari 'آتل' for splint; Afghan hospital staff also commonly use 'اسپلینت'. Clinical review recommended."
+        },
+        {
+          "entryId": "transport_001",
+          "type": "regional_vocabulary",
+          "explanation": "Used plain descriptive Dari 'تخت حمل مریض' for stretcher for broad patient comprehension; Afghan medical services also use 'برانکارد' or 'استریچر'."
+        },
+        {
+          "entryId": "transport_008",
+          "type": "regional_vocabulary",
+          "explanation": "Used Afghan Dari 'آله شنوایی' for hearing aid; note that 'سمعک' is also understood by some Dari speakers."
+        }
+      ]
+    }
+  ],
+  "aiReview": {
+    "reviewer": {
+      "provider": "OpenAI",
+      "humanReviewed": false,
+      "clinicalValidation": false
+    },
+    "scope": "Complete AI semantic entry and issue review; source/candidate provenance preserved. Independent human/clinical validation incomplete.",
+    "corrections": [
+      {
+        "locale": "prs",
+        "entryId": "patient:/responseTypes/body/regions/16/label",
+        "before": "لگن راست",
+        "after": "مفصل ران راست",
+        "reasons": [
+          "Final AI semantic review; see review-prs.json for rationale."
+        ]
+      },
+      {
+        "locale": "prs",
+        "entryId": "patient:/responseTypes/body/regions/28/label",
+        "before": "لگن چپ",
+        "after": "مفصل ران چپ",
+        "reasons": [
+          "Final AI semantic review; see review-prs.json for rationale."
+        ]
+      },
+      {
+        "locale": "prs",
+        "entryId": "patient:/commonNonanswers/1/label",
+        "before": "نمی‌فهمم",
+        "after": "متوجه نمی‌شوم",
+        "reasons": [
+          "Final AI semantic review; see review-prs.json for rationale."
+        ]
+      },
+      {
+        "locale": "prs",
+        "entryId": "ui:not_understood",
+        "before": "نمی‌فهمم",
+        "after": "متوجه نمی‌شوم",
+        "reasons": [
+          "Final AI semantic review; see review-prs.json for rationale."
+        ]
+      },
+      {
+        "locale": "prs",
+        "entryId": "navigation:toxic",
+        "before": "مواد نشه‌آور",
+        "after": "مواد",
+        "reasons": [
+          "Final AI semantic review; see review-prs.json for rationale."
+        ]
+      },
+      {
+        "locale": "prs",
+        "entryId": "thorax_005",
+        "before": "آیا درد به یکی از بازوهایتان پخش می‌شود؟",
+        "after": "آیا درد به یکی از دست‌هایتان پخش می‌شود؟",
+        "reasons": [
+          "Final AI semantic review; see review-prs.json for rationale."
+        ]
+      },
+      {
+        "locale": "prs",
+        "entryId": "neuro_006",
+        "before": "آیا در حرکت دادن یکی از بازوهایتان مشکل دارید؟",
+        "after": "آیا در حرکت دادن یکی از دست‌هایتان مشکل دارید؟",
+        "reasons": [
+          "Final AI semantic review; see review-prs.json for rationale."
+        ]
+      },
+      {
+        "locale": "prs",
+        "entryId": "neuro_008",
+        "before": "آیا یکی از بازوهایتان نسبت به حالت عادی ضعیف‌تر احساس می‌شود؟",
+        "after": "آیا یکی از دست‌هایتان نسبت به حالت عادی ضعیف‌تر احساس می‌شود؟",
+        "reasons": [
+          "Final AI semantic review; see review-prs.json for rationale."
+        ]
+      },
+      {
+        "locale": "prs",
+        "entryId": "urinary_002",
+        "before": "آیا نسبت به حالت عادی بیشتر ضرورت به ادرار کردن دارید؟",
+        "after": "آیا ضرورت دارید دفعات بیشتری نسبت به حالت عادی ادرار کنید؟",
+        "reasons": [
+          "Final AI semantic review; see review-prs.json for rationale."
+        ]
+      },
+      {
+        "locale": "prs",
+        "entryId": "limbs_001",
+        "before": "آیا در یکی از بازوهایتان درد دارید؟",
+        "after": "آیا در یکی از دست‌هایتان درد دارید؟",
+        "reasons": [
+          "Final AI semantic review; see review-prs.json for rationale."
+        ]
+      },
+      {
+        "locale": "prs",
+        "entryId": "medication_014",
+        "before": "آیا مصرف بخشی از دواهای همیشگی خود را از دست داده‌اید؟",
+        "after": "آیا مصرف یکی از دواهای همیشگی‌تان از قلم افتاده است؟",
+        "reasons": [
+          "Final AI semantic review; see review-prs.json for rationale."
+        ]
+      },
+      {
+        "locale": "prs",
+        "entryId": "intake_008",
+        "before": "آیا روزه بوده‌اید؟",
+        "after": "آیا روزه یا ناشتا بوده‌اید؟",
+        "reasons": [
+          "Final AI semantic review; see review-prs.json for rationale."
+        ]
+      },
+      {
+        "locale": "prs",
+        "entryId": "trauma_016",
+        "before": "آیا با یک جسم تیز ضربه خورده‌اید؟",
+        "after": "آیا جسم تیزی در بدنتان فرو رفته است؟",
+        "reasons": [
+          "Final AI semantic review; see review-prs.json for rationale."
+        ]
+      },
+      {
+        "locale": "prs",
+        "entryId": "witness_006",
+        "before": "آیا حرکات تکان‌دهنده و غیرقابل کنترول در بدن این شخص دیدید؟",
+        "after": "آیا حرکات پرشی و غیرقابل کنترول در بدن این شخص دیدید؟",
+        "reasons": [
+          "Final AI semantic review; see review-prs.json for rationale."
+        ]
+      },
+      {
+        "locale": "prs",
+        "entryId": "witness_007",
+        "before": "این حرکات تکان‌دهنده و غیرقابل کنترول چقدر دوام کرد؟",
+        "after": "این حرکات پرشی و غیرقابل کنترول چقدر دوام کرد؟",
+        "reasons": [
+          "Final AI semantic review; see review-prs.json for rationale."
+        ]
+      },
+      {
+        "locale": "prs",
+        "entryId": "witness_012",
+        "before": "آیا سطح فعالیت عادی این شخص را می‌دانید؟",
+        "after": "آیا سطح توانایی عادی این شخص را می‌دانید؟",
+        "reasons": [
+          "Final AI semantic review; see review-prs.json for rationale."
+        ]
+      },
+      {
+        "locale": "prs",
+        "entryId": "exam_022",
+        "before": "هر دو بازویتان را بالا ببرید.",
+        "after": "هر دو دستتان را بالا ببرید.",
+        "reasons": [
+          "Final AI semantic review; see review-prs.json for rationale."
+        ]
+      },
+      {
+        "locale": "prs",
+        "entryId": "treatment_002",
+        "before": "ممکن است یک فرورفتن کوتاه از سوزن احساس کنید.",
+        "after": "ممکن است سوزش کوتاهی از سوزن احساس کنید.",
+        "reasons": [
+          "Final AI semantic review; see review-prs.json for rationale."
+        ]
+      }
+    ],
+    "issueDecisions": [
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 0,
+        "entryId": "patient:/responseTypes/body/regions/5/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/body/regions/5/label",
+          "type": "regional_vocabulary",
+          "explanation": "Used 'قسمت پایین پشت' to pair clearly with 'قسمت بالای پشت' (Upper back); in everyday Afghan Dari, 'کمر' is also widely used for the lower back / lumbar region (Danish 'Lænd'). Native Afghan clinical review recommended."
+        },
+        "decision": "retain",
+        "reason": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "rationale": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "literalDisplay": "قسمت پایین پشت",
+        "finalDisplayedText": "قسمت پایین پشت",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 1,
+        "entryId": "patient:/responseTypes/body/regions/8/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/body/regions/8/label",
+          "type": "regional_vocabulary",
+          "explanation": "Used 'لگن خاصره' for Pelvis rather than the Afghan clinical term 'حوصله' to avoid patient confusion with everyday Dari 'حوصله' (patience)."
+        },
+        "decision": "retain",
+        "reason": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "rationale": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "literalDisplay": "لگن خاصره",
+        "finalDisplayedText": "لگن خاصره",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 2,
+        "entryId": "patient:/responseTypes/body/regions/9/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/body/regions/9/label",
+          "type": "regional_vocabulary",
+          "explanation": "Used polite anatomical term 'کشاله ران' for Groin; colloquial Afghan Dari also uses 'بیخ ران'."
+        },
+        "decision": "retain",
+        "reason": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "rationale": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "literalDisplay": "کشاله ران",
+        "finalDisplayedText": "کشاله ران",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 3,
+        "entryId": "patient:/responseTypes/body/regions/13/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/body/regions/13/label",
+          "type": "regional_vocabulary",
+          "explanation": "Used standard Dari 'آرنج راست' for Right elbow; verify comprehension across Afghan dialects alongside colloquial variants."
+        },
+        "decision": "retain",
+        "reason": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "rationale": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "literalDisplay": "آرنج راست",
+        "finalDisplayedText": "آرنج راست",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 4,
+        "entryId": "patient:/responseTypes/body/regions/14/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/body/regions/14/label",
+          "type": "regional_vocabulary",
+          "explanation": "Used standard anatomical Dari 'ساعد راست' for Right forearm; low-literacy patients may be less familiar with 'ساعد'."
+        },
+        "decision": "retain",
+        "reason": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "rationale": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "literalDisplay": "ساعد راست",
+        "finalDisplayedText": "ساعد راست",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 5,
+        "entryId": "patient:/responseTypes/body/regions/16/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/body/regions/16/label",
+          "type": "regional_vocabulary",
+          "explanation": "Used 'لگن راست' for Right hip; in Afghan Dari, 'مفصل ران راست' (right hip joint) or 'سرین راست' (right hip/buttock) are alternatives depending on the exact body-map region."
+        },
+        "decision": "corrected",
+        "reason": "Distinguish the right hip from the whole pelvis.",
+        "rationale": "Distinguish the right hip from the whole pelvis.",
+        "literalDisplay": "مفصل ران راست",
+        "finalDisplayedText": "مفصل ران راست",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 6,
+        "entryId": "patient:/responseTypes/body/regions/25/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/body/regions/25/label",
+          "type": "regional_vocabulary",
+          "explanation": "Used standard Dari 'آرنج چپ' for Left elbow; verify comprehension across Afghan dialects alongside colloquial variants."
+        },
+        "decision": "retain",
+        "reason": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "rationale": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "literalDisplay": "آرنج چپ",
+        "finalDisplayedText": "آرنج چپ",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 7,
+        "entryId": "patient:/responseTypes/body/regions/26/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/body/regions/26/label",
+          "type": "regional_vocabulary",
+          "explanation": "Used standard anatomical Dari 'ساعد چپ' for Left forearm; low-literacy patients may be less familiar with 'ساعد'."
+        },
+        "decision": "retain",
+        "reason": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "rationale": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "literalDisplay": "ساعد چپ",
+        "finalDisplayedText": "ساعد چپ",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 8,
+        "entryId": "patient:/responseTypes/body/regions/28/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/body/regions/28/label",
+          "type": "regional_vocabulary",
+          "explanation": "Used 'لگن چپ' for Left hip; in Afghan Dari, 'مفصل ران چپ' (left hip joint) or 'سرین چپ' (left hip/buttock) are alternatives depending on the exact body-map region."
+        },
+        "decision": "corrected",
+        "reason": "Distinguish the left hip from the whole pelvis.",
+        "rationale": "Distinguish the left hip from the whole pelvis.",
+        "literalDisplay": "مفصل ران چپ",
+        "finalDisplayedText": "مفصل ران چپ",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 9,
+        "entryId": "patient:/commonNonanswers/1/label",
+        "originalIssue": {
+          "entryId": "patient:/commonNonanswers/1/label",
+          "type": "regional_ambiguity",
+          "explanation": "Used 'نمی‌فهمم' for 'Do not understand' to keep it plain and distinct from 'نمی‌دانم' ('Do not know'). In colloquial Kabul Dari, 'نمی‌فهمم' is sometimes also used to mean 'I do not know'; clinical review should confirm whether 'نمی‌فهمم' alongside 'نمی‌دانم' is sufficiently distinct or whether 'درک نمی‌کنم' is preferred."
+        },
+        "decision": "corrected",
+        "reason": "Keep not understanding distinct from not knowing in Afghan usage.",
+        "rationale": "Keep not understanding distinct from not knowing in Afghan usage.",
+        "literalDisplay": "متوجه نمی‌شوم",
+        "finalDisplayedText": "متوجه نمی‌شوم",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 10,
+        "entryId": "ui:system",
+        "originalIssue": {
+          "entryId": "ui:system",
+          "type": "source_discrepancy",
+          "explanation": "English source says 'System' while Danish co-reference says 'Følg system' ('Follow system'). Translated concisely from canonical English as 'سیستم'."
+        },
+        "decision": "retain",
+        "reason": "Retain the concrete wording because it follows canonical English in this entry; the Danish co-reference does not override that meaning.",
+        "rationale": "Retain the concrete wording because it follows canonical English in this entry; the Danish co-reference does not override that meaning.",
+        "literalDisplay": "سیستم",
+        "finalDisplayedText": "سیستم",
+        "residualUncertainty": null
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 11,
+        "entryId": "ui:not_understood",
+        "originalIssue": {
+          "entryId": "ui:not_understood",
+          "type": "regional_ambiguity",
+          "explanation": "Used 'نمی‌فهمم' consistently with patient:/commonNonanswers/1/label; note colloquial Kabul Dari overlap with 'I do not know' when not contrasted directly with 'نمی‌دانم'."
+        },
+        "decision": "corrected",
+        "reason": "Keep not understanding distinct from not knowing in Afghan usage.",
+        "rationale": "Keep not understanding distinct from not knowing in Afghan usage.",
+        "literalDisplay": "متوجه نمی‌شوم",
+        "finalDisplayedText": "متوجه نمی‌شوم",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 0,
+        "entryId": "ui:merge",
+        "originalIssue": {
+          "entryId": "ui:merge",
+          "type": "source_discrepancy",
+          "explanation": "English source says 'Merge answers' while Danish co-reference says 'Tilføj svar' ('Add answers'). Translated from canonical English as 'ادغام پاسخ‌ها'."
+        },
+        "decision": "retain",
+        "reason": "Retain the concrete wording because it follows canonical English in this entry; the Danish co-reference does not override that meaning.",
+        "rationale": "Retain the concrete wording because it follows canonical English in this entry; the Danish co-reference does not override that meaning.",
+        "literalDisplay": "ادغام پاسخ‌ها",
+        "finalDisplayedText": "ادغام پاسخ‌ها",
+        "residualUncertainty": null
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 1,
+        "entryId": "ui:importWarning",
+        "originalIssue": {
+          "entryId": "ui:importWarning",
+          "type": "source_discrepancy",
+          "explanation": "English source says 'Conflicting event IDs' while Danish co-reference says 'Modstridende svar-id'er' ('Conflicting answer IDs'). Translated from canonical English as 'شناسه‌های متضاد رویداد'."
+        },
+        "decision": "retain",
+        "reason": "Retain the concrete wording because it follows canonical English in this entry; the Danish co-reference does not override that meaning.",
+        "rationale": "Retain the concrete wording because it follows canonical English in this entry; the Danish co-reference does not override that meaning.",
+        "literalDisplay": "اطمینان حاصل کنید که این پاسخ‌ها مربوط به همین مریض است. جایگزینی، پاسخ‌های فعلی را پاک می‌کند. شناسه‌های متضاد رویداد قابل ادغام نیستند.",
+        "finalDisplayedText": "اطمینان حاصل کنید که این پاسخ‌ها مربوط به همین مریض است. جایگزینی، پاسخ‌های فعلی را پاک می‌کند. شناسه‌های متضاد رویداد قابل ادغام نیستند.",
+        "residualUncertainty": null
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 2,
+        "entryId": "ui:transferError",
+        "originalIssue": {
+          "entryId": "ui:transferError",
+          "type": "source_discrepancy",
+          "explanation": "English source says 'scan a different transfer' while Danish co-reference says 'scanne et andet forløb' ('scan another session'). Translated from canonical English as 'اسکن یک انتقال دیگر'."
+        },
+        "decision": "retain",
+        "reason": "Retain the concrete wording because it follows canonical English in this entry; the Danish co-reference does not override that meaning.",
+        "rationale": "Retain the concrete wording because it follows canonical English in this entry; the Danish co-reference does not override that meaning.",
+        "literalDisplay": "انتقال رد شد. نسخه، بخش‌ها و مقدارها را بررسی کنید؛ برای اسکن یک انتقال دیگر، بازنشانی کنید.",
+        "finalDisplayedText": "انتقال رد شد. نسخه، بخش‌ها و مقدارها را بررسی کنید؛ برای اسکن یک انتقال دیگر، بازنشانی کنید.",
+        "residualUncertainty": null
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 3,
+        "entryId": "navigation:urinary",
+        "originalIssue": {
+          "entryId": "navigation:urinary",
+          "type": "source_discrepancy",
+          "explanation": "English source says 'Urinary symptoms' while Danish co-reference says 'Urinveje' ('Urinary tract'). Translated from canonical English as 'علایم ادراری'."
+        },
+        "decision": "retain",
+        "reason": "Retain the concrete wording because it follows canonical English in this entry; the Danish co-reference does not override that meaning.",
+        "rationale": "Retain the concrete wording because it follows canonical English in this entry; the Danish co-reference does not override that meaning.",
+        "literalDisplay": "علایم ادراری",
+        "finalDisplayedText": "علایم ادراری",
+        "residualUncertainty": null
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 4,
+        "entryId": "navigation:allergy",
+        "originalIssue": {
+          "entryId": "navigation:allergy",
+          "type": "regional_vocabulary",
+          "explanation": "Used plain Dari 'حساسیت‌ها'; 'الرجی' is also widely used in spoken Afghan Dari."
+        },
+        "decision": "retain",
+        "reason": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "rationale": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "literalDisplay": "حساسیت‌ها",
+        "finalDisplayedText": "حساسیت‌ها",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 5,
+        "entryId": "navigation:toxic",
+        "originalIssue": {
+          "entryId": "navigation:toxic",
+          "type": "source_discrepancy",
+          "explanation": "English source says 'Substances' while Danish co-reference says 'Rusmidler' ('Intoxicants'). Literal 'مواد' is too vague in Dari UI, so translated as 'مواد نشه‌آور' aligning with the intoxicants/substances sense; clinical review should confirm if broader toxicological coverage is intended."
+        },
+        "decision": "corrected",
+        "reason": "Preserve canonical broad Substances and the previous 2026-11-27 correction; do not narrow to intoxicants.",
+        "rationale": "Preserve canonical broad Substances and the previous 2026-11-27 correction; do not narrow to intoxicants.",
+        "literalDisplay": "مواد",
+        "finalDisplayedText": "مواد",
+        "residualUncertainty": null
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 6,
+        "entryId": "group:ABCDE.D",
+        "originalIssue": {
+          "entryId": "group:ABCDE.D",
+          "type": "clinical_terminology",
+          "explanation": "In ABCDE emergency assessment, English 'Disability' refers to neurological status/consciousness (Danish 'Bevidsthed'). Translated as 'D  هوشیاری' rather than literal 'معلولیت' (physical disability) to avoid clinical mistranslation; clinical review recommended."
+        },
+        "decision": "retain",
+        "reason": "Retain this contextual ABCDE heading as a draft clinical-domain term; no general disability diagnosis or finding is inferred.",
+        "rationale": "Retain this contextual ABCDE heading as a draft clinical-domain term; no general disability diagnosis or finding is inferred.",
+        "literalDisplay": "D  هوشیاری",
+        "finalDisplayedText": "D  هوشیاری",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 7,
+        "entryId": "group:ABCDE.E",
+        "originalIssue": {
+          "entryId": "group:ABCDE.E",
+          "type": "clinical_terminology",
+          "explanation": "Translated ABCDE 'Exposure' as 'E  معروضیت'. In emergency ABCDE protocols, Exposure covers both environmental exposure and body inspection; Afghan clinical reviewers should confirm whether 'معروضیت' or 'بررسی ظاهری' is preferred."
+        },
+        "decision": "retain",
+        "reason": "Retain this contextual ABCDE heading as a draft clinical-domain term; no general disability diagnosis or finding is inferred.",
+        "rationale": "Retain this contextual ABCDE heading as a draft clinical-domain term; no general disability diagnosis or finding is inferred.",
+        "literalDisplay": "E  معروضیت",
+        "finalDisplayedText": "E  معروضیت",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 0,
+        "entryId": "group:OPQRST.P",
+        "originalIssue": {
+          "entryId": "group:OPQRST.P",
+          "type": "clinical_terminology",
+          "explanation": "Translated OPQRST 'Provocation' as 'P  عوامل تحریک‌کننده' (provoking/triggering factors) rather than bare 'تحریک' to preserve clinical clarity in Afghan Dari."
+        },
+        "decision": "retain",
+        "reason": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "rationale": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "literalDisplay": "P  عوامل تحریک‌کننده",
+        "finalDisplayedText": "P  عوامل تحریک‌کننده",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 1,
+        "entryId": "group:OPQRST.Q",
+        "originalIssue": {
+          "entryId": "group:OPQRST.Q",
+          "type": "clinical_terminology",
+          "explanation": "Translated OPQRST 'Quality' as 'Q  نوعیت' (character/nature of symptoms) rather than literal 'کیفیت' to reflect standard Afghan clinical phrasing for symptom quality."
+        },
+        "decision": "retain",
+        "reason": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "rationale": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "literalDisplay": "Q  نوعیت",
+        "finalDisplayedText": "Q  نوعیت",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 2,
+        "entryId": "group:OTHER.care_preferences",
+        "originalIssue": {
+          "entryId": "group:OTHER.care_preferences",
+          "type": "source_discrepancy",
+          "explanation": "English source says 'Care preferences' while Danish co-reference says 'Ønsker til behandling' ('Treatment wishes'). Translated from canonical English as 'ترجیحات مراقبت'."
+        },
+        "decision": "retain",
+        "reason": "Retain the concrete wording because it follows canonical English in this entry; the Danish co-reference does not override that meaning.",
+        "rationale": "Retain the concrete wording because it follows canonical English in this entry; the Danish co-reference does not override that meaning.",
+        "literalDisplay": "ترجیحات مراقبت",
+        "finalDisplayedText": "ترجیحات مراقبت",
+        "residualUncertainty": null
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 0,
+        "entryId": "general_001",
+        "originalIssue": {
+          "entryId": "general_001",
+          "type": "source_discrepancy",
+          "explanation": "English source says 'Do you feel unwell?' while Danish co-reference says 'Føler du dig syg?' ('Do you feel sick?'). Translated from canonical English as 'آیا احساس ناخوشی می‌کنید؟'."
+        },
+        "decision": "retain",
+        "reason": "Retain the concrete wording because it follows canonical English in this entry; the Danish co-reference does not override that meaning.",
+        "rationale": "Retain the concrete wording because it follows canonical English in this entry; the Danish co-reference does not override that meaning.",
+        "literalDisplay": "آیا احساس ناخوشی می‌کنید؟",
+        "finalDisplayedText": "آیا احساس ناخوشی می‌کنید؟",
+        "residualUncertainty": null
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 1,
+        "entryId": "general_006",
+        "originalIssue": {
+          "entryId": "general_006",
+          "type": "regional_vocabulary",
+          "explanation": "Used 'درجه سانتی‌گراد' for degrees Celsius as it is the everyday term understood by Afghan patients and clinicians for °C; 'درجه سلسیوس' is the literal academic alternative."
+        },
+        "decision": "retain",
+        "reason": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "rationale": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "literalDisplay": "درجه حرارتی که اندازه گرفتید چند درجه سانتی‌گراد بود؟",
+        "finalDisplayedText": "درجه حرارتی که اندازه گرفتید چند درجه سانتی‌گراد بود؟",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 2,
+        "entryId": "general_011",
+        "originalIssue": {
+          "entryId": "general_011",
+          "type": "source_discrepancy",
+          "explanation": "English source says 'without trying' while Danish says 'uden at ville det' ('without wanting to'). Translated faithfully from canonical English as 'بدون اینکه کوشش کرده باشید'."
+        },
+        "decision": "retain",
+        "reason": "Retain the concrete wording because it follows canonical English in this entry; the Danish co-reference does not override that meaning.",
+        "rationale": "Retain the concrete wording because it follows canonical English in this entry; the Danish co-reference does not override that meaning.",
+        "literalDisplay": "آیا بدون اینکه کوشش کرده باشید، وزن کم کرده‌اید؟",
+        "finalDisplayedText": "آیا بدون اینکه کوشش کرده باشید، وزن کم کرده‌اید؟",
+        "residualUncertainty": null
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 3,
+        "entryId": "pain_023",
+        "originalIssue": {
+          "entryId": "pain_023",
+          "type": "source_discrepancy",
+          "explanation": "English source says 'sharp or stabbing' while Danish says only 'stikkende' ('stabbing'). Translated both terms from canonical English as 'تیز یا خنجری'."
+        },
+        "decision": "retain",
+        "reason": "Retain the concrete wording because it follows canonical English in this entry; the Danish co-reference does not override that meaning.",
+        "rationale": "Retain the concrete wording because it follows canonical English in this entry; the Danish co-reference does not override that meaning.",
+        "literalDisplay": "آیا درد تیز یا خنجری احساس می‌شود؟",
+        "finalDisplayedText": "آیا درد تیز یا خنجری احساس می‌شود؟",
+        "residualUncertainty": null
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 4,
+        "entryId": "pain_026",
+        "originalIssue": {
+          "entryId": "pain_026",
+          "type": "regional_vocabulary",
+          "explanation": "Translated 'cramping' as 'گرفتگی' to cover both muscular and visceral cramps; note that in Afghan Dari, abdominal cramping is often also described as 'پیچش'."
+        },
+        "decision": "retain",
+        "reason": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "rationale": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "literalDisplay": "آیا درد مانند گرفتگی احساس می‌شود؟",
+        "finalDisplayedText": "آیا درد مانند گرفتگی احساس می‌شود؟",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 5,
+        "entryId": "airway_002",
+        "originalIssue": {
+          "entryId": "airway_002",
+          "type": "idiom_adaptation",
+          "explanation": "Adapted the English/Danish choking/aspiration idiom ('go down the wrong way' / 'galt i halsen') into plain clinical Dari ('به اشتباه وارد مجرای تنفسی‌تان شده است') to avoid literal idiom failure while keeping it distinct from airway_003 ('stuck in your throat')."
+        },
+        "decision": "retain",
+        "reason": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "rationale": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "literalDisplay": "آیا چیزی به اشتباه وارد مجرای تنفسی‌تان شده است؟",
+        "finalDisplayedText": "آیا چیزی به اشتباه وارد مجرای تنفسی‌تان شده است؟",
+        "residualUncertainty": null
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 6,
+        "entryId": "airway_004",
+        "originalIssue": {
+          "entryId": "airway_004",
+          "type": "regional_vocabulary",
+          "explanation": "Used 'قورت دادن' for 'swallowing' across airway_004, airway_005, and airway_010; formal Dari also uses 'فرو بردن' and colloquial Kabul Dari uses 'تیر کردن'. Clinical review recommended for patient comprehension."
+        },
+        "decision": "retain",
+        "reason": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "rationale": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "literalDisplay": "آیا در قورت دادن مشکل دارید؟",
+        "finalDisplayedText": "آیا در قورت دادن مشکل دارید؟",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 7,
+        "entryId": "head_015",
+        "originalIssue": {
+          "entryId": "head_015",
+          "type": "regional_vocabulary",
+          "explanation": "Used 'تار' for blurred vision for broad cross-dialect clarity across Afghanistan; colloquial Kabul Dari also commonly uses 'خیره'."
+        },
+        "decision": "retain",
+        "reason": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "rationale": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "literalDisplay": "آیا دیدتان تار است؟",
+        "finalDisplayedText": "آیا دیدتان تار است؟",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 0,
+        "entryId": "thorax_006",
+        "originalIssue": {
+          "entryId": "thorax_006",
+          "type": "regional_vocabulary",
+          "explanation": "Used formal pan-Dari 'فک' for jaw; note that colloquial Kabul Dari commonly uses 'الاشه'."
+        },
+        "decision": "retain",
+        "reason": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "rationale": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "literalDisplay": "آیا درد به فک‌تان پخش می‌شود؟",
+        "finalDisplayedText": "آیا درد به فک‌تان پخش می‌شود؟",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 1,
+        "entryId": "heart_010",
+        "originalIssue": {
+          "entryId": "heart_010",
+          "type": "regional_vocabulary",
+          "explanation": "Used Afghan clinical Dari 'عدم کفایه قلب' for heart failure; 'نارسایی قلب' is an alternative also understood in Dari. Clinical review recommended."
+        },
+        "decision": "retain",
+        "reason": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "rationale": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "literalDisplay": "آیا برای شما عدم کفایه قلب تشخیص داده شده است؟",
+        "finalDisplayedText": "آیا برای شما عدم کفایه قلب تشخیص داده شده است؟",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 2,
+        "entryId": "heart_013",
+        "originalIssue": {
+          "entryId": "heart_013",
+          "type": "regional_vocabulary",
+          "explanation": "Translated 'pacemaker' as 'دستگاه پیس‌میکر قلب'; note that in colloquial Afghan Dari patients also sometimes refer to a pacemaker as 'بطری قلب'."
+        },
+        "decision": "retain",
+        "reason": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "rationale": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "literalDisplay": "آیا دستگاه پیس‌میکر قلب دارید؟",
+        "finalDisplayedText": "آیا دستگاه پیس‌میکر قلب دارید؟",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 3,
+        "entryId": "lungs_011",
+        "originalIssue": {
+          "entryId": "lungs_011",
+          "type": "regional_vocabulary",
+          "explanation": "Used standard Dari 'صدای سوت‌مانند' for 'whistling sound'; colloquial Kabul Dari also uses 'اشپلاق'."
+        },
+        "decision": "retain",
+        "reason": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "rationale": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "literalDisplay": "آیا هنگام نفس کشیدن متوجه صدای سوت‌مانند می‌شوید؟",
+        "finalDisplayedText": "آیا هنگام نفس کشیدن متوجه صدای سوت‌مانند می‌شوید؟",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 4,
+        "entryId": "neuro_020",
+        "originalIssue": {
+          "entryId": "neuro_020",
+          "type": "regional_vocabulary",
+          "explanation": "Used 'تشنج' for seizure for broad patient comprehension; Afghan medical Dari also uses 'اختلاج'."
+        },
+        "decision": "retain",
+        "reason": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "rationale": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "literalDisplay": "آیا امروز تشنج داشته‌اید؟",
+        "finalDisplayedText": "آیا امروز تشنج داشته‌اید؟",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 5,
+        "entryId": "neuro_024",
+        "originalIssue": {
+          "entryId": "neuro_024",
+          "type": "regional_vocabulary",
+          "explanation": "Used formal clinical Dari 'صرع' for epilepsy; colloquial Afghan Dari also uses 'میرگی'."
+        },
+        "decision": "retain",
+        "reason": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "rationale": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "literalDisplay": "آیا برای شما صرع تشخیص داده شده است؟",
+        "finalDisplayedText": "آیا برای شما صرع تشخیص داده شده است؟",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 6,
+        "entryId": "abdomen_010",
+        "originalIssue": {
+          "entryId": "abdomen_010",
+          "type": "cultural_comprehension",
+          "explanation": "Translated 'coffee grounds' faithfully as 'تفاله قهوه'; note that coffee grounds may be less culturally familiar to some rural Afghan patients."
+        },
+        "decision": "retain",
+        "reason": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "rationale": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "literalDisplay": "آیا استفراغ‌تان شبیه تفاله قهوه بوده است؟",
+        "finalDisplayedText": "آیا استفراغ‌تان شبیه تفاله قهوه بوده است؟",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 0,
+        "entryId": "urinary_010",
+        "originalIssue": {
+          "entryId": "urinary_010",
+          "type": "regional_vocabulary",
+          "explanation": "Used 'کتیتر ادراری' for urinary catheter; plain Afghan Dari patients may also know it as 'نل ادرار'. Clinical review recommended."
+        },
+        "decision": "retain",
+        "reason": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "rationale": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "literalDisplay": "آیا کتیتر ادراری دارید؟",
+        "finalDisplayedText": "آیا کتیتر ادراری دارید؟",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 1,
+        "entryId": "pregnancy_016_brown",
+        "originalIssue": {
+          "entryId": "pregnancy_016_brown",
+          "type": "regional_vocabulary",
+          "explanation": "Used formal pan-Dari 'قهوه‌ای رنگ' for brown; everyday Afghan Dari also commonly uses 'نصواری'."
+        },
+        "decision": "retain",
+        "reason": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "rationale": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "literalDisplay": "آیا مایع کیسه آب قهوه‌ای رنگ بود؟",
+        "finalDisplayedText": "آیا مایع کیسه آب قهوه‌ای رنگ بود؟",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 2,
+        "entryId": "pregnancy_021",
+        "originalIssue": {
+          "entryId": "pregnancy_021",
+          "type": "regional_vocabulary",
+          "explanation": "Used plain Dari 'عوارض' for complications; Afghan medical Dari also uses 'اختلاطات'."
+        },
+        "decision": "retain",
+        "reason": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "rationale": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "literalDisplay": "آیا به شما گفته شده است که در این حاملگی عوارضی وجود دارد؟",
+        "finalDisplayedText": "آیا به شما گفته شده است که در این حاملگی عوارضی وجود دارد؟",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 3,
+        "entryId": "skin_001",
+        "originalIssue": {
+          "entryId": "skin_001",
+          "type": "regional_vocabulary",
+          "explanation": "Used 'دانه‌های پوستی' for rash across skin_001 and skin_010 to keep distinct from blisters ('آبله') and flat spots ('لکه'); colloquial Kabul Dari also uses 'بخار پوستی'."
+        },
+        "decision": "retain",
+        "reason": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "rationale": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "literalDisplay": "آیا دانه‌های پوستی پیدا کرده‌اید؟",
+        "finalDisplayedText": "آیا دانه‌های پوستی پیدا کرده‌اید؟",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 4,
+        "entryId": "skin_004",
+        "originalIssue": {
+          "entryId": "skin_004",
+          "type": "regional_vocabulary",
+          "explanation": "Used Afghan Dari 'آبله' for blisters; note that in some contexts 'آبله' can also refer to pox/smallpox, though 'روی پوست‌تان آبله پیدا شده است' is standard Afghan Dari for skin blisters. Clinical review recommended."
+        },
+        "decision": "retain",
+        "reason": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "rationale": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "literalDisplay": "آیا روی پوست‌تان آبله پیدا شده است؟",
+        "finalDisplayedText": "آیا روی پوست‌تان آبله پیدا شده است؟",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 5,
+        "entryId": "allergy_004",
+        "originalIssue": {
+          "entryId": "allergy_004",
+          "type": "source_discrepancy",
+          "explanation": "English source says 'aspirin' while Danish co-reference uses the chemical name 'acetylsalicylsyre'. Translated from canonical English as 'اسپرین'."
+        },
+        "decision": "retain",
+        "reason": "Retain the concrete wording because it follows canonical English in this entry; the Danish co-reference does not override that meaning.",
+        "rationale": "Retain the concrete wording because it follows canonical English in this entry; the Danish co-reference does not override that meaning.",
+        "literalDisplay": "آیا به اسپرین حساسیت دارید؟",
+        "finalDisplayedText": "آیا به اسپرین حساسیت دارید؟",
+        "residualUncertainty": null
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 0,
+        "entryId": "medication_014",
+        "originalIssue": {
+          "entryId": "medication_014",
+          "type": "source_discrepancy",
+          "explanation": "English source says 'missed' while Danish co-reference says 'glemt' ('forgotten'). Translated from canonical English using 'از دست داده‌اید' to cover any missed dose rather than only forgotten doses."
+        },
+        "decision": "corrected",
+        "reason": "Use a natural missed-medication expression without limiting the cause to forgetting.",
+        "rationale": "Use a natural missed-medication expression without limiting the cause to forgetting.",
+        "literalDisplay": "آیا مصرف یکی از دواهای همیشگی‌تان از قلم افتاده است؟",
+        "finalDisplayedText": "آیا مصرف یکی از دواهای همیشگی‌تان از قلم افتاده است؟",
+        "residualUncertainty": null
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 1,
+        "entryId": "intake_008",
+        "originalIssue": {
+          "entryId": "intake_008",
+          "type": "cultural_comprehension",
+          "explanation": "Translated 'fasting' as 'روزه بوده‌اید'; note that in Afghan Dari 'روزه' strongly evokes religious fasting, whereas clinical fasting may also be non-religious. Native Afghan clinical review recommended."
+        },
+        "decision": "corrected",
+        "reason": "Include nonreligious fasting without changing the question scope.",
+        "rationale": "Include nonreligious fasting without changing the question scope.",
+        "literalDisplay": "آیا روزه یا ناشتا بوده‌اید؟",
+        "finalDisplayedText": "آیا روزه یا ناشتا بوده‌اید؟",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 2,
+        "entryId": "metabolic_014",
+        "originalIssue": {
+          "entryId": "metabolic_014",
+          "type": "regional_vocabulary",
+          "explanation": "Used 'شکر' for both blood glucose ('شکر خون') and consumed sugar ('شکر'); note that everyday Afghan Dari also uses 'بوره' specifically for granular table sugar. Clinical review recommended."
+        },
+        "decision": "retain",
+        "reason": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "rationale": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "literalDisplay": "آیا امروز برای تداوی پایین بودن شکر خون، شکر مصرف کرده‌اید؟",
+        "finalDisplayedText": "آیا امروز برای تداوی پایین بودن شکر خون، شکر مصرف کرده‌اید؟",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 0,
+        "entryId": "trauma_017",
+        "originalIssue": {
+          "entryId": "trauma_017",
+          "type": "regional_vocabulary",
+          "explanation": "Used authentic Afghan Dari 'مرمی خورده‌اید' ('been hit by a bullet/shot'); 'گلوله' is also understood in formal Dari."
+        },
+        "decision": "retain",
+        "reason": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "rationale": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "literalDisplay": "آیا مرمی خورده‌اید؟",
+        "finalDisplayedText": "آیا مرمی خورده‌اید؟",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 1,
+        "entryId": "toxic_011",
+        "originalIssue": {
+          "entryId": "toxic_011",
+          "type": "regional_vocabulary",
+          "explanation": "Used standard clinical Dari 'تزریق' for injected; colloquial Afghan Dari also uses 'پیچکاری'."
+        },
+        "decision": "retain",
+        "reason": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "rationale": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "literalDisplay": "آیا ماده‌ای را که برای شما تجویز نشده بود، تزریق کرده‌اید؟",
+        "finalDisplayedText": "آیا ماده‌ای را که برای شما تجویز نشده بود، تزریق کرده‌اید؟",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 2,
+        "entryId": "psych_005_voices",
+        "originalIssue": {
+          "entryId": "psych_005_voices",
+          "type": "lexical_distinction",
+          "explanation": "Translated 'voices' as 'صدای صحبت‌هایی' to keep it strictly distinct from non-verbal 'sounds' ('صداهایی') in psych_005_sounds."
+        },
+        "decision": "retain",
+        "reason": "Retain the wording distinction between general sounds and speaking voices without adding an interpretation.",
+        "rationale": "Retain the wording distinction between general sounds and speaking voices without adding an interpretation.",
+        "literalDisplay": "آیا صدای صحبت‌هایی را می‌شنوید که دیگران نمی‌شنوند؟",
+        "finalDisplayedText": "آیا صدای صحبت‌هایی را می‌شنوید که دیگران نمی‌شنوند؟",
+        "residualUncertainty": null
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 3,
+        "entryId": "psych_017",
+        "originalIssue": {
+          "entryId": "psych_017",
+          "type": "regional_vocabulary",
+          "explanation": "Translated 'psychiatric ward' as 'بخش صحت روانی' to avoid conflating psychiatry with neurology; note that Afghan hospitals also commonly refer to psychiatric departments as 'بخش عقلی و عصبی'."
+        },
+        "decision": "retain",
+        "reason": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "rationale": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "literalDisplay": "آیا قبلاً در بخش صحت روانی بستر شده‌اید؟",
+        "finalDisplayedText": "آیا قبلاً در بخش صحت روانی بستر شده‌اید؟",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 4,
+        "entryId": "pediatric_021_nappy",
+        "originalIssue": {
+          "entryId": "pediatric_021_nappy",
+          "type": "regional_vocabulary",
+          "explanation": "Used non-branded standard Dari 'پوشک' for nappy across pediatric_021_nappy and pediatric_022 (paired with Afghan Dari 'تر' for wet); note that everyday Afghan Dari widely uses 'دایپر' or the genericized brand 'پمپرس' (avoided here). Clinical review recommended."
+        },
+        "decision": "retain",
+        "reason": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "rationale": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "literalDisplay": "طفل آخرین بار چه وقت پوشک تر داشت؟",
+        "finalDisplayedText": "طفل آخرین بار چه وقت پوشک تر داشت؟",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 0,
+        "entryId": "treatment_010",
+        "originalIssue": {
+          "entryId": "treatment_010",
+          "type": "regional_vocabulary",
+          "explanation": "Used standard Dari 'آتل' for splint; Afghan hospital staff also commonly use 'اسپلینت'. Clinical review recommended."
+        },
+        "decision": "retain",
+        "reason": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "rationale": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "literalDisplay": "می‌خواهم قسمت آسیب‌دیده بدنتان را با آتل حمایت کنم.",
+        "finalDisplayedText": "می‌خواهم قسمت آسیب‌دیده بدنتان را با آتل حمایت کنم.",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 1,
+        "entryId": "transport_001",
+        "originalIssue": {
+          "entryId": "transport_001",
+          "type": "regional_vocabulary",
+          "explanation": "Used plain descriptive Dari 'تخت حمل مریض' for stretcher for broad patient comprehension; Afghan medical services also use 'برانکارد' or 'استریچر'."
+        },
+        "decision": "retain",
+        "reason": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "rationale": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "literalDisplay": "می‌خواهیم به شما کمک کنیم روی تخت حمل مریض قرار بگیرید.",
+        "finalDisplayedText": "می‌خواهیم به شما کمک کنیم روی تخت حمل مریض قرار بگیرید.",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 2,
+        "entryId": "transport_008",
+        "originalIssue": {
+          "entryId": "transport_008",
+          "type": "regional_vocabulary",
+          "explanation": "Used Afghan Dari 'آله شنوایی' for hearing aid; note that 'سمعک' is also understood by some Dari speakers."
+        },
+        "decision": "retain",
+        "reason": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "rationale": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "literalDisplay": "آیا آله شنوایی‌تان همراه خودتان است؟",
+        "finalDisplayedText": "آیا آله شنوایی‌تان همراه خودتان است؟",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      }
+    ],
+    "residualUncertainty": [
+      "AI wording review only; all generator provenance and draft/release statuses are preserved. Patient comprehension and clinical safety require independent human review.",
+      "Afghan Dari register and local comprehension of anatomical terms, heart failure, coffee grounds, blisters, splints and hearing aids remain unvalidated."
+    ],
+    "displayDecisionDate": "2026-11-30",
+    "displayDecision": "Use reviewed wording without inline uncertainty markers; internal limitations retained."
+  },
+  "additionalCopy": {
+    "provider": "OpenAI",
+    "humanReviewed": false,
+    "clinicalValidation": false,
+    "date": "2026-11-28",
+    "keys": [
+      "aboutPurpose",
+      "aboutTranslations",
+      "noResults",
+      "introLanguage",
+      "introExplanation",
+      "introLanguageName"
+    ]
+  }
+}

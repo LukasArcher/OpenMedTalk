@@ -1,0 +1,660 @@
+{
+  "version": "1.0.0-draft",
+  "locale": "tr",
+  "status": "ai_generated",
+  "sourceHash": "b78a5847631a11e09b4651ea5300d7541b89a65fce37a964e22419c6756b3467",
+  "translatedSourceHash": "19438fbaedc1b64005046613c87317e5e1afbabb19777ea02242fcf99b81ca2e",
+  "humanReviewed": false,
+  "clinicalValidation": false,
+  "batches": [
+    {
+      "batchId": "00-shared-01",
+      "candidateSha256": "9da5e223b0a62547af0bfe61043b60d2cd2c072a7d139acd55a06ac7f828c552",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Turkish (Türkçe), polite/formal (Siz); concise functional UI labels and singular unit labels per Turkish convention",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "ui:system",
+          "type": "source_discrepancy",
+          "explanation": "Minor source wording difference: English uses 'System' while Danish uses 'Følg system' ('Follow system'). Translated following canonical English as concise UI label 'Sistem'."
+        }
+      ]
+    },
+    {
+      "batchId": "00-shared-02",
+      "candidateSha256": "f413614944134e1c46d21477fcee9bb47c79ead26e4707579a21194c716dcdaf",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Turkish (Türkçe), polite/formal (Siz); concise functional UI labels and singular unit labels per Turkish convention",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "ui:merge",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: English uses 'Merge answers' while Danish uses 'Tilføj svar' ('Add answers'). Translated following canonical English as 'Yanıtları birleştir'."
+        },
+        {
+          "entryId": "ui:importWarning",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English refers to 'Conflicting event IDs' while Danish refers to 'Modstridende svar-id'er' ('Conflicting answer IDs', matching ui:conflict). Translated following canonical English as 'Çakışan olay kimlikleri'."
+        },
+        {
+          "entryId": "navigation:toxic",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English 'Substances' is broader (may include toxins, chemicals, medications, or intoxicants) whereas Danish 'Rusmidler' specifically denotes intoxicants/recreational substances. Translated following canonical English as 'Maddeler'."
+        },
+        {
+          "entryId": "group:ABCDE.D",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy and clinical terminology note: English uses the ABCDE mnemonic term 'Disability' while Danish uses 'Bevidsthed' ('Consciousness'). Translated using the standard Turkish ABCDE clinical heading 'Nörolojik durum' rather than a literal word for physical disability."
+        }
+      ]
+    },
+    {
+      "batchId": "00-shared-03",
+      "candidateSha256": "cc6a7dca0e2e9a4b397eb75c289ac0b651791e8cf0fb03163930e77975740c74",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Turkish (Türkçe), polite/formal (Siz); concise functional UI labels and singular unit labels per Turkish convention",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "group:OTHER.care_preferences",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: English uses 'Care preferences' while Danish uses 'Ønsker til behandling' ('Treatment preferences'). Translated following canonical English as 'Bakım tercihleri'."
+        },
+        {
+          "entryId": "group:OTHER.safety",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English uses 'Safety' while Danish uses 'Tryghed' ('Sense of security / reassurance'). Translated following canonical English as 'Güvenlik', matching navigation:safety."
+        }
+      ]
+    },
+    {
+      "batchId": "01-clinical",
+      "candidateSha256": "382980f99800f99018baba6fee4a8e192fc73a506e27dcfdbb3e231337fecb16",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Turkish (Türkçe), polite/formal (Siz); concise functional UI labels and singular unit labels per Turkish convention",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "general_001",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English uses 'unwell' while Danish uses 'syg' ('sick/ill'). Translated following canonical English with positive polarity ('Kendinizi rahatsız hissediyor musunuz?') to avoid Yes/No ambiguity inherent in negative Turkish questions."
+        },
+        {
+          "entryId": "pain_023",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: English asks 'sharp or stabbing' while Danish asks only 'stikkende' ('stabbing/pricking'). Translated following canonical English as 'Ağrı keskin veya saplanır gibi mi?'."
+        }
+      ]
+    },
+    {
+      "batchId": "02-clinical",
+      "candidateSha256": "af450dbd298dabe8217b35fd43b5f700435fcae4900152d86e9ffff721590057",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Turkish (Türkçe), polite/formal (Siz); concise functional UI labels and singular unit labels per Turkish convention",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "lungs_014",
+          "type": "terminology_adaptation",
+          "explanation": "English spells out 'chronic obstructive pulmonary disease (COPD)' while Danish uses only the localized acronym 'KOL'. Translated using the standard Turkish clinical name and acronym 'kronik obstrüktif akciğer hastalığı (KOAH)'."
+        },
+        {
+          "entryId": "abdomen_011",
+          "type": "source_discrepancy",
+          "explanation": "Minor tense difference: English uses present perfect 'Have you had diarrhoea?' while Danish uses present tense 'Har du diarré?'. Translated following canonical English as 'İshal oldunuz mu?'."
+        }
+      ]
+    },
+    {
+      "batchId": "03-clinical",
+      "candidateSha256": "b4d2d77e7438a0cbf779ccce83df75b8e77155886f24761623a38afef1811e9c",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Turkish (Türkçe), polite/formal (Siz); concise functional UI labels and singular unit labels per Turkish convention",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "urinary_003",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: English asks 'Have you seen blood in your urine?' (patient-observed) while Danish asks 'Har du blod i urinen?' ('Do you have blood in your urine?'). Translated following canonical English as 'İdrarınızda kan gördünüz mü?'."
+        },
+        {
+          "entryId": "allergy_004",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: English uses the common name 'aspirin' while Danish uses the chemical name 'acetylsalicylsyre'. Translated following canonical English as 'Aspirine alerjiniz var mı?'."
+        }
+      ]
+    },
+    {
+      "batchId": "04-clinical",
+      "candidateSha256": "0f6b011ec75e91ab9e857458aa0ab41ecba361a14b3a6daeddf86763359f10aa",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Turkish (Türkçe), polite/formal (Siz); concise functional UI labels and singular unit labels per Turkish convention",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "medication_004",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English uses 'medication to reduce blood clotting' while Danish uses 'blodfortyndende medicin' ('blood-thinning medication'). Translated following canonical English as 'Kanın pıhtılaşmasını azaltan ilaç kullanıyor musunuz?'."
+        },
+        {
+          "entryId": "medication_014",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English uses 'missed' while Danish uses 'glemt at tage' ('forgotten to take'). Translated following canonical English as 'atladınız mı?' to cover missed doses regardless of reason."
+        },
+        {
+          "entryId": "intake_008",
+          "type": "ambiguity",
+          "explanation": "Cultural/lexical ambiguity: Turkish 'oruç tutmak' primarily denotes religious or intentional fasting, whereas pre-procedure/clinical fasting is typically expressed as 'aç kalmak'. Translated as 'Oruç tuttunuz mu?'; clinical reviewers may want to verify intended scope."
+        },
+        {
+          "entryId": "events_013",
+          "type": "terminology_adaptation",
+          "explanation": "Lexical scope adaptation: In everyday Turkish, 'tütün' alone often means loose/rolled tobacco as distinct from packaged cigarettes ('sigara'). Translated as 'Sigara veya tütün içiyor musunuz?' to preserve the exact semantic scope of English 'smoke tobacco' and prevent false negatives from cigarette smokers."
+        },
+        {
+          "entryId": "events_014",
+          "type": "terminology_adaptation",
+          "explanation": "Lexical scope adaptation matching events_013: Translated as 'Geçmişte sigara veya tütün içtiniz mi?' so cigarette smokers do not exclude themselves when asked about smoking tobacco."
+        }
+      ]
+    },
+    {
+      "batchId": "05-clinical",
+      "candidateSha256": "65a46a073a465963807950e6c12f36e2e47d3b39066725d3f3803922edf69f7d",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Turkish (Türkçe), polite/formal (Siz); concise functional UI labels and singular unit labels per Turkish convention",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "trauma_010",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: English specifies 'when the crash occurred' while Danish uses 'da ulykken skete' ('when the accident occurred'). Translated following canonical English as 'Çarpışma meydana geldiğinde bir aracın içinde miydiniz?'."
+        },
+        {
+          "entryId": "psych_005_voices",
+          "type": "terminology_adaptation",
+          "explanation": "Lexical distinction note: Turkish 'ses' covers both English 'sound' and 'voice'. Translated as 'konuşma sesleri' ('speaking voices') to keep auditory verbal hallucinations strictly distinct from non-verbal 'sesler' in psych_005_sounds."
+        },
+        {
+          "entryId": "psych_016",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: English asks 'receiving care from a mental health professional' while Danish asks 'i kontakt med en psykiatrisk behandler' ('in contact with a psychiatric practitioner'). Translated following canonical English as 'Şu anda bir ruh sağlığı uzmanından bakım alıyor musunuz?'."
+        }
+      ]
+    },
+    {
+      "batchId": "06-clinical",
+      "candidateSha256": "7c2c9844c5595e843d1dda4b0ce0be1331221e406c038ce4f5ce676c75b5bed2",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Turkish (Türkçe), polite/formal (Siz); concise functional UI labels and singular unit labels per Turkish convention",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "witness_010",
+          "type": "terminology_adaptation",
+          "explanation": "Terminology adaptation: English uses the acronym 'CPR' while Danish uses 'hjertelungeredning' ('heart-lung resuscitation'). Translated as 'kalp-akciğer canlandırması (CPR)' to ensure comprehensibility for both lay bystanders and trained responders."
+        },
+        {
+          "entryId": "exam_026",
+          "type": "terminology_adaptation",
+          "explanation": "Lexical distinction note: Turkish 'parmak' refers to both fingers and toes, so 'el parmaklarınızı' ('fingers of your hands') is used here alongside 'ayak parmaklarınızı' ('toes') in exam_025 to maintain unambiguous anatomical clarity."
+        }
+      ]
+    }
+  ],
+  "aiReview": {
+    "reviewer": {
+      "provider": "OpenAI",
+      "humanReviewed": false,
+      "clinicalValidation": false
+    },
+    "scope": "Complete AI semantic entry and issue review; source/candidate provenance preserved. Independent human/clinical validation incomplete.",
+    "corrections": [],
+    "issueDecisions": [
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 0,
+        "entryId": "ui:system",
+        "originalIssue": {
+          "entryId": "ui:system",
+          "type": "source_discrepancy",
+          "explanation": "Minor source wording difference: English uses 'System' while Danish uses 'Følg system' ('Follow system'). Translated following canonical English as concise UI label 'Sistem'."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete wording: it preserves canonical English meaning, scope and polarity; the Danish co-reference does not require replacing it.",
+        "rationale": "Retain this concrete wording: it preserves canonical English meaning, scope and polarity; the Danish co-reference does not require replacing it.",
+        "literalDisplay": "Sistem",
+        "finalDisplayedText": "Sistem",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 0,
+        "entryId": "ui:merge",
+        "originalIssue": {
+          "entryId": "ui:merge",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: English uses 'Merge answers' while Danish uses 'Tilføj svar' ('Add answers'). Translated following canonical English as 'Yanıtları birleştir'."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete wording: it preserves canonical English meaning, scope and polarity; the Danish co-reference does not require replacing it.",
+        "rationale": "Retain this concrete wording: it preserves canonical English meaning, scope and polarity; the Danish co-reference does not require replacing it.",
+        "literalDisplay": "Yanıtları birleştir",
+        "finalDisplayedText": "Yanıtları birleştir",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 1,
+        "entryId": "ui:importWarning",
+        "originalIssue": {
+          "entryId": "ui:importWarning",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English refers to 'Conflicting event IDs' while Danish refers to 'Modstridende svar-id'er' ('Conflicting answer IDs', matching ui:conflict). Translated following canonical English as 'Çakışan olay kimlikleri'."
+        },
+        "decision": "accept",
+        "reason": "Retain the full patient-match and replacement warning; the event-ID clause follows canonical English, while ui:conflict separately concerns answer IDs.",
+        "rationale": "Retain the full patient-match and replacement warning; the event-ID clause follows canonical English, while ui:conflict separately concerns answer IDs.",
+        "literalDisplay": "Bu yanıtların aynı hastaya ait olduğunu doğrulayın. Değiştirme mevcut yanıtları temizler. Çakışan olay kimlikleri birleştirilemez.",
+        "finalDisplayedText": "Bu yanıtların aynı hastaya ait olduğunu doğrulayın. Değiştirme mevcut yanıtları temizler. Çakışan olay kimlikleri birleştirilemez.",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 2,
+        "entryId": "navigation:toxic",
+        "originalIssue": {
+          "entryId": "navigation:toxic",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English 'Substances' is broader (may include toxins, chemicals, medications, or intoxicants) whereas Danish 'Rusmidler' specifically denotes intoxicants/recreational substances. Translated following canonical English as 'Maddeler'."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete wording: it preserves canonical English meaning, scope and polarity; the Danish co-reference does not require replacing it.",
+        "rationale": "Retain this concrete wording: it preserves canonical English meaning, scope and polarity; the Danish co-reference does not require replacing it.",
+        "literalDisplay": "Maddeler",
+        "finalDisplayedText": "Maddeler",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 3,
+        "entryId": "group:ABCDE.D",
+        "originalIssue": {
+          "entryId": "group:ABCDE.D",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy and clinical terminology note: English uses the ABCDE mnemonic term 'Disability' while Danish uses 'Bevidsthed' ('Consciousness'). Translated using the standard Turkish ABCDE clinical heading 'Nörolojik durum' rather than a literal word for physical disability."
+        },
+        "decision": "accept",
+        "reason": "Retain the neurological-status meaning of ABCDE Disability rather than the unrelated everyday sense of physical disability.",
+        "rationale": "Retain the neurological-status meaning of ABCDE Disability rather than the unrelated everyday sense of physical disability.",
+        "literalDisplay": "D  Nörolojik durum",
+        "finalDisplayedText": "D  Nörolojik durum",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation."
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 0,
+        "entryId": "group:OTHER.care_preferences",
+        "originalIssue": {
+          "entryId": "group:OTHER.care_preferences",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: English uses 'Care preferences' while Danish uses 'Ønsker til behandling' ('Treatment preferences'). Translated following canonical English as 'Bakım tercihleri'."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete wording: it preserves canonical English meaning, scope and polarity; the Danish co-reference does not require replacing it.",
+        "rationale": "Retain this concrete wording: it preserves canonical English meaning, scope and polarity; the Danish co-reference does not require replacing it.",
+        "literalDisplay": "Bakım tercihleri",
+        "finalDisplayedText": "Bakım tercihleri",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation."
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 1,
+        "entryId": "group:OTHER.safety",
+        "originalIssue": {
+          "entryId": "group:OTHER.safety",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English uses 'Safety' while Danish uses 'Tryghed' ('Sense of security / reassurance'). Translated following canonical English as 'Güvenlik', matching navigation:safety."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete wording: it preserves canonical English meaning, scope and polarity; the Danish co-reference does not require replacing it.",
+        "rationale": "Retain this concrete wording: it preserves canonical English meaning, scope and polarity; the Danish co-reference does not require replacing it.",
+        "literalDisplay": "Güvenlik",
+        "finalDisplayedText": "Güvenlik",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 0,
+        "entryId": "general_001",
+        "originalIssue": {
+          "entryId": "general_001",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English uses 'unwell' while Danish uses 'syg' ('sick/ill'). Translated following canonical English with positive polarity ('Kendinizi rahatsız hissediyor musunuz?') to avoid Yes/No ambiguity inherent in negative Turkish questions."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete wording: it preserves canonical English meaning, scope and polarity; the Danish co-reference does not require replacing it.",
+        "rationale": "Retain this concrete wording: it preserves canonical English meaning, scope and polarity; the Danish co-reference does not require replacing it.",
+        "literalDisplay": "Kendinizi rahatsız hissediyor musunuz?",
+        "finalDisplayedText": "Kendinizi rahatsız hissediyor musunuz?",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 1,
+        "entryId": "pain_023",
+        "originalIssue": {
+          "entryId": "pain_023",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: English asks 'sharp or stabbing' while Danish asks only 'stikkende' ('stabbing/pricking'). Translated following canonical English as 'Ağrı keskin veya saplanır gibi mi?'."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete wording: it preserves canonical English meaning, scope and polarity; the Danish co-reference does not require replacing it.",
+        "rationale": "Retain this concrete wording: it preserves canonical English meaning, scope and polarity; the Danish co-reference does not require replacing it.",
+        "literalDisplay": "Ağrı keskin veya saplanır gibi mi?",
+        "finalDisplayedText": "Ağrı keskin veya saplanır gibi mi?",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 0,
+        "entryId": "lungs_014",
+        "originalIssue": {
+          "entryId": "lungs_014",
+          "type": "terminology_adaptation",
+          "explanation": "English spells out 'chronic obstructive pulmonary disease (COPD)' while Danish uses only the localized acronym 'KOL'. Translated using the standard Turkish clinical name and acronym 'kronik obstrüktif akciğer hastalığı (KOAH)'."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "Size kronik obstrüktif akciğer hastalığı (KOAH) tanısı konuldu mu?",
+        "finalDisplayedText": "Size kronik obstrüktif akciğer hastalığı (KOAH) tanısı konuldu mu?",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 1,
+        "entryId": "abdomen_011",
+        "originalIssue": {
+          "entryId": "abdomen_011",
+          "type": "source_discrepancy",
+          "explanation": "Minor tense difference: English uses present perfect 'Have you had diarrhoea?' while Danish uses present tense 'Har du diarré?'. Translated following canonical English as 'İshal oldunuz mu?'."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete wording: it preserves canonical English meaning, scope and polarity; the Danish co-reference does not require replacing it.",
+        "rationale": "Retain this concrete wording: it preserves canonical English meaning, scope and polarity; the Danish co-reference does not require replacing it.",
+        "literalDisplay": "İshal oldunuz mu?",
+        "finalDisplayedText": "İshal oldunuz mu?",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 0,
+        "entryId": "urinary_003",
+        "originalIssue": {
+          "entryId": "urinary_003",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: English asks 'Have you seen blood in your urine?' (patient-observed) while Danish asks 'Har du blod i urinen?' ('Do you have blood in your urine?'). Translated following canonical English as 'İdrarınızda kan gördünüz mü?'."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete wording: it preserves canonical English meaning, scope and polarity; the Danish co-reference does not require replacing it.",
+        "rationale": "Retain this concrete wording: it preserves canonical English meaning, scope and polarity; the Danish co-reference does not require replacing it.",
+        "literalDisplay": "İdrarınızda kan gördünüz mü?",
+        "finalDisplayedText": "İdrarınızda kan gördünüz mü?",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 1,
+        "entryId": "allergy_004",
+        "originalIssue": {
+          "entryId": "allergy_004",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: English uses the common name 'aspirin' while Danish uses the chemical name 'acetylsalicylsyre'. Translated following canonical English as 'Aspirine alerjiniz var mı?'."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete wording: it preserves canonical English meaning, scope and polarity; the Danish co-reference does not require replacing it.",
+        "rationale": "Retain this concrete wording: it preserves canonical English meaning, scope and polarity; the Danish co-reference does not require replacing it.",
+        "literalDisplay": "Aspirine alerjiniz var mı?",
+        "finalDisplayedText": "Aspirine alerjiniz var mı?",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 0,
+        "entryId": "medication_004",
+        "originalIssue": {
+          "entryId": "medication_004",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English uses 'medication to reduce blood clotting' while Danish uses 'blodfortyndende medicin' ('blood-thinning medication'). Translated following canonical English as 'Kanın pıhtılaşmasını azaltan ilaç kullanıyor musunuz?'."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete wording: it preserves canonical English meaning, scope and polarity; the Danish co-reference does not require replacing it.",
+        "rationale": "Retain this concrete wording: it preserves canonical English meaning, scope and polarity; the Danish co-reference does not require replacing it.",
+        "literalDisplay": "Kanın pıhtılaşmasını azaltan ilaç kullanıyor musunuz?",
+        "finalDisplayedText": "Kanın pıhtılaşmasını azaltan ilaç kullanıyor musunuz?",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 1,
+        "entryId": "medication_014",
+        "originalIssue": {
+          "entryId": "medication_014",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English uses 'missed' while Danish uses 'glemt at tage' ('forgotten to take'). Translated following canonical English as 'atladınız mı?' to cover missed doses regardless of reason."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete wording: it preserves canonical English meaning, scope and polarity; the Danish co-reference does not require replacing it.",
+        "rationale": "Retain this concrete wording: it preserves canonical English meaning, scope and polarity; the Danish co-reference does not require replacing it.",
+        "literalDisplay": "Her zamanki ilaçlarınızdan herhangi birini atladınız mı?",
+        "finalDisplayedText": "Her zamanki ilaçlarınızdan herhangi birini atladınız mı?",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 2,
+        "entryId": "intake_008",
+        "originalIssue": {
+          "entryId": "intake_008",
+          "type": "ambiguity",
+          "explanation": "Cultural/lexical ambiguity: Turkish 'oruç tutmak' primarily denotes religious or intentional fasting, whereas pre-procedure/clinical fasting is typically expressed as 'aç kalmak'. Translated as 'Oruç tuttunuz mu?'; clinical reviewers may want to verify intended scope."
+        },
+        "decision": "accept",
+        "reason": "Retain this established fasting expression as the concrete displayed question. No religious purpose is added to the displayed text; procedural comprehension remains unvalidated.",
+        "rationale": "Retain this established fasting expression as the concrete displayed question. No religious purpose is added to the displayed text; procedural comprehension remains unvalidated.",
+        "literalDisplay": "Oruç tuttunuz mu?",
+        "finalDisplayedText": "Oruç tuttunuz mu?",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 3,
+        "entryId": "events_013",
+        "originalIssue": {
+          "entryId": "events_013",
+          "type": "terminology_adaptation",
+          "explanation": "Lexical scope adaptation: In everyday Turkish, 'tütün' alone often means loose/rolled tobacco as distinct from packaged cigarettes ('sigara'). Translated as 'Sigara veya tütün içiyor musunuz?' to preserve the exact semantic scope of English 'smoke tobacco' and prevent false negatives from cigarette smokers."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "Sigara veya tütün içiyor musunuz?",
+        "finalDisplayedText": "Sigara veya tütün içiyor musunuz?",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 4,
+        "entryId": "events_014",
+        "originalIssue": {
+          "entryId": "events_014",
+          "type": "terminology_adaptation",
+          "explanation": "Lexical scope adaptation matching events_013: Translated as 'Geçmişte sigara veya tütün içtiniz mi?' so cigarette smokers do not exclude themselves when asked about smoking tobacco."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "Geçmişte sigara veya tütün içtiniz mi?",
+        "finalDisplayedText": "Geçmişte sigara veya tütün içtiniz mi?",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 0,
+        "entryId": "trauma_010",
+        "originalIssue": {
+          "entryId": "trauma_010",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: English specifies 'when the crash occurred' while Danish uses 'da ulykken skete' ('when the accident occurred'). Translated following canonical English as 'Çarpışma meydana geldiğinde bir aracın içinde miydiniz?'."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete wording: it preserves canonical English meaning, scope and polarity; the Danish co-reference does not require replacing it.",
+        "rationale": "Retain this concrete wording: it preserves canonical English meaning, scope and polarity; the Danish co-reference does not require replacing it.",
+        "literalDisplay": "Çarpışma meydana geldiğinde bir aracın içinde miydiniz?",
+        "finalDisplayedText": "Çarpışma meydana geldiğinde bir aracın içinde miydiniz?",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 1,
+        "entryId": "psych_005_voices",
+        "originalIssue": {
+          "entryId": "psych_005_voices",
+          "type": "terminology_adaptation",
+          "explanation": "Lexical distinction note: Turkish 'ses' covers both English 'sound' and 'voice'. Translated as 'konuşma sesleri' ('speaking voices') to keep auditory verbal hallucinations strictly distinct from non-verbal 'sesler' in psych_005_sounds."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "Başka insanların duymadığı konuşma sesleri duyuyor musunuz?",
+        "finalDisplayedText": "Başka insanların duymadığı konuşma sesleri duyuyor musunuz?",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 2,
+        "entryId": "psych_016",
+        "originalIssue": {
+          "entryId": "psych_016",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: English asks 'receiving care from a mental health professional' while Danish asks 'i kontakt med en psykiatrisk behandler' ('in contact with a psychiatric practitioner'). Translated following canonical English as 'Şu anda bir ruh sağlığı uzmanından bakım alıyor musunuz?'."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete wording: it preserves canonical English meaning, scope and polarity; the Danish co-reference does not require replacing it.",
+        "rationale": "Retain this concrete wording: it preserves canonical English meaning, scope and polarity; the Danish co-reference does not require replacing it.",
+        "literalDisplay": "Şu anda bir ruh sağlığı uzmanından bakım alıyor musunuz?",
+        "finalDisplayedText": "Şu anda bir ruh sağlığı uzmanından bakım alıyor musunuz?",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation."
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 0,
+        "entryId": "witness_010",
+        "originalIssue": {
+          "entryId": "witness_010",
+          "type": "terminology_adaptation",
+          "explanation": "Terminology adaptation: English uses the acronym 'CPR' while Danish uses 'hjertelungeredning' ('heart-lung resuscitation'). Translated as 'kalp-akciğer canlandırması (CPR)' to ensure comprehensibility for both lay bystanders and trained responders."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "Bu kişiye kalp-akciğer canlandırması (CPR) yapan oldu mu?",
+        "finalDisplayedText": "Bu kişiye kalp-akciğer canlandırması (CPR) yapan oldu mu?",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation."
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 1,
+        "entryId": "exam_026",
+        "originalIssue": {
+          "entryId": "exam_026",
+          "type": "terminology_adaptation",
+          "explanation": "Lexical distinction note: Turkish 'parmak' refers to both fingers and toes, so 'el parmaklarınızı' ('fingers of your hands') is used here alongside 'ayak parmaklarınızı' ('toes') in exam_025 to maintain unambiguous anatomical clarity."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "Yapabiliyorsanız el parmaklarınızı hareket ettirin.",
+        "finalDisplayedText": "Yapabiliyorsanız el parmaklarınızı hareket ettirin.",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation."
+      }
+    ],
+    "residualUncertainty": [
+      "Oruç tuttunuz mu? is retained as the concrete fasting question. It is an established fasting expression but can evoke religious fasting; nonreligious procedural comprehension remains untested.",
+      "ABCDE Exposure and medical terminology have no human or clinical validation in this pass."
+    ],
+    "displayDecisionDate": "2026-11-30",
+    "displayDecision": "Use reviewed wording without inline uncertainty markers; internal limitations retained."
+  },
+  "additionalCopy": {
+    "provider": "OpenAI",
+    "humanReviewed": false,
+    "clinicalValidation": false,
+    "date": "2026-11-28",
+    "keys": [
+      "aboutPurpose",
+      "aboutTranslations",
+      "noResults",
+      "introLanguage",
+      "introExplanation",
+      "introLanguageName"
+    ]
+  }
+}

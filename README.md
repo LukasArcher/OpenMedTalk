@@ -6,7 +6,9 @@
 
 An open-source, offline-first, fixed-phrase communication aid for acute healthcare across languages and countries. The official application is intended to remain free, without advertising or subscriptions.
 
-**Status: mobile implementation and clinical content draft. Not for patient use.** The internal mobile app uses unreviewed English/Danish source content and a German AI-generated development translation. No clinical validation or public release is represented by this repository.
+**Status: Android software candidate for maintainer testing; store packaging and iOS deferred.** The app offers 44 languages: English/Danish source plus 42 complete AI-generated target sets with recorded AI review and display decisions. Greenlandic is archived pending reliable manual translation. AI origin and incomplete independent linguistic/clinical validation remain explicit on About; ordinary workflows contain no internal review badges. No human clinical approval or store publication is claimed.
+
+Language selection includes an offline country map with pan/zoom, localized country search and explicit language choices.
 
 For local setup, versioned content updates and internal testing, see [Mobile development](docs/MOBILE-DEVELOPMENT.md). Actual test results and remaining checks are recorded in [Implementation progress](docs/IMPLEMENTATION.md).
 

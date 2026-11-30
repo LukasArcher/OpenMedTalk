@@ -1,0 +1,1512 @@
+{
+  "version": "1.0.0-draft",
+  "locale": "ps",
+  "status": "ai_generated",
+  "sourceHash": "b78a5847631a11e09b4651ea5300d7541b89a65fce37a964e22419c6756b3467",
+  "translatedSourceHash": "19438fbaedc1b64005046613c87317e5e1afbabb19777ea02242fcf99b81ca2e",
+  "humanReviewed": false,
+  "clinicalValidation": false,
+  "batches": [
+    {
+      "batchId": "00-shared-01",
+      "candidateSha256": "76a3a7b5d8c1b689e7fa24bff02bc8ebdc61baecd90c7dbd48d35def2d94c8bf",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Pashto (پښتو) in Pashto Arabic script (RTL), respectful polite register (تاسو), plain patient-facing clinical and UI language",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "patient:/responseTypes/body/regions/8/label",
+          "type": "terminology_uncertainty",
+          "explanation": "حوصله is the standard Pashto anatomical term for pelvis, but in everyday Pashto it is homonymous with 'patience'; native Pashto clinical review is recommended to confirm patient-facing clarity on the body diagram."
+        },
+        {
+          "entryId": "patient:/responseTypes/body/regions/9/label",
+          "type": "terminology_uncertainty",
+          "explanation": "Pashto lacks a single universally uniform lay noun for 'groin'; د ورانه بېخ ('base/root of the thigh') was used as a plain patient-facing term rather than the formal clinical loanword مغبن. Native Pashto clinician review is recommended."
+        },
+        {
+          "entryId": "patient:/responseTypes/body/regions/16/label",
+          "type": "terminology_uncertainty",
+          "explanation": "Pashto lacks a single unambiguous lay word for external 'hip' distinct from thigh or buttock; د ښي ورانه بند ('right hip [joint]') was used and should be verified by a native Pashto clinician."
+        },
+        {
+          "entryId": "patient:/responseTypes/body/regions/19/label",
+          "type": "terminology_uncertainty",
+          "explanation": "لېنګی ('lower leg / shank') was used rather than پنډۍ ('calf'); dialectal preference for 'lower leg' should be verified by a native Pashto clinician."
+        },
+        {
+          "entryId": "patient:/responseTypes/body/regions/28/label",
+          "type": "terminology_uncertainty",
+          "explanation": "Pashto lacks a single unambiguous lay word for external 'hip' distinct from thigh or buttock; د کیڼ ورانه بند ('left hip [joint]') was used and should be verified by a native Pashto clinician."
+        },
+        {
+          "entryId": "patient:/responseTypes/body/regions/31/label",
+          "type": "terminology_uncertainty",
+          "explanation": "لېنګی ('lower leg / shank') was used rather than پنډۍ ('calf'); dialectal preference for 'lower leg' should be verified by a native Pashto clinician."
+        },
+        {
+          "entryId": "patient:/commonNonanswers/0/label",
+          "type": "terminology_note",
+          "explanation": "In colloquial Pashto, نه پوهېږم can mean either 'do not know' or 'do not understand'; راته معلومه نه ده ('not known to me', speaker-gender-neutral) was used for 'Do not know' to keep it strictly distinct from نه پرې پوهېږم ('Do not understand')."
+        },
+        {
+          "entryId": "ui:system",
+          "type": "source_discrepancy",
+          "explanation": "Canonical English is 'System', whereas Danish co-reference is 'Følg system' ('Follow system'). Translated concisely from canonical English as سیسټم."
+        },
+        {
+          "entryId": "ui:unknown",
+          "type": "terminology_note",
+          "explanation": "Translated as راته معلومه نه ده (matching patient:/commonNonanswers/0/label) to remain speaker-gender-neutral and strictly distinct from ui:not_understood (نه پرې پوهېږم)."
+        }
+      ]
+    },
+    {
+      "batchId": "00-shared-02",
+      "candidateSha256": "c5efdb74f035c88712ed8341ec4c7be73d9a71e9d47987a67de46dbcfc653401",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Pashto (پښتو) in Pashto Arabic script (RTL), respectful polite register (تاسو), plain patient-facing clinical and UI language",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "ui:merge",
+          "type": "source_discrepancy",
+          "explanation": "Canonical English is 'Merge answers', while Danish co-reference is 'Tilføj svar' ('Add answers'). Translated from canonical English as ځوابونه یوځای کړئ."
+        },
+        {
+          "entryId": "ui:importWarning",
+          "type": "source_discrepancy",
+          "explanation": "Canonical English refers to 'Conflicting event IDs', while Danish co-reference refers to 'Modstridende svar-id'er' ('Conflicting answer IDs'). Translated from canonical English as د پېښو متضاد پېژندونه."
+        },
+        {
+          "entryId": "ui:transferError",
+          "type": "source_discrepancy",
+          "explanation": "Canonical English ends with 'scan a different transfer', while Danish co-reference says 'scanne et andet forløb' ('scan a different session'). Translated from canonical English as بل انتقال."
+        },
+        {
+          "entryId": "navigation:limbs",
+          "type": "terminology_uncertainty",
+          "explanation": "اطراف ('limbs/extremities') is standard medical Pashto to avoid the ambiguity of غړي ('organs/members/limbs'); native Pashto clinical review is recommended for patient-facing comprehension."
+        },
+        {
+          "entryId": "navigation:toxic",
+          "type": "source_discrepancy",
+          "explanation": "Canonical English is 'Substances' while Danish co-reference is 'Rusmidler' ('Intoxicants/drugs'). Translated as نشه‌يي توکي matching the emergency-medicine intoxicants sense; native clinical review is recommended if non-intoxicating poisons are also intended."
+        },
+        {
+          "entryId": "group:ABCDE.D",
+          "type": "terminology_uncertainty",
+          "explanation": "Canonical English uses the ABCDE mnemonic term 'Disability' (neurological status/deficit), whereas Danish co-reference uses 'Bevidsthed' ('Consciousness'). Translated clinically as عصبي حالت ('Neurological status') rather than literal معلولیت ('physical disability') to avoid clinical mistranslation; native Pashto emergency-clinician review is recommended."
+        },
+        {
+          "entryId": "group:ABCDE.E",
+          "type": "terminology_uncertainty",
+          "explanation": "ABCDE 'Exposure' encompasses both uncovering the body for inspection and environmental exposure; translated literally and politely as مخامختیا ('Exposure'), and recommended for native Pashto emergency-clinician review."
+        }
+      ]
+    },
+    {
+      "batchId": "00-shared-03",
+      "candidateSha256": "7b5525a403aed0d9207818586ff33507b537e309c9888979ed7c2c072b138ee3",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Pashto (پښتو) in Pashto Arabic script (RTL), respectful polite register (تاسو), plain patient-facing clinical and UI language",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "group:SAMPLER.L",
+          "type": "terminology_note",
+          "explanation": "Pashto lacks a single concise noun for oral 'intake' that does not overlap with 'expense/cost' (مصرف); translated as وروستی خوراک او څښاک ('last food and drink') for clinical clarity. Native clinician review is recommended."
+        },
+        {
+          "entryId": "group:OPQRST.P",
+          "type": "terminology_uncertainty",
+          "explanation": "OPQRST 'Provocation' translated clinically as تحریکوونکي عوامل ('provoking factors'); native Pashto emergency-clinician review is recommended to confirm preferred clinical shorthand."
+        }
+      ]
+    },
+    {
+      "batchId": "01-clinical",
+      "candidateSha256": "8ea91b7f7b300a28f1e4f066dc49f2d55bfe8ec590d3a4ad74601b0581ce9da5",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Pashto (پښتو) in Pashto Arabic script (RTL), respectful polite register (تاسو), plain patient-facing clinical and UI language",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "intro_003",
+          "type": "gender_agreement_note",
+          "explanation": "Pashto distinguishes grammatical gender for professions (ډاکټر masculine, ډاکټره feminine). The unmarked form ډاکټر was used; female clinicians would use ډاکټره."
+        },
+        {
+          "entryId": "intro_004",
+          "type": "gender_agreement_note",
+          "explanation": "Pashto distinguishes grammatical gender for professions (نرس masculine, نرسه feminine). The unmarked form نرس was used; female nurses would use نرسه."
+        },
+        {
+          "entryId": "pain_010",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'in episodes' as په دورو کې ('in episodes/bouts'); native Pashto clinical review is recommended to confirm whether په دورو کې or په حملو کې is preferred for patient comprehension."
+        },
+        {
+          "entryId": "pain_011",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'episode' as دوره to stay consistent with pain_010; native Pashto clinical review is recommended."
+        },
+        {
+          "entryId": "pain_023",
+          "type": "source_discrepancy",
+          "explanation": "Canonical English asks 'sharp or stabbing', while Danish co-reference asks only 'stikkende' ('stabbing/pricking'). Translated from canonical English as تېز یا نېش وهونکی."
+        },
+        {
+          "entryId": "pain_026",
+          "type": "terminology_uncertainty",
+          "explanation": "Pashto does not have a single universal lay equivalent for 'cramping' covering both muscular and visceral pain; د راټولېدو په څېر ('like tightening/contracting') was used and should be reviewed by a native Pashto clinician."
+        },
+        {
+          "entryId": "airway_009",
+          "type": "terminology_uncertainty",
+          "explanation": "غږ کښېناستلی ('hoarse voice') is standard Pashto, though dialectal alternatives such as غږ ناست or غږ بند شوی exist; native Pashto clinical review is recommended."
+        }
+      ]
+    },
+    {
+      "batchId": "02-clinical",
+      "candidateSha256": "f3e7a20de745818a743dd222d237f18f4584bbcd0208aecd8d84038ad17d3ad3",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Pashto (پښتو) in Pashto Arabic script (RTL), respectful polite register (تاسو), plain patient-facing clinical and UI language",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "heart_010",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'heart failure' as د زړه ناکامي; clinical regional variants such as د زړه عدم کفایه also exist. Native Pashto clinician review is recommended."
+        },
+        {
+          "entryId": "heart_013",
+          "type": "terminology_uncertainty",
+          "explanation": "Used the clinical loanword پیس‌مېکر ('pacemaker'); native Pashto clinical review is recommended to confirm whether patient-facing comprehension requires additional plain wording."
+        },
+        {
+          "entryId": "heart_014",
+          "type": "terminology_uncertainty",
+          "explanation": "Used the clinical loanword ډیفیبریلېټر ('implanted defibrillator': په بدن کې اېښودل شوی ډیفیبریلېټر); native Pashto clinical review is recommended."
+        },
+        {
+          "entryId": "heart_015",
+          "type": "terminology_uncertainty",
+          "explanation": "Used په بدن کې اېښودل شوی ډیفیبریلېټر consistent with heart_014; native Pashto clinical review is recommended."
+        },
+        {
+          "entryId": "lungs_013",
+          "type": "terminology_note",
+          "explanation": "Used استما ('asthma') rather than سالنډي to maintain a strict clinical distinction from 'shortness of breath' (ساه‌لنډي). Native Pashto clinical review is recommended."
+        },
+        {
+          "entryId": "lungs_014",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'chronic obstructive pulmonary disease (COPD)' as د سږو مزمنه بندوونکې ناروغي (COPD), preserving the English acronym COPD verbatim; native Pashto clinical review is recommended."
+        },
+        {
+          "entryId": "neuro_011",
+          "type": "terminology_uncertainty",
+          "explanation": "Pashto lacks a single uniform cross-dialect noun for 'tingling'; translated descriptively as د ستنو د چوخېدو په څېر احساس ('pins-and-needles sensation'). Native Pashto clinical review is recommended."
+        },
+        {
+          "entryId": "neuro_020",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'seizure' as د اختلاج حمله to keep it distinct from 'epilepsy' (مرګی in neuro_024); regional Pashto terms such as تشنج or فټ also exist and should be verified by a native clinician."
+        },
+        {
+          "entryId": "abdomen_005",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'bloated' as پوف شوې to distinguish gas bloating from general swelling (پړسېدلې); native Pashto clinical review is recommended for regional comprehension."
+        },
+        {
+          "entryId": "abdomen_010",
+          "type": "cultural_comprehension_note",
+          "explanation": "Preserved the source 'coffee grounds' imagery as د قهوې پاتې شوني; note that ground coffee residue may be less familiar culturally to some Pashto-speaking patients, so native clinical review is recommended."
+        }
+      ]
+    },
+    {
+      "batchId": "03-clinical",
+      "candidateSha256": "b5cb7ef3d4c34e898657e22d7bf751ce2d88ac9c162d20e7ceb429bd308d3175",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Pashto (پښتو) in Pashto Arabic script (RTL), respectful polite register (تاسو), plain patient-facing clinical and UI language",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "abdomen_023",
+          "type": "terminology_uncertainty",
+          "explanation": "Used فتق (standard medical Pashto in Afghanistan); in Pakistan/KP, the English loanword هرنیا is also widely used. Native Pashto clinician review is recommended."
+        },
+        {
+          "entryId": "urinary_010",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'urinary catheter' as د ادرارو نل ('urine tube') for plain patient-facing clarity rather than the loanword کیتیټر; native clinical review is recommended."
+        },
+        {
+          "entryId": "urinary_013",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'scrotum' politely and anatomically as د خصیو کڅوړه; native Pashto clinical review is recommended to confirm lay comprehension."
+        },
+        {
+          "entryId": "urinary_015",
+          "type": "terminology_uncertainty",
+          "explanation": "Used standard polite clinical Pashto مهبل ('vagina'); native Pashto clinician/midwife review is recommended to confirm lay patient comprehension."
+        },
+        {
+          "entryId": "urinary_016",
+          "type": "terminology_uncertainty",
+          "explanation": "Used مهبل ('vagina') and میاشتنۍ دوره ('menstrual period'); native Pashto clinician/midwife review is recommended."
+        },
+        {
+          "entryId": "pregnancy_011",
+          "type": "terminology_note",
+          "explanation": "Translated 'contractions' as د زېږون دردونه ('labor pains/contractions') for plain patient-facing clarity rather than formal انقباضات; native Pashto midwife/clinician review is recommended."
+        },
+        {
+          "entryId": "pregnancy_014",
+          "type": "terminology_note",
+          "explanation": "Translated 'waters' / 'amniotic fluid' (here and in pregnancy_015, pregnancy_016_green, pregnancy_016_brown) as د ماشوم اوبه ('the baby's water') for plain patient-facing comprehension; native Pashto midwife/clinician review is recommended."
+        },
+        {
+          "entryId": "pregnancy_021",
+          "type": "terminology_uncertainty",
+          "explanation": "Used اختلاطات ('complications'), which is standard clinical Pashto; native Pashto clinical review is recommended to confirm lay comprehension."
+        },
+        {
+          "entryId": "back_010",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'slipped disc' as د ملا د ډیسک ښویېدنه; native Pashto clinical review is recommended to confirm patient-facing recognition."
+        },
+        {
+          "entryId": "skin_001",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'rash' as د پوستکي دانې ('skin eruptions/rash'); native Pashto clinical review is recommended to confirm regional preference."
+        },
+        {
+          "entryId": "skin_010",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'rash' as د پوستکي دانې consistent with skin_001; native Pashto clinical review is recommended."
+        }
+      ]
+    },
+    {
+      "batchId": "04-clinical",
+      "candidateSha256": "cdf0918e9f81e737dad34c6482bc6fdd6363fd8a30a7284fba12f491c3b58f05",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Pashto (پښتو) in Pashto Arabic script (RTL), respectful polite register (تاسو), plain patient-facing clinical and UI language",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "allergy_010",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'adrenaline auto-injector' as د اډرینالین اتومات پیچکاري (consistent across allergy_010, allergy_011, allergy_012); native Pashto clinical review is recommended to confirm whether د اډرینالین قلم ('adrenaline pen') is better understood."
+        },
+        {
+          "entryId": "medication_010",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'depression' as ژور خپګان ('clinical/deep depression') to distinguish it from everyday sadness (خپګان); native Pashto clinical review is recommended."
+        },
+        {
+          "entryId": "medication_011",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'makes you sleepy or sedated' as تاسو ته خوب درولي یا مو آراموي; native Pashto clinical review is recommended to confirm plain comprehension of 'sedated'."
+        },
+        {
+          "entryId": "medication_014",
+          "type": "source_discrepancy",
+          "explanation": "Canonical English asks 'missed' whereas Danish co-reference asks 'glemt' ('forgotten'). Translated from canonical English as پاتې شوي دي ('missed/left out') without narrowing to forgetting."
+        },
+        {
+          "entryId": "intake_008",
+          "type": "cultural_comprehension_note",
+          "explanation": "Translated 'fasting' as روژه نیولې ده, which is the standard Pashto term for fasting but strongly associated with religious fasting; native clinical review is recommended if non-religious/pre-procedural fasting needs distinction."
+        }
+      ]
+    },
+    {
+      "batchId": "05-clinical",
+      "candidateSha256": "dd44208217a2b84e66c12cc512e10e019700582808fb073677c36ca78c81dbbd",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Pashto (پښتو) in Pashto Arabic script (RTL), respectful polite register (تاسو), plain patient-facing clinical and UI language",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "trauma_016",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'stabbed with a sharp object' as په کوم تېره شي چوخ شوي یاست ('pierced/stabbed with a sharp object'); native Pashto clinical review is recommended for dialectal clarity of چوخ شوي."
+        },
+        {
+          "entryId": "psych_001",
+          "type": "terminology_uncertainty",
+          "explanation": "Used اضطراب ('anxiety') in psych_001 and psych_004 to distinguish clinical anxiety from everyday worry (اندېښنه) and sadness (خپګان); native Pashto clinical review is recommended for lay comprehension."
+        },
+        {
+          "entryId": "psych_005_voices",
+          "type": "terminology_note",
+          "explanation": "Pashto غږونه covers both 'sounds' and 'voices'; translated as د خبرو غږونه ('speaking voices') to keep psych_005_voices strictly distinct from psych_005_sounds (غږونه). Native clinical review is recommended."
+        },
+        {
+          "entryId": "psych_016",
+          "type": "source_discrepancy",
+          "explanation": "Canonical English asks 'receiving care from a mental health professional', whereas Danish co-reference asks 'i kontakt med en psykiatrisk behandler' ('in contact with a psychiatric practitioner'). Translated faithfully from canonical English."
+        },
+        {
+          "entryId": "pediatric_006",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'irritable' as ناارامه ('fussy/irritable/restless'); native Pashto pediatric clinician review is recommended."
+        },
+        {
+          "entryId": "pediatric_021_nappy",
+          "type": "terminology_note",
+          "explanation": "Used generic loanword ډایپر ('diaper/nappy') here and in pediatric_022 to avoid brand-name substitution (such as Pampers); native Pashto clinical review is recommended."
+        }
+      ]
+    },
+    {
+      "batchId": "06-clinical",
+      "candidateSha256": "becb55369a03e000f777e766594cc0fa8f4a2c3fb2d0471791f1e4af4393403f",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Pashto (پښتو) in Pashto Arabic script (RTL), respectful polite register (تاسو), plain patient-facing clinical and UI language",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "witness_010",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'CPR' as د زړه او سږو احیا (CPR), keeping the acronym CPR alongside its Pashto clinical expansion for clarity; native Pashto emergency-clinician review is recommended."
+        },
+        {
+          "entryId": "witness_011",
+          "type": "terminology_uncertainty",
+          "explanation": "Used the clinical loanword ډیفیبریلېټر ('defibrillator') consistent with heart_014 and heart_015; native Pashto clinical review is recommended to confirm bystander comprehension."
+        },
+        {
+          "entryId": "treatment_001",
+          "type": "terminology_uncertainty",
+          "explanation": "Used the clinical loanword کینولا ('cannula'); native Pashto clinical review is recommended to confirm lay patient comprehension."
+        },
+        {
+          "entryId": "treatment_010",
+          "type": "terminology_uncertainty",
+          "explanation": "Used the loanword سپلېنټ ('splint'); native Pashto clinical review is recommended to confirm whether a descriptive term such as ملاتړې تخته is preferred."
+        },
+        {
+          "entryId": "transport_001",
+          "type": "terminology_uncertainty",
+          "explanation": "Used سټرېچر ('stretcher'), widely understood in KP/Pakistan and urban Afghanistan; regional Afghan variant تسکره also exists. Native Pashto clinical review is recommended."
+        },
+        {
+          "entryId": "transport_016",
+          "type": "source_discrepancy",
+          "explanation": "Canonical English asks 'what happens next', while Danish co-reference asks 'hvad der sker nu' ('what happens now'). Translated faithfully from canonical English as وروسته څه کېږي."
+        }
+      ]
+    }
+  ],
+  "aiReview": {
+    "reviewer": {
+      "provider": "OpenAI",
+      "humanReviewed": false,
+      "clinicalValidation": false
+    },
+    "scope": "Complete AI semantic entry and issue review; source/candidate provenance preserved. Independent human/clinical validation incomplete.",
+    "corrections": [
+      {
+        "locale": "ps",
+        "entryId": "navigation:toxic",
+        "before": "نشه‌يي توکي",
+        "after": "مواد",
+        "reasons": [
+          "Final AI semantic review; see review-ps.json for rationale."
+        ]
+      }
+    ],
+    "issueDecisions": [
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 0,
+        "entryId": "patient:/responseTypes/body/regions/8/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/body/regions/8/label",
+          "type": "terminology_uncertainty",
+          "explanation": "حوصله is the standard Pashto anatomical term for pelvis, but in everyday Pashto it is homonymous with 'patience'; native Pashto clinical review is recommended to confirm patient-facing clarity on the body diagram."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "حوصله",
+        "finalDisplayedText": "حوصله",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 1,
+        "entryId": "patient:/responseTypes/body/regions/9/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/body/regions/9/label",
+          "type": "terminology_uncertainty",
+          "explanation": "Pashto lacks a single universally uniform lay noun for 'groin'; د ورانه بېخ ('base/root of the thigh') was used as a plain patient-facing term rather than the formal clinical loanword مغبن. Native Pashto clinician review is recommended."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "د ورانه بېخ",
+        "finalDisplayedText": "د ورانه بېخ",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 2,
+        "entryId": "patient:/responseTypes/body/regions/16/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/body/regions/16/label",
+          "type": "terminology_uncertainty",
+          "explanation": "Pashto lacks a single unambiguous lay word for external 'hip' distinct from thigh or buttock; د ښي ورانه بند ('right hip [joint]') was used and should be verified by a native Pashto clinician."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "د ښي ورانه بند",
+        "finalDisplayedText": "د ښي ورانه بند",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 3,
+        "entryId": "patient:/responseTypes/body/regions/19/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/body/regions/19/label",
+          "type": "terminology_uncertainty",
+          "explanation": "لېنګی ('lower leg / shank') was used rather than پنډۍ ('calf'); dialectal preference for 'lower leg' should be verified by a native Pashto clinician."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "ښی لېنګی",
+        "finalDisplayedText": "ښی لېنګی",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 4,
+        "entryId": "patient:/responseTypes/body/regions/28/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/body/regions/28/label",
+          "type": "terminology_uncertainty",
+          "explanation": "Pashto lacks a single unambiguous lay word for external 'hip' distinct from thigh or buttock; د کیڼ ورانه بند ('left hip [joint]') was used and should be verified by a native Pashto clinician."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "د کیڼ ورانه بند",
+        "finalDisplayedText": "د کیڼ ورانه بند",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 5,
+        "entryId": "patient:/responseTypes/body/regions/31/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/body/regions/31/label",
+          "type": "terminology_uncertainty",
+          "explanation": "لېنګی ('lower leg / shank') was used rather than پنډۍ ('calf'); dialectal preference for 'lower leg' should be verified by a native Pashto clinician."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "کیڼ لېنګی",
+        "finalDisplayedText": "کیڼ لېنګی",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 6,
+        "entryId": "patient:/commonNonanswers/0/label",
+        "originalIssue": {
+          "entryId": "patient:/commonNonanswers/0/label",
+          "type": "terminology_note",
+          "explanation": "In colloquial Pashto, نه پوهېږم can mean either 'do not know' or 'do not understand'; راته معلومه نه ده ('not known to me', speaker-gender-neutral) was used for 'Do not know' to keep it strictly distinct from نه پرې پوهېږم ('Do not understand')."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "راته معلومه نه ده",
+        "finalDisplayedText": "راته معلومه نه ده",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 7,
+        "entryId": "ui:system",
+        "originalIssue": {
+          "entryId": "ui:system",
+          "type": "source_discrepancy",
+          "explanation": "Canonical English is 'System', whereas Danish co-reference is 'Følg system' ('Follow system'). Translated concisely from canonical English as سیسټم."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete wording: it preserves canonical English meaning, scope and polarity; the Danish co-reference does not require replacing it.",
+        "rationale": "Retain this concrete wording: it preserves canonical English meaning, scope and polarity; the Danish co-reference does not require replacing it.",
+        "literalDisplay": "سیسټم",
+        "finalDisplayedText": "سیسټم",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation."
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 8,
+        "entryId": "ui:unknown",
+        "originalIssue": {
+          "entryId": "ui:unknown",
+          "type": "terminology_note",
+          "explanation": "Translated as راته معلومه نه ده (matching patient:/commonNonanswers/0/label) to remain speaker-gender-neutral and strictly distinct from ui:not_understood (نه پرې پوهېږم)."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "راته معلومه نه ده",
+        "finalDisplayedText": "راته معلومه نه ده",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 0,
+        "entryId": "ui:merge",
+        "originalIssue": {
+          "entryId": "ui:merge",
+          "type": "source_discrepancy",
+          "explanation": "Canonical English is 'Merge answers', while Danish co-reference is 'Tilføj svar' ('Add answers'). Translated from canonical English as ځوابونه یوځای کړئ."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete wording: it preserves canonical English meaning, scope and polarity; the Danish co-reference does not require replacing it.",
+        "rationale": "Retain this concrete wording: it preserves canonical English meaning, scope and polarity; the Danish co-reference does not require replacing it.",
+        "literalDisplay": "ځوابونه یوځای کړئ",
+        "finalDisplayedText": "ځوابونه یوځای کړئ",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 1,
+        "entryId": "ui:importWarning",
+        "originalIssue": {
+          "entryId": "ui:importWarning",
+          "type": "source_discrepancy",
+          "explanation": "Canonical English refers to 'Conflicting event IDs', while Danish co-reference refers to 'Modstridende svar-id'er' ('Conflicting answer IDs'). Translated from canonical English as د پېښو متضاد پېژندونه."
+        },
+        "decision": "accept",
+        "reason": "Retain the full patient-match and replacement warning; the event-ID clause follows canonical English, while ui:conflict separately concerns answer IDs.",
+        "rationale": "Retain the full patient-match and replacement warning; the event-ID clause follows canonical English, while ui:conflict separately concerns answer IDs.",
+        "literalDisplay": "تایید کړئ چې دا ځوابونه د همدې ناروغ اړوند دي. ځای پر ځای کول اوسني ځوابونه پاکوي. د پېښو متضاد پېژندونه نه شي یوځای کېدای.",
+        "finalDisplayedText": "تایید کړئ چې دا ځوابونه د همدې ناروغ اړوند دي. ځای پر ځای کول اوسني ځوابونه پاکوي. د پېښو متضاد پېژندونه نه شي یوځای کېدای.",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 2,
+        "entryId": "ui:transferError",
+        "originalIssue": {
+          "entryId": "ui:transferError",
+          "type": "source_discrepancy",
+          "explanation": "Canonical English ends with 'scan a different transfer', while Danish co-reference says 'scanne et andet forløb' ('scan a different session'). Translated from canonical English as بل انتقال."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete wording: it preserves canonical English meaning, scope and polarity; the Danish co-reference does not require replacing it.",
+        "rationale": "Retain this concrete wording: it preserves canonical English meaning, scope and polarity; the Danish co-reference does not require replacing it.",
+        "literalDisplay": "انتقال رد شو. نسخه، برخې او ارزښتونه وګورئ؛ د بل انتقال د سکن کولو لپاره یې بېرته تنظیم کړئ.",
+        "finalDisplayedText": "انتقال رد شو. نسخه، برخې او ارزښتونه وګورئ؛ د بل انتقال د سکن کولو لپاره یې بېرته تنظیم کړئ.",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 3,
+        "entryId": "navigation:limbs",
+        "originalIssue": {
+          "entryId": "navigation:limbs",
+          "type": "terminology_uncertainty",
+          "explanation": "اطراف ('limbs/extremities') is standard medical Pashto to avoid the ambiguity of غړي ('organs/members/limbs'); native Pashto clinical review is recommended for patient-facing comprehension."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "اطراف او بندونه",
+        "finalDisplayedText": "اطراف او بندونه",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 4,
+        "entryId": "navigation:toxic",
+        "originalIssue": {
+          "entryId": "navigation:toxic",
+          "type": "source_discrepancy",
+          "explanation": "Canonical English is 'Substances' while Danish co-reference is 'Rusmidler' ('Intoxicants/drugs'). Translated as نشه‌يي توکي matching the emergency-medicine intoxicants sense; native clinical review is recommended if non-intoxicating poisons are also intended."
+        },
+        "decision": "correct",
+        "reason": "Preserve the earlier reviewed broad substances heading; intoxicants alone excludes chemical and poison exposure.",
+        "rationale": "Preserve the earlier reviewed broad substances heading; intoxicants alone excludes chemical and poison exposure.",
+        "literalDisplay": "مواد",
+        "finalDisplayedText": "مواد",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 5,
+        "entryId": "group:ABCDE.D",
+        "originalIssue": {
+          "entryId": "group:ABCDE.D",
+          "type": "terminology_uncertainty",
+          "explanation": "Canonical English uses the ABCDE mnemonic term 'Disability' (neurological status/deficit), whereas Danish co-reference uses 'Bevidsthed' ('Consciousness'). Translated clinically as عصبي حالت ('Neurological status') rather than literal معلولیت ('physical disability') to avoid clinical mistranslation; native Pashto emergency-clinician review is recommended."
+        },
+        "decision": "accept",
+        "reason": "Retain the neurological-status meaning of ABCDE Disability rather than the unrelated everyday sense of physical disability.",
+        "rationale": "Retain the neurological-status meaning of ABCDE Disability rather than the unrelated everyday sense of physical disability.",
+        "literalDisplay": "D  عصبي حالت",
+        "finalDisplayedText": "D  عصبي حالت",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 6,
+        "entryId": "group:ABCDE.E",
+        "originalIssue": {
+          "entryId": "group:ABCDE.E",
+          "type": "terminology_uncertainty",
+          "explanation": "ABCDE 'Exposure' encompasses both uncovering the body for inspection and environmental exposure; translated literally and politely as مخامختیا ('Exposure'), and recommended for native Pashto emergency-clinician review."
+        },
+        "decision": "accept",
+        "reason": "Retain the concrete Exposure heading in its ABCDE context; the breadth of examination/environmental exposure remains an internal terminology-review concern.",
+        "rationale": "Retain the concrete Exposure heading in its ABCDE context; the breadth of examination/environmental exposure remains an internal terminology-review concern.",
+        "literalDisplay": "E  مخامختیا",
+        "finalDisplayedText": "E  مخامختیا",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 0,
+        "entryId": "group:SAMPLER.L",
+        "originalIssue": {
+          "entryId": "group:SAMPLER.L",
+          "type": "terminology_note",
+          "explanation": "Pashto lacks a single concise noun for oral 'intake' that does not overlap with 'expense/cost' (مصرف); translated as وروستی خوراک او څښاک ('last food and drink') for clinical clarity. Native clinician review is recommended."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "L  وروستی خوراک او څښاک",
+        "finalDisplayedText": "L  وروستی خوراک او څښاک",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 1,
+        "entryId": "group:OPQRST.P",
+        "originalIssue": {
+          "entryId": "group:OPQRST.P",
+          "type": "terminology_uncertainty",
+          "explanation": "OPQRST 'Provocation' translated clinically as تحریکوونکي عوامل ('provoking factors'); native Pashto emergency-clinician review is recommended to confirm preferred clinical shorthand."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "P  تحریکوونکي عوامل",
+        "finalDisplayedText": "P  تحریکوونکي عوامل",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 0,
+        "entryId": "intro_003",
+        "originalIssue": {
+          "entryId": "intro_003",
+          "type": "gender_agreement_note",
+          "explanation": "Pashto distinguishes grammatical gender for professions (ډاکټر masculine, ډاکټره feminine). The unmarked form ډاکټر was used; female clinicians would use ډاکټره."
+        },
+        "decision": "accept",
+        "reason": "Retain the concrete generic/default form without inventing speaker metadata, changing singular I to plural we, or adding alternatives to patient text.",
+        "rationale": "Retain the concrete generic/default form without inventing speaker metadata, changing singular I to plural we, or adding alternatives to patient text.",
+        "literalDisplay": "زه ډاکټر یم.",
+        "finalDisplayedText": "زه ډاکټر یم.",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 1,
+        "entryId": "intro_004",
+        "originalIssue": {
+          "entryId": "intro_004",
+          "type": "gender_agreement_note",
+          "explanation": "Pashto distinguishes grammatical gender for professions (نرس masculine, نرسه feminine). The unmarked form نرس was used; female nurses would use نرسه."
+        },
+        "decision": "accept",
+        "reason": "Retain the concrete generic/default form without inventing speaker metadata, changing singular I to plural we, or adding alternatives to patient text.",
+        "rationale": "Retain the concrete generic/default form without inventing speaker metadata, changing singular I to plural we, or adding alternatives to patient text.",
+        "literalDisplay": "زه نرس یم.",
+        "finalDisplayedText": "زه نرس یم.",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 2,
+        "entryId": "pain_010",
+        "originalIssue": {
+          "entryId": "pain_010",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'in episodes' as په دورو کې ('in episodes/bouts'); native Pashto clinical review is recommended to confirm whether په دورو کې or په حملو کې is preferred for patient comprehension."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "آیا درد په دورو کې راځي؟",
+        "finalDisplayedText": "آیا درد په دورو کې راځي؟",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 3,
+        "entryId": "pain_011",
+        "originalIssue": {
+          "entryId": "pain_011",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'episode' as دوره to stay consistent with pain_010; native Pashto clinical review is recommended."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "یوه دوره عموماً څومره وخت دوام کوي؟",
+        "finalDisplayedText": "یوه دوره عموماً څومره وخت دوام کوي؟",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 4,
+        "entryId": "pain_023",
+        "originalIssue": {
+          "entryId": "pain_023",
+          "type": "source_discrepancy",
+          "explanation": "Canonical English asks 'sharp or stabbing', while Danish co-reference asks only 'stikkende' ('stabbing/pricking'). Translated from canonical English as تېز یا نېش وهونکی."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete wording: it preserves canonical English meaning, scope and polarity; the Danish co-reference does not require replacing it.",
+        "rationale": "Retain this concrete wording: it preserves canonical English meaning, scope and polarity; the Danish co-reference does not require replacing it.",
+        "literalDisplay": "آیا درد تېز یا نېش وهونکی احساسېږي؟",
+        "finalDisplayedText": "آیا درد تېز یا نېش وهونکی احساسېږي؟",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 5,
+        "entryId": "pain_026",
+        "originalIssue": {
+          "entryId": "pain_026",
+          "type": "terminology_uncertainty",
+          "explanation": "Pashto does not have a single universal lay equivalent for 'cramping' covering both muscular and visceral pain; د راټولېدو په څېر ('like tightening/contracting') was used and should be reviewed by a native Pashto clinician."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "آیا درد د راټولېدو په څېر احساسېږي؟",
+        "finalDisplayedText": "آیا درد د راټولېدو په څېر احساسېږي؟",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 6,
+        "entryId": "airway_009",
+        "originalIssue": {
+          "entryId": "airway_009",
+          "type": "terminology_uncertainty",
+          "explanation": "غږ کښېناستلی ('hoarse voice') is standard Pashto, though dialectal alternatives such as غږ ناست or غږ بند شوی exist; native Pashto clinical review is recommended."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "آیا ستاسو غږ کښېناستلی دی؟",
+        "finalDisplayedText": "آیا ستاسو غږ کښېناستلی دی؟",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 0,
+        "entryId": "heart_010",
+        "originalIssue": {
+          "entryId": "heart_010",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'heart failure' as د زړه ناکامي; clinical regional variants such as د زړه عدم کفایه also exist. Native Pashto clinician review is recommended."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "آیا تاسو ته د زړه د ناکامۍ تشخیص شوی دی؟",
+        "finalDisplayedText": "آیا تاسو ته د زړه د ناکامۍ تشخیص شوی دی؟",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 1,
+        "entryId": "heart_013",
+        "originalIssue": {
+          "entryId": "heart_013",
+          "type": "terminology_uncertainty",
+          "explanation": "Used the clinical loanword پیس‌مېکر ('pacemaker'); native Pashto clinical review is recommended to confirm whether patient-facing comprehension requires additional plain wording."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "آیا تاسو پیس‌مېکر لرئ؟",
+        "finalDisplayedText": "آیا تاسو پیس‌مېکر لرئ؟",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 2,
+        "entryId": "heart_014",
+        "originalIssue": {
+          "entryId": "heart_014",
+          "type": "terminology_uncertainty",
+          "explanation": "Used the clinical loanword ډیفیبریلېټر ('implanted defibrillator': په بدن کې اېښودل شوی ډیفیبریلېټر); native Pashto clinical review is recommended."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "آیا تاسو په بدن کې اېښودل شوی ډیفیبریلېټر لرئ؟",
+        "finalDisplayedText": "آیا تاسو په بدن کې اېښودل شوی ډیفیبریلېټر لرئ؟",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 3,
+        "entryId": "heart_015",
+        "originalIssue": {
+          "entryId": "heart_015",
+          "type": "terminology_uncertainty",
+          "explanation": "Used په بدن کې اېښودل شوی ډیفیبریلېټر consistent with heart_014; native Pashto clinical review is recommended."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "آیا ستاسو په بدن کې اېښودل شوي ډیفیبریلېټر ټکان ورکړی دی؟",
+        "finalDisplayedText": "آیا ستاسو په بدن کې اېښودل شوي ډیفیبریلېټر ټکان ورکړی دی؟",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 4,
+        "entryId": "lungs_013",
+        "originalIssue": {
+          "entryId": "lungs_013",
+          "type": "terminology_note",
+          "explanation": "Used استما ('asthma') rather than سالنډي to maintain a strict clinical distinction from 'shortness of breath' (ساه‌لنډي). Native Pashto clinical review is recommended."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "آیا تاسو ته د استما تشخیص شوی دی؟",
+        "finalDisplayedText": "آیا تاسو ته د استما تشخیص شوی دی؟",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 5,
+        "entryId": "lungs_014",
+        "originalIssue": {
+          "entryId": "lungs_014",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'chronic obstructive pulmonary disease (COPD)' as د سږو مزمنه بندوونکې ناروغي (COPD), preserving the English acronym COPD verbatim; native Pashto clinical review is recommended."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "آیا تاسو ته د سږو د مزمنې بندوونکې ناروغۍ (COPD) تشخیص شوی دی؟",
+        "finalDisplayedText": "آیا تاسو ته د سږو د مزمنې بندوونکې ناروغۍ (COPD) تشخیص شوی دی؟",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 6,
+        "entryId": "neuro_011",
+        "originalIssue": {
+          "entryId": "neuro_011",
+          "type": "terminology_uncertainty",
+          "explanation": "Pashto lacks a single uniform cross-dialect noun for 'tingling'; translated descriptively as د ستنو د چوخېدو په څېر احساس ('pins-and-needles sensation'). Native Pashto clinical review is recommended."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "آیا تاسو په خپل بدن کې د ستنو د چوخېدو په څېر نوی احساس لرئ؟",
+        "finalDisplayedText": "آیا تاسو په خپل بدن کې د ستنو د چوخېدو په څېر نوی احساس لرئ؟",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 7,
+        "entryId": "neuro_020",
+        "originalIssue": {
+          "entryId": "neuro_020",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'seizure' as د اختلاج حمله to keep it distinct from 'epilepsy' (مرګی in neuro_024); regional Pashto terms such as تشنج or فټ also exist and should be verified by a native clinician."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "آیا تاسو نن د اختلاج حمله درلودلې ده؟",
+        "finalDisplayedText": "آیا تاسو نن د اختلاج حمله درلودلې ده؟",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 8,
+        "entryId": "abdomen_005",
+        "originalIssue": {
+          "entryId": "abdomen_005",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'bloated' as پوف شوې to distinguish gas bloating from general swelling (پړسېدلې); native Pashto clinical review is recommended for regional comprehension."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "آیا ستاسو ګېډه پوف شوې احساسېږي؟",
+        "finalDisplayedText": "آیا ستاسو ګېډه پوف شوې احساسېږي؟",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 9,
+        "entryId": "abdomen_010",
+        "originalIssue": {
+          "entryId": "abdomen_010",
+          "type": "cultural_comprehension_note",
+          "explanation": "Preserved the source 'coffee grounds' imagery as د قهوې پاتې شوني; note that ground coffee residue may be less familiar culturally to some Pashto-speaking patients, so native clinical review is recommended."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "آیا ستاسو کانګې د قهوې د پاتې شونو په څېر وې؟",
+        "finalDisplayedText": "آیا ستاسو کانګې د قهوې د پاتې شونو په څېر وې؟",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 0,
+        "entryId": "abdomen_023",
+        "originalIssue": {
+          "entryId": "abdomen_023",
+          "type": "terminology_uncertainty",
+          "explanation": "Used فتق (standard medical Pashto in Afghanistan); in Pakistan/KP, the English loanword هرنیا is also widely used. Native Pashto clinician review is recommended."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "آیا تاسو پېژندل شوی فتق لرئ؟",
+        "finalDisplayedText": "آیا تاسو پېژندل شوی فتق لرئ؟",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 1,
+        "entryId": "urinary_010",
+        "originalIssue": {
+          "entryId": "urinary_010",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'urinary catheter' as د ادرارو نل ('urine tube') for plain patient-facing clarity rather than the loanword کیتیټر; native clinical review is recommended."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "آیا تاسو د ادرارو نل لرئ؟",
+        "finalDisplayedText": "آیا تاسو د ادرارو نل لرئ؟",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 2,
+        "entryId": "urinary_013",
+        "originalIssue": {
+          "entryId": "urinary_013",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'scrotum' politely and anatomically as د خصیو کڅوړه; native Pashto clinical review is recommended to confirm lay comprehension."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "آیا ستاسو د خصیو کڅوړه پړسېدلې ده؟",
+        "finalDisplayedText": "آیا ستاسو د خصیو کڅوړه پړسېدلې ده؟",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 3,
+        "entryId": "urinary_015",
+        "originalIssue": {
+          "entryId": "urinary_015",
+          "type": "terminology_uncertainty",
+          "explanation": "Used standard polite clinical Pashto مهبل ('vagina'); native Pashto clinician/midwife review is recommended to confirm lay patient comprehension."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "آیا ستاسو له مهبل څخه وینه بهېږي؟",
+        "finalDisplayedText": "آیا ستاسو له مهبل څخه وینه بهېږي؟",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 4,
+        "entryId": "urinary_016",
+        "originalIssue": {
+          "entryId": "urinary_016",
+          "type": "terminology_uncertainty",
+          "explanation": "Used مهبل ('vagina') and میاشتنۍ دوره ('menstrual period'); native Pashto clinician/midwife review is recommended."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "آیا له مهبل څخه وینه بهېدنه ستاسو له معمولي میاشتنۍ دورې څخه ډېره ده؟",
+        "finalDisplayedText": "آیا له مهبل څخه وینه بهېدنه ستاسو له معمولي میاشتنۍ دورې څخه ډېره ده؟",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 5,
+        "entryId": "pregnancy_011",
+        "originalIssue": {
+          "entryId": "pregnancy_011",
+          "type": "terminology_note",
+          "explanation": "Translated 'contractions' as د زېږون دردونه ('labor pains/contractions') for plain patient-facing clarity rather than formal انقباضات; native Pashto midwife/clinician review is recommended."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "آیا تاسو د زېږون دردونه لرئ؟",
+        "finalDisplayedText": "آیا تاسو د زېږون دردونه لرئ؟",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 6,
+        "entryId": "pregnancy_014",
+        "originalIssue": {
+          "entryId": "pregnancy_014",
+          "type": "terminology_note",
+          "explanation": "Translated 'waters' / 'amniotic fluid' (here and in pregnancy_015, pregnancy_016_green, pregnancy_016_brown) as د ماشوم اوبه ('the baby's water') for plain patient-facing comprehension; native Pashto midwife/clinician review is recommended."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "آیا ستاسو د ماشوم اوبه تللې دي؟",
+        "finalDisplayedText": "آیا ستاسو د ماشوم اوبه تللې دي؟",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 7,
+        "entryId": "pregnancy_021",
+        "originalIssue": {
+          "entryId": "pregnancy_021",
+          "type": "terminology_uncertainty",
+          "explanation": "Used اختلاطات ('complications'), which is standard clinical Pashto; native Pashto clinical review is recommended to confirm lay comprehension."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "آیا تاسو ته ویل شوي دي چې په دې امیدوارۍ کې اختلاطات شته؟",
+        "finalDisplayedText": "آیا تاسو ته ویل شوي دي چې په دې امیدوارۍ کې اختلاطات شته؟",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 8,
+        "entryId": "back_010",
+        "originalIssue": {
+          "entryId": "back_010",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'slipped disc' as د ملا د ډیسک ښویېدنه; native Pashto clinical review is recommended to confirm patient-facing recognition."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "آیا تاسو مخکې د ملا د ډیسک ښویېدنه درلودلې ده؟",
+        "finalDisplayedText": "آیا تاسو مخکې د ملا د ډیسک ښویېدنه درلودلې ده؟",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 9,
+        "entryId": "skin_001",
+        "originalIssue": {
+          "entryId": "skin_001",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'rash' as د پوستکي دانې ('skin eruptions/rash'); native Pashto clinical review is recommended to confirm regional preference."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "آیا ستاسو پر پوستکي دانې راختلې دي؟",
+        "finalDisplayedText": "آیا ستاسو پر پوستکي دانې راختلې دي؟",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 10,
+        "entryId": "skin_010",
+        "originalIssue": {
+          "entryId": "skin_010",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'rash' as د پوستکي دانې consistent with skin_001; native Pashto clinical review is recommended."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "آیا د پوستکي دانې ناڅاپه راښکاره شوې؟",
+        "finalDisplayedText": "آیا د پوستکي دانې ناڅاپه راښکاره شوې؟",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 0,
+        "entryId": "allergy_010",
+        "originalIssue": {
+          "entryId": "allergy_010",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'adrenaline auto-injector' as د اډرینالین اتومات پیچکاري (consistent across allergy_010, allergy_011, allergy_012); native Pashto clinical review is recommended to confirm whether د اډرینالین قلم ('adrenaline pen') is better understood."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "آیا تاسو د حساسیتي غبرګونونو لپاره د اډرینالین اتومات پیچکاري لرئ؟",
+        "finalDisplayedText": "آیا تاسو د حساسیتي غبرګونونو لپاره د اډرینالین اتومات پیچکاري لرئ؟",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 1,
+        "entryId": "medication_010",
+        "originalIssue": {
+          "entryId": "medication_010",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'depression' as ژور خپګان ('clinical/deep depression') to distinguish it from everyday sadness (خپګان); native Pashto clinical review is recommended."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "آیا تاسو د ژور خپګان لپاره درمل اخلئ؟",
+        "finalDisplayedText": "آیا تاسو د ژور خپګان لپاره درمل اخلئ؟",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 2,
+        "entryId": "medication_011",
+        "originalIssue": {
+          "entryId": "medication_011",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'makes you sleepy or sedated' as تاسو ته خوب درولي یا مو آراموي; native Pashto clinical review is recommended to confirm plain comprehension of 'sedated'."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "آیا تاسو داسې درمل اخلئ چې تاسو ته خوب درولي یا مو آراموي؟",
+        "finalDisplayedText": "آیا تاسو داسې درمل اخلئ چې تاسو ته خوب درولي یا مو آراموي؟",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 3,
+        "entryId": "medication_014",
+        "originalIssue": {
+          "entryId": "medication_014",
+          "type": "source_discrepancy",
+          "explanation": "Canonical English asks 'missed' whereas Danish co-reference asks 'glemt' ('forgotten'). Translated from canonical English as پاتې شوي دي ('missed/left out') without narrowing to forgetting."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete wording: it preserves canonical English meaning, scope and polarity; the Danish co-reference does not require replacing it.",
+        "rationale": "Retain this concrete wording: it preserves canonical English meaning, scope and polarity; the Danish co-reference does not require replacing it.",
+        "literalDisplay": "آیا ستاسو کوم معمولي درمل درڅخه پاتې شوي دي؟",
+        "finalDisplayedText": "آیا ستاسو کوم معمولي درمل درڅخه پاتې شوي دي؟",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 4,
+        "entryId": "intake_008",
+        "originalIssue": {
+          "entryId": "intake_008",
+          "type": "cultural_comprehension_note",
+          "explanation": "Translated 'fasting' as روژه نیولې ده, which is the standard Pashto term for fasting but strongly associated with religious fasting; native clinical review is recommended if non-religious/pre-procedural fasting needs distinction."
+        },
+        "decision": "accept",
+        "reason": "Retain this established fasting expression as the concrete displayed question. No religious purpose is added to the displayed text; procedural comprehension remains unvalidated.",
+        "rationale": "Retain this established fasting expression as the concrete displayed question. No religious purpose is added to the displayed text; procedural comprehension remains unvalidated.",
+        "literalDisplay": "آیا تاسو روژه نیولې ده؟",
+        "finalDisplayedText": "آیا تاسو روژه نیولې ده؟",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 0,
+        "entryId": "trauma_016",
+        "originalIssue": {
+          "entryId": "trauma_016",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'stabbed with a sharp object' as په کوم تېره شي چوخ شوي یاست ('pierced/stabbed with a sharp object'); native Pashto clinical review is recommended for dialectal clarity of چوخ شوي."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "آیا تاسو په کوم تېره شي چوخ شوي یاست؟",
+        "finalDisplayedText": "آیا تاسو په کوم تېره شي چوخ شوي یاست؟",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 1,
+        "entryId": "psych_001",
+        "originalIssue": {
+          "entryId": "psych_001",
+          "type": "terminology_uncertainty",
+          "explanation": "Used اضطراب ('anxiety') in psych_001 and psych_004 to distinguish clinical anxiety from everyday worry (اندېښنه) and sadness (خپګان); native Pashto clinical review is recommended for lay comprehension."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "آیا تاسو همدا اوس ډېر اضطراب احساسوئ؟",
+        "finalDisplayedText": "آیا تاسو همدا اوس ډېر اضطراب احساسوئ؟",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 2,
+        "entryId": "psych_005_voices",
+        "originalIssue": {
+          "entryId": "psych_005_voices",
+          "type": "terminology_note",
+          "explanation": "Pashto غږونه covers both 'sounds' and 'voices'; translated as د خبرو غږونه ('speaking voices') to keep psych_005_voices strictly distinct from psych_005_sounds (غږونه). Native clinical review is recommended."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "آیا تاسو داسې د خبرو غږونه اورئ چې نور خلک یې نه اوري؟",
+        "finalDisplayedText": "آیا تاسو داسې د خبرو غږونه اورئ چې نور خلک یې نه اوري؟",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 3,
+        "entryId": "psych_016",
+        "originalIssue": {
+          "entryId": "psych_016",
+          "type": "source_discrepancy",
+          "explanation": "Canonical English asks 'receiving care from a mental health professional', whereas Danish co-reference asks 'i kontakt med en psykiatrisk behandler' ('in contact with a psychiatric practitioner'). Translated faithfully from canonical English."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete wording: it preserves canonical English meaning, scope and polarity; the Danish co-reference does not require replacing it.",
+        "rationale": "Retain this concrete wording: it preserves canonical English meaning, scope and polarity; the Danish co-reference does not require replacing it.",
+        "literalDisplay": "آیا تاسو همدا اوس د رواني روغتیا له کوم متخصص څخه پاملرنه ترلاسه کوئ؟",
+        "finalDisplayedText": "آیا تاسو همدا اوس د رواني روغتیا له کوم متخصص څخه پاملرنه ترلاسه کوئ؟",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 4,
+        "entryId": "pediatric_006",
+        "originalIssue": {
+          "entryId": "pediatric_006",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'irritable' as ناارامه ('fussy/irritable/restless'); native Pashto pediatric clinician review is recommended."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "آیا ماشوم د معمول په پرتله ډېر ناارامه و؟",
+        "finalDisplayedText": "آیا ماشوم د معمول په پرتله ډېر ناارامه و؟",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 5,
+        "entryId": "pediatric_021_nappy",
+        "originalIssue": {
+          "entryId": "pediatric_021_nappy",
+          "type": "terminology_note",
+          "explanation": "Used generic loanword ډایپر ('diaper/nappy') here and in pediatric_022 to avoid brand-name substitution (such as Pampers); native Pashto clinical review is recommended."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "د ماشوم ډایپر وروستی ځل کله لوند و؟",
+        "finalDisplayedText": "د ماشوم ډایپر وروستی ځل کله لوند و؟",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 0,
+        "entryId": "witness_010",
+        "originalIssue": {
+          "entryId": "witness_010",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'CPR' as د زړه او سږو احیا (CPR), keeping the acronym CPR alongside its Pashto clinical expansion for clarity; native Pashto emergency-clinician review is recommended."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "آیا چا پر دې کس د زړه او سږو احیا (CPR) ترسره کړې ده؟",
+        "finalDisplayedText": "آیا چا پر دې کس د زړه او سږو احیا (CPR) ترسره کړې ده؟",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 1,
+        "entryId": "witness_011",
+        "originalIssue": {
+          "entryId": "witness_011",
+          "type": "terminology_uncertainty",
+          "explanation": "Used the clinical loanword ډیفیبریلېټر ('defibrillator') consistent with heart_014 and heart_015; native Pashto clinical review is recommended to confirm bystander comprehension."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "آیا چا پر دې کس ډیفیبریلېټر کارولی دی؟",
+        "finalDisplayedText": "آیا چا پر دې کس ډیفیبریلېټر کارولی دی؟",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 2,
+        "entryId": "treatment_001",
+        "originalIssue": {
+          "entryId": "treatment_001",
+          "type": "terminology_uncertainty",
+          "explanation": "Used the clinical loanword کینولا ('cannula'); native Pashto clinical review is recommended to confirm lay patient comprehension."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "زه غواړم په یوه رګ کې یوه کوچنۍ پلاستیکي کینولا کېږدم.",
+        "finalDisplayedText": "زه غواړم په یوه رګ کې یوه کوچنۍ پلاستیکي کینولا کېږدم.",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 3,
+        "entryId": "treatment_010",
+        "originalIssue": {
+          "entryId": "treatment_010",
+          "type": "terminology_uncertainty",
+          "explanation": "Used the loanword سپلېنټ ('splint'); native Pashto clinical review is recommended to confirm whether a descriptive term such as ملاتړې تخته is preferred."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "زه غواړم ستاسو د بدن ټپي شوې برخه د سپلېنټ په مرسته ټینګه وساتم.",
+        "finalDisplayedText": "زه غواړم ستاسو د بدن ټپي شوې برخه د سپلېنټ په مرسته ټینګه وساتم.",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 4,
+        "entryId": "transport_001",
+        "originalIssue": {
+          "entryId": "transport_001",
+          "type": "terminology_uncertainty",
+          "explanation": "Used سټرېچر ('stretcher'), widely understood in KP/Pakistan and urban Afghanistan; regional Afghan variant تسکره also exists. Native Pashto clinical review is recommended."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "موږ غواړو پر سټرېچر باندې ستاسو په لېږدولو کې مرسته وکړو.",
+        "finalDisplayedText": "موږ غواړو پر سټرېچر باندې ستاسو په لېږدولو کې مرسته وکړو.",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 5,
+        "entryId": "transport_016",
+        "originalIssue": {
+          "entryId": "transport_016",
+          "type": "source_discrepancy",
+          "explanation": "Canonical English asks 'what happens next', while Danish co-reference asks 'hvad der sker nu' ('what happens now'). Translated faithfully from canonical English as وروسته څه کېږي."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete wording: it preserves canonical English meaning, scope and polarity; the Danish co-reference does not require replacing it.",
+        "rationale": "Retain this concrete wording: it preserves canonical English meaning, scope and polarity; the Danish co-reference does not require replacing it.",
+        "literalDisplay": "آیا تاسو غواړئ چې موږ درته تشریح کړو چې وروسته څه کېږي؟",
+        "finalDisplayedText": "آیا تاسو غواړئ چې موږ درته تشریح کړو چې وروسته څه کېږي؟",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation."
+      }
+    ],
+    "residualUncertainty": [
+      "Anatomical homonyms and regional terms (pelvis, hip, lower leg, groin) retain their draft meanings; patient comprehension across Afghan and Pakistani Pashto has not been tested.",
+      "Generic profession forms are retained without adding clinician gender selection.",
+      "Fasting uses the established روژه expression; nonreligious procedural usage remains a review point.",
+      "Clinical loanwords, contractions, cramping, tingling and the ABCDE Exposure heading require native linguistic and clinical review."
+    ],
+    "displayDecisionDate": "2026-11-30",
+    "displayDecision": "Use reviewed wording without inline uncertainty markers; internal limitations retained."
+  },
+  "additionalCopy": {
+    "provider": "OpenAI",
+    "humanReviewed": false,
+    "clinicalValidation": false,
+    "date": "2026-11-28",
+    "keys": [
+      "aboutPurpose",
+      "aboutTranslations",
+      "noResults",
+      "introLanguage",
+      "introExplanation",
+      "introLanguageName"
+    ]
+  }
+}

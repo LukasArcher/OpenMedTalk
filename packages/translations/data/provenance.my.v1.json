@@ -1,0 +1,1327 @@
+{
+  "version": "1.0.0-draft",
+  "locale": "my",
+  "status": "ai_generated",
+  "sourceHash": "b78a5847631a11e09b4651ea5300d7541b89a65fce37a964e22419c6756b3467",
+  "translatedSourceHash": "19438fbaedc1b64005046613c87317e5e1afbabb19777ea02242fcf99b81ca2e",
+  "humanReviewed": false,
+  "clinicalValidation": false,
+  "batches": [
+    {
+      "batchId": "00-shared-01",
+      "candidateSha256": "dcac62bb82a78219a9429bd9d80793832871091309055b19a76e6df0fa68f66c",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Burmese (မြန်မာဘာသာ) in Myanmar script, polite and respectful patient-facing register (written/formal-polite forms such as ဟုတ်ပါသည် / မဟုတ်ပါ, မသိပါ / နားမလည်ပါ, and concise -ရန် action labels for UI controls).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "patient:/responseTypes/body/regions/16/label",
+          "type": "terminology_ambiguity",
+          "explanation": "In standard patient-facing Burmese, 'တင်ပါး' commonly denotes both hip and buttock; clinical distinction from buttock may benefit from visual diagram context or clinician verification."
+        },
+        {
+          "entryId": "patient:/responseTypes/body/regions/28/label",
+          "type": "terminology_ambiguity",
+          "explanation": "In standard patient-facing Burmese, 'တင်ပါး' commonly denotes both hip and buttock; clinical distinction from buttock may benefit from visual diagram context or clinician verification."
+        },
+        {
+          "entryId": "patient:/responseTypes/body/regions/20/label",
+          "type": "terminology_ambiguity",
+          "explanation": "In everyday Burmese, 'ခြေထောက်' can refer to either the foot or the whole leg, though it is disambiguated here by appearing alongside 'ပေါင်' (thigh) and 'ခြေသလုံး' (lower leg)."
+        },
+        {
+          "entryId": "patient:/responseTypes/body/regions/32/label",
+          "type": "terminology_ambiguity",
+          "explanation": "In everyday Burmese, 'ခြေထောက်' can refer to either the foot or the whole leg, though it is disambiguated here by appearing alongside 'ပေါင်' (thigh) and 'ခြေသလုံး' (lower leg)."
+        },
+        {
+          "entryId": "ui:system",
+          "type": "source_nuance",
+          "explanation": "Minor source phrasing nuance between English ('System') and Danish ('Følg system' / 'Follow system'); translated as 'စနစ်အတိုင်း' ('According to system') to align concisely with both."
+        }
+      ]
+    },
+    {
+      "batchId": "00-shared-02",
+      "candidateSha256": "2c96c59301db52153e880d17fffe556f5532b9e7ef29101a0a7f3d7f782c6239",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Burmese (မြန်မာဘာသာ) in Myanmar script, polite and respectful patient-facing register (written/formal-polite forms such as ဟုတ်ပါသည် / မဟုတ်ပါ, မသိပါ / နားမလည်ပါ, and concise -ရန် action labels for UI controls).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "ui:merge",
+          "type": "source_nuance",
+          "explanation": "Minor source nuance between English ('Merge answers') and Danish ('Tilføj svar' / 'Add answers'); translated as 'အဖြေများကို ပေါင်းထည့်ရန်' to cover combining/adding answers clearly."
+        },
+        {
+          "entryId": "ui:importWarning",
+          "type": "source_disagreement",
+          "explanation": "Source discrepancy between English ('Conflicting event IDs') and Danish ('Modstridende svar-id'er' / 'Conflicting answer IDs'). Translated following canonical English ('ဖြစ်စဉ် ID များ')."
+        },
+        {
+          "entryId": "ui:transferError",
+          "type": "source_disagreement",
+          "explanation": "Source discrepancy between English ('scan a different transfer') and Danish ('scanne et andet forløb' / 'scan another session'). Translated following canonical English ('အခြားလွှဲပြောင်းမှုတစ်ခု')."
+        },
+        {
+          "entryId": "navigation:general",
+          "type": "source_nuance",
+          "explanation": "Minor source nuance between English ('General symptoms') and Danish ('Alment' / 'General'). Translated following canonical English ('အထွေထွေ ရောဂါလက္ခဏာများ')."
+        },
+        {
+          "entryId": "navigation:urinary",
+          "type": "source_nuance",
+          "explanation": "Minor source nuance between English ('Urinary symptoms') and Danish ('Urinveje' / 'Urinary tract'). Translated following canonical English ('ဆီးလမ်းကြောင်းဆိုင်ရာ လက္ခဏာများ')."
+        },
+        {
+          "entryId": "navigation:history",
+          "type": "source_nuance",
+          "explanation": "Source nuance between English ('Medical history') and Danish ('Tidligere sygdomme' / 'Previous illnesses'). Translated as 'ကျန်းမာရေးရာဇဝင်' to cover medical history concisely."
+        },
+        {
+          "entryId": "navigation:toxic",
+          "type": "source_disagreement",
+          "explanation": "Source discrepancy between English ('Substances') and Danish ('Rusmidler' / 'Intoxicants/drugs'). In Burmese, a literal word for 'substances' ('ပစ္စည်းများ') means general objects and lacks clinical specificity; translated as 'မူးယစ်နှင့် ဓာတုပစ္စည်းများ' to reflect the toxic/substance context while bridging both sources."
+        },
+        {
+          "entryId": "navigation:psych",
+          "type": "source_nuance",
+          "explanation": "Minor source nuance between English ('Mental health') and Danish ('Psykisk tilstand' / 'Mental state'). Translated following canonical English ('စိတ်ကျန်းမာရေး')."
+        },
+        {
+          "entryId": "group:ABCDE.D",
+          "type": "source_disagreement",
+          "explanation": "Source disagreement between English ('Disability') and Danish ('Bevidsthed' / 'Consciousness') in the ABCDE framework. Literal Burmese for 'disability' ('မသန်စွမ်းမှု') denotes chronic physical disability rather than acute neurological status; translated as 'D  အာရုံကြောချို့ယွင်းမှု' and flagged for clinical verification."
+        },
+        {
+          "entryId": "group:ABCDE.E",
+          "type": "terminology_ambiguity",
+          "explanation": "In the ABCDE framework, 'Exposure' ('Eksponering') refers to exposing the body for examination and environmental exposure, whereas the literal Burmese term 'ထိတွေ့မှု' primarily means contact or environmental exposure; flagged for clinical review."
+        }
+      ]
+    },
+    {
+      "batchId": "00-shared-03",
+      "candidateSha256": "4c2d4b453ed82a7ad27c2c5fe0fb2361a6c965e5adde30e90e031c3291045fa3",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Burmese (မြန်မာဘာသာ) in Myanmar script, polite and respectful patient-facing register (written/formal-polite forms such as ဟုတ်ပါသည် / မဟုတ်ပါ, မသိပါ / နားမလည်ပါ, and concise -ရန် action labels for UI controls).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "group:SAMPLER.P",
+          "type": "source_nuance",
+          "explanation": "Minor source nuance between English ('Past medical history') and Danish ('Tidligere sygdomme' / 'Previous illnesses'); translated following canonical English ('P  ယခင်ကျန်းမာရေးရာဇဝင်')."
+        },
+        {
+          "entryId": "group:OPQRST.P",
+          "type": "terminology_ambiguity",
+          "explanation": "Clinical shorthand 'Provocation' refers to symptom triggers/exacerbating factors in OPQRST; translated concisely as 'P  လှုံ့ဆော်ဖြစ်ပေါ်စေမှု'."
+        },
+        {
+          "entryId": "group:OPQRST.Q",
+          "type": "terminology_ambiguity",
+          "explanation": "In OPQRST, 'Quality' ('Kvalitet') refers to the character/nature of a symptom rather than general quality; translated as 'Q  သဘောသဘာဝ' to reflect clinical character in Burmese."
+        },
+        {
+          "entryId": "group:OTHER.care_preferences",
+          "type": "source_nuance",
+          "explanation": "Minor source nuance between English ('Care preferences') and Danish ('Ønsker til behandling' / 'Treatment wishes'); translated as 'ကုသစောင့်ရှောက်မှုဆိုင်ရာ ဆန္ဒများ' to cover care and treatment preferences."
+        }
+      ]
+    },
+    {
+      "batchId": "01-clinical",
+      "candidateSha256": "30326973a1ca0863b5161d1d7a12dbf6bda108b2fbc01ece559553f77d4c06ac",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Burmese (မြန်မာဘာသာ) in Myanmar script, polite and respectful patient-facing register (written/formal-polite forms such as ဟုတ်ပါသည် / မဟုတ်ပါ, မသိပါ / နားမလည်ပါ, and concise -ရန် action labels for UI controls).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "intro_002",
+          "type": "source_nuance",
+          "explanation": "Minor source nuance between English ('I work on the ambulance crew') and Danish ('Jeg arbejder i ambulancen' / 'I work in the ambulance'); translated following canonical English."
+        },
+        {
+          "entryId": "general_001",
+          "type": "source_nuance",
+          "explanation": "Minor source nuance between English ('Do you feel unwell?') and Danish ('Føler du dig syg?' / 'Do you feel sick?'); 'နေမကောင်းသလို ခံစားနေရပါသလား။' covers feeling unwell/sick naturally."
+        },
+        {
+          "entryId": "general_008",
+          "type": "source_nuance",
+          "explanation": "Minor source nuance between English ('more than usual') and Danish ('usædvanligt meget' / 'unusually much'); translated following canonical English ('ပုံမှန်ထက် ချွေးပိုထွက်နေခဲ့ပါသလား။')."
+        },
+        {
+          "entryId": "pain_023",
+          "type": "source_nuance",
+          "explanation": "Minor source nuance between English ('sharp or stabbing') and Danish ('stikkende' / 'stabbing'); translated following canonical English."
+        },
+        {
+          "entryId": "pain_026",
+          "type": "terminology_ambiguity",
+          "explanation": "In Burmese, 'ကြွက်တက်သလို' typically denotes muscular cramping, whereas visceral cramping is often described differently (e.g., 'ရစ်နာသလို'); flagged for clinical review depending on intended anatomical scope."
+        }
+      ]
+    },
+    {
+      "batchId": "02-clinical",
+      "candidateSha256": "644dbe783e8452d747730a8391632e6325c009de85e6358bf830b85f68a0cb50",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Burmese (မြန်မာဘာသာ) in Myanmar script, polite and respectful patient-facing register (written/formal-polite forms such as ဟုတ်ပါသည် / မဟုတ်ပါ, မသိပါ / နားမလည်ပါ, and concise -ရန် action labels for UI controls).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "heart_010",
+          "type": "source_nuance",
+          "explanation": "Minor source nuance between English ('Have you been diagnosed with heart failure?') and Danish ('Har du kendt hjertesvigt?' / 'Do you have known heart failure?'); translated following canonical English."
+        },
+        {
+          "entryId": "heart_014",
+          "type": "terminology_ambiguity",
+          "explanation": "Translated 'implanted defibrillator' ('indopereret hjertestarter') as 'ခန္ဓာကိုယ်အတွင်း ထည့်သွင်းထားသည့် နှလုံးနှိုးစက်' to keep patient-facing Myanmar script clear and distinct from pacemaker ('နှလုံးခုန်နှုန်းထိန်းစက်'); recommend clinician review of device terminology."
+        },
+        {
+          "entryId": "neuro_017",
+          "type": "source_nuance",
+          "explanation": "Question asks 'When were you last your usual self?' while the responseType is 'elapsed' (duration units). Preserved literal 'when' phrasing ('သင်သည် မည်သည့်အချိန်က နောက်ဆုံး ပုံမှန်အတိုင်း ရှိခဲ့ပါသနည်း။') to avoid altering the question structure."
+        },
+        {
+          "entryId": "neuro_024",
+          "type": "register_and_terminology",
+          "explanation": "Translated 'epilepsy' as 'အတက်ရောဂါ' (polite clinical term for seizure disorder/epilepsy) rather than the traditional term 'ဝက်ရူးပြန်ရောဂါ', which can carry social stigma in Burmese; flagged for clinician verification."
+        }
+      ]
+    },
+    {
+      "batchId": "03-clinical",
+      "candidateSha256": "f6f7f98b10ce90d591792e8963eafa7c8a96f5b62338a04b47847f007203fc18",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Burmese (မြန်မာဘာသာ) in Myanmar script, polite and respectful patient-facing register (written/formal-polite forms such as ဟုတ်ပါသည် / မဟုတ်ပါ, မသိပါ / နားမလည်ပါ, and concise -ရန် action labels for UI controls).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "pregnancy_011",
+          "type": "terminology_ambiguity",
+          "explanation": "Translated 'contractions' ('veer') as 'သားအိမ်ညှစ်ခြင်း' (standard Burmese obstetric term for uterine contractions) to distinguish it clearly from general abdominal pain."
+        },
+        {
+          "entryId": "limbs_010_foot",
+          "type": "terminology_ambiguity",
+          "explanation": "As noted in shared labels, everyday Burmese 'ခြေထောက်' can mean either foot or leg; disambiguated in context alongside 'ခြေသလုံး' (calf/lower leg) and 'လက်' (hand)."
+        },
+        {
+          "entryId": "limbs_011_foot",
+          "type": "terminology_ambiguity",
+          "explanation": "As noted in shared labels, everyday Burmese 'ခြေထောက်' can mean either foot or leg; disambiguated in context alongside 'ခြေသလုံး' (calf/lower leg) and 'လက်' (hand)."
+        },
+        {
+          "entryId": "allergy_003",
+          "type": "script_and_safety_note",
+          "explanation": "Retained English generic name '(Penicillin)' in parentheses alongside Myanmar script transliteration for medication safety and package-label recognition."
+        },
+        {
+          "entryId": "allergy_004",
+          "type": "script_and_safety_note",
+          "explanation": "English uses 'aspirin' while Danish uses 'acetylsalicylsyre' (chemical name); followed canonical English and retained '(Aspirin)' alongside Myanmar transliteration for medication safety."
+        },
+        {
+          "entryId": "allergy_005",
+          "type": "script_and_safety_note",
+          "explanation": "Retained English generic name '(Ibuprofen)' in parentheses alongside Myanmar script transliteration for medication safety and package-label recognition."
+        },
+        {
+          "entryId": "allergy_006",
+          "type": "script_and_safety_note",
+          "explanation": "Retained '(Latex)' alongside Myanmar script description ('လေးတက်စ် ရာဘာစေး') for clear material recognition."
+        }
+      ]
+    },
+    {
+      "batchId": "04-clinical",
+      "candidateSha256": "00d38306ca5954416d30f3b02e14e2439ffb27d922782da266efbbcf59a53937",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Burmese (မြန်မာဘာသာ) in Myanmar script, polite and respectful patient-facing register (written/formal-polite forms such as ဟုတ်ပါသည် / မဟုတ်ပါ, မသိပါ / နားမလည်ပါ, and concise -ရန် action labels for UI controls).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "allergy_010",
+          "type": "script_and_safety_note",
+          "explanation": "Retained '(Adrenaline auto-injector)' alongside Myanmar script description for clear medical device identification."
+        },
+        {
+          "entryId": "medication_005",
+          "type": "clinical_precision",
+          "explanation": "Used 'အသုံးပြု' ('use') rather than 'သောက်' ('take orally') because insulin is administered via injection/pump, alongside '(Insulin)' for clarity."
+        },
+        {
+          "entryId": "medication_012",
+          "type": "script_and_safety_note",
+          "explanation": "Retained '(Morphine)' alongside Myanmar script transliteration for medication safety."
+        },
+        {
+          "entryId": "medication_021",
+          "type": "script_and_safety_note",
+          "explanation": "Used 'အသုံးပြု' ('use') to cover sublingual spray, tablets, or patches, and retained '(Nitroglycerin)' alongside Myanmar transliteration for medication safety."
+        },
+        {
+          "entryId": "history_003",
+          "type": "script_and_safety_note",
+          "explanation": "Retained '(Type 1 diabetes)' alongside Myanmar script for medical classification clarity."
+        },
+        {
+          "entryId": "history_004",
+          "type": "script_and_safety_note",
+          "explanation": "Retained '(Type 2 diabetes)' alongside Myanmar script for medical classification clarity."
+        },
+        {
+          "entryId": "history_006",
+          "type": "script_and_safety_note",
+          "explanation": "Retained '(Dialysis)' alongside Myanmar script description ('ကျောက်ကပ်ဆေးခြင်း') for clinical clarity."
+        },
+        {
+          "entryId": "metabolic_007",
+          "type": "clinical_precision",
+          "explanation": "Used 'အသုံးပြု' ('use') rather than 'သောက်' ('take orally') for insulin administration accuracy, with '(Insulin)' retained for clarity."
+        },
+        {
+          "entryId": "metabolic_008",
+          "type": "clinical_precision",
+          "explanation": "Used 'အသုံးပြု' ('use') rather than 'သောက်' ('take orally') for insulin administration accuracy, with '(Insulin)' retained for clarity."
+        },
+        {
+          "entryId": "metabolic_009",
+          "type": "script_and_safety_note",
+          "explanation": "Retained '(Insulin pump)' alongside Myanmar transliteration for medical device clarity."
+        },
+        {
+          "entryId": "metabolic_010",
+          "type": "script_and_safety_note",
+          "explanation": "Retained '(Insulin pump)' alongside Myanmar transliteration for medical device clarity."
+        },
+        {
+          "entryId": "metabolic_011",
+          "type": "script_and_safety_note",
+          "explanation": "Retained '(Glucose sensor)' alongside Myanmar description for medical device clarity."
+        },
+        {
+          "entryId": "metabolic_012",
+          "type": "script_and_safety_note",
+          "explanation": "Retained '(Ketones)' alongside Myanmar transliteration for test clarity."
+        }
+      ]
+    },
+    {
+      "batchId": "05-clinical",
+      "candidateSha256": "f4eea45ac039d1f88b164d4b8200302c2fb4ac802a55529455fa9d0ad6482fbe",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Burmese (မြန်မာဘာသာ) in Myanmar script, polite and respectful patient-facing register (written/formal-polite forms such as ဟုတ်ပါသည် / မဟုတ်ပါ, မသိပါ / နားမလည်ပါ, and concise -ရန် action labels for UI controls).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "toxic_005",
+          "type": "source_nuance",
+          "explanation": "Minor source nuance between English ('recreational drugs') and Danish ('rusmidler' / 'intoxicants'); translated as 'မူးယစ်ဆေးဝါး' (standard Burmese for non-medical/recreational drugs)."
+        },
+        {
+          "entryId": "psych_005_voices",
+          "type": "terminology_ambiguity",
+          "explanation": "In Burmese, 'အသံ' covers both 'sounds' and 'voices'; translated 'voices' as 'စကားသံများ' to keep 'psych_005_voices' strictly distinct from 'psych_005_sounds' ('အသံများ')."
+        },
+        {
+          "entryId": "pediatric_021_nappy",
+          "type": "terminology_ambiguity",
+          "explanation": "Translated 'wet nappy' ('våd ble') as 'သေးခံ စိုစွတ်' (standard Myanmar script term for nappy/diaper); disposable diapers are also commonly called 'ဒိုင်ယာပါ' colloquially."
+        }
+      ]
+    },
+    {
+      "batchId": "06-clinical",
+      "candidateSha256": "e7b45bf83ceab835f18dc72e086ab2e6d560f4adbb8a4bcfcbbce586e81efeb9",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Burmese (မြန်မာဘာသာ) in Myanmar script, polite and respectful patient-facing register (written/formal-polite forms such as ဟုတ်ပါသည် / မဟုတ်ပါ, မသိပါ / နားမလည်ပါ, and concise -ရန် action labels for UI controls).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "witness_010",
+          "type": "script_and_safety_note",
+          "explanation": "Retained '(CPR)' alongside Myanmar script description ('နှလုံးနှင့် အဆုတ် ပြန်လည်နိုးထရေး အရေးပေါ်ကုသမှု') for emergency recognition."
+        },
+        {
+          "entryId": "witness_011",
+          "type": "script_and_safety_note",
+          "explanation": "Retained '(Defibrillator)' alongside 'နှလုံးနှိုးစက်' for clear external AED/defibrillator identification."
+        },
+        {
+          "entryId": "exam_008",
+          "type": "script_and_safety_note",
+          "explanation": "Retained '(Electrodes)' alongside Myanmar script ('အာရုံခံပြားများ') for clinical clarity."
+        },
+        {
+          "entryId": "treatment_001",
+          "type": "terminology_ambiguity",
+          "explanation": "Translated 'vein' ('blodåre') as 'သွေးပြန်ကြော' to preserve anatomical specificity of canonical English; colloquial Burmese often uses the broader term 'သွေးကြော' (blood vessel)."
+        },
+        {
+          "entryId": "treatment_004",
+          "type": "terminology_ambiguity",
+          "explanation": "Translated 'vein' ('blodåre') as 'သွေးပြန်ကြော' to preserve anatomical specificity of canonical English; colloquial Burmese often uses the broader term 'သွေးကြော' (blood vessel)."
+        },
+        {
+          "entryId": "treatment_010",
+          "type": "script_and_safety_note",
+          "explanation": "Retained '(Splint)' alongside Myanmar script ('ကျပ်စည်းတံ') for device clarity."
+        },
+        {
+          "entryId": "transport_016",
+          "type": "source_nuance",
+          "explanation": "Minor source nuance between English ('what happens next') and Danish ('hvad der sker nu' / 'what happens now'); translated following canonical English."
+        }
+      ]
+    }
+  ],
+  "aiReview": {
+    "reviewer": {
+      "provider": "OpenAI",
+      "humanReviewed": false,
+      "clinicalValidation": false
+    },
+    "scope": "Complete AI semantic entry and issue review; source/candidate provenance preserved. Independent human/clinical validation incomplete.",
+    "corrections": [
+      {
+        "locale": "my",
+        "entryId": "group:ABCDE.E",
+        "before": "E  ထိတွေ့မှု",
+        "after": "E  ကိုယ်ခန္ဓာကို ဖော်၍ စစ်ဆေးခြင်း",
+        "reasons": [
+          "Final AI semantic review; see review-my.json for rationale."
+        ]
+      },
+      {
+        "locale": "my",
+        "entryId": "allergy_014",
+        "before": "သင် တုံ့ပြန်မှုဖြစ်စေခဲ့သည့် အရာကို ကျွန်ုပ်တို့အား ပြသနိုင်ပါသလား။",
+        "after": "သင့်တွင် တုံ့ပြန်မှုဖြစ်စေခဲ့သည့် အရာကို ကျွန်ုပ်တို့အား ပြသနိုင်ပါသလား။",
+        "reasons": [
+          "Final AI semantic review; see review-my.json for rationale."
+        ]
+      },
+      {
+        "locale": "my",
+        "entryId": "medication_014",
+        "before": "သင့်ပုံမှန်ဆေးဝါးများထဲမှ တစ်ခုခုကို သောက်သုံးရန် မေ့ကျန်ခဲ့ပါသလား။",
+        "after": "သင့်ပုံမှန်ဆေးဝါးများထဲမှ တစ်ခုခုကို သုံးစွဲရန် ပျက်ကွက်ခဲ့ပါသလား။",
+        "reasons": [
+          "Final AI semantic review; see review-my.json for rationale."
+        ]
+      },
+      {
+        "locale": "my",
+        "entryId": "pediatric_022",
+        "before": "ကလေးသည် ပုံမှန်ထက် သေးခံစိုစွတ်သည့် အကြိမ်ရေ နည်းနေပါသလား။",
+        "after": "ကလေး၏ သေးခံအစို အရေအတွက်သည် ပုံမှန်ထက် နည်းနေပါသလား။",
+        "reasons": [
+          "Final AI semantic review; see review-my.json for rationale."
+        ]
+      },
+      {
+        "locale": "my",
+        "entryId": "exam_004",
+        "before": "ကျွန်ုပ်သည် သင့်သွေးတွင်း အောက်ဆီဂျင်ပမာဏကို တိုင်းတာလိုပါသည်။",
+        "after": "ကျွန်ုပ်သည် သင့်သွေးတွင်း အောက်ဆီဂျင်ပြည့်ဝမှုကို တိုင်းတာလိုပါသည်။",
+        "reasons": [
+          "Final AI semantic review; see review-my.json for rationale."
+        ]
+      }
+    ],
+    "issueDecisions": [
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 0,
+        "entryId": "patient:/responseTypes/body/regions/16/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/body/regions/16/label",
+          "type": "terminology_ambiguity",
+          "explanation": "In standard patient-facing Burmese, 'တင်ပါး' commonly denotes both hip and buttock; clinical distinction from buttock may benefit from visual diagram context or clinician verification."
+        },
+        "decision": "accept",
+        "rationale": "Retain this concrete Burmese draft wording; terminology/register needs native clinical review before validation.",
+        "finalDisplayedText": "ညာဘက်တင်ပါး",
+        "residualNote": "In standard patient-facing Burmese, 'တင်ပါး' commonly denotes both hip and buttock; clinical distinction from buttock may benefit from visual diagram context or clinician verification."
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 1,
+        "entryId": "patient:/responseTypes/body/regions/28/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/body/regions/28/label",
+          "type": "terminology_ambiguity",
+          "explanation": "In standard patient-facing Burmese, 'တင်ပါး' commonly denotes both hip and buttock; clinical distinction from buttock may benefit from visual diagram context or clinician verification."
+        },
+        "decision": "accept",
+        "rationale": "Retain this concrete Burmese draft wording; terminology/register needs native clinical review before validation.",
+        "finalDisplayedText": "ဘယ်ဘက်တင်ပါး",
+        "residualNote": "In standard patient-facing Burmese, 'တင်ပါး' commonly denotes both hip and buttock; clinical distinction from buttock may benefit from visual diagram context or clinician verification."
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 2,
+        "entryId": "patient:/responseTypes/body/regions/20/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/body/regions/20/label",
+          "type": "terminology_ambiguity",
+          "explanation": "In everyday Burmese, 'ခြေထောက်' can refer to either the foot or the whole leg, though it is disambiguated here by appearing alongside 'ပေါင်' (thigh) and 'ခြေသလုံး' (lower leg)."
+        },
+        "decision": "accept",
+        "rationale": "Retain this concrete Burmese draft wording; terminology/register needs native clinical review before validation.",
+        "finalDisplayedText": "ညာဘက်ခြေထောက်",
+        "residualNote": "In everyday Burmese, 'ခြေထောက်' can refer to either the foot or the whole leg, though it is disambiguated here by appearing alongside 'ပေါင်' (thigh) and 'ခြေသလုံး' (lower leg)."
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 3,
+        "entryId": "patient:/responseTypes/body/regions/32/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/body/regions/32/label",
+          "type": "terminology_ambiguity",
+          "explanation": "In everyday Burmese, 'ခြေထောက်' can refer to either the foot or the whole leg, though it is disambiguated here by appearing alongside 'ပေါင်' (thigh) and 'ခြေသလုံး' (lower leg)."
+        },
+        "decision": "accept",
+        "rationale": "Retain this concrete Burmese draft wording; terminology/register needs native clinical review before validation.",
+        "finalDisplayedText": "ဘယ်ဘက်ခြေထောက်",
+        "residualNote": "In everyday Burmese, 'ခြေထောက်' can refer to either the foot or the whole leg, though it is disambiguated here by appearing alongside 'ပေါင်' (thigh) and 'ခြေသလုံး' (lower leg)."
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 4,
+        "entryId": "ui:system",
+        "originalIssue": {
+          "entryId": "ui:system",
+          "type": "source_nuance",
+          "explanation": "Minor source phrasing nuance between English ('System') and Danish ('Følg system' / 'Follow system'); translated as 'စနစ်အတိုင်း' ('According to system') to align concisely with both."
+        },
+        "decision": "accept",
+        "rationale": "The displayed Burmese preserves canonical English meaning; the recorded source nuance does not require further wording changes.",
+        "finalDisplayedText": "စနစ်အတိုင်း",
+        "residualNote": null
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 0,
+        "entryId": "ui:merge",
+        "originalIssue": {
+          "entryId": "ui:merge",
+          "type": "source_nuance",
+          "explanation": "Minor source nuance between English ('Merge answers') and Danish ('Tilføj svar' / 'Add answers'); translated as 'အဖြေများကို ပေါင်းထည့်ရန်' to cover combining/adding answers clearly."
+        },
+        "decision": "accept",
+        "rationale": "The displayed Burmese preserves canonical English meaning; the recorded source nuance does not require further wording changes.",
+        "finalDisplayedText": "အဖြေများကို ပေါင်းထည့်ရန်",
+        "residualNote": null
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 1,
+        "entryId": "ui:importWarning",
+        "originalIssue": {
+          "entryId": "ui:importWarning",
+          "type": "source_disagreement",
+          "explanation": "Source discrepancy between English ('Conflicting event IDs') and Danish ('Modstridende svar-id'er' / 'Conflicting answer IDs'). Translated following canonical English ('ဖြစ်စဉ် ID များ')."
+        },
+        "decision": "accept",
+        "rationale": "The displayed Burmese preserves canonical English meaning; the recorded source nuance does not require further wording changes.",
+        "finalDisplayedText": "ဤအဖြေများသည် တူညီသော လူနာတစ်ဦးတည်းနှင့် သက်ဆိုင်ကြောင်း စစ်ဆေးအတည်ပြုပါ။ အစားထိုးခြင်းသည် လက်ရှိအဖြေများကို ရှင်းလင်းပစ်ပါမည်။ ကွဲလွဲနေသည့် ဖြစ်စဉ် ID များကို ပေါင်းစပ်၍ မရပါ။",
+        "residualNote": null
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 2,
+        "entryId": "ui:transferError",
+        "originalIssue": {
+          "entryId": "ui:transferError",
+          "type": "source_disagreement",
+          "explanation": "Source discrepancy between English ('scan a different transfer') and Danish ('scanne et andet forløb' / 'scan another session'). Translated following canonical English ('အခြားလွှဲပြောင်းမှုတစ်ခု')."
+        },
+        "decision": "accept",
+        "rationale": "The displayed Burmese preserves canonical English meaning; the recorded source nuance does not require further wording changes.",
+        "finalDisplayedText": "လွှဲပြောင်းမှုကို ငြင်းပယ်လိုက်ပါသည်။ ဗားရှင်း၊ အပိုင်းများနှင့် တန်ဖိုးများကို စစ်ဆေးပါ။ အခြားလွှဲပြောင်းမှုတစ်ခုကို စကင်ဖတ်ရန် ပြန်လည်သတ်မှတ်ပါ။",
+        "residualNote": null
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 3,
+        "entryId": "navigation:general",
+        "originalIssue": {
+          "entryId": "navigation:general",
+          "type": "source_nuance",
+          "explanation": "Minor source nuance between English ('General symptoms') and Danish ('Alment' / 'General'). Translated following canonical English ('အထွေထွေ ရောဂါလက္ခဏာများ')."
+        },
+        "decision": "accept",
+        "rationale": "The displayed Burmese preserves canonical English meaning; the recorded source nuance does not require further wording changes.",
+        "finalDisplayedText": "အထွေထွေ ရောဂါလက္ခဏာများ",
+        "residualNote": null
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 4,
+        "entryId": "navigation:urinary",
+        "originalIssue": {
+          "entryId": "navigation:urinary",
+          "type": "source_nuance",
+          "explanation": "Minor source nuance between English ('Urinary symptoms') and Danish ('Urinveje' / 'Urinary tract'). Translated following canonical English ('ဆီးလမ်းကြောင်းဆိုင်ရာ လက္ခဏာများ')."
+        },
+        "decision": "accept",
+        "rationale": "The displayed Burmese preserves canonical English meaning; the recorded source nuance does not require further wording changes.",
+        "finalDisplayedText": "ဆီးလမ်းကြောင်းဆိုင်ရာ လက္ခဏာများ",
+        "residualNote": null
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 5,
+        "entryId": "navigation:history",
+        "originalIssue": {
+          "entryId": "navigation:history",
+          "type": "source_nuance",
+          "explanation": "Source nuance between English ('Medical history') and Danish ('Tidligere sygdomme' / 'Previous illnesses'). Translated as 'ကျန်းမာရေးရာဇဝင်' to cover medical history concisely."
+        },
+        "decision": "accept",
+        "rationale": "The displayed Burmese preserves canonical English meaning; the recorded source nuance does not require further wording changes.",
+        "finalDisplayedText": "ကျန်းမာရေးရာဇဝင်",
+        "residualNote": null
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 6,
+        "entryId": "navigation:toxic",
+        "originalIssue": {
+          "entryId": "navigation:toxic",
+          "type": "source_disagreement",
+          "explanation": "Source discrepancy between English ('Substances') and Danish ('Rusmidler' / 'Intoxicants/drugs'). In Burmese, a literal word for 'substances' ('ပစ္စည်းများ') means general objects and lacks clinical specificity; translated as 'မူးယစ်နှင့် ဓာတုပစ္စည်းများ' to reflect the toxic/substance context while bridging both sources."
+        },
+        "decision": "accept",
+        "rationale": "The displayed Burmese preserves canonical English meaning; the recorded source nuance does not require further wording changes.",
+        "finalDisplayedText": "မူးယစ်နှင့် ဓာတုပစ္စည်းများ",
+        "residualNote": null
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 7,
+        "entryId": "navigation:psych",
+        "originalIssue": {
+          "entryId": "navigation:psych",
+          "type": "source_nuance",
+          "explanation": "Minor source nuance between English ('Mental health') and Danish ('Psykisk tilstand' / 'Mental state'). Translated following canonical English ('စိတ်ကျန်းမာရေး')."
+        },
+        "decision": "accept",
+        "rationale": "The displayed Burmese preserves canonical English meaning; the recorded source nuance does not require further wording changes.",
+        "finalDisplayedText": "စိတ်ကျန်းမာရေး",
+        "residualNote": null
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 8,
+        "entryId": "group:ABCDE.D",
+        "originalIssue": {
+          "entryId": "group:ABCDE.D",
+          "type": "source_disagreement",
+          "explanation": "Source disagreement between English ('Disability') and Danish ('Bevidsthed' / 'Consciousness') in the ABCDE framework. Literal Burmese for 'disability' ('မသန်စွမ်းမှု') denotes chronic physical disability rather than acute neurological status; translated as 'D  အာရုံကြောချို့ယွင်းမှု' and flagged for clinical verification."
+        },
+        "decision": "accept",
+        "rationale": "The displayed Burmese preserves canonical English meaning; the recorded source nuance does not require further wording changes.",
+        "finalDisplayedText": "D  အာရုံကြောချို့ယွင်းမှု",
+        "residualNote": null
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 9,
+        "entryId": "group:ABCDE.E",
+        "originalIssue": {
+          "entryId": "group:ABCDE.E",
+          "type": "terminology_ambiguity",
+          "explanation": "In the ABCDE framework, 'Exposure' ('Eksponering') refers to exposing the body for examination and environmental exposure, whereas the literal Burmese term 'ထိတွေ့မှု' primarily means contact or environmental exposure; flagged for clinical review."
+        },
+        "decision": "correct",
+        "rationale": "Render ABCDE exposure as exposing the body for examination rather than mere contact.",
+        "finalDisplayedText": "E  ကိုယ်ခန္ဓာကို ဖော်၍ စစ်ဆေးခြင်း",
+        "residualNote": "New Burmese wording remains AI-only and requires native clinical review."
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 0,
+        "entryId": "group:SAMPLER.P",
+        "originalIssue": {
+          "entryId": "group:SAMPLER.P",
+          "type": "source_nuance",
+          "explanation": "Minor source nuance between English ('Past medical history') and Danish ('Tidligere sygdomme' / 'Previous illnesses'); translated following canonical English ('P  ယခင်ကျန်းမာရေးရာဇဝင်')."
+        },
+        "decision": "accept",
+        "rationale": "The displayed Burmese preserves canonical English meaning; the recorded source nuance does not require further wording changes.",
+        "finalDisplayedText": "P  ယခင်ကျန်းမာရေးရာဇဝင်",
+        "residualNote": null
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 1,
+        "entryId": "group:OPQRST.P",
+        "originalIssue": {
+          "entryId": "group:OPQRST.P",
+          "type": "terminology_ambiguity",
+          "explanation": "Clinical shorthand 'Provocation' refers to symptom triggers/exacerbating factors in OPQRST; translated concisely as 'P  လှုံ့ဆော်ဖြစ်ပေါ်စေမှု'."
+        },
+        "decision": "accept",
+        "rationale": "Retain this concrete Burmese draft wording; terminology/register needs native clinical review before validation.",
+        "finalDisplayedText": "P  လှုံ့ဆော်ဖြစ်ပေါ်စေမှု",
+        "residualNote": "Clinical shorthand 'Provocation' refers to symptom triggers/exacerbating factors in OPQRST; translated concisely as 'P  လှုံ့ဆော်ဖြစ်ပေါ်စေမှု'."
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 2,
+        "entryId": "group:OPQRST.Q",
+        "originalIssue": {
+          "entryId": "group:OPQRST.Q",
+          "type": "terminology_ambiguity",
+          "explanation": "In OPQRST, 'Quality' ('Kvalitet') refers to the character/nature of a symptom rather than general quality; translated as 'Q  သဘောသဘာဝ' to reflect clinical character in Burmese."
+        },
+        "decision": "accept",
+        "rationale": "Retain this concrete Burmese draft wording; terminology/register needs native clinical review before validation.",
+        "finalDisplayedText": "Q  သဘောသဘာဝ",
+        "residualNote": "In OPQRST, 'Quality' ('Kvalitet') refers to the character/nature of a symptom rather than general quality; translated as 'Q  သဘောသဘာဝ' to reflect clinical character in Burmese."
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 3,
+        "entryId": "group:OTHER.care_preferences",
+        "originalIssue": {
+          "entryId": "group:OTHER.care_preferences",
+          "type": "source_nuance",
+          "explanation": "Minor source nuance between English ('Care preferences') and Danish ('Ønsker til behandling' / 'Treatment wishes'); translated as 'ကုသစောင့်ရှောက်မှုဆိုင်ရာ ဆန္ဒများ' to cover care and treatment preferences."
+        },
+        "decision": "accept",
+        "rationale": "The displayed Burmese preserves canonical English meaning; the recorded source nuance does not require further wording changes.",
+        "finalDisplayedText": "ကုသစောင့်ရှောက်မှုဆိုင်ရာ ဆန္ဒများ",
+        "residualNote": null
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 0,
+        "entryId": "intro_002",
+        "originalIssue": {
+          "entryId": "intro_002",
+          "type": "source_nuance",
+          "explanation": "Minor source nuance between English ('I work on the ambulance crew') and Danish ('Jeg arbejder i ambulancen' / 'I work in the ambulance'); translated following canonical English."
+        },
+        "decision": "accept",
+        "rationale": "The displayed Burmese preserves canonical English meaning; the recorded source nuance does not require further wording changes.",
+        "finalDisplayedText": "ကျွန်ုပ်သည် လူနာတင်ယာဉ်အဖွဲ့တွင် တာဝန်ထမ်းဆောင်ပါသည်။",
+        "residualNote": null
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 1,
+        "entryId": "general_001",
+        "originalIssue": {
+          "entryId": "general_001",
+          "type": "source_nuance",
+          "explanation": "Minor source nuance between English ('Do you feel unwell?') and Danish ('Føler du dig syg?' / 'Do you feel sick?'); 'နေမကောင်းသလို ခံစားနေရပါသလား။' covers feeling unwell/sick naturally."
+        },
+        "decision": "accept",
+        "rationale": "The displayed Burmese preserves canonical English meaning; the recorded source nuance does not require further wording changes.",
+        "finalDisplayedText": "နေမကောင်းသလို ခံစားနေရပါသလား။",
+        "residualNote": null
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 2,
+        "entryId": "general_008",
+        "originalIssue": {
+          "entryId": "general_008",
+          "type": "source_nuance",
+          "explanation": "Minor source nuance between English ('more than usual') and Danish ('usædvanligt meget' / 'unusually much'); translated following canonical English ('ပုံမှန်ထက် ချွေးပိုထွက်နေခဲ့ပါသလား။')."
+        },
+        "decision": "accept",
+        "rationale": "The displayed Burmese preserves canonical English meaning; the recorded source nuance does not require further wording changes.",
+        "finalDisplayedText": "ပုံမှန်ထက် ချွေးပိုထွက်နေခဲ့ပါသလား။",
+        "residualNote": null
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 3,
+        "entryId": "pain_023",
+        "originalIssue": {
+          "entryId": "pain_023",
+          "type": "source_nuance",
+          "explanation": "Minor source nuance between English ('sharp or stabbing') and Danish ('stikkende' / 'stabbing'); translated following canonical English."
+        },
+        "decision": "accept",
+        "rationale": "The displayed Burmese preserves canonical English meaning; the recorded source nuance does not require further wording changes.",
+        "finalDisplayedText": "နာကျင်မှုသည် စူးရှသလို သို့မဟုတ် ထိုးအောင့်သလို ခံစားရပါသလား။",
+        "residualNote": null
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 4,
+        "entryId": "pain_026",
+        "originalIssue": {
+          "entryId": "pain_026",
+          "type": "terminology_ambiguity",
+          "explanation": "In Burmese, 'ကြွက်တက်သလို' typically denotes muscular cramping, whereas visceral cramping is often described differently (e.g., 'ရစ်နာသလို'); flagged for clinical review depending on intended anatomical scope."
+        },
+        "decision": "accept",
+        "rationale": "Retain this concrete Burmese draft wording; terminology/register needs native clinical review before validation.",
+        "finalDisplayedText": "နာကျင်မှုသည် ကြွက်တက်သလို ခံစားရပါသလား။",
+        "residualNote": "In Burmese, 'ကြွက်တက်သလို' typically denotes muscular cramping, whereas visceral cramping is often described differently (e.g., 'ရစ်နာသလို'); flagged for clinical review depending on intended anatomical scope."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 0,
+        "entryId": "heart_010",
+        "originalIssue": {
+          "entryId": "heart_010",
+          "type": "source_nuance",
+          "explanation": "Minor source nuance between English ('Have you been diagnosed with heart failure?') and Danish ('Har du kendt hjertesvigt?' / 'Do you have known heart failure?'); translated following canonical English."
+        },
+        "decision": "accept",
+        "rationale": "The displayed Burmese preserves canonical English meaning; the recorded source nuance does not require further wording changes.",
+        "finalDisplayedText": "နှလုံးအားနည်းရောဂါ ရှိကြောင်း ရောဂါအတည်ပြုခံရဖူးပါသလား။",
+        "residualNote": null
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 1,
+        "entryId": "heart_014",
+        "originalIssue": {
+          "entryId": "heart_014",
+          "type": "terminology_ambiguity",
+          "explanation": "Translated 'implanted defibrillator' ('indopereret hjertestarter') as 'ခန္ဓာကိုယ်အတွင်း ထည့်သွင်းထားသည့် နှလုံးနှိုးစက်' to keep patient-facing Myanmar script clear and distinct from pacemaker ('နှလုံးခုန်နှုန်းထိန်းစက်'); recommend clinician review of device terminology."
+        },
+        "decision": "accept",
+        "rationale": "Retain this concrete Burmese draft wording; terminology/register needs native clinical review before validation.",
+        "finalDisplayedText": "ခန္ဓာကိုယ်အတွင်း ထည့်သွင်းထားသည့် နှလုံးနှိုးစက် ရှိပါသလား။",
+        "residualNote": "Translated 'implanted defibrillator' ('indopereret hjertestarter') as 'ခန္ဓာကိုယ်အတွင်း ထည့်သွင်းထားသည့် နှလုံးနှိုးစက်' to keep patient-facing Myanmar script clear and distinct from pacemaker ('နှလုံးခုန်နှုန်းထိန်းစက်'); recommend clinician review of device terminology."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 2,
+        "entryId": "neuro_017",
+        "originalIssue": {
+          "entryId": "neuro_017",
+          "type": "source_nuance",
+          "explanation": "Question asks 'When were you last your usual self?' while the responseType is 'elapsed' (duration units). Preserved literal 'when' phrasing ('သင်သည် မည်သည့်အချိန်က နောက်ဆုံး ပုံမှန်အတိုင်း ရှိခဲ့ပါသနည်း။') to avoid altering the question structure."
+        },
+        "decision": "accept",
+        "rationale": "The displayed Burmese preserves canonical English meaning; the recorded source nuance does not require further wording changes.",
+        "finalDisplayedText": "သင်သည် မည်သည့်အချိန်က နောက်ဆုံး ပုံမှန်အတိုင်း ရှိခဲ့ပါသနည်း။",
+        "residualNote": null
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 3,
+        "entryId": "neuro_024",
+        "originalIssue": {
+          "entryId": "neuro_024",
+          "type": "register_and_terminology",
+          "explanation": "Translated 'epilepsy' as 'အတက်ရောဂါ' (polite clinical term for seizure disorder/epilepsy) rather than the traditional term 'ဝက်ရူးပြန်ရောဂါ', which can carry social stigma in Burmese; flagged for clinician verification."
+        },
+        "decision": "accept",
+        "rationale": "Retain this concrete Burmese draft wording; terminology/register needs native clinical review before validation.",
+        "finalDisplayedText": "အတက်ရောဂါ ရှိကြောင်း ရောဂါအတည်ပြုခံရဖူးပါသလား။",
+        "residualNote": "Translated 'epilepsy' as 'အတက်ရောဂါ' (polite clinical term for seizure disorder/epilepsy) rather than the traditional term 'ဝက်ရူးပြန်ရောဂါ', which can carry social stigma in Burmese; flagged for clinician verification."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 0,
+        "entryId": "pregnancy_011",
+        "originalIssue": {
+          "entryId": "pregnancy_011",
+          "type": "terminology_ambiguity",
+          "explanation": "Translated 'contractions' ('veer') as 'သားအိမ်ညှစ်ခြင်း' (standard Burmese obstetric term for uterine contractions) to distinguish it clearly from general abdominal pain."
+        },
+        "decision": "accept",
+        "rationale": "Retain this concrete Burmese draft wording; terminology/register needs native clinical review before validation.",
+        "finalDisplayedText": "သားအိမ်ညှစ်ခြင်း ဖြစ်နေပါသလား။",
+        "residualNote": "Translated 'contractions' ('veer') as 'သားအိမ်ညှစ်ခြင်း' (standard Burmese obstetric term for uterine contractions) to distinguish it clearly from general abdominal pain."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 1,
+        "entryId": "limbs_010_foot",
+        "originalIssue": {
+          "entryId": "limbs_010_foot",
+          "type": "terminology_ambiguity",
+          "explanation": "As noted in shared labels, everyday Burmese 'ခြေထောက်' can mean either foot or leg; disambiguated in context alongside 'ခြေသလုံး' (calf/lower leg) and 'လက်' (hand)."
+        },
+        "decision": "accept",
+        "rationale": "Retain this concrete Burmese draft wording; terminology/register needs native clinical review before validation.",
+        "finalDisplayedText": "ထိခိုက်နေသည့် ခြေထောက်သည် ပုံမှန်ထက် ပို၍ အေးနေသလို ခံစားရပါသလား။",
+        "residualNote": "As noted in shared labels, everyday Burmese 'ခြေထောက်' can mean either foot or leg; disambiguated in context alongside 'ခြေသလုံး' (calf/lower leg) and 'လက်' (hand)."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 2,
+        "entryId": "limbs_011_foot",
+        "originalIssue": {
+          "entryId": "limbs_011_foot",
+          "type": "terminology_ambiguity",
+          "explanation": "As noted in shared labels, everyday Burmese 'ခြေထောက်' can mean either foot or leg; disambiguated in context alongside 'ခြေသလုံး' (calf/lower leg) and 'လက်' (hand)."
+        },
+        "decision": "accept",
+        "rationale": "Retain this concrete Burmese draft wording; terminology/register needs native clinical review before validation.",
+        "finalDisplayedText": "ထိခိုက်နေသည့် ခြေထောက်တွင် အထိအတွေ့အာရုံ ပြောင်းလဲသွားပါသလား။",
+        "residualNote": "As noted in shared labels, everyday Burmese 'ခြေထောက်' can mean either foot or leg; disambiguated in context alongside 'ခြေသလုံး' (calf/lower leg) and 'လက်' (hand)."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 3,
+        "entryId": "allergy_003",
+        "originalIssue": {
+          "entryId": "allergy_003",
+          "type": "script_and_safety_note",
+          "explanation": "Retained English generic name '(Penicillin)' in parentheses alongside Myanmar script transliteration for medication safety and package-label recognition."
+        },
+        "decision": "accept",
+        "rationale": "Retain the Burmese draft with recognizable medication/device terminology and route-neutral use where required.",
+        "finalDisplayedText": "ပင်နီဆီလင် (Penicillin) နှင့် ဓာတ်မတည့်ခြင်း ရှိပါသလား။",
+        "residualNote": null
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 4,
+        "entryId": "allergy_004",
+        "originalIssue": {
+          "entryId": "allergy_004",
+          "type": "script_and_safety_note",
+          "explanation": "English uses 'aspirin' while Danish uses 'acetylsalicylsyre' (chemical name); followed canonical English and retained '(Aspirin)' alongside Myanmar transliteration for medication safety."
+        },
+        "decision": "accept",
+        "rationale": "Retain the Burmese draft with recognizable medication/device terminology and route-neutral use where required.",
+        "finalDisplayedText": "အက်စ်ပရင် (Aspirin) နှင့် ဓာတ်မတည့်ခြင်း ရှိပါသလား။",
+        "residualNote": null
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 5,
+        "entryId": "allergy_005",
+        "originalIssue": {
+          "entryId": "allergy_005",
+          "type": "script_and_safety_note",
+          "explanation": "Retained English generic name '(Ibuprofen)' in parentheses alongside Myanmar script transliteration for medication safety and package-label recognition."
+        },
+        "decision": "accept",
+        "rationale": "Retain the Burmese draft with recognizable medication/device terminology and route-neutral use where required.",
+        "finalDisplayedText": "အိုင်ဗျူပရိုဖန် (Ibuprofen) နှင့် ဓာတ်မတည့်ခြင်း ရှိပါသလား။",
+        "residualNote": null
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 6,
+        "entryId": "allergy_006",
+        "originalIssue": {
+          "entryId": "allergy_006",
+          "type": "script_and_safety_note",
+          "explanation": "Retained '(Latex)' alongside Myanmar script description ('လေးတက်စ် ရာဘာစေး') for clear material recognition."
+        },
+        "decision": "accept",
+        "rationale": "Retain the Burmese draft with recognizable medication/device terminology and route-neutral use where required.",
+        "finalDisplayedText": "လေးတက်စ် ရာဘာစေး (Latex) နှင့် ဓာတ်မတည့်ခြင်း ရှိပါသလား။",
+        "residualNote": null
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 0,
+        "entryId": "allergy_010",
+        "originalIssue": {
+          "entryId": "allergy_010",
+          "type": "script_and_safety_note",
+          "explanation": "Retained '(Adrenaline auto-injector)' alongside Myanmar script description for clear medical device identification."
+        },
+        "decision": "accept",
+        "rationale": "Retain the Burmese draft with recognizable medication/device terminology and route-neutral use where required.",
+        "finalDisplayedText": "ဓာတ်မတည့်သည့် တုံ့ပြန်မှုများအတွက် အဒရီနယ်လင် အလိုအလျောက်ထိုးဆေးတံ (Adrenaline auto-injector) ရှိပါသလား။",
+        "residualNote": null
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 1,
+        "entryId": "medication_005",
+        "originalIssue": {
+          "entryId": "medication_005",
+          "type": "clinical_precision",
+          "explanation": "Used 'အသုံးပြု' ('use') rather than 'သောက်' ('take orally') because insulin is administered via injection/pump, alongside '(Insulin)' for clarity."
+        },
+        "decision": "accept",
+        "rationale": "Retain the Burmese draft with recognizable medication/device terminology and route-neutral use where required.",
+        "finalDisplayedText": "အင်ဆူလင် (Insulin) အသုံးပြုနေပါသလား။",
+        "residualNote": null
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 2,
+        "entryId": "medication_012",
+        "originalIssue": {
+          "entryId": "medication_012",
+          "type": "script_and_safety_note",
+          "explanation": "Retained '(Morphine)' alongside Myanmar script transliteration for medication safety."
+        },
+        "decision": "accept",
+        "rationale": "Retain the Burmese draft with recognizable medication/device terminology and route-neutral use where required.",
+        "finalDisplayedText": "မော်ဖင်း (Morphine) ကဲ့သို့သော အပြင်းစား အကိုက်အခဲပျောက်ဆေးများ သုံးစွဲနေပါသလား။",
+        "residualNote": null
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 3,
+        "entryId": "medication_021",
+        "originalIssue": {
+          "entryId": "medication_021",
+          "type": "script_and_safety_note",
+          "explanation": "Used 'အသုံးပြု' ('use') to cover sublingual spray, tablets, or patches, and retained '(Nitroglycerin)' alongside Myanmar transliteration for medication safety."
+        },
+        "decision": "accept",
+        "rationale": "Retain the Burmese draft with recognizable medication/device terminology and route-neutral use where required.",
+        "finalDisplayedText": "ယနေ့တွင် နိုက်ထရိုဂလစ်စရင်း (Nitroglycerin) အသုံးပြုခဲ့ပါသလား။",
+        "residualNote": null
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 4,
+        "entryId": "history_003",
+        "originalIssue": {
+          "entryId": "history_003",
+          "type": "script_and_safety_note",
+          "explanation": "Retained '(Type 1 diabetes)' alongside Myanmar script for medical classification clarity."
+        },
+        "decision": "accept",
+        "rationale": "Retain the Burmese draft with recognizable medication/device terminology and route-neutral use where required.",
+        "finalDisplayedText": "အမျိုးအစား 1 ဆီးချိုသွေးချိုရောဂါ (Type 1 diabetes) ရှိပါသလား။",
+        "residualNote": null
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 5,
+        "entryId": "history_004",
+        "originalIssue": {
+          "entryId": "history_004",
+          "type": "script_and_safety_note",
+          "explanation": "Retained '(Type 2 diabetes)' alongside Myanmar script for medical classification clarity."
+        },
+        "decision": "accept",
+        "rationale": "Retain the Burmese draft with recognizable medication/device terminology and route-neutral use where required.",
+        "finalDisplayedText": "အမျိုးအစား 2 ဆီးချိုသွေးချိုရောဂါ (Type 2 diabetes) ရှိပါသလား။",
+        "residualNote": null
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 6,
+        "entryId": "history_006",
+        "originalIssue": {
+          "entryId": "history_006",
+          "type": "script_and_safety_note",
+          "explanation": "Retained '(Dialysis)' alongside Myanmar script description ('ကျောက်ကပ်ဆေးခြင်း') for clinical clarity."
+        },
+        "decision": "accept",
+        "rationale": "Retain the Burmese draft with recognizable medication/device terminology and route-neutral use where required.",
+        "finalDisplayedText": "ကျောက်ကပ်ဆေးခြင်း (Dialysis) ခံယူနေရပါသလား။",
+        "residualNote": null
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 7,
+        "entryId": "metabolic_007",
+        "originalIssue": {
+          "entryId": "metabolic_007",
+          "type": "clinical_precision",
+          "explanation": "Used 'အသုံးပြု' ('use') rather than 'သောက်' ('take orally') for insulin administration accuracy, with '(Insulin)' retained for clarity."
+        },
+        "decision": "accept",
+        "rationale": "Retain the Burmese draft with recognizable medication/device terminology and route-neutral use where required.",
+        "finalDisplayedText": "ယနေ့တွင် အင်ဆူလင် (Insulin) အသုံးပြုခဲ့ပါသလား။",
+        "residualNote": null
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 8,
+        "entryId": "metabolic_008",
+        "originalIssue": {
+          "entryId": "metabolic_008",
+          "type": "clinical_precision",
+          "explanation": "Used 'အသုံးပြု' ('use') rather than 'သောက်' ('take orally') for insulin administration accuracy, with '(Insulin)' retained for clarity."
+        },
+        "decision": "accept",
+        "rationale": "Retain the Burmese draft with recognizable medication/device terminology and route-neutral use where required.",
+        "finalDisplayedText": "နောက်ဆုံး အင်ဆူလင် (Insulin) အသုံးပြုခဲ့သည်မှာ မည်သည့်အချိန်က ဖြစ်ပါသနည်း။",
+        "residualNote": null
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 9,
+        "entryId": "metabolic_009",
+        "originalIssue": {
+          "entryId": "metabolic_009",
+          "type": "script_and_safety_note",
+          "explanation": "Retained '(Insulin pump)' alongside Myanmar transliteration for medical device clarity."
+        },
+        "decision": "accept",
+        "rationale": "Retain the Burmese draft with recognizable medication/device terminology and route-neutral use where required.",
+        "finalDisplayedText": "အင်ဆူလင်ပန့် (Insulin pump) အသုံးပြုနေပါသလား။",
+        "residualNote": null
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 10,
+        "entryId": "metabolic_010",
+        "originalIssue": {
+          "entryId": "metabolic_010",
+          "type": "script_and_safety_note",
+          "explanation": "Retained '(Insulin pump)' alongside Myanmar transliteration for medical device clarity."
+        },
+        "decision": "accept",
+        "rationale": "Retain the Burmese draft with recognizable medication/device terminology and route-neutral use where required.",
+        "finalDisplayedText": "ယနေ့တွင် သင့်အင်ဆူလင်ပန့် (Insulin pump) ၌ ပြဿနာတစ်ခုခု ဖြစ်ခဲ့ပါသလား။",
+        "residualNote": null
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 11,
+        "entryId": "metabolic_011",
+        "originalIssue": {
+          "entryId": "metabolic_011",
+          "type": "script_and_safety_note",
+          "explanation": "Retained '(Glucose sensor)' alongside Myanmar description for medical device clarity."
+        },
+        "decision": "accept",
+        "rationale": "Retain the Burmese draft with recognizable medication/device terminology and route-neutral use where required.",
+        "finalDisplayedText": "သွေးတွင်းသကြားဓာတ် တိုင်းတာသည့် အာရုံခံကိရိယာ (Glucose sensor) အသုံးပြုနေပါသလား။",
+        "residualNote": null
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 12,
+        "entryId": "metabolic_012",
+        "originalIssue": {
+          "entryId": "metabolic_012",
+          "type": "script_and_safety_note",
+          "explanation": "Retained '(Ketones)' alongside Myanmar transliteration for test clarity."
+        },
+        "decision": "accept",
+        "rationale": "Retain the Burmese draft with recognizable medication/device terminology and route-neutral use where required.",
+        "finalDisplayedText": "ယနေ့တွင် ကီတုန်း (Ketones) တိုင်းတာခဲ့ပါသလား။",
+        "residualNote": null
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 0,
+        "entryId": "toxic_005",
+        "originalIssue": {
+          "entryId": "toxic_005",
+          "type": "source_nuance",
+          "explanation": "Minor source nuance between English ('recreational drugs') and Danish ('rusmidler' / 'intoxicants'); translated as 'မူးယစ်ဆေးဝါး' (standard Burmese for non-medical/recreational drugs)."
+        },
+        "decision": "accept",
+        "rationale": "The displayed Burmese preserves canonical English meaning; the recorded source nuance does not require further wording changes.",
+        "finalDisplayedText": "ယနေ့တွင် မူးယစ်ဆေးဝါး သုံးစွဲခဲ့ပါသလား။",
+        "residualNote": null
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 1,
+        "entryId": "psych_005_voices",
+        "originalIssue": {
+          "entryId": "psych_005_voices",
+          "type": "terminology_ambiguity",
+          "explanation": "In Burmese, 'အသံ' covers both 'sounds' and 'voices'; translated 'voices' as 'စကားသံများ' to keep 'psych_005_voices' strictly distinct from 'psych_005_sounds' ('အသံများ')."
+        },
+        "decision": "accept",
+        "rationale": "Retain this concrete Burmese draft wording; terminology/register needs native clinical review before validation.",
+        "finalDisplayedText": "အခြားသူများ မကြားရသော စကားသံများကို သင် ကြားနေရပါသလား။",
+        "residualNote": "In Burmese, 'အသံ' covers both 'sounds' and 'voices'; translated 'voices' as 'စကားသံများ' to keep 'psych_005_voices' strictly distinct from 'psych_005_sounds' ('အသံများ')."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 2,
+        "entryId": "pediatric_021_nappy",
+        "originalIssue": {
+          "entryId": "pediatric_021_nappy",
+          "type": "terminology_ambiguity",
+          "explanation": "Translated 'wet nappy' ('våd ble') as 'သေးခံ စိုစွတ်' (standard Myanmar script term for nappy/diaper); disposable diapers are also commonly called 'ဒိုင်ယာပါ' colloquially."
+        },
+        "decision": "accept",
+        "rationale": "Retain this concrete Burmese draft wording; terminology/register needs native clinical review before validation.",
+        "finalDisplayedText": "ကလေး၏ သေးခံ နောက်ဆုံး စိုစွတ်ခဲ့သည်မှာ မည်သည့်အချိန်က ဖြစ်ပါသနည်း။",
+        "residualNote": "Translated 'wet nappy' ('våd ble') as 'သေးခံ စိုစွတ်' (standard Myanmar script term for nappy/diaper); disposable diapers are also commonly called 'ဒိုင်ယာပါ' colloquially."
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 0,
+        "entryId": "witness_010",
+        "originalIssue": {
+          "entryId": "witness_010",
+          "type": "script_and_safety_note",
+          "explanation": "Retained '(CPR)' alongside Myanmar script description ('နှလုံးနှင့် အဆုတ် ပြန်လည်နိုးထရေး အရေးပေါ်ကုသမှု') for emergency recognition."
+        },
+        "decision": "accept",
+        "rationale": "Retain the Burmese draft with recognizable medication/device terminology and route-neutral use where required.",
+        "finalDisplayedText": "ထိုသူကို တစ်စုံတစ်ဦးက နှလုံးနှင့် အဆုတ် ပြန်လည်နိုးထရေး အရေးပေါ်ကုသမှု (CPR) ပြုလုပ်ပေးခဲ့ပါသလား။",
+        "residualNote": null
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 1,
+        "entryId": "witness_011",
+        "originalIssue": {
+          "entryId": "witness_011",
+          "type": "script_and_safety_note",
+          "explanation": "Retained '(Defibrillator)' alongside 'နှလုံးနှိုးစက်' for clear external AED/defibrillator identification."
+        },
+        "decision": "accept",
+        "rationale": "Retain the Burmese draft with recognizable medication/device terminology and route-neutral use where required.",
+        "finalDisplayedText": "ထိုသူကို တစ်စုံတစ်ဦးက နှလုံးနှိုးစက် (Defibrillator) အသုံးပြုပေးခဲ့ပါသလား။",
+        "residualNote": null
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 2,
+        "entryId": "exam_008",
+        "originalIssue": {
+          "entryId": "exam_008",
+          "type": "script_and_safety_note",
+          "explanation": "Retained '(Electrodes)' alongside Myanmar script ('အာရုံခံပြားများ') for clinical clarity."
+        },
+        "decision": "accept",
+        "rationale": "Retain the Burmese draft with recognizable medication/device terminology and route-neutral use where required.",
+        "finalDisplayedText": "ကျွန်ုပ်သည် နှလုံး၏ လျှပ်စစ်လှုပ်ရှားမှုကို မှတ်တမ်းတင်ရန် သင့်ရင်ဘတ်ပေါ်တွင် အာရုံခံပြားများ (Electrodes) ကပ်လိုပါသည်။",
+        "residualNote": null
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 3,
+        "entryId": "treatment_001",
+        "originalIssue": {
+          "entryId": "treatment_001",
+          "type": "terminology_ambiguity",
+          "explanation": "Translated 'vein' ('blodåre') as 'သွေးပြန်ကြော' to preserve anatomical specificity of canonical English; colloquial Burmese often uses the broader term 'သွေးကြော' (blood vessel)."
+        },
+        "decision": "accept",
+        "rationale": "Retain this concrete Burmese draft wording; terminology/register needs native clinical review before validation.",
+        "finalDisplayedText": "ကျွန်ုပ်သည် သွေးပြန်ကြောထဲသို့ ပလတ်စတစ်ပိုက်ငယ်တစ်ခု ထည့်သွင်းလိုပါသည်။",
+        "residualNote": "Translated 'vein' ('blodåre') as 'သွေးပြန်ကြော' to preserve anatomical specificity of canonical English; colloquial Burmese often uses the broader term 'သွေးကြော' (blood vessel)."
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 4,
+        "entryId": "treatment_004",
+        "originalIssue": {
+          "entryId": "treatment_004",
+          "type": "terminology_ambiguity",
+          "explanation": "Translated 'vein' ('blodåre') as 'သွေးပြန်ကြော' to preserve anatomical specificity of canonical English; colloquial Burmese often uses the broader term 'သွေးကြော' (blood vessel)."
+        },
+        "decision": "accept",
+        "rationale": "Retain this concrete Burmese draft wording; terminology/register needs native clinical review before validation.",
+        "finalDisplayedText": "ကျွန်ုပ်သည် သင့်အား သွေးပြန်ကြောမှတစ်ဆင့် အရည်သွင်းပေးလိုပါသည်။",
+        "residualNote": "Translated 'vein' ('blodåre') as 'သွေးပြန်ကြော' to preserve anatomical specificity of canonical English; colloquial Burmese often uses the broader term 'သွေးကြော' (blood vessel)."
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 5,
+        "entryId": "treatment_010",
+        "originalIssue": {
+          "entryId": "treatment_010",
+          "type": "script_and_safety_note",
+          "explanation": "Retained '(Splint)' alongside Myanmar script ('ကျပ်စည်းတံ') for device clarity."
+        },
+        "decision": "accept",
+        "rationale": "Retain the Burmese draft with recognizable medication/device terminology and route-neutral use where required.",
+        "finalDisplayedText": "ကျွန်ုပ်သည် ထိခိုက်ဒဏ်ရာရထားသည့် ခန္ဓာကိုယ်အစိတ်အပိုင်းကို ကျပ်စည်းတံ (Splint) ဖြင့် ထိန်းပေးလိုပါသည်။",
+        "residualNote": null
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 6,
+        "entryId": "transport_016",
+        "originalIssue": {
+          "entryId": "transport_016",
+          "type": "source_nuance",
+          "explanation": "Minor source nuance between English ('what happens next') and Danish ('hvad der sker nu' / 'what happens now'); translated following canonical English."
+        },
+        "decision": "accept",
+        "rationale": "The displayed Burmese preserves canonical English meaning; the recorded source nuance does not require further wording changes.",
+        "finalDisplayedText": "နောက်ဆက်တွဲ မည်သို့ဆက်ဖြစ်မည်ကို ကျွန်ုပ်တို့ ရှင်းပြပေးစေလိုပါသလား။",
+        "residualNote": null
+      }
+    ],
+    "residualUncertainty": [
+      "Burmese hip terminology can overlap buttock/pelvis; diagram-context comprehension remains unvalidated.",
+      "Burmese foot wording can also denote the leg; retained as an explicit native-review concern.",
+      "Cramping wording can suggest muscular cramps; visceral-pain comprehension needs native clinical review.",
+      "Device terminology, epilepsy register, and ABCDE headings need native clinical review; this pass supplies draft wording only."
+    ],
+    "displayDecisionDate": "2026-11-30",
+    "displayDecision": "Use reviewed wording without inline uncertainty markers; internal limitations retained."
+  },
+  "additionalCopy": {
+    "provider": "OpenAI",
+    "humanReviewed": false,
+    "clinicalValidation": false,
+    "date": "2026-11-28",
+    "keys": [
+      "aboutPurpose",
+      "aboutTranslations",
+      "noResults",
+      "introLanguage",
+      "introExplanation",
+      "introLanguageName"
+    ]
+  }
+}

@@ -1,0 +1,636 @@
+{
+  "version": "1.0.0-draft",
+  "locale": "pt",
+  "status": "ai_generated",
+  "sourceHash": "b78a5847631a11e09b4651ea5300d7541b89a65fce37a964e22419c6756b3467",
+  "translatedSourceHash": "19438fbaedc1b64005046613c87317e5e1afbabb19777ea02242fcf99b81ca2e",
+  "humanReviewed": false,
+  "clinicalValidation": false,
+  "batches": [
+    {
+      "batchId": "00-shared-01",
+      "candidateSha256": "6a8313d6c8a3cdceb69a1aee978b20e53183cd7c87e7f3d3b14018526bc7b564",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Portuguese (Português, European Portuguese lexical/orthographic conventions under AO90), Latin script (Latn), clear, respectful, polite patient-facing register using infinitive/impersonal UI labels and neutral formal phrasing.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "ui:system",
+          "type": "source_discrepancy",
+          "explanation": "English uses the noun 'System', whereas Danish uses the imperative 'Følg system' ('Follow system'); translated as 'Sistema' following canonical English."
+        }
+      ]
+    },
+    {
+      "batchId": "00-shared-02",
+      "candidateSha256": "0004b742866ff7ac55f986ef51002ff39158566c255f0699d0d80449198bed8f",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Portuguese (Português, European Portuguese lexical/orthographic conventions under AO90), Latin script (Latn), clear, respectful, polite patient-facing register using infinitive/impersonal UI labels and neutral formal phrasing.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "ui:merge",
+          "type": "source_discrepancy",
+          "explanation": "English uses 'Merge answers', whereas Danish uses 'Tilføj svar' ('Add answers'); translated as 'Combinar respostas' following canonical English."
+        },
+        {
+          "entryId": "ui:importWarning",
+          "type": "source_discrepancy",
+          "explanation": "English refers to 'Conflicting event IDs', whereas Danish refers to 'Modstridende svar-id'er' ('Conflicting answer IDs'); translated following canonical English ('IDs de eventos em conflito')."
+        },
+        {
+          "entryId": "navigation:urinary",
+          "type": "source_discrepancy",
+          "explanation": "English uses 'Urinary symptoms', whereas Danish uses 'Urinveje' ('Urinary tract'); translated as 'Sintomas urinários' following canonical English."
+        },
+        {
+          "entryId": "navigation:toxic",
+          "type": "source_discrepancy",
+          "explanation": "English uses 'Substances', whereas Danish uses 'Rusmidler' ('Intoxicants'); translated as 'Substâncias' following canonical English."
+        },
+        {
+          "entryId": "group:ABCDE.D",
+          "type": "source_discrepancy",
+          "explanation": "English uses 'D  Disability' (ABCDE neurological disability), whereas Danish uses 'D  Bevidsthed' ('Consciousness'); translated as 'D  Disfunção neurológica' following canonical English and standard Portuguese ABCDE terminology."
+        }
+      ]
+    },
+    {
+      "batchId": "00-shared-03",
+      "candidateSha256": "7786f2f43f68b768ecde1c4ad18d4487101af3625e79cf95814be4b2f584b114",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Portuguese (Português, European Portuguese lexical/orthographic conventions under AO90), Latin script (Latn), clear, respectful, polite patient-facing register using infinitive/impersonal UI labels and neutral formal phrasing.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "group:OPQRST.S",
+          "type": "source_discrepancy",
+          "explanation": "English uses 'S  Severity', whereas Danish uses 'S  Intensitet' ('Intensity'); translated as 'S  Gravidade' following canonical English."
+        },
+        {
+          "entryId": "group:OTHER.exam_response",
+          "type": "source_discrepancy",
+          "explanation": "English uses 'Examination response' (singular response), whereas Danish uses 'Svar ved undersøgelse' ('Answers during examination'); translated as 'Resposta ao exame' following canonical English."
+        }
+      ]
+    },
+    {
+      "batchId": "01-clinical",
+      "candidateSha256": "b898d3f07dbacb91376a88123da6a4d2f42d6e847b9a821764194d4b7d155e1b",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Portuguese (Português, European Portuguese lexical/orthographic conventions under AO90), Latin script (Latn), clear, respectful, polite patient-facing register using infinitive/impersonal UI labels and neutral formal phrasing.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "general_001",
+          "type": "source_discrepancy",
+          "explanation": "English asks 'Do you feel unwell?', whereas Danish asks 'Føler du dig syg?' ('Do you feel sick/ill?'); translated as 'Sente-se mal?' following canonical English."
+        },
+        {
+          "entryId": "general_008",
+          "type": "source_discrepancy",
+          "explanation": "English asks 'more than usual', whereas Danish asks 'usædvanligt meget' ('unusually much'); translated as 'mais do que o habitual' following canonical English."
+        },
+        {
+          "entryId": "pain_023",
+          "type": "source_discrepancy",
+          "explanation": "English includes 'sharp or stabbing', whereas Danish only uses 'stikkende' ('stabbing/pricking'); translated as 'aguda ou em pontada' following canonical English."
+        }
+      ]
+    },
+    {
+      "batchId": "02-clinical",
+      "candidateSha256": "527f10cd5a3da443e22084daa715f35b3e84127e0ad1a5f2b5de04091cd6dc0e",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Portuguese (Português, European Portuguese lexical/orthographic conventions under AO90), Latin script (Latn), clear, respectful, polite patient-facing register using infinitive/impersonal UI labels and neutral formal phrasing.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "heart_009",
+          "type": "source_discrepancy",
+          "explanation": "English asks about a 'heart attack', whereas Danish asks about 'en blodprop i hjertet' ('a blood clot in the heart'); translated as 'ataque cardíaco' following canonical English."
+        },
+        {
+          "entryId": "lungs_014",
+          "type": "source_discrepancy",
+          "explanation": "English spells out 'chronic obstructive pulmonary disease (COPD)', whereas Danish uses only the acronym 'KOL'; translated with both full name and Portuguese acronym 'doença pulmonar obstrutiva crónica (DPOC)' following canonical English."
+        }
+      ]
+    },
+    {
+      "batchId": "03-clinical",
+      "candidateSha256": "4bda9629a46d0fcbb4ac5da42d0596b30bd3f62373de72f11cef4bac7ee212c3",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Portuguese (Português, European Portuguese lexical/orthographic conventions under AO90), Latin script (Latn), clear, respectful, polite patient-facing register using infinitive/impersonal UI labels and neutral formal phrasing.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "back_007",
+          "type": "source_discrepancy",
+          "explanation": "English refers to control of the 'bladder', whereas Danish refers to 'vandladning' ('urination'); translated as 'bexiga' following canonical English."
+        },
+        {
+          "entryId": "allergy_004",
+          "type": "source_discrepancy",
+          "explanation": "English uses 'aspirin', whereas Danish uses the generic substance name 'acetylsalicylsyre' ('acetylsalicylic acid'); translated as 'aspirina' following canonical English."
+        }
+      ]
+    },
+    {
+      "batchId": "04-clinical",
+      "candidateSha256": "b25aa9e6eeb3879dc8d3fa303f33b9b72e0ee6aafd7707bb0f7ba7109caae03a",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Portuguese (Português, European Portuguese lexical/orthographic conventions under AO90), Latin script (Latn), clear, respectful, polite patient-facing register using infinitive/impersonal UI labels and neutral formal phrasing.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "medication_004",
+          "type": "source_discrepancy",
+          "explanation": "English asks about medication 'to reduce blood clotting', whereas Danish uses 'blodfortyndende' ('blood-thinning'); translated literally as 'para reduzir a coagulação do sangue' following canonical English."
+        },
+        {
+          "entryId": "medication_014",
+          "type": "source_discrepancy",
+          "explanation": "English asks if medication was 'missed', whereas Danish asks if it was 'glemt' ('forgotten'); translated as 'Falhou alguma toma' following canonical English without assuming forgetfulness."
+        }
+      ]
+    },
+    {
+      "batchId": "05-clinical",
+      "candidateSha256": "34d2c02f85c8bfd1ed2a10f5e80e885d7e99816cea188f359661bf8c7b18348d",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Portuguese (Português, European Portuguese lexical/orthographic conventions under AO90), Latin script (Latn), clear, respectful, polite patient-facing register using infinitive/impersonal UI labels and neutral formal phrasing.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "toxic_005",
+          "type": "source_discrepancy",
+          "explanation": "English specifies 'recreational drugs', whereas Danish uses 'rusmidler' ('intoxicants'); translated as 'drogas recreativas' following canonical English."
+        },
+        {
+          "entryId": "psych_016",
+          "type": "source_discrepancy",
+          "explanation": "English uses 'mental health professional', whereas Danish uses 'psykiatrisk behandler' ('psychiatric treatment provider'); translated as 'profissional de saúde mental' following canonical English."
+        },
+        {
+          "entryId": "pediatric_014",
+          "type": "source_discrepancy",
+          "explanation": "English uses singular 'a seizure', whereas Danish uses plural 'kramper' ('seizures/convulsions'); translated as singular 'uma convulsão' following canonical English."
+        }
+      ]
+    },
+    {
+      "batchId": "06-clinical",
+      "candidateSha256": "de4590d158c89c1fc466c6870b199cf0092da5f3e0bad4d32cc8f7a84c0cc09f",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Portuguese (Português, European Portuguese lexical/orthographic conventions under AO90), Latin script (Latn), clear, respectful, polite patient-facing register using infinitive/impersonal UI labels and neutral formal phrasing.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "witness_010",
+          "type": "source_discrepancy",
+          "explanation": "English uses the acronym 'CPR', whereas Danish uses the full term 'hjertelungeredning' ('cardiopulmonary resuscitation'); translated as 'reanimação cardiopulmonar (RCP)' for clarity."
+        },
+        {
+          "entryId": "treatment_014_food",
+          "type": "source_discrepancy",
+          "explanation": "English specifies 'until we have agreed that you may', whereas Danish uses 'indtil vi har aftalt det' ('until we have agreed on it'); translated following canonical English."
+        },
+        {
+          "entryId": "treatment_014_drink",
+          "type": "source_discrepancy",
+          "explanation": "English specifies 'until we have agreed that you may', whereas Danish uses 'indtil vi har aftalt det' ('until we have agreed on it'); translated following canonical English."
+        },
+        {
+          "entryId": "transport_016",
+          "type": "source_discrepancy",
+          "explanation": "English asks 'what happens next', whereas Danish asks 'hvad der sker nu' ('what happens now'); translated as 'o que vai acontecer a seguir' following canonical English."
+        }
+      ]
+    }
+  ],
+  "aiReview": {
+    "reviewer": {
+      "provider": "OpenAI",
+      "humanReviewed": false,
+      "clinicalValidation": false
+    },
+    "scope": "Complete AI semantic entry and issue review; source/candidate provenance preserved. Independent human/clinical validation incomplete.",
+    "corrections": [
+      {
+        "locale": "pt",
+        "entryId": "neuro_005",
+        "before": "Um lado do seu rosto sente-se diferente do habitual?",
+        "after": "Sente um lado do seu rosto diferente do habitual?",
+        "reasons": [
+          "Final AI semantic review; see review-pt.json for rationale."
+        ]
+      },
+      {
+        "locale": "pt",
+        "entryId": "trauma_010",
+        "before": "Estava dentro de um veículo quando o acidente ocorreu?",
+        "after": "Estava dentro de um veículo quando ocorreu a colisão?",
+        "reasons": [
+          "Final AI semantic review; see review-pt.json for rationale."
+        ]
+      },
+      {
+        "locale": "pt",
+        "entryId": "exam_013",
+        "before": "Respire fundo.",
+        "after": "Inspire profundamente.",
+        "reasons": [
+          "Final AI semantic review; see review-pt.json for rationale."
+        ]
+      }
+    ],
+    "issueDecisions": [
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 0,
+        "entryId": "ui:system",
+        "originalIssue": {
+          "entryId": "ui:system",
+          "type": "source_discrepancy",
+          "explanation": "English uses the noun 'System', whereas Danish uses the imperative 'Følg system' ('Follow system'); translated as 'Sistema' following canonical English."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "Sistema"
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 0,
+        "entryId": "ui:merge",
+        "originalIssue": {
+          "entryId": "ui:merge",
+          "type": "source_discrepancy",
+          "explanation": "English uses 'Merge answers', whereas Danish uses 'Tilføj svar' ('Add answers'); translated as 'Combinar respostas' following canonical English."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "Combinar respostas"
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 1,
+        "entryId": "ui:importWarning",
+        "originalIssue": {
+          "entryId": "ui:importWarning",
+          "type": "source_discrepancy",
+          "explanation": "English refers to 'Conflicting event IDs', whereas Danish refers to 'Modstridende svar-id'er' ('Conflicting answer IDs'); translated following canonical English ('IDs de eventos em conflito')."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "Verifique se estas respostas dizem respeito ao mesmo paciente. «Substituir» limpa as respostas atuais. IDs de eventos em conflito não podem ser combinados."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 2,
+        "entryId": "navigation:urinary",
+        "originalIssue": {
+          "entryId": "navigation:urinary",
+          "type": "source_discrepancy",
+          "explanation": "English uses 'Urinary symptoms', whereas Danish uses 'Urinveje' ('Urinary tract'); translated as 'Sintomas urinários' following canonical English."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "Sintomas urinários"
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 3,
+        "entryId": "navigation:toxic",
+        "originalIssue": {
+          "entryId": "navigation:toxic",
+          "type": "source_discrepancy",
+          "explanation": "English uses 'Substances', whereas Danish uses 'Rusmidler' ('Intoxicants'); translated as 'Substâncias' following canonical English."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "Substâncias"
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 4,
+        "entryId": "group:ABCDE.D",
+        "originalIssue": {
+          "entryId": "group:ABCDE.D",
+          "type": "source_discrepancy",
+          "explanation": "English uses 'D  Disability' (ABCDE neurological disability), whereas Danish uses 'D  Bevidsthed' ('Consciousness'); translated as 'D  Disfunção neurológica' following canonical English and standard Portuguese ABCDE terminology."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "D  Disfunção neurológica"
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 0,
+        "entryId": "group:OPQRST.S",
+        "originalIssue": {
+          "entryId": "group:OPQRST.S",
+          "type": "source_discrepancy",
+          "explanation": "English uses 'S  Severity', whereas Danish uses 'S  Intensitet' ('Intensity'); translated as 'S  Gravidade' following canonical English."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "S  Gravidade"
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 1,
+        "entryId": "group:OTHER.exam_response",
+        "originalIssue": {
+          "entryId": "group:OTHER.exam_response",
+          "type": "source_discrepancy",
+          "explanation": "English uses 'Examination response' (singular response), whereas Danish uses 'Svar ved undersøgelse' ('Answers during examination'); translated as 'Resposta ao exame' following canonical English."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "Resposta ao exame"
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 0,
+        "entryId": "general_001",
+        "originalIssue": {
+          "entryId": "general_001",
+          "type": "source_discrepancy",
+          "explanation": "English asks 'Do you feel unwell?', whereas Danish asks 'Føler du dig syg?' ('Do you feel sick/ill?'); translated as 'Sente-se mal?' following canonical English."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "Sente-se mal?"
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 1,
+        "entryId": "general_008",
+        "originalIssue": {
+          "entryId": "general_008",
+          "type": "source_discrepancy",
+          "explanation": "English asks 'more than usual', whereas Danish asks 'usædvanligt meget' ('unusually much'); translated as 'mais do que o habitual' following canonical English."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "Tem suado mais do que o habitual?"
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 2,
+        "entryId": "pain_023",
+        "originalIssue": {
+          "entryId": "pain_023",
+          "type": "source_discrepancy",
+          "explanation": "English includes 'sharp or stabbing', whereas Danish only uses 'stikkende' ('stabbing/pricking'); translated as 'aguda ou em pontada' following canonical English."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "A dor parece aguda ou em pontada?"
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 0,
+        "entryId": "heart_009",
+        "originalIssue": {
+          "entryId": "heart_009",
+          "type": "source_discrepancy",
+          "explanation": "English asks about a 'heart attack', whereas Danish asks about 'en blodprop i hjertet' ('a blood clot in the heart'); translated as 'ataque cardíaco' following canonical English."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "Já teve anteriormente um ataque cardíaco?"
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 1,
+        "entryId": "lungs_014",
+        "originalIssue": {
+          "entryId": "lungs_014",
+          "type": "source_discrepancy",
+          "explanation": "English spells out 'chronic obstructive pulmonary disease (COPD)', whereas Danish uses only the acronym 'KOL'; translated with both full name and Portuguese acronym 'doença pulmonar obstrutiva crónica (DPOC)' following canonical English."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "Foi-lhe diagnosticada doença pulmonar obstrutiva crónica (DPOC)?"
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 0,
+        "entryId": "back_007",
+        "originalIssue": {
+          "entryId": "back_007",
+          "type": "source_discrepancy",
+          "explanation": "English refers to control of the 'bladder', whereas Danish refers to 'vandladning' ('urination'); translated as 'bexiga' following canonical English."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "Perdeu recentemente o controlo da bexiga?"
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 1,
+        "entryId": "allergy_004",
+        "originalIssue": {
+          "entryId": "allergy_004",
+          "type": "source_discrepancy",
+          "explanation": "English uses 'aspirin', whereas Danish uses the generic substance name 'acetylsalicylsyre' ('acetylsalicylic acid'); translated as 'aspirina' following canonical English."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "Tem alergia à aspirina?"
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 0,
+        "entryId": "medication_004",
+        "originalIssue": {
+          "entryId": "medication_004",
+          "type": "source_discrepancy",
+          "explanation": "English asks about medication 'to reduce blood clotting', whereas Danish uses 'blodfortyndende' ('blood-thinning'); translated literally as 'para reduzir a coagulação do sangue' following canonical English."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "Toma medicação para reduzir a coagulação do sangue?"
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 1,
+        "entryId": "medication_014",
+        "originalIssue": {
+          "entryId": "medication_014",
+          "type": "source_discrepancy",
+          "explanation": "English asks if medication was 'missed', whereas Danish asks if it was 'glemt' ('forgotten'); translated as 'Falhou alguma toma' following canonical English without assuming forgetfulness."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "Falhou alguma toma da sua medicação habitual?"
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 0,
+        "entryId": "toxic_005",
+        "originalIssue": {
+          "entryId": "toxic_005",
+          "type": "source_discrepancy",
+          "explanation": "English specifies 'recreational drugs', whereas Danish uses 'rusmidler' ('intoxicants'); translated as 'drogas recreativas' following canonical English."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "Consumiu drogas recreativas hoje?"
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 1,
+        "entryId": "psych_016",
+        "originalIssue": {
+          "entryId": "psych_016",
+          "type": "source_discrepancy",
+          "explanation": "English uses 'mental health professional', whereas Danish uses 'psykiatrisk behandler' ('psychiatric treatment provider'); translated as 'profissional de saúde mental' following canonical English."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "Está atualmente a ser acompanhado(a) por um profissional de saúde mental?"
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 2,
+        "entryId": "pediatric_014",
+        "originalIssue": {
+          "entryId": "pediatric_014",
+          "type": "source_discrepancy",
+          "explanation": "English uses singular 'a seizure', whereas Danish uses plural 'kramper' ('seizures/convulsions'); translated as singular 'uma convulsão' following canonical English."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "A criança teve uma convulsão?"
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 0,
+        "entryId": "witness_010",
+        "originalIssue": {
+          "entryId": "witness_010",
+          "type": "source_discrepancy",
+          "explanation": "English uses the acronym 'CPR', whereas Danish uses the full term 'hjertelungeredning' ('cardiopulmonary resuscitation'); translated as 'reanimação cardiopulmonar (RCP)' for clarity."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "Alguém fez reanimação cardiopulmonar (RCP) à pessoa?"
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 1,
+        "entryId": "treatment_014_food",
+        "originalIssue": {
+          "entryId": "treatment_014_food",
+          "type": "source_discrepancy",
+          "explanation": "English specifies 'until we have agreed that you may', whereas Danish uses 'indtil vi har aftalt det' ('until we have agreed on it'); translated following canonical English."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "Aguarde antes de comer até combinarmos que o pode fazer."
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 2,
+        "entryId": "treatment_014_drink",
+        "originalIssue": {
+          "entryId": "treatment_014_drink",
+          "type": "source_discrepancy",
+          "explanation": "English specifies 'until we have agreed that you may', whereas Danish uses 'indtil vi har aftalt det' ('until we have agreed on it'); translated following canonical English."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "Aguarde antes de beber até combinarmos que o pode fazer."
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 3,
+        "entryId": "transport_016",
+        "originalIssue": {
+          "entryId": "transport_016",
+          "type": "source_discrepancy",
+          "explanation": "English asks 'what happens next', whereas Danish asks 'hvad der sker nu' ('what happens now'); translated as 'o que vai acontecer a seguir' following canonical English."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "Gostaria que lhe explicássemos o que vai acontecer a seguir?"
+      }
+    ],
+    "residualUncertainty": [
+      "AI-only semantic and linguistic review; patient comprehension, regional usage, grammatical gender conventions and clinical terminology remain unvalidated by human reviewers."
+    ],
+    "displayDecisionDate": "2026-11-30",
+    "displayDecision": "Use reviewed wording without inline uncertainty markers; internal limitations retained."
+  },
+  "additionalCopy": {
+    "provider": "OpenAI",
+    "humanReviewed": false,
+    "clinicalValidation": false,
+    "date": "2026-11-28",
+    "keys": [
+      "aboutPurpose",
+      "aboutTranslations",
+      "noResults",
+      "introLanguage",
+      "introExplanation",
+      "introLanguageName"
+    ]
+  }
+}

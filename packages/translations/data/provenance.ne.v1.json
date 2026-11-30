@@ -1,0 +1,536 @@
+{
+  "version": "1.0.0-draft",
+  "locale": "ne",
+  "status": "ai_generated",
+  "sourceHash": "b78a5847631a11e09b4651ea5300d7541b89a65fce37a964e22419c6756b3467",
+  "translatedSourceHash": "19438fbaedc1b64005046613c87317e5e1afbabb19777ea02242fcf99b81ca2e",
+  "humanReviewed": false,
+  "clinicalValidation": false,
+  "batches": [
+    {
+      "batchId": "00-shared-01",
+      "candidateSha256": "cd54e991d2c31144b2ee7a109c0598c6aab5663c95964cf378d4e73ac7628a0f",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Nepali (नेपाली) in Devanagari script, polite/respectful register (तपाईं)",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": []
+    },
+    {
+      "batchId": "00-shared-02",
+      "candidateSha256": "8317f24edfcb778f49b240823668ac18163a250e221c671d676361277ec7844e",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Nepali (नेपाली) in Devanagari script, polite/respectful register (तपाईं)",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "ui:merge",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English uses \"Merge answers\", whereas Danish uses \"Tilføj svar\" (\"Add answers\"). Translated canonical English (\"उत्तरहरू गाभ्नुहोस्\")."
+        },
+        {
+          "entryId": "ui:importWarning",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English refers to \"Conflicting event IDs\", whereas Danish refers to \"Modstridende svar-id'er\" (\"Conflicting answer IDs\"). Translated canonical English (\"बाझिएका घटना ID हरू\")."
+        },
+        {
+          "entryId": "ui:transferError",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: English says \"a different transfer\", whereas Danish says \"et andet forløb\" (\"a different session\"). Translated canonical English (\"फरक स्थानान्तरण\")."
+        },
+        {
+          "entryId": "navigation:toxic",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy/ambiguity: English uses the broad term \"Substances\", whereas Danish uses \"Rusmidler\" (\"Intoxicants\"). Translated as \"नशालु पदार्थहरू\" (intoxicants/substances of abuse) to preserve clinical intent rather than generic matter."
+        },
+        {
+          "entryId": "group:ABCDE.D",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English uses \"D  Disability\" (standard ABCDE neurological deficit heading), whereas Danish uses \"D  Bevidsthed\" (\"Consciousness\"). Translated canonical English literally as \"D  अक्षमता\" without expanding clinical meaning."
+        }
+      ]
+    },
+    {
+      "batchId": "00-shared-03",
+      "candidateSha256": "e98842be8a2976268ba76c340dc3a2c5b16e4db9bb6e527513a8cd3d6402f692",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Nepali (नेपाली) in Devanagari script, polite/respectful register (तपाईं)",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": []
+    },
+    {
+      "batchId": "01-clinical",
+      "candidateSha256": "2e8028dcd90980541901591cf559639d4afe5fa097157c5f9370102a224f0649",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Nepali (नेपाली) in Devanagari script, polite/respectful register (तपाईं)",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "general_008",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: English asks \"sweating more than usual\", whereas Danish asks \"svedt usædvanligt meget\" (\"sweating unusually much\"). Translated canonical English."
+        },
+        {
+          "entryId": "pain_023",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: English says \"sharp or stabbing\", whereas Danish only says \"stikkende\" (\"stabbing\"). Translated canonical English (\"तिखो वा घोचेजस्तो\")."
+        }
+      ]
+    },
+    {
+      "batchId": "02-clinical",
+      "candidateSha256": "a75f3ff43742534b02b6a36ecbe41ba31a5aaf8fe6d56bfc74fc557dc9b237f4",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Nepali (नेपाली) in Devanagari script, polite/respectful register (तपाईं)",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": []
+    },
+    {
+      "batchId": "03-clinical",
+      "candidateSha256": "7e8a75a5991c71b5fbc6b31aa702ebf1620f201f989334a97437bb9aaa32cfa4",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Nepali (नेपाली) in Devanagari script, polite/respectful register (तपाईं)",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "allergy_004",
+          "type": "source_discrepancy",
+          "explanation": "Minor source difference: English uses the common/brand name \"aspirin\", whereas Danish uses the generic name \"acetylsalicylsyre\". Translated canonical English (\"एस्पिरिन\")."
+        }
+      ]
+    },
+    {
+      "batchId": "04-clinical",
+      "candidateSha256": "9b311b38a9de8daf873171e5723949f5ff0ed99147b36ca0307693e0fa5c84bd",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Nepali (नेपाली) in Devanagari script, polite/respectful register (तपाईं)",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": []
+    },
+    {
+      "batchId": "05-clinical",
+      "candidateSha256": "1568b4deda9624983b4b1c77a01544dfa770052e13d4156f7cb6e4e3ad61c5fc",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Nepali (नेपाली) in Devanagari script, polite/respectful register (तपाईं)",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "psych_016",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: English asks \"receiving care from a mental health professional\", whereas Danish asks \"i kontakt med en psykiatrisk behandler\" (\"in contact with a psychiatric practitioner\"). Translated canonical English."
+        }
+      ]
+    },
+    {
+      "batchId": "06-clinical",
+      "candidateSha256": "55e2d6efe0ba2d9dff3ce071a86fcbeb54c775449106f01bf9691af078adaeff",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Nepali (नेपाली) in Devanagari script, polite/respectful register (तपाईं)",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "transport_016",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English asks \"what happens next\", whereas Danish asks \"hvad der sker nu\" (\"what happens now\"). Translated canonical English (\"अब अगाडि के हुन्छ\")."
+        }
+      ]
+    }
+  ],
+  "aiReview": {
+    "reviewer": {
+      "provider": "OpenAI",
+      "humanReviewed": false,
+      "clinicalValidation": false
+    },
+    "scope": "Complete AI semantic entry and issue review; source/candidate provenance preserved. Independent human/clinical validation incomplete.",
+    "corrections": [
+      {
+        "locale": "ne",
+        "entryId": "patient:/responseTypes/body/regions/20/label",
+        "before": "दायाँ पैताला",
+        "after": "दायाँ खुट्टाको पञ्जा",
+        "reasons": [
+          "Final AI semantic review; see review-ne.json for rationale."
+        ]
+      },
+      {
+        "locale": "ne",
+        "entryId": "patient:/responseTypes/body/regions/32/label",
+        "before": "बायाँ पैताला",
+        "after": "बायाँ खुट्टाको पञ्जा",
+        "reasons": [
+          "Final AI semantic review; see review-ne.json for rationale."
+        ]
+      },
+      {
+        "locale": "ne",
+        "entryId": "navigation:toxic",
+        "before": "नशालु पदार्थहरू",
+        "after": "पदार्थहरू",
+        "reasons": [
+          "Final AI semantic review; see review-ne.json for rationale."
+        ]
+      },
+      {
+        "locale": "ne",
+        "entryId": "group:ABCDE.D",
+        "before": "D  अक्षमता",
+        "after": "D  स्नायु कार्यमा गडबडी",
+        "reasons": [
+          "Final AI semantic review; see review-ne.json for rationale."
+        ]
+      },
+      {
+        "locale": "ne",
+        "entryId": "group:OPQRST.P",
+        "before": "P  उत्तेजना",
+        "after": "P  लक्षण बढाउने कारक",
+        "reasons": [
+          "Final AI semantic review; see review-ne.json for rationale."
+        ]
+      },
+      {
+        "locale": "ne",
+        "entryId": "neuro_020",
+        "before": "के तपाईंलाई आज कम्पनको दौरा परेको थियो?",
+        "after": "के तपाईंलाई आज फिट (दौरा) परेको छ?",
+        "reasons": [
+          "Final AI semantic review; see review-ne.json for rationale."
+        ]
+      },
+      {
+        "locale": "ne",
+        "entryId": "pregnancy_002",
+        "before": "के तपाईं गर्भवती हुने सम्भावना छ?",
+        "after": "के तपाईं गर्भवती भएको सम्भावना छ?",
+        "reasons": [
+          "Final AI semantic review; see review-ne.json for rationale."
+        ]
+      },
+      {
+        "locale": "ne",
+        "entryId": "limbs_010_foot",
+        "before": "के प्रभावित पैताला सामान्यभन्दा चिसो महसुस हुन्छ?",
+        "after": "के प्रभावित खुट्टाको पञ्जा सामान्यभन्दा चिसो महसुस हुन्छ?",
+        "reasons": [
+          "Final AI semantic review; see review-ne.json for rationale."
+        ]
+      },
+      {
+        "locale": "ne",
+        "entryId": "limbs_011_foot",
+        "before": "के प्रभावित पैतालाको संवेदनामा परिवर्तन आएको छ?",
+        "after": "के प्रभावित खुट्टाको पञ्जाको संवेदनामा परिवर्तन आएको छ?",
+        "reasons": [
+          "Final AI semantic review; see review-ne.json for rationale."
+        ]
+      },
+      {
+        "locale": "ne",
+        "entryId": "skin_001",
+        "before": "के तपाईंलाई छालामा डाबर आएको छ?",
+        "after": "के तपाईंको छालामा बिमिरा आएको छ?",
+        "reasons": [
+          "Final AI semantic review; see review-ne.json for rationale."
+        ]
+      },
+      {
+        "locale": "ne",
+        "entryId": "skin_010",
+        "before": "के डाबर अचानक आएको थियो?",
+        "after": "के बिमिरा अचानक आएको थियो?",
+        "reasons": [
+          "Final AI semantic review; see review-ne.json for rationale."
+        ]
+      },
+      {
+        "locale": "ne",
+        "entryId": "medication_023",
+        "before": "के तपाईंले औषधि खाएपछि बान्ता गर्नुभएको छ?",
+        "after": "के तपाईंले आफ्नो औषधि लिएपछि बान्ता गर्नुभएको छ?",
+        "reasons": [
+          "Final AI semantic review; see review-ne.json for rationale."
+        ]
+      },
+      {
+        "locale": "ne",
+        "entryId": "psych_005_voices",
+        "before": "के तपाईं अरू मानिसहरूले नसुन्ने स्वरहरू सुन्नुहुन्छ?",
+        "after": "के तपाईं अरू मानिसहरूले नसुन्ने बोल्ने आवाजहरू सुन्नुहुन्छ?",
+        "reasons": [
+          "Final AI semantic review; see review-ne.json for rationale."
+        ]
+      },
+      {
+        "locale": "ne",
+        "entryId": "pediatric_014",
+        "before": "के बच्चालाई कम्पनको दौरा परेको छ?",
+        "after": "के बच्चालाई फिट (दौरा) परेको छ?",
+        "reasons": [
+          "Final AI semantic review; see review-ne.json for rationale."
+        ]
+      },
+      {
+        "locale": "ne",
+        "entryId": "pediatric_022",
+        "before": "के बच्चाको डाइपर सामान्यभन्दा कम पटक भिजेको छ?",
+        "after": "के बच्चाका भिजेका डाइपरहरूको सङ्ख्या सामान्यभन्दा कम भएको छ?",
+        "reasons": [
+          "Final AI semantic review; see review-ne.json for rationale."
+        ]
+      },
+      {
+        "locale": "ne",
+        "entryId": "witness_006",
+        "before": "के तपाईंले ती व्यक्तिको शरीरमा अनियन्त्रित झट्का वा कम्पन देख्नुभएको थियो?",
+        "after": "के तपाईंले ती व्यक्तिको शरीरमा अनियन्त्रित झट्कायुक्त चालहरू देख्नुभएको थियो?",
+        "reasons": [
+          "Final AI semantic review; see review-ne.json for rationale."
+        ]
+      },
+      {
+        "locale": "ne",
+        "entryId": "witness_007",
+        "before": "ती अनियन्त्रित झट्का वा कम्पन कति समयसम्म चलेका थिए?",
+        "after": "ती अनियन्त्रित झट्कायुक्त चालहरू कति समयसम्म चलेका थिए?",
+        "reasons": [
+          "Final AI semantic review; see review-ne.json for rationale."
+        ]
+      },
+      {
+        "locale": "ne",
+        "entryId": "treatment_001",
+        "before": "म तपाईंको रगतको नसामा एउटा सानो प्लास्टिकको क्यानुला राख्न चाहन्छु।",
+        "after": "म शिरामा एउटा सानो प्लास्टिकको क्यानुला राख्न चाहन्छु।",
+        "reasons": [
+          "Final AI semantic review; see review-ne.json for rationale."
+        ]
+      },
+      {
+        "locale": "ne",
+        "entryId": "treatment_004",
+        "before": "म रगतको नसामार्फत तपाईंलाई तरल पदार्थ दिन चाहन्छु।",
+        "after": "म शिरामार्फत तपाईंलाई तरल पदार्थ दिन चाहन्छु।",
+        "reasons": [
+          "Final AI semantic review; see review-ne.json for rationale."
+        ]
+      }
+    ],
+    "issueDecisions": [
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 0,
+        "entryId": "ui:merge",
+        "originalIssue": {
+          "entryId": "ui:merge",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English uses \"Merge answers\", whereas Danish uses \"Tilføj svar\" (\"Add answers\"). Translated canonical English (\"उत्तरहरू गाभ्नुहोस्\")."
+        },
+        "decision": "accept",
+        "rationale": "The displayed Nepali preserves canonical English meaning; the recorded Danish nuance does not require different wording.",
+        "finalDisplayedText": "उत्तरहरू गाभ्नुहोस्",
+        "residualNote": null
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 1,
+        "entryId": "ui:importWarning",
+        "originalIssue": {
+          "entryId": "ui:importWarning",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English refers to \"Conflicting event IDs\", whereas Danish refers to \"Modstridende svar-id'er\" (\"Conflicting answer IDs\"). Translated canonical English (\"बाझिएका घटना ID हरू\")."
+        },
+        "decision": "accept",
+        "rationale": "The displayed Nepali preserves canonical English meaning; the recorded Danish nuance does not require different wording.",
+        "finalDisplayedText": "यी उत्तरहरू एउटै बिरामीसँग सम्बन्धित छन् भनी यकिन गर्नुहोस्। प्रतिस्थापनले हालका उत्तरहरू खाली गर्छ। बाझिएका घटना ID हरू गाभ्न सकिँदैन।",
+        "residualNote": null
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 2,
+        "entryId": "ui:transferError",
+        "originalIssue": {
+          "entryId": "ui:transferError",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: English says \"a different transfer\", whereas Danish says \"et andet forløb\" (\"a different session\"). Translated canonical English (\"फरक स्थानान्तरण\")."
+        },
+        "decision": "accept",
+        "rationale": "The displayed Nepali preserves canonical English meaning; the recorded Danish nuance does not require different wording.",
+        "finalDisplayedText": "स्थानान्तरण अस्वीकृत भयो। संस्करण, खण्डहरू र मानहरू जाँच गर्नुहोस्; फरक स्थानान्तरण स्क्यान गर्न रिसेट गर्नुहोस्।",
+        "residualNote": null
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 3,
+        "entryId": "navigation:toxic",
+        "originalIssue": {
+          "entryId": "navigation:toxic",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy/ambiguity: English uses the broad term \"Substances\", whereas Danish uses \"Rusmidler\" (\"Intoxicants\"). Translated as \"नशालु पदार्थहरू\" (intoxicants/substances of abuse) to preserve clinical intent rather than generic matter."
+        },
+        "decision": "correct",
+        "rationale": "Preserve canonical broad Substances including chemicals, rather than restricting the category to intoxicants.",
+        "finalDisplayedText": "पदार्थहरू",
+        "residualNote": "Native clinical review of the selected terminology is still required."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 4,
+        "entryId": "group:ABCDE.D",
+        "originalIssue": {
+          "entryId": "group:ABCDE.D",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English uses \"D  Disability\" (standard ABCDE neurological deficit heading), whereas Danish uses \"D  Bevidsthed\" (\"Consciousness\"). Translated canonical English literally as \"D  अक्षमता\" without expanding clinical meaning."
+        },
+        "decision": "correct",
+        "rationale": "Use neurological impairment in ABCDE context, avoiding a generic chronic-disability reading.",
+        "finalDisplayedText": "D  स्नायु कार्यमा गडबडी",
+        "residualNote": "Native clinical review of the selected terminology is still required."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 0,
+        "entryId": "general_008",
+        "originalIssue": {
+          "entryId": "general_008",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: English asks \"sweating more than usual\", whereas Danish asks \"svedt usædvanligt meget\" (\"sweating unusually much\"). Translated canonical English."
+        },
+        "decision": "accept",
+        "rationale": "The displayed Nepali preserves canonical English meaning; the recorded Danish nuance does not require different wording.",
+        "finalDisplayedText": "के तपाईंलाई सामान्यभन्दा बढी पसिना आइरहेको छ?",
+        "residualNote": null
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 1,
+        "entryId": "pain_023",
+        "originalIssue": {
+          "entryId": "pain_023",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: English says \"sharp or stabbing\", whereas Danish only says \"stikkende\" (\"stabbing\"). Translated canonical English (\"तिखो वा घोचेजस्तो\")."
+        },
+        "decision": "accept",
+        "rationale": "The displayed Nepali preserves canonical English meaning; the recorded Danish nuance does not require different wording.",
+        "finalDisplayedText": "के दुखाइ तिखो वा घोचेजस्तो महसुस हुन्छ?",
+        "residualNote": null
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 0,
+        "entryId": "allergy_004",
+        "originalIssue": {
+          "entryId": "allergy_004",
+          "type": "source_discrepancy",
+          "explanation": "Minor source difference: English uses the common/brand name \"aspirin\", whereas Danish uses the generic name \"acetylsalicylsyre\". Translated canonical English (\"एस्पिरिन\")."
+        },
+        "decision": "accept",
+        "rationale": "The displayed Nepali preserves canonical English meaning; the recorded Danish nuance does not require different wording.",
+        "finalDisplayedText": "के तपाईंलाई एस्पिरिनबाट एलर्जी छ?",
+        "residualNote": null
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 0,
+        "entryId": "psych_016",
+        "originalIssue": {
+          "entryId": "psych_016",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: English asks \"receiving care from a mental health professional\", whereas Danish asks \"i kontakt med en psykiatrisk behandler\" (\"in contact with a psychiatric practitioner\"). Translated canonical English."
+        },
+        "decision": "accept",
+        "rationale": "The displayed Nepali preserves canonical English meaning; the recorded Danish nuance does not require different wording.",
+        "finalDisplayedText": "के तपाईं हाल कुनै मानसिक स्वास्थ्य विशेषज्ञबाट हेरचाह प्राप्त गरिरहनुभएको छ?",
+        "residualNote": null
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 0,
+        "entryId": "transport_016",
+        "originalIssue": {
+          "entryId": "transport_016",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English asks \"what happens next\", whereas Danish asks \"hvad der sker nu\" (\"what happens now\"). Translated canonical English (\"अब अगाडि के हुन्छ\")."
+        },
+        "decision": "accept",
+        "rationale": "The displayed Nepali preserves canonical English meaning; the recorded Danish nuance does not require different wording.",
+        "finalDisplayedText": "के अब अगाडि के हुन्छ भनी हामीले व्याख्या गरौँ भन्ने चाहनुहुन्छ?",
+        "residualNote": null
+      }
+    ],
+    "residualUncertainty": [
+      "Nepali hip wording can overlap buttock; body-diagram comprehension needs native review.",
+      "The selected whole-foot, rash, seizure and vein terms remain AI drafts and need native clinical comprehension review.",
+      "ABCDE and OPQRST headings require native clinical review; source terminology remains draft."
+    ],
+    "displayDecisionDate": "2026-11-30",
+    "displayDecision": "Use reviewed wording without inline uncertainty markers; internal limitations retained."
+  },
+  "additionalCopy": {
+    "provider": "OpenAI",
+    "humanReviewed": false,
+    "clinicalValidation": false,
+    "date": "2026-11-28",
+    "keys": [
+      "aboutPurpose",
+      "aboutTranslations",
+      "noResults",
+      "introLanguage",
+      "introExplanation",
+      "introLanguageName"
+    ]
+  }
+}

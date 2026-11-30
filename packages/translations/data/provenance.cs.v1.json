@@ -1,0 +1,1026 @@
+{
+  "version": "1.0.0-draft",
+  "locale": "cs",
+  "status": "ai_generated",
+  "sourceHash": "b78a5847631a11e09b4651ea5300d7541b89a65fce37a964e22419c6756b3467",
+  "translatedSourceHash": "19438fbaedc1b64005046613c87317e5e1afbabb19777ea02242fcf99b81ca2e",
+  "humanReviewed": false,
+  "clinicalValidation": false,
+  "batches": [
+    {
+      "batchId": "00-shared-01",
+      "candidateSha256": "9fff4f5e9ba0a9fd40f2b71a2167550098295ade1826c087fa121b014d7bd591",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Czech (Čeština, cs, Latn script); polite, respectful patient-facing register (formal vykání where addressing the patient) with concise standard UI labels (infinitives for actions, nominatives for labels and units).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "patient:/responseTypes/body/regions/2/label",
+          "type": "source_discrepancy",
+          "explanation": "Minor EN/DA nuance difference: EN 'Neck' is general, whereas DA 'Hals/nakke' explicitly specifies front and back of the neck. Czech 'Krk' covers both front and back of the neck."
+        },
+        {
+          "entryId": "patient:/responseTypes/body/regions/5/label",
+          "type": "source_discrepancy",
+          "explanation": "Minor EN/DA nuance difference: EN 'Lower back' is slightly broader than DA 'Lænd' (lumbar region). Translated as plain patient-facing 'Dolní část zad' matching canonical EN."
+        },
+        {
+          "entryId": "ui:categories",
+          "type": "ambiguity",
+          "explanation": "Key identifier is 'ui:categories' while both EN ('Questions') and DA ('Spørgsmål') mean 'Questions'. Translated according to the EN/DA source text as 'Otázky'."
+        },
+        {
+          "entryId": "ui:system",
+          "type": "source_discrepancy",
+          "explanation": "Minor EN/DA phrasing difference: EN uses noun 'System' whereas DA uses 'Følg system' ('Follow system'). Translated as 'Systémový' to align with canonical EN and agree grammatically with 'Vzhled' ('Světlý' / 'Tmavý' / 'Systémový')."
+        }
+      ]
+    },
+    {
+      "batchId": "00-shared-02",
+      "candidateSha256": "0e7d26bf6975f350e76134f044436cbb2c793c966b9f7170597e4183dacea6f1",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Czech (Čeština, cs, Latn script); polite, respectful patient-facing register (formal vykání where addressing the patient) with concise standard UI labels (infinitives for actions, nominatives for labels and units).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "ui:merge",
+          "type": "source_discrepancy",
+          "explanation": "EN/DA discrepancy: EN is 'Merge answers' whereas DA is 'Tilføj svar' ('Add answers'). Translated following canonical EN as 'Sloučit odpovědi'."
+        },
+        {
+          "entryId": "ui:importWarning",
+          "type": "source_discrepancy",
+          "explanation": "Minor EN/DA discrepancy: EN says 'Conflicting event IDs' whereas DA says 'Modstridende svar-id'er' ('Conflicting answer IDs'). Translated following canonical EN as 'Konfliktní ID událostí'."
+        },
+        {
+          "entryId": "ui:transferError",
+          "type": "source_discrepancy",
+          "explanation": "Minor EN/DA discrepancy: EN says 'scan a different transfer' whereas DA says 'scanne et andet forløb' ('scan a different session'). Translated following canonical EN as 'jiného přenosu'."
+        },
+        {
+          "entryId": "ui:date",
+          "type": "source_discrepancy",
+          "explanation": "DA localizes the format token to 'ÅÅÅÅ-MM-DD', whereas EN uses 'YYYY-MM-DD'. Preserved 'YYYY-MM-DD' verbatim per batch rules."
+        },
+        {
+          "entryId": "ui:datetime",
+          "type": "source_discrepancy",
+          "explanation": "DA localizes the format token to 'ÅÅÅÅ-MM-DDTHH:mm', whereas EN uses 'YYYY-MM-DDTHH:mm'. Preserved 'YYYY-MM-DDTHH:mm' verbatim per batch rules."
+        },
+        {
+          "entryId": "navigation:urinary",
+          "type": "source_discrepancy",
+          "explanation": "EN/DA discrepancy: EN is 'Urinary symptoms' whereas DA is 'Urinveje' ('Urinary tract'). Translated following canonical EN as 'Močové příznaky'."
+        },
+        {
+          "entryId": "navigation:history",
+          "type": "source_discrepancy",
+          "explanation": "EN/DA nuance difference: EN is 'Medical history' whereas DA is 'Tidligere sygdomme' ('Previous illnesses'). Translated following canonical EN in plain Czech as 'Zdravotní historie'."
+        },
+        {
+          "entryId": "navigation:toxic",
+          "type": "source_discrepancy",
+          "explanation": "EN/DA discrepancy: EN is general 'Substances' whereas DA is 'Rusmidler' ('Intoxicants/recreational substances'). Translated as 'Návykové látky' to align with the clinical/DA scope, as bare Czech 'Látky' is overly vague ('materials/fabrics')."
+        },
+        {
+          "entryId": "group:ABCDE.D",
+          "type": "source_discrepancy",
+          "explanation": "EN/DA discrepancy: EN uses the ABCDE term 'Disability' whereas DA uses 'Bevidsthed' ('Consciousness'). Translated as 'D  Neurologický stav' to convey the clinical ABCDE D-step accurately in Czech, since literal 'postižení' would imply permanent handicap."
+        }
+      ]
+    },
+    {
+      "batchId": "00-shared-03",
+      "candidateSha256": "d60b216065fda28ca002e33a93a2796eb573c77cfe4f1ae4dc3b0a746b5d744b",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Czech (Čeština, cs, Latn script); polite, respectful patient-facing register (formal vykání where addressing the patient) with concise standard UI labels (infinitives for actions, nominatives for labels and units).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "group:SAMPLER.P",
+          "type": "source_discrepancy",
+          "explanation": "EN/DA nuance difference: EN is 'Past medical history' whereas DA is 'Tidligere sygdomme' ('Previous illnesses'). Translated consistently with batch 02 navigation:history as 'P  Zdravotní historie'."
+        },
+        {
+          "entryId": "group:OPQRST.S",
+          "type": "source_discrepancy",
+          "explanation": "EN/DA nuance difference: EN is 'Severity' whereas DA is 'Intensitet' ('Intensity'). Translated following canonical EN as 'S  Závažnost'."
+        },
+        {
+          "entryId": "group:OTHER.care_preferences",
+          "type": "source_discrepancy",
+          "explanation": "EN/DA nuance difference: EN is 'Care preferences' whereas DA is 'Ønsker til behandling' ('Treatment preferences'). Translated following canonical EN as 'Přání ohledně péče'."
+        },
+        {
+          "entryId": "group:OTHER.exam_response",
+          "type": "ambiguity",
+          "explanation": "Minor ambiguity in EN 'Examination response' (could mean physiological reaction vs recorded patient responses); DA 'Svar ved undersøgelse' clarifies 'answers during examination'. Translated as 'Odpovědi při vyšetření'."
+        }
+      ]
+    },
+    {
+      "batchId": "01-clinical",
+      "candidateSha256": "5236c0344847278161db6f86b2b96cdbb8ab5c752c34a4aca703e20e92e86f81",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Czech (Čeština, cs, Latn script); polite, respectful patient-facing register (formal vykání where addressing the patient) with concise standard UI labels (infinitives for actions, nominatives for labels and units).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "intro_001",
+          "type": "grammatical_gender",
+          "explanation": "Czech requires grammatical gender on the clinician verb ('pomohl' vs 'pomohla'); used inclusive written form 'pomohl(a)' because speaker gender is unspecified."
+        },
+        {
+          "entryId": "intro_003",
+          "type": "grammatical_gender",
+          "explanation": "Czech role noun is gendered ('lékař' vs 'lékařka'); used dual form 'lékař / lékařka' because speaker gender is unspecified."
+        },
+        {
+          "entryId": "intro_004",
+          "type": "grammatical_gender",
+          "explanation": "Czech role noun is gendered ('zdravotní sestra' vs 'zdravotní bratr'); used dual form 'zdravotní sestra / bratr' because speaker gender is unspecified."
+        },
+        {
+          "entryId": "general_001",
+          "type": "source_discrepancy",
+          "explanation": "Minor EN/DA nuance difference: EN 'unwell' vs DA 'syg' ('sick'). Translated positively as 'Cítíte se špatně?' to avoid negative-question Yes/No ambiguity."
+        },
+        {
+          "entryId": "pain_023",
+          "type": "source_discrepancy",
+          "explanation": "EN/DA nuance difference: EN specifies 'sharp or stabbing' whereas DA specifies only 'stikkende' ('stabbing'). Translated following canonical EN as 'Cítíte bolest jako ostrou nebo bodavou?'."
+        }
+      ]
+    },
+    {
+      "batchId": "02-clinical",
+      "candidateSha256": "34a82d5b1dc7b9381d78cbd4e8094341c50b8a3dd60eeb0b1e73a592d9468f0f",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Czech (Čeština, cs, Latn script); polite, respectful patient-facing register (formal vykání where addressing the patient) with concise standard UI labels (infinitives for actions, nominatives for labels and units).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "head_019",
+          "type": "source_discrepancy",
+          "explanation": "Minor EN/DA nuance difference: EN uses general 'neck' whereas DA uses 'nakken' ('nape/back of neck'). Translated as 'krk' following canonical EN and consistent with batch 00-shared-01."
+        },
+        {
+          "entryId": "neuro_020",
+          "type": "source_discrepancy",
+          "explanation": "EN uses general 'seizure' whereas DA specifies 'krampeanfald' ('convulsive seizure'). Translated as 'záchvat křečí' because bare Czech 'záchvat' is ambiguous (could mean asthma or panic attack)."
+        }
+      ]
+    },
+    {
+      "batchId": "03-clinical",
+      "candidateSha256": "d3006d5cd462cdcc2811e5f9183fdf6f05cc3d1d6bd2230ee6ad23279415c50f",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Czech (Čeština, cs, Latn script); polite, respectful patient-facing register (formal vykání where addressing the patient) with concise standard UI labels (infinitives for actions, nominatives for labels and units).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "back_007",
+          "type": "source_discrepancy",
+          "explanation": "Minor EN/DA phrasing difference: EN specifies 'bladder' whereas DA specifies 'vandladning' ('urination'). Translated following canonical EN as 'nad močovým měchýřem'."
+        },
+        {
+          "entryId": "allergy_004",
+          "type": "source_discrepancy",
+          "explanation": "EN/DA discrepancy: EN uses the brand/common name 'aspirin' whereas DA uses the generic chemical name 'acetylsalicylsyre'. Translated following canonical EN as 'aspirin'."
+        }
+      ]
+    },
+    {
+      "batchId": "04-clinical",
+      "candidateSha256": "cd2e5a5bd42edea71cea875b10005a53f1b24f437dc0439020ee6f0642e76ada",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Czech (Čeština, cs, Latn script); polite, respectful patient-facing register (formal vykání where addressing the patient) with concise standard UI labels (infinitives for actions, nominatives for labels and units).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "medication_011",
+          "type": "source_discrepancy",
+          "explanation": "Minor EN/DA nuance difference: EN specifies 'sleepy or sedated' whereas DA specifies only 'sløvende' ('sedating'). Translated following canonical EN as 'ospalost nebo útlum'."
+        },
+        {
+          "entryId": "trauma_006",
+          "type": "source_discrepancy",
+          "explanation": "Minor EN/DA nuance difference: EN uses general 'neck' whereas DA uses 'nakken' ('nape/back of neck'). Translated as 'do krku' following canonical EN and consistent with batch 00-shared-01."
+        }
+      ]
+    },
+    {
+      "batchId": "05-clinical",
+      "candidateSha256": "9a4d3a49cf56478f05eba961981960f2bccfbe889d7294120ed6a9ade1cd6fea",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Czech (Čeština, cs, Latn script); polite, respectful patient-facing register (formal vykání where addressing the patient) with concise standard UI labels (infinitives for actions, nominatives for labels and units).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "toxic_005",
+          "type": "source_discrepancy",
+          "explanation": "EN/DA nuance difference: EN specifies 'recreational drugs' whereas DA uses 'rusmidler' ('intoxicants'). Translated following canonical EN as 'rekreační drogy'."
+        },
+        {
+          "entryId": "toxic_007",
+          "type": "source_discrepancy",
+          "explanation": "Minor EN/DA nuance difference: EN specifies 'swallowed' whereas DA uses 'indtaget' ('ingested/taken'). Translated following canonical EN as 'Spolkl(a) jste'."
+        },
+        {
+          "entryId": "pediatric_012",
+          "type": "source_discrepancy",
+          "explanation": "EN 'you' is number-neutral whereas DA uses plural 'I' ('Have you [all] measured'). Translated using polite singular/standard vykání ('Změřil(a) jste') consistent with the rest of the package."
+        },
+        {
+          "entryId": "pediatric_013",
+          "type": "source_discrepancy",
+          "explanation": "EN 'you' is number-neutral whereas DA uses plural 'I'. Translated using polite vykání ('naměřil(a)') consistent with the rest of the package."
+        },
+        {
+          "entryId": "pediatric_014",
+          "type": "source_discrepancy",
+          "explanation": "EN uses general 'seizure' whereas DA uses 'kramper' ('convulsions/seizures'). Translated as 'křeče' to avoid ambiguity in Czech ('záchvat' alone could refer to asthma or panic)."
+        }
+      ]
+    },
+    {
+      "batchId": "06-clinical",
+      "candidateSha256": "46c5709ff25488f7c46a42a9ed113b936a53b7b38f0f27223874f989bccf2c5b",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Czech (Čeština, cs, Latn script); polite, respectful patient-facing register (formal vykání where addressing the patient) with concise standard UI labels (infinitives for actions, nominatives for labels and units).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "treatment_014_food",
+          "type": "source_discrepancy",
+          "explanation": "Minor EN/DA nuance difference: EN includes 'that you may' whereas DA says 'indtil vi har aftalt det' ('until we have agreed on it'). Translated following canonical EN."
+        },
+        {
+          "entryId": "treatment_014_drink",
+          "type": "source_discrepancy",
+          "explanation": "Minor EN/DA nuance difference: EN includes 'that you may' whereas DA says 'indtil vi har aftalt det' ('until we have agreed on it'). Translated following canonical EN."
+        },
+        {
+          "entryId": "transport_016",
+          "type": "source_discrepancy",
+          "explanation": "Minor EN/DA nuance difference: EN asks 'what happens next' whereas DA asks 'hvad der sker nu' ('what happens now'). Translated following canonical EN as 'co bude následovat'."
+        }
+      ]
+    }
+  ],
+  "aiReview": {
+    "reviewer": {
+      "provider": "OpenAI",
+      "humanReviewed": false,
+      "clinicalValidation": false
+    },
+    "scope": "Complete AI semantic entry and issue review; source/candidate provenance preserved. Independent human/clinical validation incomplete.",
+    "corrections": [
+      {
+        "locale": "cs",
+        "entryId": "navigation:toxic",
+        "before": "Návykové látky",
+        "after": "Látky",
+        "reasons": [
+          "Final AI semantic review; see review-cs.json for rationale."
+        ]
+      },
+      {
+        "locale": "cs",
+        "entryId": "pediatric_014",
+        "before": "Mělo dítě křeče?",
+        "after": "Mělo dítě záchvat křečí?",
+        "reasons": [
+          "Final AI semantic review; see review-cs.json for rationale."
+        ]
+      }
+    ],
+    "issueDecisions": [
+      {
+        "file": "cs_gemini_00-shared-01.json",
+        "issueIndex": 0,
+        "entryId": "patient:/responseTypes/body/regions/2/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/body/regions/2/label",
+          "type": "source_discrepancy",
+          "explanation": "Minor EN/DA nuance difference: EN 'Neck' is general, whereas DA 'Hals/nakke' explicitly specifies front and back of the neck. Czech 'Krk' covers both front and back of the neck."
+        },
+        "source": {
+          "en": "Neck",
+          "da": "Hals/nakke"
+        },
+        "decision": "accept",
+        "reason": "The target denotes anatomical neck rather than internal throat; German Hals/Nacken explicitly covers front and back.",
+        "displayedText": "Krk",
+        "residualUncertainty": null
+      },
+      {
+        "file": "cs_gemini_00-shared-01.json",
+        "issueIndex": 1,
+        "entryId": "patient:/responseTypes/body/regions/5/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/body/regions/5/label",
+          "type": "source_discrepancy",
+          "explanation": "Minor EN/DA nuance difference: EN 'Lower back' is slightly broader than DA 'Lænd' (lumbar region). Translated as plain patient-facing 'Dolní část zad' matching canonical EN."
+        },
+        "source": {
+          "en": "Lower back",
+          "da": "Lænd"
+        },
+        "decision": "accept",
+        "reason": "The target retains the lower-back region without limiting it to a diagnosis or specific vertebra.",
+        "displayedText": "Dolní část zad",
+        "residualUncertainty": null
+      },
+      {
+        "file": "cs_gemini_00-shared-01.json",
+        "issueIndex": 2,
+        "entryId": "ui:categories",
+        "originalIssue": {
+          "entryId": "ui:categories",
+          "type": "ambiguity",
+          "explanation": "Key identifier is 'ui:categories' while both EN ('Questions') and DA ('Spørgsmål') mean 'Questions'. Translated according to the EN/DA source text as 'Otázky'."
+        },
+        "source": {
+          "en": "Questions",
+          "da": "Spørgsmål"
+        },
+        "decision": "accept",
+        "reason": "The source display label means Questions despite its categories identifier; translate the display wording, not the identifier.",
+        "displayedText": "Otázky",
+        "residualUncertainty": null
+      },
+      {
+        "file": "cs_gemini_00-shared-01.json",
+        "issueIndex": 3,
+        "entryId": "ui:system",
+        "originalIssue": {
+          "entryId": "ui:system",
+          "type": "source_discrepancy",
+          "explanation": "Minor EN/DA phrasing difference: EN uses noun 'System' whereas DA uses 'Følg system' ('Follow system'). Translated as 'Systémový' to align with canonical EN and agree grammatically with 'Vzhled' ('Světlý' / 'Tmavý' / 'Systémový')."
+        },
+        "source": {
+          "en": "System",
+          "da": "Følg system"
+        },
+        "decision": "accept",
+        "reason": "This remains the standard system appearance setting, corresponding to following the device appearance.",
+        "displayedText": "Systémový",
+        "residualUncertainty": null
+      },
+      {
+        "file": "cs_gemini_00-shared-02.json",
+        "issueIndex": 0,
+        "entryId": "ui:merge",
+        "originalIssue": {
+          "entryId": "ui:merge",
+          "type": "source_discrepancy",
+          "explanation": "EN/DA discrepancy: EN is 'Merge answers' whereas DA is 'Tilføj svar' ('Add answers'). Translated following canonical EN as 'Sloučit odpovědi'."
+        },
+        "source": {
+          "en": "Merge answers",
+          "da": "Tilføj svar"
+        },
+        "decision": "accept",
+        "reason": "The target explicitly means combine/merge answers, following canonical EN rather than simply adding one answer.",
+        "displayedText": "Sloučit odpovědi",
+        "residualUncertainty": null
+      },
+      {
+        "file": "cs_gemini_00-shared-02.json",
+        "issueIndex": 1,
+        "entryId": "ui:importWarning",
+        "originalIssue": {
+          "entryId": "ui:importWarning",
+          "type": "source_discrepancy",
+          "explanation": "Minor EN/DA discrepancy: EN says 'Conflicting event IDs' whereas DA says 'Modstridende svar-id'er' ('Conflicting answer IDs'). Translated following canonical EN as 'Konfliktní ID událostí'."
+        },
+        "source": {
+          "en": "Verify that these answers concern the same patient. Replace clears current answers. Conflicting event IDs cannot be merged.",
+          "da": "Kontrollér, at svarene vedrører samme patient. Erstatning rydder nuværende svar. Modstridende svar-id'er kan ikke flettes."
+        },
+        "decision": "accept",
+        "reason": "Same-patient verification, replacement clearing current answers and conflicting event-ID rejection are retained; event IDs follows canonical EN.",
+        "displayedText": "Ověřte, že se tyto odpovědi týkají stejného pacienta. Nahrazení vymaže aktuální odpovědi. Konfliktní ID událostí nelze sloučit.",
+        "residualUncertainty": null
+      },
+      {
+        "file": "cs_gemini_00-shared-02.json",
+        "issueIndex": 2,
+        "entryId": "ui:transferError",
+        "originalIssue": {
+          "entryId": "ui:transferError",
+          "type": "source_discrepancy",
+          "explanation": "Minor EN/DA discrepancy: EN says 'scan a different transfer' whereas DA says 'scanne et andet forløb' ('scan a different session'). Translated following canonical EN as 'jiného přenosu'."
+        },
+        "source": {
+          "en": "Transfer rejected. Check version, chunks and values; reset to scan a different transfer.",
+          "da": "Overførsel afvist. Kontrollér version, dele og værdier; nulstil for at scanne et andet forløb."
+        },
+        "decision": "accept",
+        "reason": "Rejection, checking version/chunks/values and resetting for a different transfer remain explicit; no automatic import is implied.",
+        "displayedText": "Přenos byl odmítnut. Zkontrolujte verzi, části a hodnoty; pro naskenování jiného přenosu stav resetujte.",
+        "residualUncertainty": null
+      },
+      {
+        "file": "cs_gemini_00-shared-02.json",
+        "issueIndex": 3,
+        "entryId": "ui:date",
+        "originalIssue": {
+          "entryId": "ui:date",
+          "type": "source_discrepancy",
+          "explanation": "DA localizes the format token to 'ÅÅÅÅ-MM-DD', whereas EN uses 'YYYY-MM-DD'. Preserved 'YYYY-MM-DD' verbatim per batch rules."
+        },
+        "source": {
+          "en": "Date (YYYY-MM-DD)",
+          "da": "Dato (ÅÅÅÅ-MM-DD)"
+        },
+        "decision": "accept",
+        "reason": "Preserve YYYY-MM-DD literally; a localized year token would misdescribe accepted input.",
+        "displayedText": "Datum (YYYY-MM-DD)",
+        "residualUncertainty": null
+      },
+      {
+        "file": "cs_gemini_00-shared-02.json",
+        "issueIndex": 4,
+        "entryId": "ui:datetime",
+        "originalIssue": {
+          "entryId": "ui:datetime",
+          "type": "source_discrepancy",
+          "explanation": "DA localizes the format token to 'ÅÅÅÅ-MM-DDTHH:mm', whereas EN uses 'YYYY-MM-DDTHH:mm'. Preserved 'YYYY-MM-DDTHH:mm' verbatim per batch rules."
+        },
+        "source": {
+          "en": "Local date/time (YYYY-MM-DDTHH:mm)",
+          "da": "Lokal dato/tid (ÅÅÅÅ-MM-DDTHH:mm)"
+        },
+        "decision": "accept",
+        "reason": "Preserve YYYY-MM-DDTHH:mm literally, including T and minute casing; local date/time remains explicit.",
+        "displayedText": "Místní datum/čas (YYYY-MM-DDTHH:mm)",
+        "residualUncertainty": null
+      },
+      {
+        "file": "cs_gemini_00-shared-02.json",
+        "issueIndex": 5,
+        "entryId": "navigation:urinary",
+        "originalIssue": {
+          "entryId": "navigation:urinary",
+          "type": "source_discrepancy",
+          "explanation": "EN/DA discrepancy: EN is 'Urinary symptoms' whereas DA is 'Urinveje' ('Urinary tract'). Translated following canonical EN as 'Močové příznaky'."
+        },
+        "source": {
+          "en": "Urinary symptoms",
+          "da": "Urinveje"
+        },
+        "decision": "accept",
+        "reason": "The target follows the canonical urinary-symptoms label instead of inventing a urinary diagnosis.",
+        "displayedText": "Močové příznaky",
+        "residualUncertainty": null
+      },
+      {
+        "file": "cs_gemini_00-shared-02.json",
+        "issueIndex": 6,
+        "entryId": "navigation:history",
+        "originalIssue": {
+          "entryId": "navigation:history",
+          "type": "source_discrepancy",
+          "explanation": "EN/DA nuance difference: EN is 'Medical history' whereas DA is 'Tidligere sygdomme' ('Previous illnesses'). Translated following canonical EN in plain Czech as 'Zdravotní historie'."
+        },
+        "source": {
+          "en": "Medical history",
+          "da": "Tidligere sygdomme"
+        },
+        "decision": "accept",
+        "reason": "The target means medical history in the category context, without implying persistent storage or narrowing to one illness.",
+        "displayedText": "Zdravotní historie",
+        "residualUncertainty": null
+      },
+      {
+        "file": "cs_gemini_00-shared-02.json",
+        "issueIndex": 7,
+        "entryId": "navigation:toxic",
+        "originalIssue": {
+          "entryId": "navigation:toxic",
+          "type": "source_discrepancy",
+          "explanation": "EN/DA discrepancy: EN is general 'Substances' whereas DA is 'Rusmidler' ('Intoxicants/recreational substances'). Translated as 'Návykové látky' to align with the clinical/DA scope, as bare Czech 'Látky' is overly vague ('materials/fabrics')."
+        },
+        "source": {
+          "en": "Substances",
+          "da": "Rusmidler"
+        },
+        "decision": "revise",
+        "reason": "Canonical Substances includes chemical and poisonous exposures. Návykové látky means addictive substances and excludes part of that scope.",
+        "displayedText": "Látky",
+        "residualUncertainty": null
+      },
+      {
+        "file": "cs_gemini_00-shared-02.json",
+        "issueIndex": 8,
+        "entryId": "group:ABCDE.D",
+        "originalIssue": {
+          "entryId": "group:ABCDE.D",
+          "type": "source_discrepancy",
+          "explanation": "EN/DA discrepancy: EN uses the ABCDE term 'Disability' whereas DA uses 'Bevidsthed' ('Consciousness'). Translated as 'D  Neurologický stav' to convey the clinical ABCDE D-step accurately in Czech, since literal 'postižení' would imply permanent handicap."
+        },
+        "source": {
+          "en": "D  Disability",
+          "da": "D  Bevidsthed"
+        },
+        "decision": "accept",
+        "reason": "Neurological status conveys ABCDE Disability in context; a literal permanent-disability term would misrepresent the grouping. No finding is asserted.",
+        "displayedText": "D  Neurologický stav",
+        "residualUncertainty": null
+      },
+      {
+        "file": "cs_gemini_00-shared-03.json",
+        "issueIndex": 0,
+        "entryId": "group:SAMPLER.P",
+        "originalIssue": {
+          "entryId": "group:SAMPLER.P",
+          "type": "source_discrepancy",
+          "explanation": "EN/DA nuance difference: EN is 'Past medical history' whereas DA is 'Tidligere sygdomme' ('Previous illnesses'). Translated consistently with batch 02 navigation:history as 'P  Zdravotní historie'."
+        },
+        "source": {
+          "en": "P  Past medical history",
+          "da": "P  Tidligere sygdomme"
+        },
+        "decision": "accept",
+        "reason": "The heading denotes past medical history, not an inferred list of conditions.",
+        "displayedText": "P  Zdravotní historie",
+        "residualUncertainty": null
+      },
+      {
+        "file": "cs_gemini_00-shared-03.json",
+        "issueIndex": 1,
+        "entryId": "group:OPQRST.S",
+        "originalIssue": {
+          "entryId": "group:OPQRST.S",
+          "type": "source_discrepancy",
+          "explanation": "EN/DA nuance difference: EN is 'Severity' whereas DA is 'Intensitet' ('Intensity'). Translated following canonical EN as 'S  Závažnost'."
+        },
+        "source": {
+          "en": "S  Severity",
+          "da": "S  Intensitet"
+        },
+        "decision": "accept",
+        "reason": "Severity remains a grouping label; the wording does not assign severity or calculate a score.",
+        "displayedText": "S  Závažnost",
+        "residualUncertainty": null
+      },
+      {
+        "file": "cs_gemini_00-shared-03.json",
+        "issueIndex": 2,
+        "entryId": "group:OTHER.care_preferences",
+        "originalIssue": {
+          "entryId": "group:OTHER.care_preferences",
+          "type": "source_discrepancy",
+          "explanation": "EN/DA nuance difference: EN is 'Care preferences' whereas DA is 'Ønsker til behandling' ('Treatment preferences'). Translated following canonical EN as 'Přání ohledně péče'."
+        },
+        "source": {
+          "en": "Care preferences",
+          "da": "Ønsker til behandling"
+        },
+        "decision": "accept",
+        "reason": "The target labels care wishes/preferences without implying consent or an agreed intervention.",
+        "displayedText": "Přání ohledně péče",
+        "residualUncertainty": null
+      },
+      {
+        "file": "cs_gemini_00-shared-03.json",
+        "issueIndex": 3,
+        "entryId": "group:OTHER.exam_response",
+        "originalIssue": {
+          "entryId": "group:OTHER.exam_response",
+          "type": "ambiguity",
+          "explanation": "Minor ambiguity in EN 'Examination response' (could mean physiological reaction vs recorded patient responses); DA 'Svar ved undersøgelse' clarifies 'answers during examination'. Translated as 'Odpovědi při vyšetření'."
+        },
+        "source": {
+          "en": "Examination response",
+          "da": "Svar ved undersøgelse"
+        },
+        "decision": "accept",
+        "reason": "The target means recorded answers during examination, consistent with DA and the literal-log context rather than an inferred physiological finding.",
+        "displayedText": "Odpovědi při vyšetření",
+        "residualUncertainty": null
+      },
+      {
+        "file": "cs_gemini_01-clinical.json",
+        "issueIndex": 0,
+        "entryId": "intro_001",
+        "originalIssue": {
+          "entryId": "intro_001",
+          "type": "grammatical_gender",
+          "explanation": "Czech requires grammatical gender on the clinician verb ('pomohl' vs 'pomohla'); used inclusive written form 'pomohl(a)' because speaker gender is unspecified."
+        },
+        "source": {
+          "en": "I am here to help you.",
+          "da": "Jeg er her for at hjælpe dig."
+        },
+        "decision": "accept",
+        "reason": "The offer to help is retained; Czech written grammatical-gender endings refer to the unspecified clinician, not uncertainty in the message.",
+        "displayedText": "Jsem tu, abych Vám pomohl(a).",
+        "residualUncertainty": null
+      },
+      {
+        "file": "cs_gemini_01-clinical.json",
+        "issueIndex": 1,
+        "entryId": "intro_003",
+        "originalIssue": {
+          "entryId": "intro_003",
+          "type": "grammatical_gender",
+          "explanation": "Czech role noun is gendered ('lékař' vs 'lékařka'); used dual form 'lékař / lékařka' because speaker gender is unspecified."
+        },
+        "source": {
+          "en": "I am a doctor.",
+          "da": "Jeg er læge."
+        },
+        "decision": "accept",
+        "reason": "Paired doctor role nouns avoid inventing clinician gender while preserving the profession.",
+        "displayedText": "Jsem lékař / lékařka.",
+        "residualUncertainty": null
+      },
+      {
+        "file": "cs_gemini_01-clinical.json",
+        "issueIndex": 2,
+        "entryId": "intro_004",
+        "originalIssue": {
+          "entryId": "intro_004",
+          "type": "grammatical_gender",
+          "explanation": "Czech role noun is gendered ('zdravotní sestra' vs 'zdravotní bratr'); used dual form 'zdravotní sestra / bratr' because speaker gender is unspecified."
+        },
+        "source": {
+          "en": "I am a nurse.",
+          "da": "Jeg er sygeplejerske."
+        },
+        "decision": "accept",
+        "reason": "The nurse role remains accurate; paired Bosnian/Czech forms or German gender-neutral Pflegefachkraft avoid assuming clinician gender.",
+        "displayedText": "Jsem zdravotní sestra / bratr.",
+        "residualUncertainty": null
+      },
+      {
+        "file": "cs_gemini_01-clinical.json",
+        "issueIndex": 3,
+        "entryId": "general_001",
+        "originalIssue": {
+          "entryId": "general_001",
+          "type": "source_discrepancy",
+          "explanation": "Minor EN/DA nuance difference: EN 'unwell' vs DA 'syg' ('sick'). Translated positively as 'Cítíte se špatně?' to avoid negative-question Yes/No ambiguity."
+        },
+        "source": {
+          "en": "Do you feel unwell?",
+          "da": "Føler du dig syg?"
+        },
+        "decision": "accept",
+        "reason": "The target asks whether the patient feels unwell; it neither diagnoses illness nor reverses Yes/No polarity.",
+        "displayedText": "Cítíte se špatně?",
+        "residualUncertainty": null
+      },
+      {
+        "file": "cs_gemini_01-clinical.json",
+        "issueIndex": 4,
+        "entryId": "pain_023",
+        "originalIssue": {
+          "entryId": "pain_023",
+          "type": "source_discrepancy",
+          "explanation": "EN/DA nuance difference: EN specifies 'sharp or stabbing' whereas DA specifies only 'stikkende' ('stabbing'). Translated following canonical EN as 'Cítíte bolest jako ostrou nebo bodavou?'."
+        },
+        "source": {
+          "en": "Does the pain feel sharp or stabbing?",
+          "da": "Føles smerten stikkende?"
+        },
+        "decision": "accept",
+        "reason": "Both sharp and stabbing are retained, with or, following broader canonical EN rather than dropping sharp to follow DA.",
+        "displayedText": "Cítíte bolest jako ostrou nebo bodavou?",
+        "residualUncertainty": null
+      },
+      {
+        "file": "cs_gemini_02-clinical.json",
+        "issueIndex": 0,
+        "entryId": "head_019",
+        "originalIssue": {
+          "entryId": "head_019",
+          "type": "source_discrepancy",
+          "explanation": "Minor EN/DA nuance difference: EN uses general 'neck' whereas DA uses 'nakken' ('nape/back of neck'). Translated as 'krk' following canonical EN and consistent with batch 00-shared-01."
+        },
+        "source": {
+          "en": "Does your neck feel stiff?",
+          "da": "Har du stivhed i nakken?"
+        },
+        "decision": "accept",
+        "reason": "Neck stiffness is asked about without diagnosing meningism; EN general-neck versus DA posterior-neck scope remains a source-review matter.",
+        "displayedText": "Máte ztuhlý krk?",
+        "residualUncertainty": "EN general neck and DA posterior neck differ; German reviewed wording follows broader EN. Source harmonization remains pending."
+      },
+      {
+        "file": "cs_gemini_02-clinical.json",
+        "issueIndex": 1,
+        "entryId": "neuro_020",
+        "originalIssue": {
+          "entryId": "neuro_020",
+          "type": "source_discrepancy",
+          "explanation": "EN uses general 'seizure' whereas DA specifies 'krampeanfald' ('convulsive seizure'). Translated as 'záchvat křečí' because bare Czech 'záchvat' is ambiguous (could mean asthma or panic attack)."
+        },
+        "source": {
+          "en": "Have you had a seizure today?",
+          "da": "Har du haft et krampeanfald i dag?"
+        },
+        "decision": "accept",
+        "reason": "The target clearly denotes a convulsive episode rather than an unspecified panic/asthma attack. EN seizure is broader than DA krampeanfald; this source disagreement remains unresolved internally.",
+        "displayedText": "Měl(a) jste dnes záchvat křečí?",
+        "residualUncertainty": "EN seizure includes non-convulsive events; DA uses convulsive terms. Definite target wording is chosen consistently with DA/context, but source-scope harmonization and qualified review remain necessary."
+      },
+      {
+        "file": "cs_gemini_03-clinical.json",
+        "issueIndex": 0,
+        "entryId": "back_007",
+        "originalIssue": {
+          "entryId": "back_007",
+          "type": "source_discrepancy",
+          "explanation": "Minor EN/DA phrasing difference: EN specifies 'bladder' whereas DA specifies 'vandladning' ('urination'). Translated following canonical EN as 'nad močovým měchýřem'."
+        },
+        "source": {
+          "en": "Have you recently lost control of your bladder?",
+          "da": "Har du for nylig mistet kontrollen over din vandladning?"
+        },
+        "decision": "accept",
+        "reason": "Recent loss of bladder/urination control is retained; this is not merely difficulty passing urine.",
+        "displayedText": "Ztratil(a) jste v poslední době kontrolu nad močovým měchýřem?",
+        "residualUncertainty": null
+      },
+      {
+        "file": "cs_gemini_03-clinical.json",
+        "issueIndex": 1,
+        "entryId": "allergy_004",
+        "originalIssue": {
+          "entryId": "allergy_004",
+          "type": "source_discrepancy",
+          "explanation": "EN/DA discrepancy: EN uses the brand/common name 'aspirin' whereas DA uses the generic chemical name 'acetylsalicylsyre'. Translated following canonical EN as 'aspirin'."
+        },
+        "source": {
+          "en": "Are you allergic to aspirin?",
+          "da": "Har du allergi over for acetylsalicylsyre?"
+        },
+        "decision": "accept",
+        "reason": "Aspirin is retained from canonical EN and is recognizable in the target language; it remains the same active-drug concept as DA acetylsalicylic acid, with regional brand recognition requiring qualified review.",
+        "displayedText": "Jste alergický(á) na aspirin?",
+        "residualUncertainty": null
+      },
+      {
+        "file": "cs_gemini_04-clinical.json",
+        "issueIndex": 0,
+        "entryId": "medication_011",
+        "originalIssue": {
+          "entryId": "medication_011",
+          "type": "source_discrepancy",
+          "explanation": "Minor EN/DA nuance difference: EN specifies 'sleepy or sedated' whereas DA specifies only 'sløvende' ('sedating'). Translated following canonical EN as 'ospalost nebo útlum'."
+        },
+        "source": {
+          "en": "Do you take medication that makes you sleepy or sedated?",
+          "da": "Tager du medicin, der virker sløvende?"
+        },
+        "decision": "accept",
+        "reason": "Drowsiness and sedating effect remain represented as medication history; the wording does not infer current sedation.",
+        "displayedText": "Užíváte léky, které způsobují ospalost nebo útlum?",
+        "residualUncertainty": null
+      },
+      {
+        "file": "cs_gemini_04-clinical.json",
+        "issueIndex": 1,
+        "entryId": "trauma_006",
+        "originalIssue": {
+          "entryId": "trauma_006",
+          "type": "source_discrepancy",
+          "explanation": "Minor EN/DA nuance difference: EN uses general 'neck' whereas DA uses 'nakken' ('nape/back of neck'). Translated as 'do krku' following canonical EN and consistent with batch 00-shared-01."
+        },
+        "source": {
+          "en": "Did you hit your neck?",
+          "da": "Slog du nakken?"
+        },
+        "decision": "accept",
+        "reason": "The target asks about neck impact, without asserting spinal injury.",
+        "displayedText": "Udeřil(a) jste se do krku?",
+        "residualUncertainty": "EN general neck and DA posterior neck differ; German reviewed wording follows broader EN. Source harmonization remains pending."
+      },
+      {
+        "file": "cs_gemini_05-clinical.json",
+        "issueIndex": 0,
+        "entryId": "toxic_005",
+        "originalIssue": {
+          "entryId": "toxic_005",
+          "type": "source_discrepancy",
+          "explanation": "EN/DA nuance difference: EN specifies 'recreational drugs' whereas DA uses 'rusmidler' ('intoxicants'). Translated following canonical EN as 'rekreační drogy'."
+        },
+        "source": {
+          "en": "Have you used recreational drugs today?",
+          "da": "Har du brugt rusmidler i dag?"
+        },
+        "decision": "accept",
+        "reason": "Today recreational psychoactive-drug use is retained; no dose, route or diagnosis is added. Alcohol remains a separate source question.",
+        "displayedText": "Užil(a) jste dnes rekreační drogy?",
+        "residualUncertainty": null
+      },
+      {
+        "file": "cs_gemini_05-clinical.json",
+        "issueIndex": 1,
+        "entryId": "toxic_007",
+        "originalIssue": {
+          "entryId": "toxic_007",
+          "type": "source_discrepancy",
+          "explanation": "Minor EN/DA nuance difference: EN specifies 'swallowed' whereas DA uses 'indtaget' ('ingested/taken'). Translated following canonical EN as 'Spolkl(a) jste'."
+        },
+        "source": {
+          "en": "Have you swallowed a substance that may be poisonous?",
+          "da": "Har du indtaget et stof, der kan være giftigt?"
+        },
+        "decision": "accept",
+        "reason": "Swallowing remains explicit instead of expanding to inhalation, injection or any exposure route.",
+        "displayedText": "Spolkl(a) jste látku, která může být jedovatá?",
+        "residualUncertainty": null
+      },
+      {
+        "file": "cs_gemini_05-clinical.json",
+        "issueIndex": 2,
+        "entryId": "pediatric_012",
+        "originalIssue": {
+          "entryId": "pediatric_012",
+          "type": "source_discrepancy",
+          "explanation": "EN 'you' is number-neutral whereas DA uses plural 'I' ('Have you [all] measured'). Translated using polite singular/standard vykání ('Změřil(a) jste') consistent with the rest of the package."
+        },
+        "source": {
+          "en": "Have you measured the child's temperature?",
+          "da": "Har I målt barnets temperatur?"
+        },
+        "decision": "accept",
+        "reason": "Respectful Czech address asks about measurement of the child temperature without naming or assuming a particular caregiver.",
+        "displayedText": "Změřil(a) jste dítěti teplotu?",
+        "residualUncertainty": null
+      },
+      {
+        "file": "cs_gemini_05-clinical.json",
+        "issueIndex": 3,
+        "entryId": "pediatric_013",
+        "originalIssue": {
+          "entryId": "pediatric_013",
+          "type": "source_discrepancy",
+          "explanation": "EN 'you' is number-neutral whereas DA uses plural 'I'. Translated using polite vykání ('naměřil(a)') consistent with the rest of the package."
+        },
+        "source": {
+          "en": "What temperature did you measure in the child in degrees Celsius?",
+          "da": "Hvilken temperatur målte I hos barnet i grader Celsius?"
+        },
+        "decision": "accept",
+        "reason": "The measured child temperature and Celsius unit remain explicit; respectful address does not alter value or addressee.",
+        "displayedText": "Jakou teplotu jste dítěti naměřil(a) ve stupních Celsia?",
+        "residualUncertainty": null
+      },
+      {
+        "file": "cs_gemini_05-clinical.json",
+        "issueIndex": 4,
+        "entryId": "pediatric_014",
+        "originalIssue": {
+          "entryId": "pediatric_014",
+          "type": "source_discrepancy",
+          "explanation": "EN uses general 'seizure' whereas DA uses 'kramper' ('convulsions/seizures'). Translated as 'křeče' to avoid ambiguity in Czech ('záchvat' alone could refer to asthma or panic)."
+        },
+        "source": {
+          "en": "Has the child had a seizure?",
+          "da": "Har barnet haft kramper?"
+        },
+        "decision": "revise",
+        "reason": "Specify a convulsive episode instead of isolated muscle cramps, consistently with neuro_020. EN seizure versus DA convulsions remains an internal source-review item.",
+        "displayedText": "Mělo dítě záchvat křečí?",
+        "residualUncertainty": "EN seizure includes non-convulsive events; DA uses convulsive terms. Definite target wording is chosen consistently with DA/context, but source-scope harmonization and qualified review remain necessary."
+      },
+      {
+        "file": "cs_gemini_06-clinical.json",
+        "issueIndex": 0,
+        "entryId": "treatment_014_food",
+        "originalIssue": {
+          "entryId": "treatment_014_food",
+          "type": "source_discrepancy",
+          "explanation": "Minor EN/DA nuance difference: EN includes 'that you may' whereas DA says 'indtil vi har aftalt det' ('until we have agreed on it'). Translated following canonical EN."
+        },
+        "source": {
+          "en": "Wait before eating until we have agreed that you may.",
+          "da": "Vent med at spise, indtil vi har aftalt det."
+        },
+        "decision": "accept",
+        "reason": "Waiting before eating until agreement that it is permitted remains the instruction; consent, understanding or compliance is not recorded.",
+        "displayedText": "S jídlem počkejte, dokud se nedohodneme, že můžete.",
+        "residualUncertainty": null
+      },
+      {
+        "file": "cs_gemini_06-clinical.json",
+        "issueIndex": 1,
+        "entryId": "treatment_014_drink",
+        "originalIssue": {
+          "entryId": "treatment_014_drink",
+          "type": "source_discrepancy",
+          "explanation": "Minor EN/DA nuance difference: EN includes 'that you may' whereas DA says 'indtil vi har aftalt det' ('until we have agreed on it'). Translated following canonical EN."
+        },
+        "source": {
+          "en": "Wait before drinking until we have agreed that you may.",
+          "da": "Vent med at drikke, indtil vi har aftalt det."
+        },
+        "decision": "accept",
+        "reason": "Waiting before drinking until agreement that it is permitted remains the instruction; consent, understanding or compliance is not recorded.",
+        "displayedText": "S pitím počkejte, dokud se nedohodneme, že můžete.",
+        "residualUncertainty": null
+      },
+      {
+        "file": "cs_gemini_06-clinical.json",
+        "issueIndex": 2,
+        "entryId": "transport_016",
+        "originalIssue": {
+          "entryId": "transport_016",
+          "type": "source_discrepancy",
+          "explanation": "Minor EN/DA nuance difference: EN asks 'what happens next' whereas DA asks 'hvad der sker nu' ('what happens now'). Translated following canonical EN as 'co bude následovat'."
+        },
+        "source": {
+          "en": "Would you like us to explain what happens next?",
+          "da": "Vil du gerne have, at vi forklarer, hvad der sker nu?"
+        },
+        "decision": "accept",
+        "reason": "The target offers explanation of what happens next, preserving future sequence instead of substituting what happens now.",
+        "displayedText": "Přejete si, abychom Vám vysvětlili, co bude následovat?",
+        "residualUncertainty": null
+      }
+    ],
+    "residualUncertainty": [
+      "No qualified native-speaker review, independent back-translation or clinical validation was performed. Full reading does not establish error-free translations.",
+      "Generator/model metadata is preserved as supplied, not independently verified.",
+      "EN/DA seizure-versus-convulsion terminology and general-neck-versus-nape differences require source harmonization; chosen display text contains no uncertainty annotations.",
+      "Anatomical/regional terminology, gender-inclusive forms and patient comprehension still require qualified review.",
+      "Hashes identify the original candidate upload snapshot. No source/version/release metadata was rewritten."
+    ],
+    "displayDecisionDate": "2026-11-30",
+    "displayDecision": "Use reviewed wording without inline uncertainty markers; internal limitations retained."
+  },
+  "additionalCopy": {
+    "provider": "OpenAI",
+    "humanReviewed": false,
+    "clinicalValidation": false,
+    "date": "2026-11-28",
+    "keys": [
+      "aboutPurpose",
+      "aboutTranslations",
+      "noResults",
+      "introLanguage",
+      "introExplanation"
+    ]
+  }
+}

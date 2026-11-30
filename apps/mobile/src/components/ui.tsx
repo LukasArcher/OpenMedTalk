@@ -1,4 +1,4 @@
-import type { ReactNode } from 'react';
+import { Children, createContext, useContext, type ReactNode } from 'react';
 import {
   Pressable,
   ScrollView,
@@ -11,11 +11,13 @@ import {
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import Ionicons from '@expo/vector-icons/Ionicons';
-import { router, usePathname } from 'expo-router';
+import { router, usePathname, useLocalSearchParams } from 'expo-router';
 import { useApp } from '../state/app-state';
 import type { Locale } from '../../../../packages/schema/types';
 import { ui } from '../../../../packages/translations/ui';
-import { locales } from '../../../../packages/translations/locales';
+import { localeDirection } from '../../../../packages/translations/locales';
+
+const TextDirection = createContext<'ltr' | 'rtl'>('ltr');
 
 export function Label({
   children,
@@ -27,15 +29,22 @@ export function Label({
   muted?: boolean;
 }) {
   const { colors } = useApp();
+  const direction = useContext(TextDirection);
   return (
     <Text
+      textBreakStrategy="balanced"
+      android_hyphenationFrequency="full"
+      lineBreakStrategyIOS="standard"
       accessibilityRole={large ? 'header' : undefined}
       style={{
         color: muted ? colors.secondary : colors.text,
-        fontSize: large ? 28 : 18,
-        lineHeight: large ? 36 : 26,
+        fontSize: large ? 24 : 18,
+        lineHeight: large ? 32 : 26,
         fontWeight: large ? '600' : '400',
         flexShrink: 1,
+        minWidth: 0,
+        writingDirection: direction,
+        textAlign: direction === 'rtl' ? 'right' : 'left',
       }}
     >
       {children}
@@ -50,6 +59,8 @@ export function Button({
   disabled = false,
   icon,
   big = false,
+  compact = false,
+  fill = false,
 }: {
   label: string;
   onPress: () => void;
@@ -58,8 +69,11 @@ export function Button({
   disabled?: boolean;
   icon?: keyof typeof Ionicons.glyphMap;
   big?: boolean;
+  compact?: boolean;
+  fill?: boolean;
 }) {
   const { colors } = useApp();
+  const direction = useContext(TextDirection);
   return (
     <Pressable
       accessibilityRole="button"
@@ -70,33 +84,45 @@ export function Button({
       style={({ pressed }) => [
         styles.button,
         {
-          minHeight: big ? 110 : 52,
+          minHeight: big ? 120 : 52,
           backgroundColor: primary
             ? pressed
               ? colors.brandPressed
               : colors.brand
             : selected || pressed
               ? colors.brandSoft
-              : colors.surface,
-          borderColor: selected ? colors.brand : colors.border,
+              : big
+                ? colors.background
+                : colors.surface,
+          borderColor: selected ? colors.brand : big ? colors.muted : colors.border,
+          borderWidth: big ? 2 : 1,
           opacity: disabled ? 0.45 : 1,
         },
-        big && { flex: 1 },
+        (big || fill) && { flex: 1 },
+        compact && { paddingHorizontal: 8, borderWidth: selected ? 2 : 1 },
       ]}
     >
       {icon && <Ionicons name={icon} size={24} color={primary ? colors.onBrand : colors.brand} />}
       <Text
+        textBreakStrategy="simple"
+        android_hyphenationFrequency="none"
+        numberOfLines={big ? 1 : undefined}
+        adjustsFontSizeToFit={big}
+        minimumFontScale={0.7}
         style={{
           color: primary ? colors.onBrand : colors.text,
-          fontSize: big ? 28 : 18,
+          fontSize: compact ? 16 : big ? 40 : 18,
           fontWeight: '600',
           textAlign: 'center',
+          writingDirection: direction,
           flexShrink: 1,
         }}
       >
         {label}
       </Text>
-      {selected && <Ionicons name="checkmark-circle-outline" size={24} color={colors.brand} />}
+      {selected && !compact && (
+        <Ionicons name="checkmark-circle-outline" size={24} color={colors.brand} />
+      )}
     </Pressable>
   );
 }
@@ -147,6 +173,7 @@ export function Row({
 }
 export function Field(props: TextInputProps) {
   const { colors } = useApp();
+  const direction = useContext(TextDirection);
   return (
     <TextInput
       {...props}
@@ -161,6 +188,8 @@ export function Field(props: TextInputProps) {
           color: colors.text,
           backgroundColor: colors.background,
           fontSize: 18,
+          writingDirection: direction,
+          textAlign: direction === 'rtl' ? 'right' : 'left',
         },
         props.style,
       ]}
@@ -175,6 +204,7 @@ export function Page({
   footer,
   scroll = true,
   locale,
+  onBack,
 }: {
   title?: string;
   children: ReactNode;
@@ -183,62 +213,145 @@ export function Page({
   footer?: ReactNode;
   scroll?: boolean;
   locale?: Locale;
+  onBack?: () => void;
 }) {
   const { colors, t: defaultText, settings } = useApp();
   const pathname = usePathname();
+  const params = useLocalSearchParams<{ favorites?: string }>();
   const showNavigation = ['/categories', '/questions', '/log'].includes(pathname);
-  const direction =
-    locales.find((l) => l.id === (locale ?? settings.uiLocale))?.direction === 'rtl'
-      ? 'rtl'
-      : 'ltr';
+  const direction = localeDirection(locale ?? settings.uiLocale);
   const t = locale ? ui[locale] : defaultText;
   const body = <View style={[styles.content, !scroll && { flex: 1 }]}>{children}</View>;
   return (
-    <SafeAreaView
-      testID="screen"
-      style={{ flex: 1, backgroundColor: colors.background, direction }}
-    >
-      <View style={styles.header}>
-        {back && (
-          <Pressable
-            accessibilityRole="button"
-            accessibilityLabel={t.back}
-            onPress={() => (router.canGoBack() ? router.back() : router.replace('/'))}
-            style={styles.icon}
-          >
-            <Ionicons
-              name={direction === 'rtl' ? 'chevron-forward' : 'chevron-back'}
-              size={28}
-              color={colors.text}
-            />
-          </Pressable>
+    <TextDirection.Provider value={direction}>
+      <SafeAreaView
+        testID="screen"
+        style={{ flex: 1, backgroundColor: colors.background, direction }}
+      >
+        {(back || actions) && (
+          <View style={styles.header}>
+            {back && (
+              <Pressable
+                accessibilityRole="button"
+                accessibilityLabel={t.back}
+                onPress={
+                  onBack ?? (() => (router.canGoBack() ? router.back() : router.replace('/')))
+                }
+                style={styles.icon}
+              >
+                <Ionicons
+                  name={direction === 'rtl' ? 'chevron-forward' : 'chevron-back'}
+                  size={28}
+                  color={colors.text}
+                />
+              </Pressable>
+            )}
+            <View style={{ flex: 1 }} />
+            {actions}
+          </View>
         )}
         {title && (
-          <View style={{ flex: 1 }}>
+          <View
+            style={{
+              paddingHorizontal: 24,
+              paddingTop: back || actions ? 0 : 24,
+              paddingBottom: 16,
+            }}
+          >
             <Label large>{title}</Label>
           </View>
         )}
-        {actions}
-      </View>
-      {scroll ? (
-        <ScrollView
-          keyboardShouldPersistTaps="handled"
-          keyboardDismissMode="on-drag"
-          automaticallyAdjustKeyboardInsets
-          contentContainerStyle={{ flexGrow: 1 }}
-        >
-          {body}
-        </ScrollView>
-      ) : (
-        body
-      )}
-      {showNavigation && <View style={[styles.footer, { flexDirection: 'row', borderTopWidth: 1, borderColor: colors.border }]}>{[
-        { label: t.categories, path: '/categories' as const },
-        { label: t.log, path: '/log' as const },
-        { label: t.favorites, path: '/questions' as const, favorites: '1' },
-      ].map((tab) => <View key={tab.label} style={{ flex: 1 }}><Button label={tab.label} onPress={() => router.replace({ pathname: tab.path, params: tab.favorites ? { favorites: tab.favorites } : {} })} /></View>)}</View>}
-      {footer && <View style={styles.footer}>{footer}</View>}
-    </SafeAreaView>
+        {scroll ? (
+          <ScrollView
+            keyboardShouldPersistTaps="handled"
+            keyboardDismissMode="on-drag"
+            automaticallyAdjustKeyboardInsets
+            contentContainerStyle={{ flexGrow: 1 }}
+          >
+            {body}
+          </ScrollView>
+        ) : (
+          body
+        )}
+        {showNavigation && (
+          <View
+            accessibilityRole="tablist"
+            style={{
+              flexDirection: 'row',
+              borderTopWidth: 1,
+              borderColor: colors.border,
+              backgroundColor: colors.background,
+              paddingHorizontal: 8,
+            }}
+          >
+            {[
+              {
+                label: t.categories,
+                path: '/categories' as const,
+                icon: 'grid-outline' as const,
+                active: pathname !== '/log' && !params.favorites,
+              },
+              {
+                label: t.log,
+                path: '/log' as const,
+                icon: 'list-outline' as const,
+                active: pathname === '/log',
+              },
+              {
+                label: t.favorites,
+                path: '/questions' as const,
+                icon: 'star-outline' as const,
+                active: pathname === '/questions' && !!params.favorites,
+                favorites: '1',
+              },
+            ].map((tab) => (
+              <Pressable
+                key={tab.path}
+                accessibilityRole="tab"
+                accessibilityLabel={tab.label}
+                accessibilityState={{ selected: tab.active }}
+                onPress={() =>
+                  router.replace({
+                    pathname: tab.path,
+                    params: tab.favorites ? { favorites: tab.favorites } : {},
+                  })
+                }
+                style={({ pressed }) => ({
+                  flex: 1,
+                  minWidth: 0,
+                  minHeight: 64,
+                  padding: 8,
+                  alignItems: 'center',
+                  justifyContent: 'center',
+                  gap: 4,
+                  backgroundColor: pressed ? colors.brandSoft : colors.background,
+                })}
+              >
+                <Ionicons
+                  name={tab.icon}
+                  size={23}
+                  color={tab.active ? colors.brand : colors.secondary}
+                />
+                <Text
+                  numberOfLines={2}
+                  style={{
+                    fontSize: 12,
+                    lineHeight: 16,
+                    textAlign: 'center',
+                    fontWeight: tab.active ? '600' : '400',
+                    writingDirection: direction,
+                    color: tab.active ? colors.brand : colors.secondary,
+                  }}
+                >
+                  {tab.label}
+                </Text>
+              </Pressable>
+            ))}
+          </View>
+        )}
+        {footer && <View style={styles.footer}>{footer}</View>}
+      </SafeAreaView>
+    </TextDirection.Provider>
   );
 }
 export function Stack({
@@ -251,14 +364,27 @@ export function Stack({
   style?: ViewStyle;
 }) {
   return (
-    <View style={[{ gap: 12, flexDirection: row ? 'row' : 'column' }, style]}>{children}</View>
+    <View style={[{ gap: 12, flexDirection: row ? 'row' : 'column' }, style]}>
+      {row && style?.flexWrap !== 'wrap'
+        ? Children.map(children, (child) =>
+            child ? <View style={{ flex: 1, minWidth: 0 }}>{child}</View> : null,
+          )
+        : children}
+    </View>
   );
 }
 export function Notice({ text }: { text: string }) {
+  const direction = useContext(TextDirection);
   return (
     <Text
       accessibilityRole="alert"
-      style={{ fontSize: 16, lineHeight: 24, color: useApp().colors.secondary }}
+      style={{
+        fontSize: 16,
+        lineHeight: 24,
+        color: useApp().colors.secondary,
+        writingDirection: direction,
+        textAlign: direction === 'rtl' ? 'right' : 'left',
+      }}
     >
       {text}
     </Text>
@@ -278,6 +404,7 @@ const styles = StyleSheet.create({
   content: { padding: 24, gap: 24, flexGrow: 1 },
   footer: { padding: 24, gap: 12 },
   button: {
+    minWidth: 0,
     borderWidth: 1,
     borderRadius: 14,
     paddingHorizontal: 16,
@@ -288,3 +415,33 @@ const styles = StyleSheet.create({
     gap: 10,
   },
 });
+
+export function IconButton({
+  label,
+  icon,
+  onPress,
+}: {
+  label: string;
+  icon: keyof typeof Ionicons.glyphMap;
+  onPress: () => void;
+}) {
+  const { colors } = useApp();
+  return (
+    <Pressable
+      accessibilityRole="button"
+      accessibilityLabel={label}
+      onPress={onPress}
+      style={({ pressed }) => ({
+        width: 48,
+        height: 48,
+        flexShrink: 0,
+        borderRadius: 12,
+        alignItems: 'center',
+        justifyContent: 'center',
+        backgroundColor: pressed ? colors.brandSoft : 'transparent',
+      })}
+    >
+      <Ionicons name={icon} size={24} color={colors.text} />
+    </Pressable>
+  );
+}

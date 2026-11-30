@@ -1,0 +1,2058 @@
+{
+  "version": "1.0.0-draft",
+  "locale": "so",
+  "status": "ai_generated",
+  "sourceHash": "b78a5847631a11e09b4651ea5300d7541b89a65fce37a964e22419c6756b3467",
+  "translatedSourceHash": "19438fbaedc1b64005046613c87317e5e1afbabb19777ea02242fcf99b81ca2e",
+  "humanReviewed": false,
+  "clinicalValidation": false,
+  "batches": [
+    {
+      "batchId": "00-shared-01",
+      "candidateSha256": "9118792fa99f7180fd20f850409c34172d81405db96334165fffca9c53366ec0",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Somali (Af-Soomaali) in Latin script; plain, respectful patient-facing clinical register with concise functional UI labels.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "patient:/responseTypes/body/regions/8/label",
+          "type": "terminology_uncertainty",
+          "explanation": "'Miskaha' is standard Somali for the pelvis, though in everyday speech it can also refer broadly to the hip region; here it is distinguished from lateral hip ('Sinta midig'/'Sinta bidix'). Recommend native Somali clinical review."
+        },
+        {
+          "entryId": "patient:/responseTypes/body/regions/9/label",
+          "type": "terminology_uncertainty",
+          "explanation": "'Gumaarka' is commonly used in Somali health materials for the groin, though it can also denote the suprapubic/lower pelvic region depending on dialect. Recommend native Somali clinical review."
+        },
+        {
+          "entryId": "patient:/responseTypes/body/regions/12/label",
+          "type": "dialect_or_register_note",
+          "explanation": "'Cududda midig' is the standard Somali anatomical term for right upper arm (paired with 'Dhudhunka midig' for forearm); recommend verifying comprehension across Somali dialects."
+        },
+        {
+          "entryId": "patient:/responseTypes/body/regions/14/label",
+          "type": "dialect_or_register_note",
+          "explanation": "'Dhudhunka midig' is the standard Somali anatomical term for right forearm; recommend verifying comprehension across Somali dialects."
+        },
+        {
+          "entryId": "patient:/responseTypes/body/regions/22/label",
+          "type": "terminology_uncertainty",
+          "explanation": "Somali lacks a single universally unambiguous lay term for anatomical 'flank'; rendered as 'Dhinaca midig ee dhexda' (literally 'right side of the midsection/waist'). Recommend native Somali clinical verification."
+        },
+        {
+          "entryId": "patient:/responseTypes/body/regions/24/label",
+          "type": "dialect_or_register_note",
+          "explanation": "'Cududda bidix' is the standard Somali anatomical term for left upper arm; recommend verifying comprehension across Somali dialects."
+        },
+        {
+          "entryId": "patient:/responseTypes/body/regions/26/label",
+          "type": "dialect_or_register_note",
+          "explanation": "'Dhudhunka bidix' is the standard Somali anatomical term for left forearm; recommend verifying comprehension across Somali dialects."
+        },
+        {
+          "entryId": "patient:/responseTypes/body/regions/34/label",
+          "type": "terminology_uncertainty",
+          "explanation": "Somali lacks a single universally unambiguous lay term for anatomical 'flank'; rendered as 'Dhinaca bidix ee dhexda' (literally 'left side of the midsection/waist'). Recommend native Somali clinical verification."
+        },
+        {
+          "entryId": "ui:regions",
+          "type": "context_ambiguity",
+          "explanation": "Source 'Regions' (DA 'Regioner') does not explicitly state whether it refers to geographic regions (for languages) or body regions; translated as 'Gobollada' (geographic regions) based on adjacent language-selector UI keys."
+        },
+        {
+          "entryId": "ui:system",
+          "type": "source_nuance",
+          "explanation": "English source is 'System' whereas Danish co-reference is 'Følg system' ('Follow system'); translated concisely from canonical English as 'Nidaamka'."
+        }
+      ]
+    },
+    {
+      "batchId": "00-shared-02",
+      "candidateSha256": "9b392b09d5ccf8c19eb435aed5b3efd57d13a8a11179fe983a3210633052b913",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Somali (Af-Soomaali) in Latin script; plain, respectful patient-facing clinical register with concise functional UI labels.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "ui:merge",
+          "type": "source_disagreement",
+          "explanation": "English source is 'Merge answers' whereas Danish co-reference is 'Tilføj svar' ('Add answers'); translated from canonical English as 'Isku dar jawaabaha'."
+        },
+        {
+          "entryId": "ui:importWarning",
+          "type": "source_disagreement",
+          "explanation": "English source refers to 'event IDs' whereas Danish co-reference refers to 'svar-id'er' ('answer IDs'); translated from canonical English as 'Aqoonsiyada dhacdooyinka'."
+        },
+        {
+          "entryId": "navigation:general",
+          "type": "source_nuance",
+          "explanation": "English source is 'General symptoms' whereas Danish co-reference is 'Alment' ('General'); translated from canonical English as 'Calaamadaha guud'."
+        },
+        {
+          "entryId": "navigation:urinary",
+          "type": "source_nuance",
+          "explanation": "English source is 'Urinary symptoms' whereas Danish co-reference is 'Urinveje' ('Urinary tract'); translated from canonical English as 'Calaamadaha kaadida'."
+        },
+        {
+          "entryId": "navigation:history",
+          "type": "source_nuance",
+          "explanation": "English source is 'Medical history' whereas Danish co-reference is 'Tidligere sygdomme' ('Previous illnesses'); translated from canonical English as 'Taariikhda caafimaadka'."
+        },
+        {
+          "entryId": "navigation:toxic",
+          "type": "source_disagreement",
+          "explanation": "English 'Substances' and Danish 'Rusmidler' ('Intoxicants') differ in scope; rendered as 'Maandooriyayaasha' (intoxicants/substances) because literal Somali 'maaddooyinka' is commonly understood as school subjects or materials. Recommend verifying whether non-intoxicating poisons belong in this category."
+        },
+        {
+          "entryId": "group:ABCDE.D",
+          "type": "source_disagreement",
+          "explanation": "English 'D  Disability' (ABCDE neurological assessment) diverges literally from Danish 'D  Bevidsthed' ('Consciousness'). Literal Somali 'naafanimo' denotes chronic physical disability rather than acute neurological status; rendered as 'D  Miyirka' (Consciousness) aligned with the Danish co-reference and ABCDE clinical meaning. Recommend clinical review."
+        },
+        {
+          "entryId": "group:ABCDE.E",
+          "type": "terminology_uncertainty",
+          "explanation": "ABCDE clinical 'Exposure' (DA 'Eksponering') spans both uncovering the body for examination and environmental exposure, and lacks a single universally established Somali clinical term; rendered as 'E  U-bandhigidda'. Recommend native Somali clinical review."
+        }
+      ]
+    },
+    {
+      "batchId": "00-shared-03",
+      "candidateSha256": "14935522b3f04d555872b5128c326d8b955e2440d97134027cf43a34e7df1742",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Somali (Af-Soomaali) in Latin script; plain, respectful patient-facing clinical register with concise functional UI labels.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "group:SAMPLER.P",
+          "type": "source_nuance",
+          "explanation": "English source is 'P  Past medical history' whereas Danish co-reference is 'P  Tidligere sygdomme' ('Previous illnesses'); translated from canonical English as 'P  Taariikhda caafimaadka ee hore'."
+        },
+        {
+          "entryId": "group:SAMPLER.L",
+          "type": "terminology_uncertainty",
+          "explanation": "'Qaadashadii u dambeysay' translates 'Last intake' neutrally without expanding into food/drink/medication; recommend clinical review for naturalness in Somali emergency documentation."
+        },
+        {
+          "entryId": "group:OPQRST.P",
+          "type": "terminology_uncertainty",
+          "explanation": "OPQRST 'Provocation' has no single clinical loanword in Somali; rendered as 'P  Kicinta' (triggering/aggravating). Recommend native Somali clinical review."
+        },
+        {
+          "entryId": "group:OPQRST.Q",
+          "type": "terminology_uncertainty",
+          "explanation": "OPQRST 'Quality' denotes symptom character rather than good/bad quality; rendered as 'Q  Sifada' (character/attribute) rather than 'Tayada'. Recommend native Somali clinical review."
+        },
+        {
+          "entryId": "group:OPQRST.R",
+          "type": "terminology_uncertainty",
+          "explanation": "OPQRST 'radiation' denotes symptom spread rather than ionizing radiation; rendered as 'R  Goobta / faafidda' (site / spreading). Recommend native Somali clinical review."
+        },
+        {
+          "entryId": "group:OPQRST.S",
+          "type": "source_nuance",
+          "explanation": "English source is 'S  Severity' whereas Danish co-reference is 'S  Intensitet' ('Intensity'); translated from canonical English as 'S  Darannaanta'."
+        },
+        {
+          "entryId": "group:OTHER.care_preferences",
+          "type": "source_nuance",
+          "explanation": "English source is 'Care preferences' whereas Danish co-reference is 'Ønsker til behandling' ('Wishes for treatment'); translated from canonical English as 'Doorbididda daryeelka'."
+        },
+        {
+          "entryId": "group:OTHER.logistics",
+          "type": "terminology_uncertainty",
+          "explanation": "'Practical matters' (DA 'Praktiske forhold') rendered as 'Arrimaha qabanqaabada' (logistical/practical arrangements); recommend review for naturalness in clinical log headings."
+        }
+      ]
+    },
+    {
+      "batchId": "01-clinical",
+      "candidateSha256": "11b9bfdd718169a2f78b41a79024b5873fccf047574f3290758fc4d7f51b06d5",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Somali (Af-Soomaali) in Latin script; plain, respectful patient-facing clinical register with concise functional UI labels.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "intro_004",
+          "type": "dialect_or_register_note",
+          "explanation": "Somali distinguishes masculine/generic 'kalkaaliye caafimaad' and feminine 'kalkaaliso caafimaad'; used the standard generic title 'kalkaaliye caafimaad'."
+        },
+        {
+          "entryId": "general_001",
+          "type": "source_nuance",
+          "explanation": "English source is 'Do you feel unwell?' whereas Danish co-reference is 'Føler du dig syg?' ('Do you feel sick?'); translated from canonical English as 'Ma dareemeysaa caafimaad-darro?'."
+        },
+        {
+          "entryId": "pain_010",
+          "type": "terminology_uncertainty",
+          "explanation": "Somali lacks a single direct equivalent for clinical 'episodes' (DA 'anfald'); rendered as 'marar kala go'an' ('separate bouts/episodes'). Recommend native Somali clinical review."
+        },
+        {
+          "entryId": "pain_011",
+          "type": "terminology_uncertainty",
+          "explanation": "Corresponding to pain_010, 'an episode' (DA 'et anfald') is rendered as 'halkii mar' ('one bout/occurrence'). Recommend native Somali clinical review."
+        },
+        {
+          "entryId": "pain_023",
+          "type": "source_nuance",
+          "explanation": "English source is 'sharp or stabbing' whereas Danish co-reference is 'stikkende' ('stabbing'); preserved both canonical English descriptors ('wax fiiqan ama mudaya')."
+        },
+        {
+          "entryId": "airway_002",
+          "type": "terminology_uncertainty",
+          "explanation": "Idiomatic 'go down the wrong way' (DA 'fået noget galt i halsen') rendered explicitly as 'Wax ma kaa galay dhuunta si khaldan?'; idiomatic Somali 'Ma saxatay?' may be preferred by some speakers. Recommend native clinical review."
+        },
+        {
+          "entryId": "head_012",
+          "type": "terminology_uncertainty",
+          "explanation": "'Ringing in your ears' rendered as 'Dhegahaagu ma leeyihiin dhawaaq yeeraya?'; some Somali patients use 'guux' (humming/buzzing) for tinnitus. Recommend native clinical review."
+        },
+        {
+          "entryId": "head_015",
+          "type": "dialect_or_register_note",
+          "explanation": "'Blurred' vision rendered idiomatically as 'Araggaagu ma shaash leeyahay?'; recommend verifying comprehension of 'shaash' across northern and southern Somali dialects."
+        }
+      ]
+    },
+    {
+      "batchId": "02-clinical",
+      "candidateSha256": "2172bf1c5901534efde708fed1e459b1a719e5aa3c71b7183bb8c4ba686bd72c",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Somali (Af-Soomaali) in Latin script; plain, respectful patient-facing clinical register with concise functional UI labels.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "heart_009",
+          "type": "source_nuance",
+          "explanation": "English source is 'heart attack' whereas Danish co-reference is 'blodprop i hjertet' ('blood clot in the heart'); translated from canonical English as 'wadno-qabad'."
+        },
+        {
+          "entryId": "heart_010",
+          "type": "terminology_uncertainty",
+          "explanation": "'Heart failure' rendered with standard Somali clinical term 'hawlgabka wadnaha'; recommend native Somali clinical review for patient comprehension."
+        },
+        {
+          "entryId": "heart_013",
+          "type": "terminology_uncertainty",
+          "explanation": "No single traditional Somali word exists for 'pacemaker'; rendered as 'qalabka nidaamiya garaaca wadnaha (pacemaker)' for patient recognition. Recommend native clinical review."
+        },
+        {
+          "entryId": "heart_014",
+          "type": "terminology_uncertainty",
+          "explanation": "'Implanted defibrillator' (DA 'indopereret hjertestarter') rendered descriptively as 'qalabka kiciya wadnaha ee jirka lagu beeray'; recommend native clinical review."
+        },
+        {
+          "entryId": "heart_015",
+          "type": "terminology_uncertainty",
+          "explanation": "Consistent with heart_014, 'implanted defibrillator' rendered as 'qalabkaaga kiciya wadnaha ee jirka lagu beeray'; recommend native clinical review."
+        },
+        {
+          "entryId": "heart_017",
+          "type": "terminology_uncertainty",
+          "explanation": "'Heart bypass surgery' rendered as 'qalliinka weecinta xididdada wadnaha (bypass)' combining plain Somali with the widely recognized term 'bypass'; recommend native clinical review."
+        },
+        {
+          "entryId": "lungs_013",
+          "type": "dialect_or_register_note",
+          "explanation": "'Asthma' rendered as 'cudurka neefta (asma)' to avoid ambiguity with 'neef' ('breath'); recommend native clinical review."
+        },
+        {
+          "entryId": "lungs_014",
+          "type": "terminology_uncertainty",
+          "explanation": "Preserved '(COPD)' alongside plain Somali rendering of 'chronic obstructive pulmonary disease' (DA uses 'KOL'); recommend native clinical review."
+        },
+        {
+          "entryId": "lungs_021_gas",
+          "type": "terminology_uncertainty",
+          "explanation": "In Somali, 'gaas' is colloquially used for gastritis/stomach acid as well as environmental gas; 'Ma la kulantay gaas?' frames it as exposure, but recommend native clinical review to ensure unambiguous comprehension."
+        },
+        {
+          "entryId": "neuro_011",
+          "type": "dialect_or_register_note",
+          "explanation": "'Tingling' rendered as 'mudmud' to distinguish it from 'kabuubyo' ('numbness' in neuro_010); some Somali speakers use 'kabuubyo' for both. Recommend dialectal clinical review."
+        },
+        {
+          "entryId": "neuro_024",
+          "type": "terminology_uncertainty",
+          "explanation": "'Epilepsy' rendered as 'cudurka suuxdinta (epilepsy)' because 'suuxdin' can denote fainting in some contexts; recommend native clinical review."
+        }
+      ]
+    },
+    {
+      "batchId": "03-clinical",
+      "candidateSha256": "ca9fe7b74edfed3a666c7aa2d5448eef10e5bd1ac4e1a0b9e0cbc4e31a14c566",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Somali (Af-Soomaali) in Latin script; plain, respectful patient-facing clinical register with concise functional UI labels.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "abdomen_023",
+          "type": "terminology_uncertainty",
+          "explanation": "'Hernia' rendered as 'fataaq (hernia)'; recommend native Somali clinical review for broad patient recognition."
+        },
+        {
+          "entryId": "urinary_013",
+          "type": "terminology_uncertainty",
+          "explanation": "'Scrotum' rendered politely as 'kiishka xiniinyaha'; recommend native Somali clinical review."
+        },
+        {
+          "entryId": "urinary_015",
+          "type": "dialect_or_register_note",
+          "explanation": "Used the culturally respectful clinical term 'farjiga' for 'vagina' to maintain polite patient-facing register; recommend native Somali clinical review."
+        },
+        {
+          "entryId": "urinary_016",
+          "type": "dialect_or_register_note",
+          "explanation": "Consistent with urinary_015, used the respectful term 'farjigu' for 'vaginal'; recommend native Somali clinical review."
+        },
+        {
+          "entryId": "pregnancy_011",
+          "type": "terminology_uncertainty",
+          "explanation": "'Contractions' rendered as 'qabashooyinka foolsha' to allow countable singular reference in pregnancy_012 and pregnancy_013; recommend native obstetric/clinical review."
+        },
+        {
+          "entryId": "pregnancy_012",
+          "type": "terminology_uncertainty",
+          "explanation": "'One contraction' rendered as 'hal qabasho oo fool ah' matching pregnancy_011; recommend native obstetric/clinical review."
+        },
+        {
+          "entryId": "pregnancy_013",
+          "type": "terminology_uncertainty",
+          "explanation": "'A contraction' rendered as 'hal qabasho oo fool ah' matching pregnancy_011; recommend native obstetric/clinical review."
+        },
+        {
+          "entryId": "back_006_anus",
+          "type": "dialect_or_register_note",
+          "explanation": "'Anus' rendered politely as 'daloolka saxarada' ('anal opening') to avoid blunt colloquial terms in patient-facing care; recommend native clinical review."
+        },
+        {
+          "entryId": "back_010",
+          "type": "terminology_uncertainty",
+          "explanation": "'Slipped disc' (DA 'diskusprolaps') rendered descriptively as 'saxan laf-dhabarta ah oo sibiqday'; recommend native Somali clinical review."
+        },
+        {
+          "entryId": "skin_004",
+          "type": "terminology_uncertainty",
+          "explanation": "'Blisters' rendered descriptively as 'finan biyo leh' ('fluid-filled blisters'); recommend native Somali clinical review."
+        },
+        {
+          "entryId": "skin_005_purple",
+          "type": "terminology_uncertainty",
+          "explanation": "Somali lacks a single universally uniform native word for 'purple'; rendered as 'guduud-buluug ah (purple)'. Because this is a high-risk petechiae/purpura question, recommend native clinical review."
+        },
+        {
+          "entryId": "allergy_004",
+          "type": "source_nuance",
+          "explanation": "English source uses 'aspirin' whereas Danish co-reference uses 'acetylsalicylsyre'; preserved canonical English drug name 'aspirin'."
+        }
+      ]
+    },
+    {
+      "batchId": "04-clinical",
+      "candidateSha256": "823381ce65f2807cf8aaf6b6830a9552999d6a02aaf7980a152ea0fbbb21206e",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Somali (Af-Soomaali) in Latin script; plain, respectful patient-facing clinical register with concise functional UI labels.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "allergy_010",
+          "type": "terminology_uncertainty",
+          "explanation": "'Adrenaline auto-injector' (DA 'adrenalinpen') rendered descriptively as 'cirbadda adrenaline ee iskeed u mudda'; recommend native Somali clinical review."
+        },
+        {
+          "entryId": "allergy_011",
+          "type": "terminology_uncertainty",
+          "explanation": "Consistent with allergy_010, 'adrenaline auto-injector' rendered as 'cirbadda adrenaline ee iskeed u mudda'; recommend native Somali clinical review."
+        },
+        {
+          "entryId": "allergy_012",
+          "type": "terminology_uncertainty",
+          "explanation": "Consistent with allergy_010, 'adrenaline auto-injector' rendered as 'cirbadda adrenaline ee iskeed u mudda'; recommend native Somali clinical review."
+        },
+        {
+          "entryId": "medication_004",
+          "type": "source_nuance",
+          "explanation": "English source is 'medication to reduce blood clotting' whereas Danish co-reference is 'blodfortyndende medicin' ('blood-thinning medicine'); translated from canonical English as 'daawo yareysa xinjiroobidda dhiigga'."
+        },
+        {
+          "entryId": "medication_006",
+          "type": "dialect_or_register_note",
+          "explanation": "Used Standard Somali 'sonkorow' for diabetes; note that many southern Somali speakers colloquially call diabetes 'macaanka'. Recommend clinical review for regional comprehension."
+        },
+        {
+          "entryId": "medication_011",
+          "type": "terminology_uncertainty",
+          "explanation": "'Sleepy or sedated' (DA 'sløvende') rendered as 'kuu keenta hurdo ama hoos u dhigta feejignaantaada' ('causes sleepiness or lowers your alertness'); recommend native clinical review."
+        },
+        {
+          "entryId": "medication_014",
+          "type": "source_nuance",
+          "explanation": "English source is 'missed' whereas Danish co-reference is 'glemt' ('forgotten'); preserved canonical English 'missed' as 'seegtay'."
+        },
+        {
+          "entryId": "history_002",
+          "type": "dialect_or_register_note",
+          "explanation": "Used Standard Somali 'sonkorow' for diabetes (many southern speakers also use 'macaanka'); recommend clinical review."
+        },
+        {
+          "entryId": "history_003",
+          "type": "dialect_or_register_note",
+          "explanation": "Used Standard Somali 'sonkorowga nooca 1-aad' for type 1 diabetes; recommend clinical review."
+        },
+        {
+          "entryId": "history_004",
+          "type": "dialect_or_register_note",
+          "explanation": "Used Standard Somali 'sonkorowga nooca 2-aad' for type 2 diabetes; recommend clinical review."
+        },
+        {
+          "entryId": "history_006",
+          "type": "terminology_uncertainty",
+          "explanation": "'Dialysis' rendered as 'dhaqidda kelyaha (dialysis)' combining plain Somali description with the international term; recommend native clinical review."
+        },
+        {
+          "entryId": "history_007",
+          "type": "terminology_uncertainty",
+          "explanation": "Consistent with history_006, 'dialysis' rendered as 'dhaqidda kelyaha (dialysis)'; recommend native clinical review."
+        },
+        {
+          "entryId": "metabolic_012",
+          "type": "terminology_uncertainty",
+          "explanation": "Preserved international clinical term 'ketones' as Somali lacks a native equivalent; recommend native Somali clinical review."
+        }
+      ]
+    },
+    {
+      "batchId": "05-clinical",
+      "candidateSha256": "535524ff1da0d4c14ff6b7288edc1072eeb82ade816ed4d5a2ab056480ddd629",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Somali (Af-Soomaali) in Latin script; plain, respectful patient-facing clinical register with concise functional UI labels.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "trauma_024",
+          "type": "terminology_uncertainty",
+          "explanation": "'Violence' rendered as 'gacan-ka-hadal' (interpersonal physical violence) because 'rabshad' often denotes civil unrest/rioting in Somali; recommend native clinical review."
+        },
+        {
+          "entryId": "toxic_005",
+          "type": "source_nuance",
+          "explanation": "English source is 'recreational drugs' whereas Danish co-reference is 'rusmidler' ('intoxicants'); translated neutrally as 'maandooriyayaal'."
+        },
+        {
+          "entryId": "psych_009",
+          "type": "dialect_or_register_note",
+          "explanation": "'Ending your life' rendered clearly and respectfully as 'noloshaada soo afjarto' rather than stigmatizing colloquial phrases; recommend native Somali mental-health clinical review."
+        },
+        {
+          "entryId": "psych_010",
+          "type": "dialect_or_register_note",
+          "explanation": "Consistent with psych_009, 'end your life' rendered as 'noloshaada ku soo afjareyso'; recommend native Somali mental-health clinical review."
+        },
+        {
+          "entryId": "psych_013",
+          "type": "dialect_or_register_note",
+          "explanation": "Consistent with psych_009, 'end your life' rendered as 'noloshaada soo afjarto'; recommend native Somali mental-health clinical review."
+        },
+        {
+          "entryId": "psych_016",
+          "type": "source_nuance",
+          "explanation": "English source is 'receiving care from a mental health professional' whereas Danish co-reference is 'i kontakt med en psykiatrisk behandler'; translated from canonical English."
+        },
+        {
+          "entryId": "pediatric_004",
+          "type": "terminology_uncertainty",
+          "explanation": "'More lethargic than usual' (DA 'mere sløvt end normalt') rendered as 'ka firfircooni yaraa sidii caadiga ahayd' ('less lively/energetic than usual'); recommend native Somali pediatric clinical review."
+        },
+        {
+          "entryId": "pediatric_012",
+          "type": "source_nuance",
+          "explanation": "English uses number-neutral 'you' while Danish uses plural 'I'; rendered with standard Somali 2nd person singular 'aad' addressing the caregiver."
+        },
+        {
+          "entryId": "pediatric_013",
+          "type": "source_nuance",
+          "explanation": "English uses number-neutral 'you' while Danish uses plural 'I'; rendered with standard Somali 2nd person singular 'aad' addressing the caregiver."
+        }
+      ]
+    },
+    {
+      "batchId": "06-clinical",
+      "candidateSha256": "9cf32db79ae0d2ba40af79ceb17323470a6105495d703c88430b39a89b431ddd",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Somali (Af-Soomaali) in Latin script; plain, respectful patient-facing clinical register with concise functional UI labels.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "witness_006",
+          "type": "terminology_uncertainty",
+          "explanation": "'Uncontrolled jerking movements' rendered descriptively as 'dhaqdhaqaaqyo ruxmad ah oo aan la xakamayn karin' without naming a diagnosis; recommend native Somali clinical review."
+        },
+        {
+          "entryId": "witness_007",
+          "type": "terminology_uncertainty",
+          "explanation": "Consistent with witness_006, 'uncontrolled jerking movements' rendered as 'dhaqdhaqaaqyada ruxmadda ah ee aan la xakamayn karin'; recommend native clinical review."
+        },
+        {
+          "entryId": "witness_010",
+          "type": "terminology_uncertainty",
+          "explanation": "'CPR' (DA 'hjertelungeredning') rendered as 'badbaadinta wadnaha iyo sambabada (CPR)' combining plain Somali with the widely recognized acronym; recommend native clinical review."
+        },
+        {
+          "entryId": "witness_011",
+          "type": "terminology_uncertainty",
+          "explanation": "'Defibrillator' (DA 'hjertestarter') rendered as 'qalabka kiciya wadnaha (defibrillator)' consistent with heart_014; recommend native clinical review."
+        },
+        {
+          "entryId": "exam_008",
+          "type": "terminology_uncertainty",
+          "explanation": "'Electrodes' rendered descriptively as 'dhejisyo koronto (electrodes)'; recommend native Somali clinical review."
+        },
+        {
+          "entryId": "treatment_001",
+          "type": "terminology_uncertainty",
+          "explanation": "'Small plastic cannula' rendered in plain Somali as 'tuubo yar oo caag ah'; recommend native Somali clinical review."
+        },
+        {
+          "entryId": "treatment_010",
+          "type": "terminology_uncertainty",
+          "explanation": "'Splint' rendered as 'qalabka kabniinka (splint)'; recommend native Somali clinical review."
+        }
+      ]
+    }
+  ],
+  "aiReview": {
+    "reviewer": {
+      "provider": "OpenAI",
+      "humanReviewed": false,
+      "clinicalValidation": false
+    },
+    "scope": "Complete AI semantic entry and issue review; source/candidate provenance preserved. Independent human/clinical validation incomplete.",
+    "corrections": [
+      {
+        "locale": "so",
+        "entryId": "navigation:toxic",
+        "before": "Maandooriyayaasha",
+        "after": "Walxaha",
+        "reasons": [
+          "Final AI semantic review; see review-so.json for rationale."
+        ]
+      },
+      {
+        "locale": "so",
+        "entryId": "group:ABCDE.D",
+        "before": "D  Miyirka",
+        "after": "D  Xaaladda neerfaha",
+        "reasons": [
+          "Final AI semantic review; see review-so.json for rationale."
+        ]
+      },
+      {
+        "locale": "so",
+        "entryId": "skin_005_purple",
+        "before": "Ma yeelatay baro guduud-buluug ah (purple) oo cusub maqaarkaaga?",
+        "after": "Ma yeelatay baro guduud-buluug ah oo cusub maqaarkaaga?",
+        "reasons": [
+          "Final AI semantic review; see review-so.json for rationale."
+        ]
+      },
+      {
+        "locale": "so",
+        "entryId": "skin_011",
+        "before": "Cayayaan ma ku qaniinay?",
+        "after": "Cayayaan ma ku muday?",
+        "reasons": [
+          "Final AI semantic review; see review-so.json for rationale."
+        ]
+      },
+      {
+        "locale": "so",
+        "entryId": "allergy_008",
+        "before": "Ma xasaasiyad ku leedahay qaniinyada cayayaanka?",
+        "after": "Ma xasaasiyad ku leedahay mudista cayayaanka?",
+        "reasons": [
+          "Final AI semantic review; see review-so.json for rationale."
+        ]
+      },
+      {
+        "locale": "so",
+        "entryId": "trauma_018",
+        "before": "Ma la kulantay danab koronto?",
+        "after": "Ma la kulantay qulqulka korontada?",
+        "reasons": [
+          "Final AI semantic review; see review-so.json for rationale."
+        ]
+      },
+      {
+        "locale": "so",
+        "entryId": "trauma_024",
+        "before": "Ma laguu geystay gacan-ka-hadal?",
+        "after": "Ma la kulantay rabshad?",
+        "reasons": [
+          "Final AI semantic review; see review-so.json for rationale."
+        ]
+      },
+      {
+        "locale": "so",
+        "entryId": "exam_007",
+        "before": "Waxaan jeclaan lahaa inaan iftiin ku baaro wiilasha indhahaaga.",
+        "after": "Waxaan jeclaan lahaa inaan iftiin ku baaro bu’da indhahaaga.",
+        "reasons": [
+          "Final AI semantic review; see review-so.json for rationale."
+        ]
+      }
+    ],
+    "issueDecisions": [
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 0,
+        "entryId": "patient:/responseTypes/body/regions/8/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/body/regions/8/label",
+          "type": "terminology_uncertainty",
+          "explanation": "'Miskaha' is standard Somali for the pelvis, though in everyday speech it can also refer broadly to the hip region; here it is distinguished from lateral hip ('Sinta midig'/'Sinta bidix'). Recommend native Somali clinical review."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "Miskaha",
+        "finalDisplayedText": "Miskaha",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 1,
+        "entryId": "patient:/responseTypes/body/regions/9/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/body/regions/9/label",
+          "type": "terminology_uncertainty",
+          "explanation": "'Gumaarka' is commonly used in Somali health materials for the groin, though it can also denote the suprapubic/lower pelvic region depending on dialect. Recommend native Somali clinical review."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "Gumaarka",
+        "finalDisplayedText": "Gumaarka",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 2,
+        "entryId": "patient:/responseTypes/body/regions/12/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/body/regions/12/label",
+          "type": "dialect_or_register_note",
+          "explanation": "'Cududda midig' is the standard Somali anatomical term for right upper arm (paired with 'Dhudhunka midig' for forearm); recommend verifying comprehension across Somali dialects."
+        },
+        "decision": "accept",
+        "reason": "Retain the concrete generic/default form without inventing speaker metadata, changing singular I to plural we, or adding alternatives to patient text.",
+        "rationale": "Retain the concrete generic/default form without inventing speaker metadata, changing singular I to plural we, or adding alternatives to patient text.",
+        "literalDisplay": "Cududda midig",
+        "finalDisplayedText": "Cududda midig",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 3,
+        "entryId": "patient:/responseTypes/body/regions/14/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/body/regions/14/label",
+          "type": "dialect_or_register_note",
+          "explanation": "'Dhudhunka midig' is the standard Somali anatomical term for right forearm; recommend verifying comprehension across Somali dialects."
+        },
+        "decision": "accept",
+        "reason": "Retain the concrete generic/default form without inventing speaker metadata, changing singular I to plural we, or adding alternatives to patient text.",
+        "rationale": "Retain the concrete generic/default form without inventing speaker metadata, changing singular I to plural we, or adding alternatives to patient text.",
+        "literalDisplay": "Dhudhunka midig",
+        "finalDisplayedText": "Dhudhunka midig",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 4,
+        "entryId": "patient:/responseTypes/body/regions/22/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/body/regions/22/label",
+          "type": "terminology_uncertainty",
+          "explanation": "Somali lacks a single universally unambiguous lay term for anatomical 'flank'; rendered as 'Dhinaca midig ee dhexda' (literally 'right side of the midsection/waist'). Recommend native Somali clinical verification."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "Dhinaca midig ee dhexda",
+        "finalDisplayedText": "Dhinaca midig ee dhexda",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 5,
+        "entryId": "patient:/responseTypes/body/regions/24/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/body/regions/24/label",
+          "type": "dialect_or_register_note",
+          "explanation": "'Cududda bidix' is the standard Somali anatomical term for left upper arm; recommend verifying comprehension across Somali dialects."
+        },
+        "decision": "accept",
+        "reason": "Retain the concrete generic/default form without inventing speaker metadata, changing singular I to plural we, or adding alternatives to patient text.",
+        "rationale": "Retain the concrete generic/default form without inventing speaker metadata, changing singular I to plural we, or adding alternatives to patient text.",
+        "literalDisplay": "Cududda bidix",
+        "finalDisplayedText": "Cududda bidix",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 6,
+        "entryId": "patient:/responseTypes/body/regions/26/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/body/regions/26/label",
+          "type": "dialect_or_register_note",
+          "explanation": "'Dhudhunka bidix' is the standard Somali anatomical term for left forearm; recommend verifying comprehension across Somali dialects."
+        },
+        "decision": "accept",
+        "reason": "Retain the concrete generic/default form without inventing speaker metadata, changing singular I to plural we, or adding alternatives to patient text.",
+        "rationale": "Retain the concrete generic/default form without inventing speaker metadata, changing singular I to plural we, or adding alternatives to patient text.",
+        "literalDisplay": "Dhudhunka bidix",
+        "finalDisplayedText": "Dhudhunka bidix",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 7,
+        "entryId": "patient:/responseTypes/body/regions/34/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/body/regions/34/label",
+          "type": "terminology_uncertainty",
+          "explanation": "Somali lacks a single universally unambiguous lay term for anatomical 'flank'; rendered as 'Dhinaca bidix ee dhexda' (literally 'left side of the midsection/waist'). Recommend native Somali clinical verification."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "Dhinaca bidix ee dhexda",
+        "finalDisplayedText": "Dhinaca bidix ee dhexda",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 8,
+        "entryId": "ui:regions",
+        "originalIssue": {
+          "entryId": "ui:regions",
+          "type": "context_ambiguity",
+          "explanation": "Source 'Regions' (DA 'Regioner') does not explicitly state whether it refers to geographic regions (for languages) or body regions; translated as 'Gobollada' (geographic regions) based on adjacent language-selector UI keys."
+        },
+        "decision": "accept",
+        "reason": "Retain the geographic regions label used by the language selector; body regions have a separate label.",
+        "rationale": "Retain the geographic regions label used by the language selector; body regions have a separate label.",
+        "literalDisplay": "Gobollada",
+        "finalDisplayedText": "Gobollada",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation."
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 9,
+        "entryId": "ui:system",
+        "originalIssue": {
+          "entryId": "ui:system",
+          "type": "source_nuance",
+          "explanation": "English source is 'System' whereas Danish co-reference is 'Følg system' ('Follow system'); translated concisely from canonical English as 'Nidaamka'."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete wording: it preserves canonical English meaning, scope and polarity; the Danish co-reference does not require replacing it.",
+        "rationale": "Retain this concrete wording: it preserves canonical English meaning, scope and polarity; the Danish co-reference does not require replacing it.",
+        "literalDisplay": "Nidaamka",
+        "finalDisplayedText": "Nidaamka",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 0,
+        "entryId": "ui:merge",
+        "originalIssue": {
+          "entryId": "ui:merge",
+          "type": "source_disagreement",
+          "explanation": "English source is 'Merge answers' whereas Danish co-reference is 'Tilføj svar' ('Add answers'); translated from canonical English as 'Isku dar jawaabaha'."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete wording: it preserves canonical English meaning, scope and polarity; the Danish co-reference does not require replacing it.",
+        "rationale": "Retain this concrete wording: it preserves canonical English meaning, scope and polarity; the Danish co-reference does not require replacing it.",
+        "literalDisplay": "Isku dar jawaabaha",
+        "finalDisplayedText": "Isku dar jawaabaha",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 1,
+        "entryId": "ui:importWarning",
+        "originalIssue": {
+          "entryId": "ui:importWarning",
+          "type": "source_disagreement",
+          "explanation": "English source refers to 'event IDs' whereas Danish co-reference refers to 'svar-id'er' ('answer IDs'); translated from canonical English as 'Aqoonsiyada dhacdooyinka'."
+        },
+        "decision": "accept",
+        "reason": "Retain the full patient-match and replacement warning; the event-ID clause follows canonical English, while ui:conflict separately concerns answer IDs.",
+        "rationale": "Retain the full patient-match and replacement warning; the event-ID clause follows canonical English, while ui:conflict separately concerns answer IDs.",
+        "literalDisplay": "Xaqiiji in jawaabahani ay khuseeyaan isku bukaan. Beddeliddu waxay nadiifineysaa jawaabaha hadda jira. Aqoonsiyada dhacdooyinka ee iska hor imaanaya la iskuma dari karo.",
+        "finalDisplayedText": "Xaqiiji in jawaabahani ay khuseeyaan isku bukaan. Beddeliddu waxay nadiifineysaa jawaabaha hadda jira. Aqoonsiyada dhacdooyinka ee iska hor imaanaya la iskuma dari karo.",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 2,
+        "entryId": "navigation:general",
+        "originalIssue": {
+          "entryId": "navigation:general",
+          "type": "source_nuance",
+          "explanation": "English source is 'General symptoms' whereas Danish co-reference is 'Alment' ('General'); translated from canonical English as 'Calaamadaha guud'."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete wording: it preserves canonical English meaning, scope and polarity; the Danish co-reference does not require replacing it.",
+        "rationale": "Retain this concrete wording: it preserves canonical English meaning, scope and polarity; the Danish co-reference does not require replacing it.",
+        "literalDisplay": "Calaamadaha guud",
+        "finalDisplayedText": "Calaamadaha guud",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 3,
+        "entryId": "navigation:urinary",
+        "originalIssue": {
+          "entryId": "navigation:urinary",
+          "type": "source_nuance",
+          "explanation": "English source is 'Urinary symptoms' whereas Danish co-reference is 'Urinveje' ('Urinary tract'); translated from canonical English as 'Calaamadaha kaadida'."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete wording: it preserves canonical English meaning, scope and polarity; the Danish co-reference does not require replacing it.",
+        "rationale": "Retain this concrete wording: it preserves canonical English meaning, scope and polarity; the Danish co-reference does not require replacing it.",
+        "literalDisplay": "Calaamadaha kaadida",
+        "finalDisplayedText": "Calaamadaha kaadida",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 4,
+        "entryId": "navigation:history",
+        "originalIssue": {
+          "entryId": "navigation:history",
+          "type": "source_nuance",
+          "explanation": "English source is 'Medical history' whereas Danish co-reference is 'Tidligere sygdomme' ('Previous illnesses'); translated from canonical English as 'Taariikhda caafimaadka'."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete wording: it preserves canonical English meaning, scope and polarity; the Danish co-reference does not require replacing it.",
+        "rationale": "Retain this concrete wording: it preserves canonical English meaning, scope and polarity; the Danish co-reference does not require replacing it.",
+        "literalDisplay": "Taariikhda caafimaadka",
+        "finalDisplayedText": "Taariikhda caafimaadka",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 5,
+        "entryId": "navigation:toxic",
+        "originalIssue": {
+          "entryId": "navigation:toxic",
+          "type": "source_disagreement",
+          "explanation": "English 'Substances' and Danish 'Rusmidler' ('Intoxicants') differ in scope; rendered as 'Maandooriyayaasha' (intoxicants/substances) because literal Somali 'maaddooyinka' is commonly understood as school subjects or materials. Recommend verifying whether non-intoxicating poisons belong in this category."
+        },
+        "decision": "correct",
+        "reason": "Preserve the earlier broad substances heading rather than restricting it to intoxicants.",
+        "rationale": "Preserve the earlier broad substances heading rather than restricting it to intoxicants.",
+        "literalDisplay": "Walxaha",
+        "finalDisplayedText": "Walxaha",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 6,
+        "entryId": "group:ABCDE.D",
+        "originalIssue": {
+          "entryId": "group:ABCDE.D",
+          "type": "source_disagreement",
+          "explanation": "English 'D  Disability' (ABCDE neurological assessment) diverges literally from Danish 'D  Bevidsthed' ('Consciousness'). Literal Somali 'naafanimo' denotes chronic physical disability rather than acute neurological status; rendered as 'D  Miyirka' (Consciousness) aligned with the Danish co-reference and ABCDE clinical meaning. Recommend clinical review."
+        },
+        "decision": "correct",
+        "reason": "Use neurological status for ABCDE Disability; consciousness alone narrows the canonical clinical heading.",
+        "rationale": "Use neurological status for ABCDE Disability; consciousness alone narrows the canonical clinical heading.",
+        "literalDisplay": "D  Xaaladda neerfaha",
+        "finalDisplayedText": "D  Xaaladda neerfaha",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 7,
+        "entryId": "group:ABCDE.E",
+        "originalIssue": {
+          "entryId": "group:ABCDE.E",
+          "type": "terminology_uncertainty",
+          "explanation": "ABCDE clinical 'Exposure' (DA 'Eksponering') spans both uncovering the body for examination and environmental exposure, and lacks a single universally established Somali clinical term; rendered as 'E  U-bandhigidda'. Recommend native Somali clinical review."
+        },
+        "decision": "accept",
+        "reason": "Retain the concrete Exposure heading in its ABCDE context; the breadth of examination/environmental exposure remains an internal terminology-review concern.",
+        "rationale": "Retain the concrete Exposure heading in its ABCDE context; the breadth of examination/environmental exposure remains an internal terminology-review concern.",
+        "literalDisplay": "E  U-bandhigidda",
+        "finalDisplayedText": "E  U-bandhigidda",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 0,
+        "entryId": "group:SAMPLER.P",
+        "originalIssue": {
+          "entryId": "group:SAMPLER.P",
+          "type": "source_nuance",
+          "explanation": "English source is 'P  Past medical history' whereas Danish co-reference is 'P  Tidligere sygdomme' ('Previous illnesses'); translated from canonical English as 'P  Taariikhda caafimaadka ee hore'."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete wording: it preserves canonical English meaning, scope and polarity; the Danish co-reference does not require replacing it.",
+        "rationale": "Retain this concrete wording: it preserves canonical English meaning, scope and polarity; the Danish co-reference does not require replacing it.",
+        "literalDisplay": "P  Taariikhda caafimaadka ee hore",
+        "finalDisplayedText": "P  Taariikhda caafimaadka ee hore",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation."
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 1,
+        "entryId": "group:SAMPLER.L",
+        "originalIssue": {
+          "entryId": "group:SAMPLER.L",
+          "type": "terminology_uncertainty",
+          "explanation": "'Qaadashadii u dambeysay' translates 'Last intake' neutrally without expanding into food/drink/medication; recommend clinical review for naturalness in Somali emergency documentation."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "L  Qaadashadii u dambeysay",
+        "finalDisplayedText": "L  Qaadashadii u dambeysay",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 2,
+        "entryId": "group:OPQRST.P",
+        "originalIssue": {
+          "entryId": "group:OPQRST.P",
+          "type": "terminology_uncertainty",
+          "explanation": "OPQRST 'Provocation' has no single clinical loanword in Somali; rendered as 'P  Kicinta' (triggering/aggravating). Recommend native Somali clinical review."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "P  Kicinta",
+        "finalDisplayedText": "P  Kicinta",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 3,
+        "entryId": "group:OPQRST.Q",
+        "originalIssue": {
+          "entryId": "group:OPQRST.Q",
+          "type": "terminology_uncertainty",
+          "explanation": "OPQRST 'Quality' denotes symptom character rather than good/bad quality; rendered as 'Q  Sifada' (character/attribute) rather than 'Tayada'. Recommend native Somali clinical review."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "Q  Sifada",
+        "finalDisplayedText": "Q  Sifada",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 4,
+        "entryId": "group:OPQRST.R",
+        "originalIssue": {
+          "entryId": "group:OPQRST.R",
+          "type": "terminology_uncertainty",
+          "explanation": "OPQRST 'radiation' denotes symptom spread rather than ionizing radiation; rendered as 'R  Goobta / faafidda' (site / spreading). Recommend native Somali clinical review."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "R  Goobta / faafidda",
+        "finalDisplayedText": "R  Goobta / faafidda",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 5,
+        "entryId": "group:OPQRST.S",
+        "originalIssue": {
+          "entryId": "group:OPQRST.S",
+          "type": "source_nuance",
+          "explanation": "English source is 'S  Severity' whereas Danish co-reference is 'S  Intensitet' ('Intensity'); translated from canonical English as 'S  Darannaanta'."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete wording: it preserves canonical English meaning, scope and polarity; the Danish co-reference does not require replacing it.",
+        "rationale": "Retain this concrete wording: it preserves canonical English meaning, scope and polarity; the Danish co-reference does not require replacing it.",
+        "literalDisplay": "S  Darannaanta",
+        "finalDisplayedText": "S  Darannaanta",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation."
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 6,
+        "entryId": "group:OTHER.care_preferences",
+        "originalIssue": {
+          "entryId": "group:OTHER.care_preferences",
+          "type": "source_nuance",
+          "explanation": "English source is 'Care preferences' whereas Danish co-reference is 'Ønsker til behandling' ('Wishes for treatment'); translated from canonical English as 'Doorbididda daryeelka'."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete wording: it preserves canonical English meaning, scope and polarity; the Danish co-reference does not require replacing it.",
+        "rationale": "Retain this concrete wording: it preserves canonical English meaning, scope and polarity; the Danish co-reference does not require replacing it.",
+        "literalDisplay": "Doorbididda daryeelka",
+        "finalDisplayedText": "Doorbididda daryeelka",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation."
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 7,
+        "entryId": "group:OTHER.logistics",
+        "originalIssue": {
+          "entryId": "group:OTHER.logistics",
+          "type": "terminology_uncertainty",
+          "explanation": "'Practical matters' (DA 'Praktiske forhold') rendered as 'Arrimaha qabanqaabada' (logistical/practical arrangements); recommend review for naturalness in clinical log headings."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "Arrimaha qabanqaabada",
+        "finalDisplayedText": "Arrimaha qabanqaabada",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 0,
+        "entryId": "intro_004",
+        "originalIssue": {
+          "entryId": "intro_004",
+          "type": "dialect_or_register_note",
+          "explanation": "Somali distinguishes masculine/generic 'kalkaaliye caafimaad' and feminine 'kalkaaliso caafimaad'; used the standard generic title 'kalkaaliye caafimaad'."
+        },
+        "decision": "accept",
+        "reason": "Retain the concrete generic/default form without inventing speaker metadata, changing singular I to plural we, or adding alternatives to patient text.",
+        "rationale": "Retain the concrete generic/default form without inventing speaker metadata, changing singular I to plural we, or adding alternatives to patient text.",
+        "literalDisplay": "Waxaan ahay kalkaaliye caafimaad.",
+        "finalDisplayedText": "Waxaan ahay kalkaaliye caafimaad.",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 1,
+        "entryId": "general_001",
+        "originalIssue": {
+          "entryId": "general_001",
+          "type": "source_nuance",
+          "explanation": "English source is 'Do you feel unwell?' whereas Danish co-reference is 'Føler du dig syg?' ('Do you feel sick?'); translated from canonical English as 'Ma dareemeysaa caafimaad-darro?'."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete wording: it preserves canonical English meaning, scope and polarity; the Danish co-reference does not require replacing it.",
+        "rationale": "Retain this concrete wording: it preserves canonical English meaning, scope and polarity; the Danish co-reference does not require replacing it.",
+        "literalDisplay": "Ma dareemeysaa caafimaad-darro?",
+        "finalDisplayedText": "Ma dareemeysaa caafimaad-darro?",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 2,
+        "entryId": "pain_010",
+        "originalIssue": {
+          "entryId": "pain_010",
+          "type": "terminology_uncertainty",
+          "explanation": "Somali lacks a single direct equivalent for clinical 'episodes' (DA 'anfald'); rendered as 'marar kala go'an' ('separate bouts/episodes'). Recommend native Somali clinical review."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "Xanuunku ma yimaadaa marar kala go'an?",
+        "finalDisplayedText": "Xanuunku ma yimaadaa marar kala go'an?",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 3,
+        "entryId": "pain_011",
+        "originalIssue": {
+          "entryId": "pain_011",
+          "type": "terminology_uncertainty",
+          "explanation": "Corresponding to pain_010, 'an episode' (DA 'et anfald') is rendered as 'halkii mar' ('one bout/occurrence'). Recommend native Somali clinical review."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "Intee in le'eg ayuu badanaa socdaa halkii mar?",
+        "finalDisplayedText": "Intee in le'eg ayuu badanaa socdaa halkii mar?",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 4,
+        "entryId": "pain_023",
+        "originalIssue": {
+          "entryId": "pain_023",
+          "type": "source_nuance",
+          "explanation": "English source is 'sharp or stabbing' whereas Danish co-reference is 'stikkende' ('stabbing'); preserved both canonical English descriptors ('wax fiiqan ama mudaya')."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete wording: it preserves canonical English meaning, scope and polarity; the Danish co-reference does not require replacing it.",
+        "rationale": "Retain this concrete wording: it preserves canonical English meaning, scope and polarity; the Danish co-reference does not require replacing it.",
+        "literalDisplay": "Ma u dareemeysaa xanuunka sidii wax fiiqan ama mudaya?",
+        "finalDisplayedText": "Ma u dareemeysaa xanuunka sidii wax fiiqan ama mudaya?",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 5,
+        "entryId": "airway_002",
+        "originalIssue": {
+          "entryId": "airway_002",
+          "type": "terminology_uncertainty",
+          "explanation": "Idiomatic 'go down the wrong way' (DA 'fået noget galt i halsen') rendered explicitly as 'Wax ma kaa galay dhuunta si khaldan?'; idiomatic Somali 'Ma saxatay?' may be preferred by some speakers. Recommend native clinical review."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "Wax ma kaa galay dhuunta si khaldan?",
+        "finalDisplayedText": "Wax ma kaa galay dhuunta si khaldan?",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 6,
+        "entryId": "head_012",
+        "originalIssue": {
+          "entryId": "head_012",
+          "type": "terminology_uncertainty",
+          "explanation": "'Ringing in your ears' rendered as 'Dhegahaagu ma leeyihiin dhawaaq yeeraya?'; some Somali patients use 'guux' (humming/buzzing) for tinnitus. Recommend native clinical review."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "Dhegahaagu ma leeyihiin dhawaaq yeeraya?",
+        "finalDisplayedText": "Dhegahaagu ma leeyihiin dhawaaq yeeraya?",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 7,
+        "entryId": "head_015",
+        "originalIssue": {
+          "entryId": "head_015",
+          "type": "dialect_or_register_note",
+          "explanation": "'Blurred' vision rendered idiomatically as 'Araggaagu ma shaash leeyahay?'; recommend verifying comprehension of 'shaash' across northern and southern Somali dialects."
+        },
+        "decision": "accept",
+        "reason": "Retain the concrete generic/default form without inventing speaker metadata, changing singular I to plural we, or adding alternatives to patient text.",
+        "rationale": "Retain the concrete generic/default form without inventing speaker metadata, changing singular I to plural we, or adding alternatives to patient text.",
+        "literalDisplay": "Araggaagu ma shaash leeyahay?",
+        "finalDisplayedText": "Araggaagu ma shaash leeyahay?",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 0,
+        "entryId": "heart_009",
+        "originalIssue": {
+          "entryId": "heart_009",
+          "type": "source_nuance",
+          "explanation": "English source is 'heart attack' whereas Danish co-reference is 'blodprop i hjertet' ('blood clot in the heart'); translated from canonical English as 'wadno-qabad'."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete wording: it preserves canonical English meaning, scope and polarity; the Danish co-reference does not require replacing it.",
+        "rationale": "Retain this concrete wording: it preserves canonical English meaning, scope and polarity; the Danish co-reference does not require replacing it.",
+        "literalDisplay": "Horay ma u yeelatay wadno-qabad?",
+        "finalDisplayedText": "Horay ma u yeelatay wadno-qabad?",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 1,
+        "entryId": "heart_010",
+        "originalIssue": {
+          "entryId": "heart_010",
+          "type": "terminology_uncertainty",
+          "explanation": "'Heart failure' rendered with standard Somali clinical term 'hawlgabka wadnaha'; recommend native Somali clinical review for patient comprehension."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "Ma lagaa helay hawlgabka wadnaha?",
+        "finalDisplayedText": "Ma lagaa helay hawlgabka wadnaha?",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 2,
+        "entryId": "heart_013",
+        "originalIssue": {
+          "entryId": "heart_013",
+          "type": "terminology_uncertainty",
+          "explanation": "No single traditional Somali word exists for 'pacemaker'; rendered as 'qalabka nidaamiya garaaca wadnaha (pacemaker)' for patient recognition. Recommend native clinical review."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "Ma leedahay qalabka nidaamiya garaaca wadnaha (pacemaker)?",
+        "finalDisplayedText": "Ma leedahay qalabka nidaamiya garaaca wadnaha (pacemaker)?",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 3,
+        "entryId": "heart_014",
+        "originalIssue": {
+          "entryId": "heart_014",
+          "type": "terminology_uncertainty",
+          "explanation": "'Implanted defibrillator' (DA 'indopereret hjertestarter') rendered descriptively as 'qalabka kiciya wadnaha ee jirka lagu beeray'; recommend native clinical review."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "Ma leedahay qalabka kiciya wadnaha ee jirka lagu beeray?",
+        "finalDisplayedText": "Ma leedahay qalabka kiciya wadnaha ee jirka lagu beeray?",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 4,
+        "entryId": "heart_015",
+        "originalIssue": {
+          "entryId": "heart_015",
+          "type": "terminology_uncertainty",
+          "explanation": "Consistent with heart_014, 'implanted defibrillator' rendered as 'qalabkaaga kiciya wadnaha ee jirka lagu beeray'; recommend native clinical review."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "Qalabkaaga kiciya wadnaha ee jirka lagu beeray ma ku siiyay shoog?",
+        "finalDisplayedText": "Qalabkaaga kiciya wadnaha ee jirka lagu beeray ma ku siiyay shoog?",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 5,
+        "entryId": "heart_017",
+        "originalIssue": {
+          "entryId": "heart_017",
+          "type": "terminology_uncertainty",
+          "explanation": "'Heart bypass surgery' rendered as 'qalliinka weecinta xididdada wadnaha (bypass)' combining plain Somali with the widely recognized term 'bypass'; recommend native clinical review."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "Horay ma lagugu sameeyay qalliinka weecinta xididdada wadnaha (bypass)?",
+        "finalDisplayedText": "Horay ma lagugu sameeyay qalliinka weecinta xididdada wadnaha (bypass)?",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 6,
+        "entryId": "lungs_013",
+        "originalIssue": {
+          "entryId": "lungs_013",
+          "type": "dialect_or_register_note",
+          "explanation": "'Asthma' rendered as 'cudurka neefta (asma)' to avoid ambiguity with 'neef' ('breath'); recommend native clinical review."
+        },
+        "decision": "accept",
+        "reason": "Retain the concrete generic/default form without inventing speaker metadata, changing singular I to plural we, or adding alternatives to patient text.",
+        "rationale": "Retain the concrete generic/default form without inventing speaker metadata, changing singular I to plural we, or adding alternatives to patient text.",
+        "literalDisplay": "Ma lagaa helay cudurka neefta (asma)?",
+        "finalDisplayedText": "Ma lagaa helay cudurka neefta (asma)?",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 7,
+        "entryId": "lungs_014",
+        "originalIssue": {
+          "entryId": "lungs_014",
+          "type": "terminology_uncertainty",
+          "explanation": "Preserved '(COPD)' alongside plain Somali rendering of 'chronic obstructive pulmonary disease' (DA uses 'KOL'); recommend native clinical review."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "Ma lagaa helay cudurka daba-dheeraada ee xira marinnada neefta sambabada (COPD)?",
+        "finalDisplayedText": "Ma lagaa helay cudurka daba-dheeraada ee xira marinnada neefta sambabada (COPD)?",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 8,
+        "entryId": "lungs_021_gas",
+        "originalIssue": {
+          "entryId": "lungs_021_gas",
+          "type": "terminology_uncertainty",
+          "explanation": "In Somali, 'gaas' is colloquially used for gastritis/stomach acid as well as environmental gas; 'Ma la kulantay gaas?' frames it as exposure, but recommend native clinical review to ensure unambiguous comprehension."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "Ma la kulantay gaas?",
+        "finalDisplayedText": "Ma la kulantay gaas?",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 9,
+        "entryId": "neuro_011",
+        "originalIssue": {
+          "entryId": "neuro_011",
+          "type": "dialect_or_register_note",
+          "explanation": "'Tingling' rendered as 'mudmud' to distinguish it from 'kabuubyo' ('numbness' in neuro_010); some Somali speakers use 'kabuubyo' for both. Recommend dialectal clinical review."
+        },
+        "decision": "accept",
+        "reason": "Retain the concrete generic/default form without inventing speaker metadata, changing singular I to plural we, or adding alternatives to patient text.",
+        "rationale": "Retain the concrete generic/default form without inventing speaker metadata, changing singular I to plural we, or adding alternatives to patient text.",
+        "literalDisplay": "Ma dareemeysaa mudmud cusub jirkaaga?",
+        "finalDisplayedText": "Ma dareemeysaa mudmud cusub jirkaaga?",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 10,
+        "entryId": "neuro_024",
+        "originalIssue": {
+          "entryId": "neuro_024",
+          "type": "terminology_uncertainty",
+          "explanation": "'Epilepsy' rendered as 'cudurka suuxdinta (epilepsy)' because 'suuxdin' can denote fainting in some contexts; recommend native clinical review."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "Ma lagaa helay cudurka suuxdinta (epilepsy)?",
+        "finalDisplayedText": "Ma lagaa helay cudurka suuxdinta (epilepsy)?",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 0,
+        "entryId": "abdomen_023",
+        "originalIssue": {
+          "entryId": "abdomen_023",
+          "type": "terminology_uncertainty",
+          "explanation": "'Hernia' rendered as 'fataaq (hernia)'; recommend native Somali clinical review for broad patient recognition."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "Ma qabtaa fataaq (hernia) la yaqaan?",
+        "finalDisplayedText": "Ma qabtaa fataaq (hernia) la yaqaan?",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 1,
+        "entryId": "urinary_013",
+        "originalIssue": {
+          "entryId": "urinary_013",
+          "type": "terminology_uncertainty",
+          "explanation": "'Scrotum' rendered politely as 'kiishka xiniinyaha'; recommend native Somali clinical review."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "Ma qabtaa barar kiishka xiniinyaha ah?",
+        "finalDisplayedText": "Ma qabtaa barar kiishka xiniinyaha ah?",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 2,
+        "entryId": "urinary_015",
+        "originalIssue": {
+          "entryId": "urinary_015",
+          "type": "dialect_or_register_note",
+          "explanation": "Used the culturally respectful clinical term 'farjiga' for 'vagina' to maintain polite patient-facing register; recommend native Somali clinical review."
+        },
+        "decision": "accept",
+        "reason": "Retain the concrete generic/default form without inventing speaker metadata, changing singular I to plural we, or adding alternatives to patient text.",
+        "rationale": "Retain the concrete generic/default form without inventing speaker metadata, changing singular I to plural we, or adding alternatives to patient text.",
+        "literalDisplay": "Dhiig ma kaa imaanayaa farjiga?",
+        "finalDisplayedText": "Dhiig ma kaa imaanayaa farjiga?",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 3,
+        "entryId": "urinary_016",
+        "originalIssue": {
+          "entryId": "urinary_016",
+          "type": "dialect_or_register_note",
+          "explanation": "Consistent with urinary_015, used the respectful term 'farjigu' for 'vaginal'; recommend native Somali clinical review."
+        },
+        "decision": "accept",
+        "reason": "Retain the concrete generic/default form without inventing speaker metadata, changing singular I to plural we, or adding alternatives to patient text.",
+        "rationale": "Retain the concrete generic/default form without inventing speaker metadata, changing singular I to plural we, or adding alternatives to patient text.",
+        "literalDisplay": "Dhiig-baxa farjigu ma ka badan yahay caadadaada caadiga ah?",
+        "finalDisplayedText": "Dhiig-baxa farjigu ma ka badan yahay caadadaada caadiga ah?",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 4,
+        "entryId": "pregnancy_011",
+        "originalIssue": {
+          "entryId": "pregnancy_011",
+          "type": "terminology_uncertainty",
+          "explanation": "'Contractions' rendered as 'qabashooyinka foolsha' to allow countable singular reference in pregnancy_012 and pregnancy_013; recommend native obstetric/clinical review."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "Ma qabtaa qabashooyinka foolsha?",
+        "finalDisplayedText": "Ma qabtaa qabashooyinka foolsha?",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 5,
+        "entryId": "pregnancy_012",
+        "originalIssue": {
+          "entryId": "pregnancy_012",
+          "type": "terminology_uncertainty",
+          "explanation": "'One contraction' rendered as 'hal qabasho oo fool ah' matching pregnancy_011; recommend native obstetric/clinical review."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "Imisa daqiiqo ayaa u dhexeysa bilowga hal qabasho oo fool ah iyo bilowga tan xigta?",
+        "finalDisplayedText": "Imisa daqiiqo ayaa u dhexeysa bilowga hal qabasho oo fool ah iyo bilowga tan xigta?",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 6,
+        "entryId": "pregnancy_013",
+        "originalIssue": {
+          "entryId": "pregnancy_013",
+          "type": "terminology_uncertainty",
+          "explanation": "'A contraction' rendered as 'hal qabasho oo fool ah' matching pregnancy_011; recommend native obstetric/clinical review."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "Imisa ilbiriqsi ayay badanaa socotaa hal qabasho oo fool ah?",
+        "finalDisplayedText": "Imisa ilbiriqsi ayay badanaa socotaa hal qabasho oo fool ah?",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 7,
+        "entryId": "back_006_anus",
+        "originalIssue": {
+          "entryId": "back_006_anus",
+          "type": "dialect_or_register_note",
+          "explanation": "'Anus' rendered politely as 'daloolka saxarada' ('anal opening') to avoid blunt colloquial terms in patient-facing care; recommend native clinical review."
+        },
+        "decision": "accept",
+        "reason": "Retain the concrete generic/default form without inventing speaker metadata, changing singular I to plural we, or adding alternatives to patient text.",
+        "rationale": "Retain the concrete generic/default form without inventing speaker metadata, changing singular I to plural we, or adding alternatives to patient text.",
+        "literalDisplay": "Ma qabtaa kabuubyo cusub agagaarka daloolka saxarada?",
+        "finalDisplayedText": "Ma qabtaa kabuubyo cusub agagaarka daloolka saxarada?",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 8,
+        "entryId": "back_010",
+        "originalIssue": {
+          "entryId": "back_010",
+          "type": "terminology_uncertainty",
+          "explanation": "'Slipped disc' (DA 'diskusprolaps') rendered descriptively as 'saxan laf-dhabarta ah oo sibiqday'; recommend native Somali clinical review."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "Horay ma u yeelatay saxan laf-dhabarta ah oo sibiqday?",
+        "finalDisplayedText": "Horay ma u yeelatay saxan laf-dhabarta ah oo sibiqday?",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 9,
+        "entryId": "skin_004",
+        "originalIssue": {
+          "entryId": "skin_004",
+          "type": "terminology_uncertainty",
+          "explanation": "'Blisters' rendered descriptively as 'finan biyo leh' ('fluid-filled blisters'); recommend native Somali clinical review."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "Ma yeelatay finan biyo leh maqaarkaaga?",
+        "finalDisplayedText": "Ma yeelatay finan biyo leh maqaarkaaga?",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 10,
+        "entryId": "skin_005_purple",
+        "originalIssue": {
+          "entryId": "skin_005_purple",
+          "type": "terminology_uncertainty",
+          "explanation": "Somali lacks a single universally uniform native word for 'purple'; rendered as 'guduud-buluug ah (purple)'. Because this is a high-risk petechiae/purpura question, recommend native clinical review."
+        },
+        "decision": "correct",
+        "reason": "Remove the untranslated English parenthesis; retain the Somali purple colour description.",
+        "rationale": "Remove the untranslated English parenthesis; retain the Somali purple colour description.",
+        "literalDisplay": "Ma yeelatay baro guduud-buluug ah oo cusub maqaarkaaga?",
+        "finalDisplayedText": "Ma yeelatay baro guduud-buluug ah oo cusub maqaarkaaga?",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 11,
+        "entryId": "allergy_004",
+        "originalIssue": {
+          "entryId": "allergy_004",
+          "type": "source_nuance",
+          "explanation": "English source uses 'aspirin' whereas Danish co-reference uses 'acetylsalicylsyre'; preserved canonical English drug name 'aspirin'."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete wording: it preserves canonical English meaning, scope and polarity; the Danish co-reference does not require replacing it.",
+        "rationale": "Retain this concrete wording: it preserves canonical English meaning, scope and polarity; the Danish co-reference does not require replacing it.",
+        "literalDisplay": "Ma xasaasiyad ku leedahay aspirin?",
+        "finalDisplayedText": "Ma xasaasiyad ku leedahay aspirin?",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 0,
+        "entryId": "allergy_010",
+        "originalIssue": {
+          "entryId": "allergy_010",
+          "type": "terminology_uncertainty",
+          "explanation": "'Adrenaline auto-injector' (DA 'adrenalinpen') rendered descriptively as 'cirbadda adrenaline ee iskeed u mudda'; recommend native Somali clinical review."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "Ma leedahay cirbadda adrenaline ee iskeed u mudda ee falcelinta xasaasiyadda?",
+        "finalDisplayedText": "Ma leedahay cirbadda adrenaline ee iskeed u mudda ee falcelinta xasaasiyadda?",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 1,
+        "entryId": "allergy_011",
+        "originalIssue": {
+          "entryId": "allergy_011",
+          "type": "terminology_uncertainty",
+          "explanation": "Consistent with allergy_010, 'adrenaline auto-injector' rendered as 'cirbadda adrenaline ee iskeed u mudda'; recommend native Somali clinical review."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "Ma isticmaashay cirbadda adrenaline ee iskeed u mudda maanta?",
+        "finalDisplayedText": "Ma isticmaashay cirbadda adrenaline ee iskeed u mudda maanta?",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 2,
+        "entryId": "allergy_012",
+        "originalIssue": {
+          "entryId": "allergy_012",
+          "type": "terminology_uncertainty",
+          "explanation": "Consistent with allergy_010, 'adrenaline auto-injector' rendered as 'cirbadda adrenaline ee iskeed u mudda'; recommend native Somali clinical review."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "Goorma ayaa kuugu dambeysay inaad isticmaasho cirbadda adrenaline ee iskeed u mudda maanta?",
+        "finalDisplayedText": "Goorma ayaa kuugu dambeysay inaad isticmaasho cirbadda adrenaline ee iskeed u mudda maanta?",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 3,
+        "entryId": "medication_004",
+        "originalIssue": {
+          "entryId": "medication_004",
+          "type": "source_nuance",
+          "explanation": "English source is 'medication to reduce blood clotting' whereas Danish co-reference is 'blodfortyndende medicin' ('blood-thinning medicine'); translated from canonical English as 'daawo yareysa xinjiroobidda dhiigga'."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete wording: it preserves canonical English meaning, scope and polarity; the Danish co-reference does not require replacing it.",
+        "rationale": "Retain this concrete wording: it preserves canonical English meaning, scope and polarity; the Danish co-reference does not require replacing it.",
+        "literalDisplay": "Ma qaadataa daawo yareysa xinjiroobidda dhiigga?",
+        "finalDisplayedText": "Ma qaadataa daawo yareysa xinjiroobidda dhiigga?",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 4,
+        "entryId": "medication_006",
+        "originalIssue": {
+          "entryId": "medication_006",
+          "type": "dialect_or_register_note",
+          "explanation": "Used Standard Somali 'sonkorow' for diabetes; note that many southern Somali speakers colloquially call diabetes 'macaanka'. Recommend clinical review for regional comprehension."
+        },
+        "decision": "accept",
+        "reason": "Retain the concrete generic/default form without inventing speaker metadata, changing singular I to plural we, or adding alternatives to patient text.",
+        "rationale": "Retain the concrete generic/default form without inventing speaker metadata, changing singular I to plural we, or adding alternatives to patient text.",
+        "literalDisplay": "Ma qaadataa kiniiniyada sonkorowga?",
+        "finalDisplayedText": "Ma qaadataa kiniiniyada sonkorowga?",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 5,
+        "entryId": "medication_011",
+        "originalIssue": {
+          "entryId": "medication_011",
+          "type": "terminology_uncertainty",
+          "explanation": "'Sleepy or sedated' (DA 'sløvende') rendered as 'kuu keenta hurdo ama hoos u dhigta feejignaantaada' ('causes sleepiness or lowers your alertness'); recommend native clinical review."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "Ma qaadataa daawo kuu keenta hurdo ama hoos u dhigta feejignaantaada?",
+        "finalDisplayedText": "Ma qaadataa daawo kuu keenta hurdo ama hoos u dhigta feejignaantaada?",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 6,
+        "entryId": "medication_014",
+        "originalIssue": {
+          "entryId": "medication_014",
+          "type": "source_nuance",
+          "explanation": "English source is 'missed' whereas Danish co-reference is 'glemt' ('forgotten'); preserved canonical English 'missed' as 'seegtay'."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete wording: it preserves canonical English meaning, scope and polarity; the Danish co-reference does not require replacing it.",
+        "rationale": "Retain this concrete wording: it preserves canonical English meaning, scope and polarity; the Danish co-reference does not require replacing it.",
+        "literalDisplay": "Ma seegtay wax ka mid ah daawadaada caadiga ah?",
+        "finalDisplayedText": "Ma seegtay wax ka mid ah daawadaada caadiga ah?",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 7,
+        "entryId": "history_002",
+        "originalIssue": {
+          "entryId": "history_002",
+          "type": "dialect_or_register_note",
+          "explanation": "Used Standard Somali 'sonkorow' for diabetes (many southern speakers also use 'macaanka'); recommend clinical review."
+        },
+        "decision": "accept",
+        "reason": "Retain the concrete generic/default form without inventing speaker metadata, changing singular I to plural we, or adding alternatives to patient text.",
+        "rationale": "Retain the concrete generic/default form without inventing speaker metadata, changing singular I to plural we, or adding alternatives to patient text.",
+        "literalDisplay": "Ma qabtaa sonkorow?",
+        "finalDisplayedText": "Ma qabtaa sonkorow?",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 8,
+        "entryId": "history_003",
+        "originalIssue": {
+          "entryId": "history_003",
+          "type": "dialect_or_register_note",
+          "explanation": "Used Standard Somali 'sonkorowga nooca 1-aad' for type 1 diabetes; recommend clinical review."
+        },
+        "decision": "accept",
+        "reason": "Retain the concrete generic/default form without inventing speaker metadata, changing singular I to plural we, or adding alternatives to patient text.",
+        "rationale": "Retain the concrete generic/default form without inventing speaker metadata, changing singular I to plural we, or adding alternatives to patient text.",
+        "literalDisplay": "Ma qabtaa sonkorowga nooca 1-aad?",
+        "finalDisplayedText": "Ma qabtaa sonkorowga nooca 1-aad?",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 9,
+        "entryId": "history_004",
+        "originalIssue": {
+          "entryId": "history_004",
+          "type": "dialect_or_register_note",
+          "explanation": "Used Standard Somali 'sonkorowga nooca 2-aad' for type 2 diabetes; recommend clinical review."
+        },
+        "decision": "accept",
+        "reason": "Retain the concrete generic/default form without inventing speaker metadata, changing singular I to plural we, or adding alternatives to patient text.",
+        "rationale": "Retain the concrete generic/default form without inventing speaker metadata, changing singular I to plural we, or adding alternatives to patient text.",
+        "literalDisplay": "Ma qabtaa sonkorowga nooca 2-aad?",
+        "finalDisplayedText": "Ma qabtaa sonkorowga nooca 2-aad?",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 10,
+        "entryId": "history_006",
+        "originalIssue": {
+          "entryId": "history_006",
+          "type": "terminology_uncertainty",
+          "explanation": "'Dialysis' rendered as 'dhaqidda kelyaha (dialysis)' combining plain Somali description with the international term; recommend native clinical review."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "Ma heshaa dhaqidda kelyaha (dialysis)?",
+        "finalDisplayedText": "Ma heshaa dhaqidda kelyaha (dialysis)?",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 11,
+        "entryId": "history_007",
+        "originalIssue": {
+          "entryId": "history_007",
+          "type": "terminology_uncertainty",
+          "explanation": "Consistent with history_006, 'dialysis' rendered as 'dhaqidda kelyaha (dialysis)'; recommend native clinical review."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "Ma seegtay daawayn qorsheysan oo dhaqidda kelyaha (dialysis) ah?",
+        "finalDisplayedText": "Ma seegtay daawayn qorsheysan oo dhaqidda kelyaha (dialysis) ah?",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 12,
+        "entryId": "metabolic_012",
+        "originalIssue": {
+          "entryId": "metabolic_012",
+          "type": "terminology_uncertainty",
+          "explanation": "Preserved international clinical term 'ketones' as Somali lacks a native equivalent; recommend native Somali clinical review."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "Maanta ma cabbirtay ketones?",
+        "finalDisplayedText": "Maanta ma cabbirtay ketones?",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 0,
+        "entryId": "trauma_024",
+        "originalIssue": {
+          "entryId": "trauma_024",
+          "type": "terminology_uncertainty",
+          "explanation": "'Violence' rendered as 'gacan-ka-hadal' (interpersonal physical violence) because 'rabshad' often denotes civil unrest/rioting in Somali; recommend native clinical review."
+        },
+        "decision": "correct",
+        "reason": "Retain violence broadly rather than limiting the question to interpersonal physical fighting.",
+        "rationale": "Retain violence broadly rather than limiting the question to interpersonal physical fighting.",
+        "literalDisplay": "Ma la kulantay rabshad?",
+        "finalDisplayedText": "Ma la kulantay rabshad?",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 1,
+        "entryId": "toxic_005",
+        "originalIssue": {
+          "entryId": "toxic_005",
+          "type": "source_nuance",
+          "explanation": "English source is 'recreational drugs' whereas Danish co-reference is 'rusmidler' ('intoxicants'); translated neutrally as 'maandooriyayaal'."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete wording: it preserves canonical English meaning, scope and polarity; the Danish co-reference does not require replacing it.",
+        "rationale": "Retain this concrete wording: it preserves canonical English meaning, scope and polarity; the Danish co-reference does not require replacing it.",
+        "literalDisplay": "Maanta ma isticmaashay maandooriyayaal?",
+        "finalDisplayedText": "Maanta ma isticmaashay maandooriyayaal?",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 2,
+        "entryId": "psych_009",
+        "originalIssue": {
+          "entryId": "psych_009",
+          "type": "dialect_or_register_note",
+          "explanation": "'Ending your life' rendered clearly and respectfully as 'noloshaada soo afjarto' rather than stigmatizing colloquial phrases; recommend native Somali mental-health clinical review."
+        },
+        "decision": "accept",
+        "reason": "Retain the concrete generic/default form without inventing speaker metadata, changing singular I to plural we, or adding alternatives to patient text.",
+        "rationale": "Retain the concrete generic/default form without inventing speaker metadata, changing singular I to plural we, or adding alternatives to patient text.",
+        "literalDisplay": "Hadda ma ka fekereysaa inaad noloshaada soo afjarto?",
+        "finalDisplayedText": "Hadda ma ka fekereysaa inaad noloshaada soo afjarto?",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 3,
+        "entryId": "psych_010",
+        "originalIssue": {
+          "entryId": "psych_010",
+          "type": "dialect_or_register_note",
+          "explanation": "Consistent with psych_009, 'end your life' rendered as 'noloshaada ku soo afjareyso'; recommend native Somali mental-health clinical review."
+        },
+        "decision": "accept",
+        "reason": "Retain the concrete generic/default form without inventing speaker metadata, changing singular I to plural we, or adding alternatives to patient text.",
+        "rationale": "Retain the concrete generic/default form without inventing speaker metadata, changing singular I to plural we, or adding alternatives to patient text.",
+        "literalDisplay": "Ma sameysay qorshe gaar ah oo aad noloshaada ku soo afjareyso?",
+        "finalDisplayedText": "Ma sameysay qorshe gaar ah oo aad noloshaada ku soo afjareyso?",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 4,
+        "entryId": "psych_013",
+        "originalIssue": {
+          "entryId": "psych_013",
+          "type": "dialect_or_register_note",
+          "explanation": "Consistent with psych_009, 'end your life' rendered as 'noloshaada soo afjarto'; recommend native Somali mental-health clinical review."
+        },
+        "decision": "accept",
+        "reason": "Retain the concrete generic/default form without inventing speaker metadata, changing singular I to plural we, or adding alternatives to patient text.",
+        "rationale": "Retain the concrete generic/default form without inventing speaker metadata, changing singular I to plural we, or adding alternatives to patient text.",
+        "literalDisplay": "Horay ma isku dayday inaad noloshaada soo afjarto?",
+        "finalDisplayedText": "Horay ma isku dayday inaad noloshaada soo afjarto?",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 5,
+        "entryId": "psych_016",
+        "originalIssue": {
+          "entryId": "psych_016",
+          "type": "source_nuance",
+          "explanation": "English source is 'receiving care from a mental health professional' whereas Danish co-reference is 'i kontakt med en psykiatrisk behandler'; translated from canonical English."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete wording: it preserves canonical English meaning, scope and polarity; the Danish co-reference does not require replacing it.",
+        "rationale": "Retain this concrete wording: it preserves canonical English meaning, scope and polarity; the Danish co-reference does not require replacing it.",
+        "literalDisplay": "Hadda ma ka heshaa daryeel xirfadle caafimaadka maskaxda ah?",
+        "finalDisplayedText": "Hadda ma ka heshaa daryeel xirfadle caafimaadka maskaxda ah?",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 6,
+        "entryId": "pediatric_004",
+        "originalIssue": {
+          "entryId": "pediatric_004",
+          "type": "terminology_uncertainty",
+          "explanation": "'More lethargic than usual' (DA 'mere sløvt end normalt') rendered as 'ka firfircooni yaraa sidii caadiga ahayd' ('less lively/energetic than usual'); recommend native Somali pediatric clinical review."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "Ilmuhu ma ka firfircooni yaraa sidii caadiga ahayd?",
+        "finalDisplayedText": "Ilmuhu ma ka firfircooni yaraa sidii caadiga ahayd?",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 7,
+        "entryId": "pediatric_012",
+        "originalIssue": {
+          "entryId": "pediatric_012",
+          "type": "source_nuance",
+          "explanation": "English uses number-neutral 'you' while Danish uses plural 'I'; rendered with standard Somali 2nd person singular 'aad' addressing the caregiver."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete wording: it preserves canonical English meaning, scope and polarity; the Danish co-reference does not require replacing it.",
+        "rationale": "Retain this concrete wording: it preserves canonical English meaning, scope and polarity; the Danish co-reference does not require replacing it.",
+        "literalDisplay": "Ma cabbirtay heerkulka ilmaha?",
+        "finalDisplayedText": "Ma cabbirtay heerkulka ilmaha?",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 8,
+        "entryId": "pediatric_013",
+        "originalIssue": {
+          "entryId": "pediatric_013",
+          "type": "source_nuance",
+          "explanation": "English uses number-neutral 'you' while Danish uses plural 'I'; rendered with standard Somali 2nd person singular 'aad' addressing the caregiver."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete wording: it preserves canonical English meaning, scope and polarity; the Danish co-reference does not require replacing it.",
+        "rationale": "Retain this concrete wording: it preserves canonical English meaning, scope and polarity; the Danish co-reference does not require replacing it.",
+        "literalDisplay": "Heerkul intee le'eg ayaad ilmaha ku cabbirtay darajada Celsius?",
+        "finalDisplayedText": "Heerkul intee le'eg ayaad ilmaha ku cabbirtay darajada Celsius?",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation."
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 0,
+        "entryId": "witness_006",
+        "originalIssue": {
+          "entryId": "witness_006",
+          "type": "terminology_uncertainty",
+          "explanation": "'Uncontrolled jerking movements' rendered descriptively as 'dhaqdhaqaaqyo ruxmad ah oo aan la xakamayn karin' without naming a diagnosis; recommend native Somali clinical review."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "Ma ku aragtay jirka qofka dhaqdhaqaaqyo ruxmad ah oo aan la xakamayn karin?",
+        "finalDisplayedText": "Ma ku aragtay jirka qofka dhaqdhaqaaqyo ruxmad ah oo aan la xakamayn karin?",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 1,
+        "entryId": "witness_007",
+        "originalIssue": {
+          "entryId": "witness_007",
+          "type": "terminology_uncertainty",
+          "explanation": "Consistent with witness_006, 'uncontrolled jerking movements' rendered as 'dhaqdhaqaaqyada ruxmadda ah ee aan la xakamayn karin'; recommend native clinical review."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "Intee in le'eg ayay socdeen dhaqdhaqaaqyada ruxmadda ah ee aan la xakamayn karin?",
+        "finalDisplayedText": "Intee in le'eg ayay socdeen dhaqdhaqaaqyada ruxmadda ah ee aan la xakamayn karin?",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 2,
+        "entryId": "witness_010",
+        "originalIssue": {
+          "entryId": "witness_010",
+          "type": "terminology_uncertainty",
+          "explanation": "'CPR' (DA 'hjertelungeredning') rendered as 'badbaadinta wadnaha iyo sambabada (CPR)' combining plain Somali with the widely recognized acronym; recommend native clinical review."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "Qof ma u sameeyay qofka badbaadinta wadnaha iyo sambabada (CPR)?",
+        "finalDisplayedText": "Qof ma u sameeyay qofka badbaadinta wadnaha iyo sambabada (CPR)?",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 3,
+        "entryId": "witness_011",
+        "originalIssue": {
+          "entryId": "witness_011",
+          "type": "terminology_uncertainty",
+          "explanation": "'Defibrillator' (DA 'hjertestarter') rendered as 'qalabka kiciya wadnaha (defibrillator)' consistent with heart_014; recommend native clinical review."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "Qof ma u isticmaalay qalabka kiciya wadnaha (defibrillator) qofka?",
+        "finalDisplayedText": "Qof ma u isticmaalay qalabka kiciya wadnaha (defibrillator) qofka?",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 4,
+        "entryId": "exam_008",
+        "originalIssue": {
+          "entryId": "exam_008",
+          "type": "terminology_uncertainty",
+          "explanation": "'Electrodes' rendered descriptively as 'dhejisyo koronto (electrodes)'; recommend native Somali clinical review."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "Waxaan jeclaan lahaa inaan dul dhigo laabtaada dhejisyo koronto (electrodes) si aan u diiwaangeliyo dhaqdhaqaaqa korontada ee wadnahaaga.",
+        "finalDisplayedText": "Waxaan jeclaan lahaa inaan dul dhigo laabtaada dhejisyo koronto (electrodes) si aan u diiwaangeliyo dhaqdhaqaaqa korontada ee wadnahaaga.",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 5,
+        "entryId": "treatment_001",
+        "originalIssue": {
+          "entryId": "treatment_001",
+          "type": "terminology_uncertainty",
+          "explanation": "'Small plastic cannula' rendered in plain Somali as 'tuubo yar oo caag ah'; recommend native Somali clinical review."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "Waxaan jeclaan lahaa inaan xidid dhiig geliyo tuubo yar oo caag ah.",
+        "finalDisplayedText": "Waxaan jeclaan lahaa inaan xidid dhiig geliyo tuubo yar oo caag ah.",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 6,
+        "entryId": "treatment_010",
+        "originalIssue": {
+          "entryId": "treatment_010",
+          "type": "terminology_uncertainty",
+          "explanation": "'Splint' rendered as 'qalabka kabniinka (splint)'; recommend native Somali clinical review."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "Waxaan jeclaan lahaa inaan qalabka kabniinka (splint) ku taageero qaybta dhaawacantay ee jirkaaga.",
+        "finalDisplayedText": "Waxaan jeclaan lahaa inaan qalabka kabniinka (splint) ku taageero qaybta dhaawacantay ee jirkaaga.",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      }
+    ],
+    "residualUncertainty": [
+      "Somali anatomical terminology, purple colour wording, pupils terminology and regional comprehension require native linguistic and clinical review.",
+      "CPR, implanted defibrillator, ketones and dialysis descriptions retain concrete draft wording without validated comprehension.",
+      "Fasting uses soomanayd; applicability to nonreligious procedural fasting remains untested.",
+      "The broad violence term rabshad can also evoke unrest; the question does not restrict violence to physical fighting."
+    ],
+    "displayDecisionDate": "2026-11-30",
+    "displayDecision": "Use reviewed wording without inline uncertainty markers; internal limitations retained."
+  },
+  "additionalCopy": {
+    "provider": "OpenAI",
+    "humanReviewed": false,
+    "clinicalValidation": false,
+    "date": "2026-11-28",
+    "keys": [
+      "aboutPurpose",
+      "aboutTranslations",
+      "noResults",
+      "introLanguage",
+      "introExplanation",
+      "introLanguageName"
+    ]
+  }
+}

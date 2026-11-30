@@ -1,9 +1,15 @@
 import { expect, it } from 'vitest';
 import { languageName } from '../packages/translations/language-names';
 import names from '../packages/translations/data/language-names.v1.json';
-import { availableLocales, locales } from '../packages/translations/locales';
+import { availableLocales, locales, localeDirection } from '../packages/translations/locales';
 import { ui } from '../packages/translations/ui';
 import type { Locale } from '../packages/schema/types';
+it('resolves screen text direction independently for patient and clinician locales', () => {
+  for (const locale of ['ar', 'fa-IR', 'prs', 'ps', 'ckb', 'ur'] as const)
+    expect(localeDirection(locale)).toBe('rtl');
+  for (const locale of ['da', 'en', 'pl', 'uk'] as const)
+    expect(localeDirection(locale)).toBe('ltr');
+});
 
 it('bundles names for every configured language in each available UI language', () => {
   expect(Object.keys(names).sort()).toEqual(Object.keys(ui).sort());

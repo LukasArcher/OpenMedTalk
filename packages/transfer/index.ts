@@ -75,7 +75,7 @@ export function validateSession(value: unknown): asserts value is Session {
       )
         throw Error('Invalid event time');
     }
-    validateAnswer(item.responseType, e.answer);
+    validateAnswer(item.responseType, e.answer, item.allowedUnits);
     if (e.corrections !== undefined) {
       if (!Array.isArray(e.corrections) || e.corrections.length > 50)
         throw Error('Invalid corrections');
@@ -90,7 +90,7 @@ export function validateSession(value: unknown): asserts value is Session {
           new Date(c.timestamp).toISOString() !== c.timestamp
         )
           throw Error('Invalid correction');
-        validateAnswer(item.responseType, c.answer);
+        validateAnswer(item.responseType, c.answer, item.allowedUnits);
       }
     }
   }

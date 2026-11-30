@@ -1,0 +1,469 @@
+{
+  "version": "1.0.0-draft",
+  "locale": "ru",
+  "status": "ai_generated",
+  "sourceHash": "b78a5847631a11e09b4651ea5300d7541b89a65fce37a964e22419c6756b3467",
+  "translatedSourceHash": "19438fbaedc1b64005046613c87317e5e1afbabb19777ea02242fcf99b81ca2e",
+  "humanReviewed": false,
+  "clinicalValidation": false,
+  "batches": [
+    {
+      "batchId": "00-shared-01",
+      "candidateSha256": "4f6b3e7e1b70621127c115460a6c85a1dc472ae47f521c5e26ba572528ac5204",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Russian (Русский), Cyrillic script, polite/formal (Вы)",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": []
+    },
+    {
+      "batchId": "00-shared-02",
+      "candidateSha256": "2adaf8271fe6d9e77fccb7f0fe9bd83698526c20b1f2740030001eddfe9b2974",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Russian (Русский), Cyrillic script, polite/formal (Вы)",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "ui:importWarning",
+          "type": "source_discrepancy",
+          "explanation": "EN refers to 'event IDs' while DA refers to 'svar-id'er' ('answer IDs', which matches ui:conflict). Translated from canonical EN ('идентификаторы событий')."
+        },
+        {
+          "entryId": "navigation:toxic",
+          "type": "source_discrepancy",
+          "explanation": "EN uses the broader term 'Substances' while DA uses 'Rusmidler' (intoxicants/drugs of abuse). Translated from canonical EN ('Вещества')."
+        },
+        {
+          "entryId": "group:ABCDE.D",
+          "type": "source_discrepancy",
+          "explanation": "EN uses 'D  Disability' while DA uses 'D  Bevidsthed' ('Consciousness'). Translated using standard neutral Russian ABCDE terminology ('D  Неврологический статус') to avoid implying an inferred finding."
+        }
+      ]
+    },
+    {
+      "batchId": "00-shared-03",
+      "candidateSha256": "faa2420f15c99df479db10d91f5b2315327b3de6a98990e178fc7b1e9dded450",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Russian (Русский), Cyrillic script, polite/formal (Вы)",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": []
+    },
+    {
+      "batchId": "01-clinical",
+      "candidateSha256": "8e1d1ec5b7f2fc47e7cc6f99fdfabd793064a753db7be2a526cd75383e7151c2",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Russian (Русский), Cyrillic script, polite/formal (Вы)",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "intro_004",
+          "type": "grammatical_gender",
+          "explanation": "Russian has no single everyday gender-neutral noun for 'nurse' ('медсестра' is feminine, 'медбрат' is masculine). Both forms are included ('Я медсестра / медбрат.') to avoid assuming clinician gender."
+        },
+        {
+          "entryId": "pain_023",
+          "type": "source_discrepancy",
+          "explanation": "EN asks 'sharp or stabbing' while DA asks only 'stikkende' ('stabbing'). Translated from canonical EN ('острая или колющая')."
+        }
+      ]
+    },
+    {
+      "batchId": "02-clinical",
+      "candidateSha256": "b68a5eb93bc3d7a27aa361cb6c9ae5a463f359a5169ce740ba9e4e3f44b82ec3",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Russian (Русский), Cyrillic script, polite/formal (Вы)",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "abdomen_011",
+          "type": "source_discrepancy",
+          "explanation": "EN uses present perfect ('Have you had diarrhoea?') while DA uses present tense ('Har du diarré?'). Translated from canonical EN ('У вас была диарея?')."
+        }
+      ]
+    },
+    {
+      "batchId": "03-clinical",
+      "candidateSha256": "b016fdcb7a1704804fd3700103299c37f86873c78c3ba798597494bbced3ebcc",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Russian (Русский), Cyrillic script, polite/formal (Вы)",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "urinary_003",
+          "type": "source_discrepancy",
+          "explanation": "EN asks 'Have you seen blood in your urine?' while DA asks 'Har du blod i urinen?' ('Do you have blood in your urine?'). Translated from canonical EN ('Вы видели кровь в моче?')."
+        },
+        {
+          "entryId": "allergy_004",
+          "type": "source_discrepancy",
+          "explanation": "EN uses 'aspirin' while DA uses the generic chemical name 'acetylsalicylsyre' (acetylsalicylic acid). Translated from canonical EN ('аспирин')."
+        }
+      ]
+    },
+    {
+      "batchId": "04-clinical",
+      "candidateSha256": "d3b9c1fa2f3542733f6ef28e7ce34f60e348eb49810bc9570ca3e97e4bab395c",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Russian (Русский), Cyrillic script, polite/formal (Вы)",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "medication_014",
+          "type": "source_discrepancy",
+          "explanation": "EN asks 'Have you missed...' (which includes any reason) while DA asks 'Har du glemt at tage...' ('forgotten to take'). Translated from canonical EN ('Вы пропустили приём...')."
+        },
+        {
+          "entryId": "events_007",
+          "type": "grammatical_gender",
+          "explanation": "Russian requires gendered forms ('один' masculine / 'одна' feminine) for 'alone' with singular polite 'Вы' while keeping the same Yes/No polarity. Both forms are provided ('Вы были один / одна...')."
+        }
+      ]
+    },
+    {
+      "batchId": "05-clinical",
+      "candidateSha256": "93e46b95f9a85219b86115dda98294cc786415ac73e319ab98db3d9e1c82c581",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Russian (Русский), Cyrillic script, polite/formal (Вы)",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "toxic_005",
+          "type": "source_discrepancy",
+          "explanation": "EN asks about 'recreational drugs' while DA uses 'rusmidler' (broader term for intoxicants). Translated from canonical EN ('наркотические вещества')."
+        },
+        {
+          "entryId": "psych_016",
+          "type": "source_discrepancy",
+          "explanation": "EN asks 'receiving care from a mental health professional' while DA asks 'i kontakt med en psykiatrisk behandler' ('in contact with a psychiatric practitioner'). Translated from canonical EN."
+        }
+      ]
+    },
+    {
+      "batchId": "06-clinical",
+      "candidateSha256": "55ecb715a8260f18c0fc8b1c5f46eccd6b01c17cc7727cc6525399a6ceff87df",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Russian (Русский), Cyrillic script, polite/formal (Вы)",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "exam_030",
+          "type": "grammatical_gender",
+          "explanation": "Russian subjunctive after 'чтобы я' requires gendered past-tense verb forms ('прекратил' masculine / 'прекратила' feminine). Both forms are included to avoid assuming clinician gender."
+        },
+        {
+          "entryId": "transport_016",
+          "type": "source_discrepancy",
+          "explanation": "EN asks 'what happens next' while DA asks 'hvad der sker nu' ('what happens now'). Translated from canonical EN ('что будет происходить дальше')."
+        }
+      ]
+    }
+  ],
+  "aiReview": {
+    "reviewer": {
+      "provider": "OpenAI",
+      "humanReviewed": false,
+      "clinicalValidation": false
+    },
+    "scope": "Complete AI semantic entry and issue review; source/candidate provenance preserved. Independent human/clinical validation incomplete.",
+    "corrections": [
+      {
+        "locale": "ru",
+        "entryId": "skin_004",
+        "before": "У вас появились волдыри на коже?",
+        "after": "У вас появились пузыри на коже?",
+        "reasons": [
+          "Final AI semantic review; see review-ru.json for rationale."
+        ]
+      },
+      {
+        "locale": "ru",
+        "entryId": "history_009",
+        "before": "Вам ставили диагноз нарушения свёртываемости крови?",
+        "after": "Вам ставили диагноз заболевания, вызывающего повышенную кровоточивость?",
+        "reasons": [
+          "Final AI semantic review; see review-ru.json for rationale."
+        ]
+      },
+      {
+        "locale": "ru",
+        "entryId": "trauma_014",
+        "before": "Вы были зажаты?",
+        "after": "Вы оказались в ловушке?",
+        "reasons": [
+          "Final AI semantic review; see review-ru.json for rationale."
+        ]
+      }
+    ],
+    "issueDecisions": [
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 0,
+        "entryId": "ui:importWarning",
+        "originalIssue": {
+          "entryId": "ui:importWarning",
+          "type": "source_discrepancy",
+          "explanation": "EN refers to 'event IDs' while DA refers to 'svar-id'er' ('answer IDs', which matches ui:conflict). Translated from canonical EN ('идентификаторы событий')."
+        },
+        "decision": "accept",
+        "rationale": "Concrete Russian wording preserves canonical English meaning and formal address; grammatical gender pairing is retained where needed. English governs source discrepancies.",
+        "finalDisplayedText": "Проверьте, что эти ответы относятся к одному и тому же пациенту. Замена очистит текущие ответы. Конфликтующие идентификаторы событий нельзя объединить.",
+        "residualNote": "Independent linguistic and clinical validation remains incomplete."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 1,
+        "entryId": "navigation:toxic",
+        "originalIssue": {
+          "entryId": "navigation:toxic",
+          "type": "source_discrepancy",
+          "explanation": "EN uses the broader term 'Substances' while DA uses 'Rusmidler' (intoxicants/drugs of abuse). Translated from canonical EN ('Вещества')."
+        },
+        "decision": "accept",
+        "rationale": "Concrete Russian wording preserves canonical English meaning and formal address; grammatical gender pairing is retained where needed. English governs source discrepancies.",
+        "finalDisplayedText": "Вещества",
+        "residualNote": "Independent linguistic and clinical validation remains incomplete."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 2,
+        "entryId": "group:ABCDE.D",
+        "originalIssue": {
+          "entryId": "group:ABCDE.D",
+          "type": "source_discrepancy",
+          "explanation": "EN uses 'D  Disability' while DA uses 'D  Bevidsthed' ('Consciousness'). Translated using standard neutral Russian ABCDE terminology ('D  Неврологический статус') to avoid implying an inferred finding."
+        },
+        "decision": "accept",
+        "rationale": "Concrete Russian wording preserves canonical English meaning and formal address; grammatical gender pairing is retained where needed. English governs source discrepancies.",
+        "finalDisplayedText": "D  Неврологический статус",
+        "residualNote": "Independent linguistic and clinical validation remains incomplete."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 0,
+        "entryId": "intro_004",
+        "originalIssue": {
+          "entryId": "intro_004",
+          "type": "grammatical_gender",
+          "explanation": "Russian has no single everyday gender-neutral noun for 'nurse' ('медсестра' is feminine, 'медбрат' is masculine). Both forms are included ('Я медсестра / медбрат.') to avoid assuming clinician gender."
+        },
+        "decision": "accept",
+        "rationale": "Concrete Russian wording preserves canonical English meaning and formal address; grammatical gender pairing is retained where needed. English governs source discrepancies.",
+        "finalDisplayedText": "Я медсестра / медбрат.",
+        "residualNote": "Independent linguistic and clinical validation remains incomplete."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 1,
+        "entryId": "pain_023",
+        "originalIssue": {
+          "entryId": "pain_023",
+          "type": "source_discrepancy",
+          "explanation": "EN asks 'sharp or stabbing' while DA asks only 'stikkende' ('stabbing'). Translated from canonical EN ('острая или колющая')."
+        },
+        "decision": "accept",
+        "rationale": "Concrete Russian wording preserves canonical English meaning and formal address; grammatical gender pairing is retained where needed. English governs source discrepancies.",
+        "finalDisplayedText": "Боль ощущается как острая или колющая?",
+        "residualNote": "Independent linguistic and clinical validation remains incomplete."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 0,
+        "entryId": "abdomen_011",
+        "originalIssue": {
+          "entryId": "abdomen_011",
+          "type": "source_discrepancy",
+          "explanation": "EN uses present perfect ('Have you had diarrhoea?') while DA uses present tense ('Har du diarré?'). Translated from canonical EN ('У вас была диарея?')."
+        },
+        "decision": "accept",
+        "rationale": "Concrete Russian wording preserves canonical English meaning and formal address; grammatical gender pairing is retained where needed. English governs source discrepancies.",
+        "finalDisplayedText": "У вас была диарея?",
+        "residualNote": "Independent linguistic and clinical validation remains incomplete."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 0,
+        "entryId": "urinary_003",
+        "originalIssue": {
+          "entryId": "urinary_003",
+          "type": "source_discrepancy",
+          "explanation": "EN asks 'Have you seen blood in your urine?' while DA asks 'Har du blod i urinen?' ('Do you have blood in your urine?'). Translated from canonical EN ('Вы видели кровь в моче?')."
+        },
+        "decision": "accept",
+        "rationale": "Concrete Russian wording preserves canonical English meaning and formal address; grammatical gender pairing is retained where needed. English governs source discrepancies.",
+        "finalDisplayedText": "Вы видели кровь в моче?",
+        "residualNote": "Independent linguistic and clinical validation remains incomplete."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 1,
+        "entryId": "allergy_004",
+        "originalIssue": {
+          "entryId": "allergy_004",
+          "type": "source_discrepancy",
+          "explanation": "EN uses 'aspirin' while DA uses the generic chemical name 'acetylsalicylsyre' (acetylsalicylic acid). Translated from canonical EN ('аспирин')."
+        },
+        "decision": "accept",
+        "rationale": "Concrete Russian wording preserves canonical English meaning and formal address; grammatical gender pairing is retained where needed. English governs source discrepancies.",
+        "finalDisplayedText": "У вас есть аллергия на аспирин?",
+        "residualNote": "Independent linguistic and clinical validation remains incomplete."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 0,
+        "entryId": "medication_014",
+        "originalIssue": {
+          "entryId": "medication_014",
+          "type": "source_discrepancy",
+          "explanation": "EN asks 'Have you missed...' (which includes any reason) while DA asks 'Har du glemt at tage...' ('forgotten to take'). Translated from canonical EN ('Вы пропустили приём...')."
+        },
+        "decision": "accept",
+        "rationale": "Concrete Russian wording preserves canonical English meaning and formal address; grammatical gender pairing is retained where needed. English governs source discrepancies.",
+        "finalDisplayedText": "Вы пропустили приём каких-либо из ваших обычных лекарств?",
+        "residualNote": "Independent linguistic and clinical validation remains incomplete."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 1,
+        "entryId": "events_007",
+        "originalIssue": {
+          "entryId": "events_007",
+          "type": "grammatical_gender",
+          "explanation": "Russian requires gendered forms ('один' masculine / 'одна' feminine) for 'alone' with singular polite 'Вы' while keeping the same Yes/No polarity. Both forms are provided ('Вы были один / одна...')."
+        },
+        "decision": "accept",
+        "rationale": "Concrete Russian wording preserves canonical English meaning and formal address; grammatical gender pairing is retained where needed. English governs source discrepancies.",
+        "finalDisplayedText": "Вы были один / одна, когда начались симптомы?",
+        "residualNote": "Independent linguistic and clinical validation remains incomplete."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 0,
+        "entryId": "toxic_005",
+        "originalIssue": {
+          "entryId": "toxic_005",
+          "type": "source_discrepancy",
+          "explanation": "EN asks about 'recreational drugs' while DA uses 'rusmidler' (broader term for intoxicants). Translated from canonical EN ('наркотические вещества')."
+        },
+        "decision": "accept",
+        "rationale": "Concrete Russian wording preserves canonical English meaning and formal address; grammatical gender pairing is retained where needed. English governs source discrepancies.",
+        "finalDisplayedText": "Вы употребляли сегодня наркотические вещества?",
+        "residualNote": "Independent linguistic and clinical validation remains incomplete."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 1,
+        "entryId": "psych_016",
+        "originalIssue": {
+          "entryId": "psych_016",
+          "type": "source_discrepancy",
+          "explanation": "EN asks 'receiving care from a mental health professional' while DA asks 'i kontakt med en psykiatrisk behandler' ('in contact with a psychiatric practitioner'). Translated from canonical EN."
+        },
+        "decision": "accept",
+        "rationale": "Concrete Russian wording preserves canonical English meaning and formal address; grammatical gender pairing is retained where needed. English governs source discrepancies.",
+        "finalDisplayedText": "Вы сейчас получаете помощь у специалиста по психическому здоровью?",
+        "residualNote": "Independent linguistic and clinical validation remains incomplete."
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 0,
+        "entryId": "exam_030",
+        "originalIssue": {
+          "entryId": "exam_030",
+          "type": "grammatical_gender",
+          "explanation": "Russian subjunctive after 'чтобы я' requires gendered past-tense verb forms ('прекратил' masculine / 'прекратила' feminine). Both forms are included to avoid assuming clinician gender."
+        },
+        "decision": "accept",
+        "rationale": "Concrete Russian wording preserves canonical English meaning and formal address; grammatical gender pairing is retained where needed. English governs source discrepancies.",
+        "finalDisplayedText": "Вы хотите, чтобы я сейчас прекратил / прекратила обследование?",
+        "residualNote": "Independent linguistic and clinical validation remains incomplete."
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 1,
+        "entryId": "transport_016",
+        "originalIssue": {
+          "entryId": "transport_016",
+          "type": "source_discrepancy",
+          "explanation": "EN asks 'what happens next' while DA asks 'hvad der sker nu' ('what happens now'). Translated from canonical EN ('что будет происходить дальше')."
+        },
+        "decision": "accept",
+        "rationale": "Concrete Russian wording preserves canonical English meaning and formal address; grammatical gender pairing is retained where needed. English governs source discrepancies.",
+        "finalDisplayedText": "Вы хотите, чтобы мы объяснили, что будет происходить дальше?",
+        "residualNote": "Independent linguistic and clinical validation remains incomplete."
+      }
+    ],
+    "residualUncertainty": [
+      "Everyday seizure wording uses судорожный приступ and warrants human confirmation for non-convulsive seizure scope.",
+      "Regional terminology and patient comprehension remain unvalidated."
+    ],
+    "displayDecisionDate": "2026-11-30",
+    "displayDecision": "Use reviewed wording without inline uncertainty markers; internal limitations retained."
+  },
+  "additionalCopy": {
+    "provider": "OpenAI",
+    "humanReviewed": false,
+    "clinicalValidation": false,
+    "date": "2026-11-28",
+    "keys": [
+      "aboutPurpose",
+      "aboutTranslations",
+      "noResults",
+      "introLanguage",
+      "introExplanation",
+      "introLanguageName"
+    ]
+  }
+}

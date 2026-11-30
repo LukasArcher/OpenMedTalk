@@ -1,0 +1,728 @@
+{
+  "version": "1.0.0-draft",
+  "locale": "hr",
+  "status": "ai_generated",
+  "sourceHash": "b78a5847631a11e09b4651ea5300d7541b89a65fce37a964e22419c6756b3467",
+  "translatedSourceHash": "19438fbaedc1b64005046613c87317e5e1afbabb19777ea02242fcf99b81ca2e",
+  "humanReviewed": false,
+  "clinicalValidation": false,
+  "batches": [
+    {
+      "batchId": "00-shared-01",
+      "candidateSha256": "3d229edd9aa695b2851f1d2731fde9d3302f18ccf757e6db7663aeed96f1c839",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Croatian (hr, Latin script), polite/formal (Vi) for patient communication; concise neutral standard Croatian labels for response options and UI buttons (conventional 2sg imperative for compact UI action buttons).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "patient:/responseTypes/body/regions/22/label",
+          "type": "terminology_note",
+          "explanation": "Translated 'Right flank' as patient-facing 'Desni bok' (distinct from 'Desni kuk' for 'Right hip'); reviewers may prefer the more strictly anatomical 'Desna slabina' if flank/hip ambiguity is a concern."
+        },
+        {
+          "entryId": "patient:/responseTypes/body/regions/34/label",
+          "type": "terminology_note",
+          "explanation": "Translated 'Left flank' as patient-facing 'Lijevi bok' (distinct from 'Lijevi kuk' for 'Left hip'); reviewers may prefer the more strictly anatomical 'Lijeva slabina' if flank/hip ambiguity is a concern."
+        },
+        {
+          "entryId": "ui:about",
+          "type": "localization_note",
+          "explanation": "Croatian preposition 'O' cannot stand alone as a UI label; rendered as standard Croatian UI heading 'O aplikaciji' ('About the app')."
+        },
+        {
+          "entryId": "ui:system",
+          "type": "source_discrepancy",
+          "explanation": "Minor source wording difference: English is 'System' whereas Danish is 'Følg system' ('Follow system'); translated following canonical English as 'Sustav'."
+        }
+      ]
+    },
+    {
+      "batchId": "00-shared-02",
+      "candidateSha256": "d4e5807f272fda1aa36f155d0cbac925b46d0bd1a4ecbc9b3b6ac4c233a29e05",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Croatian (hr, Latin script), polite/formal (Vi) for patient communication; concise neutral standard Croatian labels for response options and UI buttons (conventional 2sg imperative for compact UI action buttons).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "ui:merge",
+          "type": "source_discrepancy",
+          "explanation": "Minor source difference: English is 'Merge answers' whereas Danish is 'Tilføj svar' ('Add answers'); translated following canonical English as 'Spoji odgovore'."
+        },
+        {
+          "entryId": "ui:importWarning",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English refers to 'Conflicting event IDs' whereas Danish refers to 'Modstridende svar-id'er' ('Conflicting answer IDs'); translated following canonical English as 'Sukobljeni ID-ovi događaja'."
+        },
+        {
+          "entryId": "navigation:urinary",
+          "type": "source_discrepancy",
+          "explanation": "Minor source difference: English is 'Urinary symptoms' whereas Danish is 'Urinveje' ('Urinary tract'); translated following canonical English as 'Mokraćni simptomi'."
+        },
+        {
+          "entryId": "navigation:toxic",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English is 'Substances' (generic) whereas Danish is 'Rusmidler' ('Intoxicants/substances of abuse'). Translated canonically as 'Tvari'; reviewers should confirm if a more specific clinical category label is preferred."
+        },
+        {
+          "entryId": "group:ABCDE.D",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English uses ABCDE 'Disability' whereas Danish uses 'Bevidsthed' ('Consciousness'). Translated using the standard Croatian ABCDE heading 'Neurološki status' (with the required 'D  ' prefix); reviewers may verify against 'Svijest' or 'Neurološki ispad'."
+        }
+      ]
+    },
+    {
+      "batchId": "00-shared-03",
+      "candidateSha256": "e9bb2b10d2d7e674974e2eed0c58a0c1f695a64901142c9654ecfa2745621011",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Croatian (hr, Latin script), polite/formal (Vi) for patient communication; concise neutral standard Croatian labels for response options and UI buttons (conventional 2sg imperative for compact UI action buttons).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": []
+    },
+    {
+      "batchId": "01-clinical",
+      "candidateSha256": "48d5b87a3175133c8fa1463231431453ce865a69939483b56ddf9ef55c1743c5",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Croatian (hr, Latin script), polite/formal (Vi) for patient communication; concise neutral standard Croatian labels for response options and UI buttons (conventional 2sg imperative for compact UI action buttons).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "intro_003",
+          "type": "grammar_note",
+          "explanation": "Croatian marks grammatical gender on profession nouns; rendered using gender-inclusive slash form 'liječnik/liječnica' since the clinician's gender is not fixed."
+        },
+        {
+          "entryId": "intro_004",
+          "type": "grammar_note",
+          "explanation": "Croatian marks grammatical gender on nursing titles; rendered using gender-inclusive form 'medicinska sestra / medicinski tehničar' since the clinician's gender is not fixed."
+        },
+        {
+          "entryId": "general_001",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English uses 'unwell' whereas Danish uses 'syg' ('sick'); translated following canonical English as 'Osjećate li se loše?'."
+        },
+        {
+          "entryId": "pain_023",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: English specifies 'sharp or stabbing' whereas Danish specifies only 'stikkende' ('stabbing'); translated following canonical English as 'oštru ili probadajuću'."
+        }
+      ]
+    },
+    {
+      "batchId": "02-clinical",
+      "candidateSha256": "0321abbe858ca9011a5ad050422ee40fd88f04c5c87090e5ba0779e4158c18c2",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Croatian (hr, Latin script), polite/formal (Vi) for patient communication; concise neutral standard Croatian labels for response options and UI buttons (conventional 2sg imperative for compact UI action buttons).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "neuro_020",
+          "type": "source_discrepancy_and_ambiguity",
+          "explanation": "Source ambiguity/discrepancy: EN 'seizure' covers both convulsive and non-convulsive seizures, whereas DA 'krampeanfald' refers specifically to a convulsive seizure. In Croatian, bare 'napadaj' is ambiguous (could refer to a panic, asthma, or pain attack), so 'napadaj grčeva' was used following the DA convulsive sense."
+        },
+        {
+          "entryId": "abdomen_004",
+          "type": "source_discrepancy",
+          "explanation": "Minor EN-DA temporal nuance: EN asks 'Does having a bowel movement reduce...' while DA asks 'Bliver mavesmerten mindre efter afføring?' ('after a bowel movement'). Translated closely to the canonical EN phrasing."
+        }
+      ]
+    },
+    {
+      "batchId": "03-clinical",
+      "candidateSha256": "01329ce7c109af4260c57899877de59f2b08a59bbae0355b8a48b3ed74816ca3",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Croatian (hr, Latin script), polite/formal (Vi) for patient communication; concise neutral standard Croatian labels for response options and UI buttons (conventional 2sg imperative for compact UI action buttons).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "allergy_004",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: EN uses the common/brand name 'aspirin', whereas DA uses the generic substance 'acetylsalicylsyre'. Translated following canonical EN ('aspirin'), which is also widely recognized in Croatia alongside local brands/generics."
+        },
+        {
+          "entryId": "pregnancy_005",
+          "type": "source_discrepancy",
+          "explanation": "Minor EN-DA phrasing difference: EN asks 'When is your expected due date?', while DA asks 'Hvornår forventer du at føde?' ('When do you expect to give birth?'). Translated to match canonical EN and responseType 'date'."
+        },
+        {
+          "entryId": "back_007",
+          "type": "source_discrepancy",
+          "explanation": "Minor EN-DA phrasing difference: EN refers to 'control of your bladder', whereas DA refers to 'vandladning' ('urination'). Translated closely to canonical EN ('mokraćnim mjehurom')."
+        }
+      ]
+    },
+    {
+      "batchId": "04-clinical",
+      "candidateSha256": "b817ada4fd28e51784452eb86e70d5fe05b0c6dabe5485e13e5032a3eab03b04",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Croatian (hr, Latin script), polite/formal (Vi) for patient communication; concise neutral standard Croatian labels for response options and UI buttons (conventional 2sg imperative for compact UI action buttons).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "intake_008",
+          "type": "linguistic_ambiguity",
+          "explanation": "Linguistic ambiguity: Croatian 'postili' corresponds literally to 'fasting' / 'fastet' (often associated with dietary/religious fasting), whereas clinical pre-procedure fasting is commonly expressed as 'biti natašte'. Translated literally as 'Jeste li postili?' to match the source without adding clinical interpretation."
+        },
+        {
+          "entryId": "medication_004",
+          "type": "source_discrepancy",
+          "explanation": "Minor EN-DA phrasing difference: EN uses 'to reduce blood clotting', while DA uses 'blodfortyndende' ('blood-thinning'). Translated closely to canonical EN."
+        },
+        {
+          "entryId": "trauma_008",
+          "type": "source_discrepancy",
+          "explanation": "Minor EN-DA temporal nuance: EN asks 'since the injury', whereas DA asks 'efter skaden' ('after the injury'). Translated closely to canonical EN."
+        }
+      ]
+    },
+    {
+      "batchId": "05-clinical",
+      "candidateSha256": "493d492ca9007a7f79f6cf18b4a4e468677578da13c46380f074bb11a1e13d12",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Croatian (hr, Latin script), polite/formal (Vi) for patient communication; concise neutral standard Croatian labels for response options and UI buttons (conventional 2sg imperative for compact UI action buttons).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "trauma_010",
+          "type": "source_discrepancy",
+          "explanation": "Minor EN-DA discrepancy: EN uses 'when the crash occurred', whereas DA uses 'da ulykken skete' ('when the accident occurred'). Translated to 'sudar' following canonical EN 'crash'."
+        },
+        {
+          "entryId": "toxic_005",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: EN asks about 'recreational drugs', whereas DA uses the broader term 'rusmidler' ('intoxicants'). Translated following canonical EN ('rekreativne droge')."
+        },
+        {
+          "entryId": "psych_016",
+          "type": "source_discrepancy",
+          "explanation": "Minor EN-DA phrasing difference: EN asks 'Are you currently receiving care from a mental health professional?', while DA asks 'Er du i kontakt med en psykiatrisk behandler?' ('Are you in contact with a psychiatric practitioner?'). Translated closely to canonical EN."
+        },
+        {
+          "entryId": "pediatric_014",
+          "type": "source_discrepancy_and_ambiguity",
+          "explanation": "Source ambiguity/discrepancy: EN 'seizure' covers both convulsive and non-convulsive seizures, whereas DA 'kramper' refers specifically to convulsions. Translated as 'napadaj grčeva' to avoid ambiguity of bare Croatian 'napadaj' and align with batch 02 neuro_020."
+        }
+      ]
+    },
+    {
+      "batchId": "06-clinical",
+      "candidateSha256": "3dd8746cc8b2f851672e5f2c668ff03f02788bcfe9f2b1d8fe55ff5e5418c673",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Croatian (hr, Latin script), polite/formal (Vi) for patient communication; concise neutral standard Croatian labels for response options and UI buttons (conventional 2sg imperative for compact UI action buttons).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "exam_001",
+          "type": "linguistic_register_choice",
+          "explanation": "Grammatical gender neutrality note (applies across exam_001-010 and treatment_001-011): Croatian 1sg conditional 'Želio/Željela bih' requires specifying the speaker's gender. Present tense 'Želim...' was used instead to keep the clinician's grammatical gender neutral while remaining polite."
+        },
+        {
+          "entryId": "witness_008",
+          "type": "source_discrepancy",
+          "explanation": "Minor EN-DA temporal nuance: EN asks 'since the event', whereas DA asks 'efter hændelsen' ('after the event'). Translated closely to canonical EN ('od događaja')."
+        },
+        {
+          "entryId": "transport_016",
+          "type": "source_discrepancy",
+          "explanation": "Minor EN-DA temporal nuance: EN asks 'what happens next', whereas DA asks 'hvad der sker nu' ('what happens now'). Translated closely to canonical EN ('što slijedi dalje')."
+        }
+      ]
+    }
+  ],
+  "aiReview": {
+    "reviewer": {
+      "provider": "OpenAI",
+      "humanReviewed": false,
+      "clinicalValidation": false
+    },
+    "scope": "Complete AI semantic entry and issue review; source/candidate provenance preserved. Independent human/clinical validation incomplete.",
+    "corrections": [
+      {
+        "locale": "hr",
+        "entryId": "neuro_020",
+        "before": "Jeste li danas imali napadaj grčeva?",
+        "after": "Jeste li danas imali epileptički napadaj?",
+        "reasons": [
+          "Final AI semantic review; see review-hr.json for rationale."
+        ]
+      },
+      {
+        "locale": "hr",
+        "entryId": "pediatric_014",
+        "before": "Je li dijete imalo napadaj grčeva?",
+        "after": "Je li dijete imalo epileptički napadaj?",
+        "reasons": [
+          "Final AI semantic review; see review-hr.json for rationale."
+        ]
+      }
+    ],
+    "issueDecisions": [
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 0,
+        "entryId": "patient:/responseTypes/body/regions/22/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/body/regions/22/label",
+          "type": "terminology_note",
+          "explanation": "Translated 'Right flank' as patient-facing 'Desni bok' (distinct from 'Desni kuk' for 'Right hip'); reviewers may prefer the more strictly anatomical 'Desna slabina' if flank/hip ambiguity is a concern."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Desni bok",
+        "residualNote": "Independent native-language and clinical validation remain incomplete. The lay flank term is retained; regional anatomical comprehension needs native review."
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 1,
+        "entryId": "patient:/responseTypes/body/regions/34/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/body/regions/34/label",
+          "type": "terminology_note",
+          "explanation": "Translated 'Left flank' as patient-facing 'Lijevi bok' (distinct from 'Lijevi kuk' for 'Left hip'); reviewers may prefer the more strictly anatomical 'Lijeva slabina' if flank/hip ambiguity is a concern."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Lijevi bok",
+        "residualNote": "Independent native-language and clinical validation remain incomplete. The lay flank term is retained; regional anatomical comprehension needs native review."
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 2,
+        "entryId": "ui:about",
+        "originalIssue": {
+          "entryId": "ui:about",
+          "type": "localization_note",
+          "explanation": "Croatian preposition 'O' cannot stand alone as a UI label; rendered as standard Croatian UI heading 'O aplikaciji' ('About the app')."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "O aplikaciji",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 3,
+        "entryId": "ui:system",
+        "originalIssue": {
+          "entryId": "ui:system",
+          "type": "source_discrepancy",
+          "explanation": "Minor source wording difference: English is 'System' whereas Danish is 'Følg system' ('Follow system'); translated following canonical English as 'Sustav'."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Sustav",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 0,
+        "entryId": "ui:merge",
+        "originalIssue": {
+          "entryId": "ui:merge",
+          "type": "source_discrepancy",
+          "explanation": "Minor source difference: English is 'Merge answers' whereas Danish is 'Tilføj svar' ('Add answers'); translated following canonical English as 'Spoji odgovore'."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Spoji odgovore",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 1,
+        "entryId": "ui:importWarning",
+        "originalIssue": {
+          "entryId": "ui:importWarning",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English refers to 'Conflicting event IDs' whereas Danish refers to 'Modstridende svar-id'er' ('Conflicting answer IDs'); translated following canonical English as 'Sukobljeni ID-ovi događaja'."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Provjerite odnose li se ovi odgovori na istog pacijenta. Zamjena uklanja trenutne odgovore. Sukobljeni ID-ovi događaja ne mogu se spojiti.",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 2,
+        "entryId": "navigation:urinary",
+        "originalIssue": {
+          "entryId": "navigation:urinary",
+          "type": "source_discrepancy",
+          "explanation": "Minor source difference: English is 'Urinary symptoms' whereas Danish is 'Urinveje' ('Urinary tract'); translated following canonical English as 'Mokraćni simptomi'."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Mokraćni simptomi",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 3,
+        "entryId": "navigation:toxic",
+        "originalIssue": {
+          "entryId": "navigation:toxic",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English is 'Substances' (generic) whereas Danish is 'Rusmidler' ('Intoxicants/substances of abuse'). Translated canonically as 'Tvari'; reviewers should confirm if a more specific clinical category label is preferred."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Tvari",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 4,
+        "entryId": "group:ABCDE.D",
+        "originalIssue": {
+          "entryId": "group:ABCDE.D",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English uses ABCDE 'Disability' whereas Danish uses 'Bevidsthed' ('Consciousness'). Translated using the standard Croatian ABCDE heading 'Neurološki status' (with the required 'D  ' prefix); reviewers may verify against 'Svijest' or 'Neurološki ispad'."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "D  Neurološki status",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 0,
+        "entryId": "intro_003",
+        "originalIssue": {
+          "entryId": "intro_003",
+          "type": "grammar_note",
+          "explanation": "Croatian marks grammatical gender on profession nouns; rendered using gender-inclusive slash form 'liječnik/liječnica' since the clinician's gender is not fixed."
+        },
+        "decision": "accept",
+        "rationale": "Retain the explicit grammatical alternatives because the speaker gender is unspecified; no speaker identity is invented.",
+        "finalDisplayedText": "Ja sam liječnik/liječnica.",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 1,
+        "entryId": "intro_004",
+        "originalIssue": {
+          "entryId": "intro_004",
+          "type": "grammar_note",
+          "explanation": "Croatian marks grammatical gender on nursing titles; rendered using gender-inclusive form 'medicinska sestra / medicinski tehničar' since the clinician's gender is not fixed."
+        },
+        "decision": "accept",
+        "rationale": "Retain the explicit grammatical alternatives because the speaker gender is unspecified; no speaker identity is invented.",
+        "finalDisplayedText": "Ja sam medicinska sestra / medicinski tehničar.",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 2,
+        "entryId": "general_001",
+        "originalIssue": {
+          "entryId": "general_001",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English uses 'unwell' whereas Danish uses 'syg' ('sick'); translated following canonical English as 'Osjećate li se loše?'."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Osjećate li se loše?",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 3,
+        "entryId": "pain_023",
+        "originalIssue": {
+          "entryId": "pain_023",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: English specifies 'sharp or stabbing' whereas Danish specifies only 'stikkende' ('stabbing'); translated following canonical English as 'oštru ili probadajuću'."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Osjećate li bol kao oštru ili probadajuću?",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 0,
+        "entryId": "neuro_020",
+        "originalIssue": {
+          "entryId": "neuro_020",
+          "type": "source_discrepancy_and_ambiguity",
+          "explanation": "Source ambiguity/discrepancy: EN 'seizure' covers both convulsive and non-convulsive seizures, whereas DA 'krampeanfald' refers specifically to a convulsive seizure. In Croatian, bare 'napadaj' is ambiguous (could refer to a panic, asthma, or pain attack), so 'napadaj grčeva' was used following the DA convulsive sense."
+        },
+        "decision": "revise",
+        "rationale": "Use the seizure event term rather than restricting the question to convulsions.",
+        "finalDisplayedText": "Jeste li danas imali epileptički napadaj?",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 1,
+        "entryId": "abdomen_004",
+        "originalIssue": {
+          "entryId": "abdomen_004",
+          "type": "source_discrepancy",
+          "explanation": "Minor EN-DA temporal nuance: EN asks 'Does having a bowel movement reduce...' while DA asks 'Bliver mavesmerten mindre efter afføring?' ('after a bowel movement'). Translated closely to the canonical EN phrasing."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Smanjuje li pražnjenje crijeva bol u trbuhu?",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 0,
+        "entryId": "allergy_004",
+        "originalIssue": {
+          "entryId": "allergy_004",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: EN uses the common/brand name 'aspirin', whereas DA uses the generic substance 'acetylsalicylsyre'. Translated following canonical EN ('aspirin'), which is also widely recognized in Croatia alongside local brands/generics."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Jeste li alergični na aspirin?",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 1,
+        "entryId": "pregnancy_005",
+        "originalIssue": {
+          "entryId": "pregnancy_005",
+          "type": "source_discrepancy",
+          "explanation": "Minor EN-DA phrasing difference: EN asks 'When is your expected due date?', while DA asks 'Hvornår forventer du at føde?' ('When do you expect to give birth?'). Translated to match canonical EN and responseType 'date'."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Koji je Vaš očekivani termin poroda?",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 2,
+        "entryId": "back_007",
+        "originalIssue": {
+          "entryId": "back_007",
+          "type": "source_discrepancy",
+          "explanation": "Minor EN-DA phrasing difference: EN refers to 'control of your bladder', whereas DA refers to 'vandladning' ('urination'). Translated closely to canonical EN ('mokraćnim mjehurom')."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Jeste li nedavno izgubili kontrolu nad mokraćnim mjehurom?",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 0,
+        "entryId": "intake_008",
+        "originalIssue": {
+          "entryId": "intake_008",
+          "type": "linguistic_ambiguity",
+          "explanation": "Linguistic ambiguity: Croatian 'postili' corresponds literally to 'fasting' / 'fastet' (often associated with dietary/religious fasting), whereas clinical pre-procedure fasting is commonly expressed as 'biti natašte'. Translated literally as 'Jeste li postili?' to match the source without adding clinical interpretation."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Jeste li postili?",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 1,
+        "entryId": "medication_004",
+        "originalIssue": {
+          "entryId": "medication_004",
+          "type": "source_discrepancy",
+          "explanation": "Minor EN-DA phrasing difference: EN uses 'to reduce blood clotting', while DA uses 'blodfortyndende' ('blood-thinning'). Translated closely to canonical EN."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Uzimate li lijekove za smanjenje zgrušavanja krvi?",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 2,
+        "entryId": "trauma_008",
+        "originalIssue": {
+          "entryId": "trauma_008",
+          "type": "source_discrepancy",
+          "explanation": "Minor EN-DA temporal nuance: EN asks 'since the injury', whereas DA asks 'efter skaden' ('after the injury'). Translated closely to canonical EN."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Jeste li povraćali otkako ste zadobili ozljedu?",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 0,
+        "entryId": "trauma_010",
+        "originalIssue": {
+          "entryId": "trauma_010",
+          "type": "source_discrepancy",
+          "explanation": "Minor EN-DA discrepancy: EN uses 'when the crash occurred', whereas DA uses 'da ulykken skete' ('when the accident occurred'). Translated to 'sudar' following canonical EN 'crash'."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Jeste li bili u vozilu kada se dogodio sudar?",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 1,
+        "entryId": "toxic_005",
+        "originalIssue": {
+          "entryId": "toxic_005",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: EN asks about 'recreational drugs', whereas DA uses the broader term 'rusmidler' ('intoxicants'). Translated following canonical EN ('rekreativne droge')."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Jeste li danas koristili rekreativne droge?",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 2,
+        "entryId": "psych_016",
+        "originalIssue": {
+          "entryId": "psych_016",
+          "type": "source_discrepancy",
+          "explanation": "Minor EN-DA phrasing difference: EN asks 'Are you currently receiving care from a mental health professional?', while DA asks 'Er du i kontakt med en psykiatrisk behandler?' ('Are you in contact with a psychiatric practitioner?'). Translated closely to canonical EN."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Primate li trenutačno skrb stručnjaka za mentalno zdravlje?",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 3,
+        "entryId": "pediatric_014",
+        "originalIssue": {
+          "entryId": "pediatric_014",
+          "type": "source_discrepancy_and_ambiguity",
+          "explanation": "Source ambiguity/discrepancy: EN 'seizure' covers both convulsive and non-convulsive seizures, whereas DA 'kramper' refers specifically to convulsions. Translated as 'napadaj grčeva' to avoid ambiguity of bare Croatian 'napadaj' and align with batch 02 neuro_020."
+        },
+        "decision": "revise",
+        "rationale": "Preserve the seizure event concept including nonconvulsive seizures.",
+        "finalDisplayedText": "Je li dijete imalo epileptički napadaj?",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 0,
+        "entryId": "exam_001",
+        "originalIssue": {
+          "entryId": "exam_001",
+          "type": "linguistic_register_choice",
+          "explanation": "Grammatical gender neutrality note (applies across exam_001-010 and treatment_001-011): Croatian 1sg conditional 'Želio/Željela bih' requires specifying the speaker's gender. Present tense 'Želim...' was used instead to keep the clinician's grammatical gender neutral while remaining polite."
+        },
+        "decision": "accept",
+        "rationale": "Retain gender-neutral present-tense intent wording; it communicates the proposed examination without asserting consent.",
+        "finalDisplayedText": "Želim Vam izmjeriti krvni tlak.",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 1,
+        "entryId": "witness_008",
+        "originalIssue": {
+          "entryId": "witness_008",
+          "type": "source_discrepancy",
+          "explanation": "Minor EN-DA temporal nuance: EN asks 'since the event', whereas DA asks 'efter hændelsen' ('after the event'). Translated closely to canonical EN ('od događaja')."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Je li ta osoba zbunjena od događaja?",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 2,
+        "entryId": "transport_016",
+        "originalIssue": {
+          "entryId": "transport_016",
+          "type": "source_discrepancy",
+          "explanation": "Minor EN-DA temporal nuance: EN asks 'what happens next', whereas DA asks 'hvad der sker nu' ('what happens now'). Translated closely to canonical EN ('što slijedi dalje')."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Želite li da Vam objasnimo što slijedi dalje?",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      }
+    ],
+    "residualUncertainty": [
+      "AI-only wording review; independent native-language and clinical validation remain incomplete.",
+      "Seizure wording describes the seizure event, including nonconvulsive events; it does not establish a diagnosis of epilepsy.",
+      "Source clinical-release status and generator provenance remain unchanged."
+    ],
+    "displayDecisionDate": "2026-11-30",
+    "displayDecision": "Use reviewed wording without inline uncertainty markers; internal limitations retained."
+  },
+  "additionalCopy": {
+    "provider": "OpenAI",
+    "humanReviewed": false,
+    "clinicalValidation": false,
+    "date": "2026-11-28",
+    "keys": [
+      "aboutPurpose",
+      "aboutTranslations",
+      "noResults",
+      "introLanguage",
+      "introExplanation",
+      "introLanguageName"
+    ]
+  }
+}

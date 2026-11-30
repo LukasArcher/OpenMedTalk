@@ -1,0 +1,866 @@
+{
+  "version": "1.0.0-draft",
+  "locale": "ta",
+  "status": "ai_generated",
+  "sourceHash": "b78a5847631a11e09b4651ea5300d7541b89a65fce37a964e22419c6756b3467",
+  "translatedSourceHash": "19438fbaedc1b64005046613c87317e5e1afbabb19777ea02242fcf99b81ca2e",
+  "humanReviewed": false,
+  "clinicalValidation": false,
+  "batches": [
+    {
+      "batchId": "00-shared-01",
+      "candidateSha256": "3a7a1e7942a63223b516ef361efc7924e98316bfeb89a5a2ceb7280248dcbbb1",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Tamil (தமிழ்) in Tamil script, polite/respectful register (நீங்கள்) with respectful imperative (-வும்) for UI action buttons and plain clinical anatomical terms for patient-facing labels.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "patient:/responseTypes/body/regions/8/label",
+          "type": "terminology_ambiguity",
+          "explanation": "In everyday Tamil, 'இடுப்பு' (iduppu) can refer to hip, waist, or pelvis. Translated as 'இடுப்புக் கூடு' to remain distinct from 'Right hip' ('வலது இடுப்பு') and 'Left hip' ('இடது இடுப்பு'), though patient familiarity with the anatomical compound should be reviewed."
+        },
+        {
+          "entryId": "ui:system",
+          "type": "source_discrepancy",
+          "explanation": "Minor EN/DA difference: English uses the noun 'System', while Danish uses 'Følg system' ('Follow system'). Translated concisely as 'முறைமை' ('System') to stay distinct from 'ui:settings' ('அமைப்புகள்')."
+        }
+      ]
+    },
+    {
+      "batchId": "00-shared-02",
+      "candidateSha256": "d82790f6f55e20bd3ea00d4b394879f2718813a09b7b275fc2fc71ae10e7c05a",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Tamil (தமிழ்) in Tamil script, polite/respectful register (நீங்கள்) with respectful imperative (-வும்) for UI action buttons and plain clinical anatomical terms for patient-facing labels.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "ui:merge",
+          "type": "source_discrepancy",
+          "explanation": "EN/DA discrepancy: English has 'Merge answers', while Danish has 'Tilføj svar' ('Add answers'). Translated from English as 'பதில்களை இணைக்கவும்' ('Merge answers'), consistent with 'ui:importWarning'."
+        },
+        {
+          "entryId": "ui:importWarning",
+          "type": "source_discrepancy",
+          "explanation": "EN/DA discrepancy: English refers to 'Conflicting event IDs', while Danish refers to 'Modstridende svar-id'er' ('Conflicting answer IDs'). Translated canonically from English ('நிகழ்வு ஐடிகள்')."
+        },
+        {
+          "entryId": "ui:transferError",
+          "type": "source_discrepancy",
+          "explanation": "Minor EN/DA nuance: English says 'scan a different transfer', while Danish says 'scanne et andet forløb' ('scan a different session'). Translated canonically from English ('வேறொரு பரிமாற்றத்தை ஸ்கேன் செய்ய')."
+        },
+        {
+          "entryId": "navigation:general",
+          "type": "source_discrepancy",
+          "explanation": "Minor EN/DA specificity difference: English says 'General symptoms', while Danish says 'Alment' ('General'). Translated canonically from English ('பொதுவான அறிகுறிகள்')."
+        },
+        {
+          "entryId": "navigation:urinary",
+          "type": "source_discrepancy",
+          "explanation": "Minor EN/DA difference: English says 'Urinary symptoms', while Danish says 'Urinveje' ('Urinary tract'). Translated canonically from English ('சிறுநீர் அறிகுறிகள்')."
+        },
+        {
+          "entryId": "navigation:history",
+          "type": "source_discrepancy",
+          "explanation": "Minor EN/DA difference: English says 'Medical history', while Danish says 'Tidligere sygdomme' ('Previous illnesses'). Translated canonically from English ('மருத்துவ வரலாறு')."
+        },
+        {
+          "entryId": "navigation:toxic",
+          "type": "source_discrepancy",
+          "explanation": "EN/DA specificity difference: English 'Substances' is broader than Danish 'Rusmidler' ('Intoxicants'). Generic 'பொருட்கள்' in Tamil means everyday objects; translated as 'போதைப் பொருட்கள்' aligning with the Danish co-reference and the 'navigation:toxic' category."
+        },
+        {
+          "entryId": "group:ABCDE.D",
+          "type": "source_discrepancy",
+          "explanation": "EN/DA discrepancy: English uses the ABCDE mnemonic term 'Disability', while Danish uses 'Bevidsthed' ('Consciousness'). Literal Tamil for disability ('செயலிழப்பு') denotes physical handicap/malfunction rather than neurological/consciousness status; translated as 'D  நினைவு நிலை' aligning with Danish and clinical ABCDE usage."
+        }
+      ]
+    },
+    {
+      "batchId": "00-shared-03",
+      "candidateSha256": "b530b6d588331a9426047a950e6dc4b847e84525d2a71959d27214da792c5814",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Tamil (தமிழ்) in Tamil script, polite/respectful register (நீங்கள்) with respectful imperative (-வும்) for UI action buttons and plain clinical anatomical terms for patient-facing labels.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "group:OPQRST.P",
+          "type": "terminology_ambiguity",
+          "explanation": "Clinical OPQRST mnemonic term 'Provocation' refers to what provokes/triggers symptoms; translated concisely as 'தூண்டுதல்'."
+        },
+        {
+          "entryId": "group:OTHER.care_preferences",
+          "type": "source_discrepancy",
+          "explanation": "Minor EN/DA nuance: English says 'Care preferences', while Danish says 'Ønsker til behandling' ('Treatment preferences'). Translated canonically from English as 'பராமரிப்பு விருப்பங்கள்'."
+        },
+        {
+          "entryId": "group:OTHER.exam_response",
+          "type": "source_discrepancy",
+          "explanation": "Minor EN/DA nuance: English says 'Examination response', while Danish says 'Svar ved undersøgelse' ('Answers during examination'). Translated as 'பரிசோதனைப் பதில்கள்' to reflect recorded patient responses in the log section heading."
+        }
+      ]
+    },
+    {
+      "batchId": "01-clinical",
+      "candidateSha256": "f3c691371be8ca9f47257654e5632b184000a4bdc91bc0787d8d8438b24fc670",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Tamil (தமிழ்) in Tamil script, polite/respectful register (நீங்கள்) with respectful imperative (-வும்) for UI action buttons and plain clinical anatomical terms for patient-facing labels.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "general_001",
+          "type": "source_discrepancy",
+          "explanation": "Minor EN/DA nuance: English uses 'feel unwell', while Danish uses 'Føler du dig syg' ('feel sick/ill'). Translated canonically from English ('உங்களுக்கு உடல்நலம் சரியில்லாமல் இருக்கிறதா?')."
+        },
+        {
+          "entryId": "pain_023",
+          "type": "source_discrepancy",
+          "explanation": "Minor EN/DA nuance: English says 'sharp or stabbing', while Danish says 'stikkende' ('stabbing/pricking'). Translated canonically from English ('கூர்மையாகவோ குத்துவது போலவோ')."
+        }
+      ]
+    },
+    {
+      "batchId": "02-clinical",
+      "candidateSha256": "9b5ead1eeae5f91905de0d70d722f2de8a7fda51a8a543e4ed67647e6d6a551a",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Tamil (தமிழ்) in Tamil script, polite/respectful register (நீங்கள்) with respectful imperative (-வும்) for UI action buttons and plain clinical anatomical terms for patient-facing labels.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "heart_013",
+          "type": "terminology_note",
+          "explanation": "Uses the widely understood clinical loanword 'பேஸ்மேக்கர்' for 'pacemaker' to stay distinct from an implanted defibrillator."
+        },
+        {
+          "entryId": "heart_014",
+          "type": "terminology_note",
+          "explanation": "Unlike Danish ('indopereret hjertestarter'), Tamil lacks a universally recognized non-loanword equivalent for 'defibrillator'; translated using the clinical loanword 'டிஃபிபிரிலேட்டர்' ('உங்கள் உடலில் டிஃபிபிரிலேட்டர் பொருத்தப்பட்டுள்ளதா?')."
+        },
+        {
+          "entryId": "heart_015",
+          "type": "terminology_note",
+          "explanation": "Translated using the clinical loanword 'டிஃபிபிரிலேட்டர்' consistent with 'heart_014'."
+        },
+        {
+          "entryId": "lungs_014",
+          "type": "source_discrepancy",
+          "explanation": "Minor EN/DA difference: English spells out 'chronic obstructive pulmonary disease (COPD)', while Danish uses only the acronym 'KOL'. Translated canonically from English as 'நாள்பட்ட நுரையீரல் அடைப்பு நோய் (COPD)'."
+        }
+      ]
+    },
+    {
+      "batchId": "03-clinical",
+      "candidateSha256": "e99580b770ff899fdc851dd647b3336a2494120ef18cfe24d229cd99ffbab125",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Tamil (தமிழ்) in Tamil script, polite/respectful register (நீங்கள்) with respectful imperative (-வும்) for UI action buttons and plain clinical anatomical terms for patient-facing labels.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "pregnancy_011",
+          "type": "terminology_note",
+          "explanation": "Translated 'contractions' as 'கருப்பைச் சுருக்கங்கள்' rather than 'பிரசவ வலி' ('labor pain') to preserve accuracy across both preterm and term contexts."
+        },
+        {
+          "entryId": "back_010",
+          "type": "terminology_note",
+          "explanation": "Translated 'slipped disc' using the standard anatomical Tamil phrase 'முதுகுத்தண்டு வட்டு நழுவல்'; some patients may be more familiar with the loanword 'டிஸ்க்' ('disc')."
+        },
+        {
+          "entryId": "allergy_004",
+          "type": "source_discrepancy",
+          "explanation": "EN/DA naming difference: English uses 'aspirin', while Danish uses the generic chemical name 'acetylsalicylsyre'. Translated canonically from English ('ஆஸ்பிரின்')."
+        }
+      ]
+    },
+    {
+      "batchId": "04-clinical",
+      "candidateSha256": "51b02e521cb80f808794fc171785a5bc3de1c93f52b21116d7dda359bf012905",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Tamil (தமிழ்) in Tamil script, polite/respectful register (நீங்கள்) with respectful imperative (-வும்) for UI action buttons and plain clinical anatomical terms for patient-facing labels.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "allergy_010",
+          "type": "terminology_note",
+          "explanation": "Translated 'adrenaline auto-injector' as 'அட்ரினலின் தானியங்கி ஊசி' (Tamil for adrenaline auto-injector); patients may also recognize brand/colloquial terms such as 'அட்ரினலின் பேனா' or 'EpiPen'."
+        },
+        {
+          "entryId": "medication_004",
+          "type": "source_discrepancy",
+          "explanation": "Minor EN/DA difference: English specifies 'medication to reduce blood clotting', while Danish uses 'blodfortyndende medicin' ('blood-thinning medicine'). Translated canonically from English ('இரத்தம் உறைவதைக் குறைக்கும் மருந்தை')."
+        },
+        {
+          "entryId": "medication_006",
+          "type": "terminology_note",
+          "explanation": "Translated 'diabetes' as 'சர்க்கரை நோய்' (widely understood plain patient-facing Tamil) rather than the formal literary term 'நீரிழிவு நோய்'. Applied consistently across history_002–004."
+        },
+        {
+          "entryId": "intake_008",
+          "type": "terminology_ambiguity",
+          "explanation": "Translated 'fasting' as 'விரதம்'; in Tamil 'விரதம்' often carries a religious/voluntary fasting nuance, whereas medical fasting is frequently phrased as 'உணவு உண்ணாமல் இருப்பது'."
+        }
+      ]
+    },
+    {
+      "batchId": "05-clinical",
+      "candidateSha256": "0db6b048b672276027463e115c8a5d8ba40acb4e8cb755b290ef4006338927f0",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Tamil (தமிழ்) in Tamil script, polite/respectful register (நீங்கள்) with respectful imperative (-வும்) for UI action buttons and plain clinical anatomical terms for patient-facing labels.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "trauma_011",
+          "type": "terminology_note",
+          "explanation": "Uses the widely understood loanword 'சீட் பெல்ட்' for 'seat belt' to ensure immediate patient comprehension."
+        },
+        {
+          "entryId": "pediatric_021_nappy",
+          "type": "terminology_note",
+          "explanation": "Uses the widely understood loanword 'டயபர்' ('diaper') for 'nappy', applied consistently in pediatric_022."
+        }
+      ]
+    },
+    {
+      "batchId": "06-clinical",
+      "candidateSha256": "8f7aa147e2d072af1fcf5d2570d69af8d65584cc9f18bab499625b853ba7aace",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Tamil (தமிழ்) in Tamil script, polite/respectful register (நீங்கள்) with respectful imperative (-வும்) for UI action buttons and plain clinical anatomical terms for patient-facing labels.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "witness_011",
+          "type": "terminology_note",
+          "explanation": "Consistent with heart_014, uses the clinical loanword 'டிஃபிபிரிலேட்டர்' ('defibrillator') as Tamil lacks a single universally recognized non-loanword equivalent."
+        },
+        {
+          "entryId": "treatment_001",
+          "type": "terminology_note",
+          "explanation": "Uses 'இரத்த நாளம்' ('blood vessel') for 'vein' rather than colloquial 'நரம்பு' (which anatomically means 'nerve') to maintain anatomical accuracy while staying plain and clear."
+        },
+        {
+          "entryId": "transport_016",
+          "type": "source_discrepancy",
+          "explanation": "Minor EN/DA difference: English says 'what happens next', while Danish says 'hvad der sker nu' ('what happens now'). Translated canonically from English ('அடுத்து என்ன நடக்கும்')."
+        }
+      ]
+    }
+  ],
+  "aiReview": {
+    "reviewer": {
+      "provider": "OpenAI",
+      "humanReviewed": false,
+      "clinicalValidation": false
+    },
+    "scope": "Complete AI semantic entry and issue review; source/candidate provenance preserved. Independent human/clinical validation incomplete.",
+    "corrections": [
+      {
+        "locale": "ta",
+        "entryId": "navigation:toxic",
+        "before": "போதைப் பொருட்கள்",
+        "after": "பொருட்கள்",
+        "reasons": [
+          "Final AI semantic review; see review-ta.json for rationale."
+        ]
+      },
+      {
+        "locale": "ta",
+        "entryId": "group:ABCDE.D",
+        "before": "D  நினைவு நிலை",
+        "after": "D  நரம்பியல் செயல்பாடு",
+        "reasons": [
+          "Final AI semantic review; see review-ta.json for rationale."
+        ]
+      },
+      {
+        "locale": "ta",
+        "entryId": "medication_012",
+        "before": "மார்பின் போன்ற வலிமையான வலி நிவாரணி மருந்துகளை நீங்கள் எடுத்துக்கொள்கிறீர்களா?",
+        "after": "மோர்ஃபின் போன்ற வலிமையான வலி நிவாரணி மருந்துகளை நீங்கள் எடுத்துக்கொள்கிறீர்களா?",
+        "reasons": [
+          "Final AI semantic review; see review-ta.json for rationale."
+        ]
+      },
+      {
+        "locale": "ta",
+        "entryId": "intake_008",
+        "before": "நீங்கள் விரதம் இருந்தீர்களா?",
+        "after": "நீங்கள் உண்ணாமல் நோன்பு இருந்தீர்களா?",
+        "reasons": [
+          "Final AI semantic review; see review-ta.json for rationale."
+        ]
+      },
+      {
+        "locale": "ta",
+        "entryId": "trauma_010",
+        "before": "விபத்து நடந்தபோது நீங்கள் ஒரு வாகனத்திற்கு உள்ளே இருந்தீர்களா?",
+        "after": "வாகன மோதல் நடந்தபோது நீங்கள் ஒரு வாகனத்திற்கு உள்ளே இருந்தீர்களா?",
+        "reasons": [
+          "Final AI semantic review; see review-ta.json for rationale."
+        ]
+      },
+      {
+        "locale": "ta",
+        "entryId": "psych_006",
+        "before": "மற்றவர்களுக்குத் தெரியாத விஷயங்கள் உங்களுக்குத் தெரிகின்றனவா?",
+        "after": "மற்றவர்களின் கண்களுக்குத் தெரியாதவை உங்கள் கண்களுக்குத் தெரிகின்றனவா?",
+        "reasons": [
+          "Final AI semantic review; see review-ta.json for rationale."
+        ]
+      },
+      {
+        "locale": "ta",
+        "entryId": "pediatric_023",
+        "before": "குழந்தைக்குத் தெரிந்த மருத்துவப் பிரச்சினைகள் ஏதேனும் உள்ளதா?",
+        "after": "குழந்தைக்கு ஏதேனும் மருத்துவப் பிரச்சினைகள் இருப்பதாகத் தெரியுமா?",
+        "reasons": [
+          "Final AI semantic review; see review-ta.json for rationale."
+        ]
+      },
+      {
+        "locale": "ta",
+        "entryId": "pediatric_024",
+        "before": "குழந்தைக்குத் தெரிந்த ஒவ்வாமைகள் ஏதேனும் உள்ளதா?",
+        "after": "குழந்தைக்கு ஏதேனும் ஒவ்வாமைகள் இருப்பதாகத் தெரியுமா?",
+        "reasons": [
+          "Final AI semantic review; see review-ta.json for rationale."
+        ]
+      },
+      {
+        "locale": "ta",
+        "entryId": "treatment_001",
+        "before": "நான் ஒரு இரத்த நாளத்தில் சிறிய பிளாஸ்டிக் கானுலாவைச் செலுத்த விரும்புகிறேன்.",
+        "after": "நான் ஒரு சிரையில் சிறிய பிளாஸ்டிக் கானுலாவைச் செலுத்த விரும்புகிறேன்.",
+        "reasons": [
+          "Final AI semantic review; see review-ta.json for rationale."
+        ]
+      },
+      {
+        "locale": "ta",
+        "entryId": "treatment_002",
+        "before": "ஊசியிலிருந்து சிறிய குத்தல் உணர்வை நீங்கள் உணரலாம்.",
+        "after": "ஊசி குத்தும்போது சிறிது நேரம் குத்தல் உணர்வு ஏற்படலாம்.",
+        "reasons": [
+          "Final AI semantic review; see review-ta.json for rationale."
+        ]
+      },
+      {
+        "locale": "ta",
+        "entryId": "treatment_004",
+        "before": "நான் ஒரு இரத்த நாளத்தின் வழியாக உங்களுக்குத் திரவம் கொடுக்க விரும்புகிறேன்.",
+        "after": "நான் ஒரு சிரையின் வழியாக உங்களுக்குத் திரவம் கொடுக்க விரும்புகிறேன்.",
+        "reasons": [
+          "Final AI semantic review; see review-ta.json for rationale."
+        ]
+      }
+    ],
+    "issueDecisions": [
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 0,
+        "entryId": "patient:/responseTypes/body/regions/8/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/body/regions/8/label",
+          "type": "terminology_ambiguity",
+          "explanation": "In everyday Tamil, 'இடுப்பு' (iduppu) can refer to hip, waist, or pelvis. Translated as 'இடுப்புக் கூடு' to remain distinct from 'Right hip' ('வலது இடுப்பு') and 'Left hip' ('இடது இடுப்பு'), though patient familiarity with the anatomical compound should be reviewed."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete term in context; it preserves the intended concept and remains an unvalidated AI wording choice.",
+        "finalDisplayedText": "இடுப்புக் கூடு",
+        "residualNote": "Native-speaker and clinical review remain outstanding."
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 1,
+        "entryId": "ui:system",
+        "originalIssue": {
+          "entryId": "ui:system",
+          "type": "source_discrepancy",
+          "explanation": "Minor EN/DA difference: English uses the noun 'System', while Danish uses 'Følg system' ('Follow system'). Translated concisely as 'முறைமை' ('System') to stay distinct from 'ui:settings' ('அமைப்புகள்')."
+        },
+        "decision": "accept",
+        "rationale": "Canonical English meaning retained; the Danish nuance or key name does not change the displayed source concept.",
+        "finalDisplayedText": "முறைமை",
+        "residualNote": null
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 0,
+        "entryId": "ui:merge",
+        "originalIssue": {
+          "entryId": "ui:merge",
+          "type": "source_discrepancy",
+          "explanation": "EN/DA discrepancy: English has 'Merge answers', while Danish has 'Tilføj svar' ('Add answers'). Translated from English as 'பதில்களை இணைக்கவும்' ('Merge answers'), consistent with 'ui:importWarning'."
+        },
+        "decision": "accept",
+        "rationale": "Canonical English meaning retained; the Danish nuance or key name does not change the displayed source concept.",
+        "finalDisplayedText": "பதில்களை இணைக்கவும்",
+        "residualNote": null
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 1,
+        "entryId": "ui:importWarning",
+        "originalIssue": {
+          "entryId": "ui:importWarning",
+          "type": "source_discrepancy",
+          "explanation": "EN/DA discrepancy: English refers to 'Conflicting event IDs', while Danish refers to 'Modstridende svar-id'er' ('Conflicting answer IDs'). Translated canonically from English ('நிகழ்வு ஐடிகள்')."
+        },
+        "decision": "accept",
+        "rationale": "Canonical English meaning retained; the Danish nuance or key name does not change the displayed source concept.",
+        "finalDisplayedText": "இந்தப் பதில்கள் அதே நோயாளியைப் பற்றியவை என்பதைச் சரிபார்க்கவும். பதிலீடு செய்வது தற்போதைய பதில்களை அழிக்கும். முரண்படும் நிகழ்வு ஐடிகளை இணைக்க முடியாது.",
+        "residualNote": null
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 2,
+        "entryId": "ui:transferError",
+        "originalIssue": {
+          "entryId": "ui:transferError",
+          "type": "source_discrepancy",
+          "explanation": "Minor EN/DA nuance: English says 'scan a different transfer', while Danish says 'scanne et andet forløb' ('scan a different session'). Translated canonically from English ('வேறொரு பரிமாற்றத்தை ஸ்கேன் செய்ய')."
+        },
+        "decision": "accept",
+        "rationale": "Canonical English meaning retained; the Danish nuance or key name does not change the displayed source concept.",
+        "finalDisplayedText": "பரிமாற்றம் நிராகரிக்கப்பட்டது. பதிப்பு, பகுதிகள் மற்றும் மதிப்புகளைச் சரிபார்க்கவும்; வேறொரு பரிமாற்றத்தை ஸ்கேன் செய்ய மீட்டமைக்கவும்.",
+        "residualNote": null
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 3,
+        "entryId": "navigation:general",
+        "originalIssue": {
+          "entryId": "navigation:general",
+          "type": "source_discrepancy",
+          "explanation": "Minor EN/DA specificity difference: English says 'General symptoms', while Danish says 'Alment' ('General'). Translated canonically from English ('பொதுவான அறிகுறிகள்')."
+        },
+        "decision": "accept",
+        "rationale": "Canonical English meaning retained; the Danish nuance or key name does not change the displayed source concept.",
+        "finalDisplayedText": "பொதுவான அறிகுறிகள்",
+        "residualNote": null
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 4,
+        "entryId": "navigation:urinary",
+        "originalIssue": {
+          "entryId": "navigation:urinary",
+          "type": "source_discrepancy",
+          "explanation": "Minor EN/DA difference: English says 'Urinary symptoms', while Danish says 'Urinveje' ('Urinary tract'). Translated canonically from English ('சிறுநீர் அறிகுறிகள்')."
+        },
+        "decision": "accept",
+        "rationale": "Canonical English meaning retained; the Danish nuance or key name does not change the displayed source concept.",
+        "finalDisplayedText": "சிறுநீர் அறிகுறிகள்",
+        "residualNote": null
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 5,
+        "entryId": "navigation:history",
+        "originalIssue": {
+          "entryId": "navigation:history",
+          "type": "source_discrepancy",
+          "explanation": "Minor EN/DA difference: English says 'Medical history', while Danish says 'Tidligere sygdomme' ('Previous illnesses'). Translated canonically from English ('மருத்துவ வரலாறு')."
+        },
+        "decision": "accept",
+        "rationale": "Canonical English meaning retained; the Danish nuance or key name does not change the displayed source concept.",
+        "finalDisplayedText": "மருத்துவ வரலாறு",
+        "residualNote": null
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 6,
+        "entryId": "navigation:toxic",
+        "originalIssue": {
+          "entryId": "navigation:toxic",
+          "type": "source_discrepancy",
+          "explanation": "EN/DA specificity difference: English 'Substances' is broader than Danish 'Rusmidler' ('Intoxicants'). Generic 'பொருட்கள்' in Tamil means everyday objects; translated as 'போதைப் பொருட்கள்' aligning with the Danish co-reference and the 'navigation:toxic' category."
+        },
+        "decision": "correct",
+        "rationale": "Preserve canonical broad substances, including chemicals; do not narrow the category to intoxicants.",
+        "finalDisplayedText": "பொருட்கள்",
+        "residualNote": null
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 7,
+        "entryId": "group:ABCDE.D",
+        "originalIssue": {
+          "entryId": "group:ABCDE.D",
+          "type": "source_discrepancy",
+          "explanation": "EN/DA discrepancy: English uses the ABCDE mnemonic term 'Disability', while Danish uses 'Bevidsthed' ('Consciousness'). Literal Tamil for disability ('செயலிழப்பு') denotes physical handicap/malfunction rather than neurological/consciousness status; translated as 'D  நினைவு நிலை' aligning with Danish and clinical ABCDE usage."
+        },
+        "decision": "correct",
+        "rationale": "Preserve the ABCDE neurological disability domain rather than narrowing it to consciousness alone.",
+        "finalDisplayedText": "D  நரம்பியல் செயல்பாடு",
+        "residualNote": null
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 0,
+        "entryId": "group:OPQRST.P",
+        "originalIssue": {
+          "entryId": "group:OPQRST.P",
+          "type": "terminology_ambiguity",
+          "explanation": "Clinical OPQRST mnemonic term 'Provocation' refers to what provokes/triggers symptoms; translated concisely as 'தூண்டுதல்'."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete term in context; it preserves the intended concept and remains an unvalidated AI wording choice.",
+        "finalDisplayedText": "P  தூண்டுதல்",
+        "residualNote": "Native-speaker and clinical review remain outstanding."
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 1,
+        "entryId": "group:OTHER.care_preferences",
+        "originalIssue": {
+          "entryId": "group:OTHER.care_preferences",
+          "type": "source_discrepancy",
+          "explanation": "Minor EN/DA nuance: English says 'Care preferences', while Danish says 'Ønsker til behandling' ('Treatment preferences'). Translated canonically from English as 'பராமரிப்பு விருப்பங்கள்'."
+        },
+        "decision": "accept",
+        "rationale": "Canonical English meaning retained; the Danish nuance or key name does not change the displayed source concept.",
+        "finalDisplayedText": "பராமரிப்பு விருப்பங்கள்",
+        "residualNote": null
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 2,
+        "entryId": "group:OTHER.exam_response",
+        "originalIssue": {
+          "entryId": "group:OTHER.exam_response",
+          "type": "source_discrepancy",
+          "explanation": "Minor EN/DA nuance: English says 'Examination response', while Danish says 'Svar ved undersøgelse' ('Answers during examination'). Translated as 'பரிசோதனைப் பதில்கள்' to reflect recorded patient responses in the log section heading."
+        },
+        "decision": "accept",
+        "rationale": "Canonical English meaning retained; the Danish nuance or key name does not change the displayed source concept.",
+        "finalDisplayedText": "பரிசோதனைப் பதில்கள்",
+        "residualNote": null
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 0,
+        "entryId": "general_001",
+        "originalIssue": {
+          "entryId": "general_001",
+          "type": "source_discrepancy",
+          "explanation": "Minor EN/DA nuance: English uses 'feel unwell', while Danish uses 'Føler du dig syg' ('feel sick/ill'). Translated canonically from English ('உங்களுக்கு உடல்நலம் சரியில்லாமல் இருக்கிறதா?')."
+        },
+        "decision": "accept",
+        "rationale": "Canonical English meaning retained; the Danish nuance or key name does not change the displayed source concept.",
+        "finalDisplayedText": "உங்களுக்கு உடல்நலம் சரியில்லாமல் இருக்கிறதா?",
+        "residualNote": null
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 1,
+        "entryId": "pain_023",
+        "originalIssue": {
+          "entryId": "pain_023",
+          "type": "source_discrepancy",
+          "explanation": "Minor EN/DA nuance: English says 'sharp or stabbing', while Danish says 'stikkende' ('stabbing/pricking'). Translated canonically from English ('கூர்மையாகவோ குத்துவது போலவோ')."
+        },
+        "decision": "accept",
+        "rationale": "Canonical English meaning retained; the Danish nuance or key name does not change the displayed source concept.",
+        "finalDisplayedText": "வலி கூர்மையாகவோ குத்துவது போலவோ உள்ளதா?",
+        "residualNote": null
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 0,
+        "entryId": "heart_013",
+        "originalIssue": {
+          "entryId": "heart_013",
+          "type": "terminology_note",
+          "explanation": "Uses the widely understood clinical loanword 'பேஸ்மேக்கர்' for 'pacemaker' to stay distinct from an implanted defibrillator."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete term in context; it preserves the intended concept and remains an unvalidated AI wording choice.",
+        "finalDisplayedText": "உங்களுக்குப் பேஸ்மேக்கர் பொருத்தப்பட்டுள்ளதா?",
+        "residualNote": "Native-speaker and clinical review remain outstanding."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 1,
+        "entryId": "heart_014",
+        "originalIssue": {
+          "entryId": "heart_014",
+          "type": "terminology_note",
+          "explanation": "Unlike Danish ('indopereret hjertestarter'), Tamil lacks a universally recognized non-loanword equivalent for 'defibrillator'; translated using the clinical loanword 'டிஃபிபிரிலேட்டர்' ('உங்கள் உடலில் டிஃபிபிரிலேட்டர் பொருத்தப்பட்டுள்ளதா?')."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete term in context; it preserves the intended concept and remains an unvalidated AI wording choice.",
+        "finalDisplayedText": "உங்கள் உடலில் டிஃபிபிரிலேட்டர் பொருத்தப்பட்டுள்ளதா?",
+        "residualNote": "Native-speaker and clinical review remain outstanding."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 2,
+        "entryId": "heart_015",
+        "originalIssue": {
+          "entryId": "heart_015",
+          "type": "terminology_note",
+          "explanation": "Translated using the clinical loanword 'டிஃபிபிரிலேட்டர்' consistent with 'heart_014'."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete term in context; it preserves the intended concept and remains an unvalidated AI wording choice.",
+        "finalDisplayedText": "உங்கள் உடலில் பொருத்தப்பட்டுள்ள டிஃபிபிரிலேட்டர் அதிர்ச்சி கொடுத்ததா?",
+        "residualNote": "Native-speaker and clinical review remain outstanding."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 3,
+        "entryId": "lungs_014",
+        "originalIssue": {
+          "entryId": "lungs_014",
+          "type": "source_discrepancy",
+          "explanation": "Minor EN/DA difference: English spells out 'chronic obstructive pulmonary disease (COPD)', while Danish uses only the acronym 'KOL'. Translated canonically from English as 'நாள்பட்ட நுரையீரல் அடைப்பு நோய் (COPD)'."
+        },
+        "decision": "accept",
+        "rationale": "Canonical English meaning retained; the Danish nuance or key name does not change the displayed source concept.",
+        "finalDisplayedText": "உங்களுக்கு நாள்பட்ட நுரையீரல் அடைப்பு நோய் (COPD) இருப்பதாகக் கண்டறியப்பட்டுள்ளதா?",
+        "residualNote": null
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 0,
+        "entryId": "pregnancy_011",
+        "originalIssue": {
+          "entryId": "pregnancy_011",
+          "type": "terminology_note",
+          "explanation": "Translated 'contractions' as 'கருப்பைச் சுருக்கங்கள்' rather than 'பிரசவ வலி' ('labor pain') to preserve accuracy across both preterm and term contexts."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete term in context; it preserves the intended concept and remains an unvalidated AI wording choice.",
+        "finalDisplayedText": "உங்களுக்குக் கருப்பைச் சுருக்கங்கள் ஏற்படுகின்றனவா?",
+        "residualNote": "Native-speaker and clinical review remain outstanding."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 1,
+        "entryId": "back_010",
+        "originalIssue": {
+          "entryId": "back_010",
+          "type": "terminology_note",
+          "explanation": "Translated 'slipped disc' using the standard anatomical Tamil phrase 'முதுகுத்தண்டு வட்டு நழுவல்'; some patients may be more familiar with the loanword 'டிஸ்க்' ('disc')."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete term in context; it preserves the intended concept and remains an unvalidated AI wording choice.",
+        "finalDisplayedText": "இதற்கு முன்பு உங்களுக்கு முதுகுத்தண்டு வட்டு நழுவல் ஏற்பட்டிருக்கிறதா?",
+        "residualNote": "Native-speaker and clinical review remain outstanding."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 2,
+        "entryId": "allergy_004",
+        "originalIssue": {
+          "entryId": "allergy_004",
+          "type": "source_discrepancy",
+          "explanation": "EN/DA naming difference: English uses 'aspirin', while Danish uses the generic chemical name 'acetylsalicylsyre'. Translated canonically from English ('ஆஸ்பிரின்')."
+        },
+        "decision": "accept",
+        "rationale": "Canonical English meaning retained; the Danish nuance or key name does not change the displayed source concept.",
+        "finalDisplayedText": "உங்களுக்கு ஆஸ்பிரின் மருந்துக்கு ஒவ்வாமை உள்ளதா?",
+        "residualNote": null
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 0,
+        "entryId": "allergy_010",
+        "originalIssue": {
+          "entryId": "allergy_010",
+          "type": "terminology_note",
+          "explanation": "Translated 'adrenaline auto-injector' as 'அட்ரினலின் தானியங்கி ஊசி' (Tamil for adrenaline auto-injector); patients may also recognize brand/colloquial terms such as 'அட்ரினலின் பேனா' or 'EpiPen'."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete term in context; it preserves the intended concept and remains an unvalidated AI wording choice.",
+        "finalDisplayedText": "ஒவ்வாமை எதிர்வினைகளுக்கான அட்ரினலின் தானியங்கி ஊசி உங்களிடம் உள்ளதா?",
+        "residualNote": "Native-speaker and clinical review remain outstanding."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 1,
+        "entryId": "medication_004",
+        "originalIssue": {
+          "entryId": "medication_004",
+          "type": "source_discrepancy",
+          "explanation": "Minor EN/DA difference: English specifies 'medication to reduce blood clotting', while Danish uses 'blodfortyndende medicin' ('blood-thinning medicine'). Translated canonically from English ('இரத்தம் உறைவதைக் குறைக்கும் மருந்தை')."
+        },
+        "decision": "accept",
+        "rationale": "Canonical English meaning retained; the Danish nuance or key name does not change the displayed source concept.",
+        "finalDisplayedText": "இரத்தம் உறைவதைக் குறைக்கும் மருந்தை நீங்கள் எடுத்துக்கொள்கிறீர்களா?",
+        "residualNote": null
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 2,
+        "entryId": "medication_006",
+        "originalIssue": {
+          "entryId": "medication_006",
+          "type": "terminology_note",
+          "explanation": "Translated 'diabetes' as 'சர்க்கரை நோய்' (widely understood plain patient-facing Tamil) rather than the formal literary term 'நீரிழிவு நோய்'. Applied consistently across history_002–004."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete term in context; it preserves the intended concept and remains an unvalidated AI wording choice.",
+        "finalDisplayedText": "சர்க்கரை நோய்க்கான மாத்திரைகளை நீங்கள் எடுத்துக்கொள்கிறீர்களா?",
+        "residualNote": "Native-speaker and clinical review remain outstanding."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 3,
+        "entryId": "intake_008",
+        "originalIssue": {
+          "entryId": "intake_008",
+          "type": "terminology_ambiguity",
+          "explanation": "Translated 'fasting' as 'விரதம்'; in Tamil 'விரதம்' often carries a religious/voluntary fasting nuance, whereas medical fasting is frequently phrased as 'உணவு உண்ணாமல் இருப்பது'."
+        },
+        "decision": "correct",
+        "rationale": "Make abstaining from food explicit; do not restrict fasting to religious observance.",
+        "finalDisplayedText": "நீங்கள் உண்ணாமல் நோன்பு இருந்தீர்களா?",
+        "residualNote": "Native-speaker and clinical review remain outstanding."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 0,
+        "entryId": "trauma_011",
+        "originalIssue": {
+          "entryId": "trauma_011",
+          "type": "terminology_note",
+          "explanation": "Uses the widely understood loanword 'சீட் பெல்ட்' for 'seat belt' to ensure immediate patient comprehension."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete term in context; it preserves the intended concept and remains an unvalidated AI wording choice.",
+        "finalDisplayedText": "நீங்கள் சீட் பெல்ட் அணிந்திருந்தீர்களா?",
+        "residualNote": "Native-speaker and clinical review remain outstanding."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 1,
+        "entryId": "pediatric_021_nappy",
+        "originalIssue": {
+          "entryId": "pediatric_021_nappy",
+          "type": "terminology_note",
+          "explanation": "Uses the widely understood loanword 'டயபர்' ('diaper') for 'nappy', applied consistently in pediatric_022."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete term in context; it preserves the intended concept and remains an unvalidated AI wording choice.",
+        "finalDisplayedText": "குழந்தையின் டயபர் கடைசியாக எப்போது ஈரமாக இருந்தது?",
+        "residualNote": "Native-speaker and clinical review remain outstanding."
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 0,
+        "entryId": "witness_011",
+        "originalIssue": {
+          "entryId": "witness_011",
+          "type": "terminology_note",
+          "explanation": "Consistent with heart_014, uses the clinical loanword 'டிஃபிபிரிலேட்டர்' ('defibrillator') as Tamil lacks a single universally recognized non-loanword equivalent."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete term in context; it preserves the intended concept and remains an unvalidated AI wording choice.",
+        "finalDisplayedText": "யாராவது அந்த நபருக்கு டிஃபிபிரிலேட்டர் பயன்படுத்தினார்களா?",
+        "residualNote": "Native-speaker and clinical review remain outstanding."
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 1,
+        "entryId": "treatment_001",
+        "originalIssue": {
+          "entryId": "treatment_001",
+          "type": "terminology_note",
+          "explanation": "Uses 'இரத்த நாளம்' ('blood vessel') for 'vein' rather than colloquial 'நரம்பு' (which anatomically means 'nerve') to maintain anatomical accuracy while staying plain and clear."
+        },
+        "decision": "correct",
+        "rationale": "Preserve vein specifically rather than any blood vessel.",
+        "finalDisplayedText": "நான் ஒரு சிரையில் சிறிய பிளாஸ்டிக் கானுலாவைச் செலுத்த விரும்புகிறேன்.",
+        "residualNote": "Native-speaker and clinical review remain outstanding."
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 2,
+        "entryId": "transport_016",
+        "originalIssue": {
+          "entryId": "transport_016",
+          "type": "source_discrepancy",
+          "explanation": "Minor EN/DA difference: English says 'what happens next', while Danish says 'hvad der sker nu' ('what happens now'). Translated canonically from English ('அடுத்து என்ன நடக்கும்')."
+        },
+        "decision": "accept",
+        "rationale": "Canonical English meaning retained; the Danish nuance or key name does not change the displayed source concept.",
+        "finalDisplayedText": "அடுத்து என்ன நடக்கும் என்பதை நாங்கள் விளக்க வேண்டுமென விரும்புகிறீர்களா?",
+        "residualNote": null
+      }
+    ],
+    "residualUncertainty": [
+      "AI-only semantic review; native-speaker comprehension and clinical suitability remain unvalidated.",
+      "Generator status, source draft status and release gating remain unchanged."
+    ],
+    "displayDecisionDate": "2026-11-30",
+    "displayDecision": "Use reviewed wording without inline uncertainty markers; internal limitations retained."
+  },
+  "additionalCopy": {
+    "provider": "OpenAI",
+    "humanReviewed": false,
+    "clinicalValidation": false,
+    "date": "2026-11-28",
+    "keys": [
+      "aboutPurpose",
+      "aboutTranslations",
+      "noResults",
+      "introLanguage",
+      "introExplanation",
+      "introLanguageName"
+    ]
+  }
+}

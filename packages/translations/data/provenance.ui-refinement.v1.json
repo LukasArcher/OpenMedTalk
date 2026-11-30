@@ -1,0 +1,14 @@
+{
+  "version": "1.0.0-draft",
+  "date": "2026-11-27",
+  "provider": "OpenAI",
+  "model": "Codex; exact serving revision unavailable",
+  "status": "ai_generated",
+  "humanReviewed": false,
+  "clinicalValidation": false,
+  "sourceLocale": "en",
+  "sourceText": { "noResults": "No results" },
+  "locales": ["en", "da", "de", "pl", "ar", "bs", "ckb", "fa-IR", "prs", "ps", "ro", "ru", "so", "tr", "uk", "ur"],
+  "keys": ["noResults"],
+  "method": "Localized empty-search label authored after candidate import; not attributed to Gemini. Linguistic review pending."
+}

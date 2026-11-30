@@ -1,0 +1,585 @@
+{
+  "version": "1.0.0-draft",
+  "locale": "sk",
+  "status": "ai_generated",
+  "sourceHash": "b78a5847631a11e09b4651ea5300d7541b89a65fce37a964e22419c6756b3467",
+  "translatedSourceHash": "19438fbaedc1b64005046613c87317e5e1afbabb19777ea02242fcf99b81ca2e",
+  "humanReviewed": false,
+  "clinicalValidation": false,
+  "batches": [
+    {
+      "batchId": "00-shared-01",
+      "candidateSha256": "2683e1a494f9208cb1a85431e8a0cb5ac5d4e04ce9cf1edc363ea004133b5bc3",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Slovak (Slovenčina), Latin script, clear and respectful polite patient-facing register (formal vykanie for patient instructions/questions; 1st-person singular elliptical forms for patient response buttons \"Neviem\"/\"Nerozumiem\"; neutral infinitive/nominal forms for UI controls).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "patient:/responseTypes/body/regions/2/label",
+          "type": "source_discrepancy",
+          "explanation": "Source nuance: EN is \"Neck\" while DA is \"Hals/nakke\" (front of neck / nape). Translated as Slovak \"Krk\", which encompasses the entire neck."
+        },
+        {
+          "entryId": "ui:system",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: EN is \"System\" while DA is \"Følg system\" (\"Follow system\"). Translated following canonical EN in adjectival form (\"Systémový\") to align grammatically with \"Svetlý\" and \"Tmavý\"."
+        }
+      ]
+    },
+    {
+      "batchId": "00-shared-02",
+      "candidateSha256": "047c3ed5f23ded4eecc3aa4e52bd9144b0731fb88071361f40d4524b635c7122",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Slovak (Slovenčina), Latin script, clear and respectful polite patient-facing register (formal vykanie for patient instructions/questions; 1st-person singular elliptical forms for patient response buttons \"Neviem\"/\"Nerozumiem\"; neutral infinitive/nominal forms for UI controls).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "ui:merge",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: EN is \"Merge answers\" while DA is \"Tilføj svar\" (\"Add answers\"). Translated following canonical EN as \"Zlúčiť odpovede\"."
+        },
+        {
+          "entryId": "ui:importWarning",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: EN states \"Conflicting event IDs cannot be merged.\" while DA states \"Modstridende svar-id'er kan ikke flettes.\" (\"Conflicting answer IDs...\"). Translated following canonical EN (\"ID udalostí\")."
+        },
+        {
+          "entryId": "ui:transferError",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: EN states \"scan a different transfer\" while DA states \"scanne et andet forløb\" (\"scan a different session\"). Translated following canonical EN (\"iného prenosu\")."
+        },
+        {
+          "entryId": "navigation:general",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: EN is \"General symptoms\" while DA is \"Alment\" (\"General\"). Translated following canonical EN as \"Celkové príznaky\"."
+        },
+        {
+          "entryId": "navigation:urinary",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: EN is \"Urinary symptoms\" while DA is \"Urinveje\" (\"Urinary tract\"). Translated following canonical EN as \"Močové príznaky\"."
+        },
+        {
+          "entryId": "navigation:toxic",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy / ambiguity: EN is \"Substances\" (very general, while key is navigation:toxic) whereas DA is \"Rusmidler\" (\"Intoxicants\"). Translated literally from canonical EN as \"Látky\" without adding clinical narrowing."
+        },
+        {
+          "entryId": "navigation:safety",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: EN is \"Safety\" while DA is \"Tryghed\" (\"Reassurance / feeling safe\"). Translated following canonical EN as \"Bezpečnosť\"."
+        },
+        {
+          "entryId": "group:ABCDE.D",
+          "type": "source_discrepancy",
+          "explanation": "Source nuance: EN is \"D  Disability\" (ABCDE neurological status) while DA is \"D  Bevidsthed\" (\"Consciousness\"). Translated as \"D  Vedomie\" for clear patient comprehension matching DA and navigation:neuro."
+        }
+      ]
+    },
+    {
+      "batchId": "00-shared-03",
+      "candidateSha256": "9978838870a947b4f5d9b080a931d4c862222579a776a0f6f20b416a8e9dc7b8",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Slovak (Slovenčina), Latin script, clear and respectful polite patient-facing register (formal vykanie for patient instructions/questions; 1st-person singular elliptical forms for patient response buttons \"Neviem\"/\"Nerozumiem\"; neutral infinitive/nominal forms for UI controls).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "group:OPQRST.S",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: EN is \"S  Severity\" while DA is \"S  Intensitet\" (\"Intensity\"). Translated following canonical EN as \"S  Závažnosť\"."
+        },
+        {
+          "entryId": "group:OTHER.care_preferences",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: EN is \"Care preferences\" while DA is \"Ønsker til behandling\" (\"Wishes for treatment\"). Translated following canonical EN as \"Preferencie starostlivosti\"."
+        },
+        {
+          "entryId": "group:OTHER.safety",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: EN is \"Safety\" while DA is \"Tryghed\" (\"Reassurance / feeling safe\"). Translated following canonical EN as \"Bezpečnosť\", consistent with navigation:safety."
+        }
+      ]
+    },
+    {
+      "batchId": "01-clinical",
+      "candidateSha256": "d205b4f81e373407979dd226f4e4c0a69946956abf0424e5441812f006f74622",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Slovak (Slovenčina), Latin script, clear and respectful polite patient-facing register (formal vykanie for patient instructions/questions; 1st-person singular elliptical forms for patient response buttons \"Neviem\"/\"Nerozumiem\"; neutral infinitive/nominal forms for UI controls).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "general_001",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: EN is \"Do you feel unwell?\" while DA is \"Føler du dig syg?\" (\"Do you feel sick/ill?\"). Translated following canonical EN as \"Cítite sa zle?\"."
+        },
+        {
+          "entryId": "pain_023",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: EN is \"sharp or stabbing\" while DA is \"stikkende\" (\"stabbing\"). Translated following canonical EN as \"ostrá alebo bodavá\"."
+        }
+      ]
+    },
+    {
+      "batchId": "02-clinical",
+      "candidateSha256": "76460a1f5e0e9e7755807ec2d9694a6f4c51f8f4aa20cfcfc5ab69c1532c07c4",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Slovak (Slovenčina), Latin script, clear and respectful polite patient-facing register (formal vykanie for patient instructions/questions; 1st-person singular elliptical forms for patient response buttons \"Neviem\"/\"Nerozumiem\"; neutral infinitive/nominal forms for UI controls).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": []
+    },
+    {
+      "batchId": "03-clinical",
+      "candidateSha256": "b978c5a56060be12980c366be6923fa4b4364e0e064b0c453413c2ac6e372b93",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Slovak (Slovenčina), Latin script, clear and respectful polite patient-facing register (formal vykanie for patient instructions/questions; 1st-person singular elliptical forms for patient response buttons \"Neviem\"/\"Nerozumiem\"; neutral infinitive/nominal forms for UI controls).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "allergy_004",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: EN uses the common/brand name \"aspirin\" while DA uses the generic chemical name \"acetylsalicylsyre\". Translated following canonical EN as \"aspirín\"."
+        }
+      ]
+    },
+    {
+      "batchId": "04-clinical",
+      "candidateSha256": "89d357035b7e33be56b6f31dca317811ce5bbdf235f325545b143acbf2166a96",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Slovak (Slovenčina), Latin script, clear and respectful polite patient-facing register (formal vykanie for patient instructions/questions; 1st-person singular elliptical forms for patient response buttons \"Neviem\"/\"Nerozumiem\"; neutral infinitive/nominal forms for UI controls).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "trauma_008",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: EN uses \"since the injury\" while DA uses \"efter skaden\" (\"after the injury\"). Translated following canonical EN (\"od zranenia\")."
+        }
+      ]
+    },
+    {
+      "batchId": "05-clinical",
+      "candidateSha256": "1c9a81def165c2ef4c1619b3b3d0c87d6d7b333e5a223639925eb58df7741292",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Slovak (Slovenčina), Latin script, clear and respectful polite patient-facing register (formal vykanie for patient instructions/questions; 1st-person singular elliptical forms for patient response buttons \"Neviem\"/\"Nerozumiem\"; neutral infinitive/nominal forms for UI controls).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "toxic_005",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: EN specifies \"recreational drugs\" while DA uses broader \"rusmidler\" (\"intoxicants\"). Translated following canonical EN as \"rekreačné drogy\"."
+        }
+      ]
+    },
+    {
+      "batchId": "06-clinical",
+      "candidateSha256": "6bcebc46504197e89767339306149d2e90cc30eef8770469fef2bce42c8084df",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Slovak (Slovenčina), Latin script, clear and respectful polite patient-facing register (formal vykanie for patient instructions/questions; 1st-person singular elliptical forms for patient response buttons \"Neviem\"/\"Nerozumiem\"; neutral infinitive/nominal forms for UI controls).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "witness_008",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: EN uses \"since the event\" while DA uses \"efter hændelsen\" (\"after the event\"). Translated following canonical EN (\"od udalosti\")."
+        },
+        {
+          "entryId": "transport_016",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: EN uses \"what happens next\" while DA uses \"hvad der sker nu\" (\"what happens now\"). Translated following canonical EN (\"čo sa bude diať ďalej\")."
+        }
+      ]
+    }
+  ],
+  "aiReview": {
+    "reviewer": {
+      "provider": "OpenAI",
+      "humanReviewed": false,
+      "clinicalValidation": false
+    },
+    "scope": "Complete AI semantic entry and issue review; source/candidate provenance preserved. Independent human/clinical validation incomplete.",
+    "corrections": [
+      {
+        "locale": "sk",
+        "entryId": "group:ABCDE.D",
+        "before": "D  Vedomie",
+        "after": "D  Neurologický stav",
+        "reasons": [
+          "Final AI semantic review; see review-sk.json for rationale."
+        ]
+      },
+      {
+        "locale": "sk",
+        "entryId": "neuro_020",
+        "before": "Mali ste dnes záchvat kŕčov?",
+        "after": "Mali ste dnes epileptický záchvat?",
+        "reasons": [
+          "Final AI semantic review; see review-sk.json for rationale."
+        ]
+      },
+      {
+        "locale": "sk",
+        "entryId": "pediatric_014",
+        "before": "Malo dieťa záchvat kŕčov?",
+        "after": "Malo dieťa epileptický záchvat?",
+        "reasons": [
+          "Final AI semantic review; see review-sk.json for rationale."
+        ]
+      }
+    ],
+    "issueDecisions": [
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 0,
+        "entryId": "patient:/responseTypes/body/regions/2/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/body/regions/2/label",
+          "type": "source_discrepancy",
+          "explanation": "Source nuance: EN is \"Neck\" while DA is \"Hals/nakke\" (front of neck / nape). Translated as Slovak \"Krk\", which encompasses the entire neck."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Krk",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 1,
+        "entryId": "ui:system",
+        "originalIssue": {
+          "entryId": "ui:system",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: EN is \"System\" while DA is \"Følg system\" (\"Follow system\"). Translated following canonical EN in adjectival form (\"Systémový\") to align grammatically with \"Svetlý\" and \"Tmavý\"."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Systémový",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 0,
+        "entryId": "ui:merge",
+        "originalIssue": {
+          "entryId": "ui:merge",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: EN is \"Merge answers\" while DA is \"Tilføj svar\" (\"Add answers\"). Translated following canonical EN as \"Zlúčiť odpovede\"."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Zlúčiť odpovede",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 1,
+        "entryId": "ui:importWarning",
+        "originalIssue": {
+          "entryId": "ui:importWarning",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: EN states \"Conflicting event IDs cannot be merged.\" while DA states \"Modstridende svar-id'er kan ikke flettes.\" (\"Conflicting answer IDs...\"). Translated following canonical EN (\"ID udalostí\")."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Overte, že sa tieto odpovede týkajú toho istého pacienta. Nahradenie vymaže aktuálne odpovede. Konfliktné ID udalostí nie je možné zlúčiť.",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 2,
+        "entryId": "ui:transferError",
+        "originalIssue": {
+          "entryId": "ui:transferError",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: EN states \"scan a different transfer\" while DA states \"scanne et andet forløb\" (\"scan a different session\"). Translated following canonical EN (\"iného prenosu\")."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Prenos bol odmietnutý. Skontrolujte verziu, časti a hodnoty; resetujte na naskenovanie iného prenosu.",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 3,
+        "entryId": "navigation:general",
+        "originalIssue": {
+          "entryId": "navigation:general",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: EN is \"General symptoms\" while DA is \"Alment\" (\"General\"). Translated following canonical EN as \"Celkové príznaky\"."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Celkové príznaky",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 4,
+        "entryId": "navigation:urinary",
+        "originalIssue": {
+          "entryId": "navigation:urinary",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: EN is \"Urinary symptoms\" while DA is \"Urinveje\" (\"Urinary tract\"). Translated following canonical EN as \"Močové príznaky\"."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Močové príznaky",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 5,
+        "entryId": "navigation:toxic",
+        "originalIssue": {
+          "entryId": "navigation:toxic",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy / ambiguity: EN is \"Substances\" (very general, while key is navigation:toxic) whereas DA is \"Rusmidler\" (\"Intoxicants\"). Translated literally from canonical EN as \"Látky\" without adding clinical narrowing."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Látky",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 6,
+        "entryId": "navigation:safety",
+        "originalIssue": {
+          "entryId": "navigation:safety",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: EN is \"Safety\" while DA is \"Tryghed\" (\"Reassurance / feeling safe\"). Translated following canonical EN as \"Bezpečnosť\"."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Bezpečnosť",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 7,
+        "entryId": "group:ABCDE.D",
+        "originalIssue": {
+          "entryId": "group:ABCDE.D",
+          "type": "source_discrepancy",
+          "explanation": "Source nuance: EN is \"D  Disability\" (ABCDE neurological status) while DA is \"D  Bevidsthed\" (\"Consciousness\"). Translated as \"D  Vedomie\" for clear patient comprehension matching DA and navigation:neuro."
+        },
+        "decision": "revise",
+        "rationale": "Preserve ABCDE neurological status rather than consciousness alone.",
+        "finalDisplayedText": "D  Neurologický stav",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 0,
+        "entryId": "group:OPQRST.S",
+        "originalIssue": {
+          "entryId": "group:OPQRST.S",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: EN is \"S  Severity\" while DA is \"S  Intensitet\" (\"Intensity\"). Translated following canonical EN as \"S  Závažnosť\"."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "S  Závažnosť",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 1,
+        "entryId": "group:OTHER.care_preferences",
+        "originalIssue": {
+          "entryId": "group:OTHER.care_preferences",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: EN is \"Care preferences\" while DA is \"Ønsker til behandling\" (\"Wishes for treatment\"). Translated following canonical EN as \"Preferencie starostlivosti\"."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Preferencie starostlivosti",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 2,
+        "entryId": "group:OTHER.safety",
+        "originalIssue": {
+          "entryId": "group:OTHER.safety",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: EN is \"Safety\" while DA is \"Tryghed\" (\"Reassurance / feeling safe\"). Translated following canonical EN as \"Bezpečnosť\", consistent with navigation:safety."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Bezpečnosť",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 0,
+        "entryId": "general_001",
+        "originalIssue": {
+          "entryId": "general_001",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: EN is \"Do you feel unwell?\" while DA is \"Føler du dig syg?\" (\"Do you feel sick/ill?\"). Translated following canonical EN as \"Cítite sa zle?\"."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Cítite sa zle?",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 1,
+        "entryId": "pain_023",
+        "originalIssue": {
+          "entryId": "pain_023",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: EN is \"sharp or stabbing\" while DA is \"stikkende\" (\"stabbing\"). Translated following canonical EN as \"ostrá alebo bodavá\"."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Je bolesť ostrá alebo bodavá?",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 0,
+        "entryId": "allergy_004",
+        "originalIssue": {
+          "entryId": "allergy_004",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: EN uses the common/brand name \"aspirin\" while DA uses the generic chemical name \"acetylsalicylsyre\". Translated following canonical EN as \"aspirín\"."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Ste alergický/alergická na aspirín?",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 0,
+        "entryId": "trauma_008",
+        "originalIssue": {
+          "entryId": "trauma_008",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: EN uses \"since the injury\" while DA uses \"efter skaden\" (\"after the injury\"). Translated following canonical EN (\"od zranenia\")."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Zvracali ste od zranenia?",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 0,
+        "entryId": "toxic_005",
+        "originalIssue": {
+          "entryId": "toxic_005",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: EN specifies \"recreational drugs\" while DA uses broader \"rusmidler\" (\"intoxicants\"). Translated following canonical EN as \"rekreačné drogy\"."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Užili ste dnes rekreačné drogy?",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 0,
+        "entryId": "witness_008",
+        "originalIssue": {
+          "entryId": "witness_008",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: EN uses \"since the event\" while DA uses \"efter hændelsen\" (\"after the event\"). Translated following canonical EN (\"od udalosti\")."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Bola táto osoba od udalosti zmätená?",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 1,
+        "entryId": "transport_016",
+        "originalIssue": {
+          "entryId": "transport_016",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: EN uses \"what happens next\" while DA uses \"hvad der sker nu\" (\"what happens now\"). Translated following canonical EN (\"čo sa bude diať ďalej\")."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Chceli by ste, aby sme vám vysvetlili, čo sa bude diať ďalej?",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      }
+    ],
+    "residualUncertainty": [
+      "AI-only wording review; independent native-language and clinical validation remain incomplete.",
+      "Seizure wording describes the seizure event, including nonconvulsive events; it does not establish a diagnosis of epilepsy.",
+      "Source clinical-release status and generator provenance remain unchanged."
+    ],
+    "displayDecisionDate": "2026-11-30",
+    "displayDecision": "Use reviewed wording without inline uncertainty markers; internal limitations retained."
+  },
+  "additionalCopy": {
+    "provider": "OpenAI",
+    "humanReviewed": false,
+    "clinicalValidation": false,
+    "date": "2026-11-28",
+    "keys": [
+      "aboutPurpose",
+      "aboutTranslations",
+      "noResults",
+      "introLanguage",
+      "introExplanation",
+      "introLanguageName"
+    ]
+  }
+}

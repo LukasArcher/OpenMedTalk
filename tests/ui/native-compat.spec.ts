@@ -1,3 +1,4 @@
+import { completeIntroduction } from './introduction-helper';
 import { test, expect } from '@playwright/test';
 
 test('setup and language navigation work without Intl.DisplayNames, as on Hermes', async ({
@@ -20,6 +21,7 @@ test('setup and language navigation work without Intl.DisplayNames, as on Hermes
   await page.getByRole('button', { name: 'Done', exact: true }).click();
   await page.getByRole('textbox', { name: 'Search', exact: true }).fill('German');
   await page.getByRole('button', { name: 'German — Deutsch', exact: true }).last().click();
+  await completeIntroduction(page, 'de');
   await expect(
     page.getByRole('button', { name: 'Patient language: German', exact: true }),
   ).toBeVisible();

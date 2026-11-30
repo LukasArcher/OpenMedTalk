@@ -4,7 +4,7 @@ import { availableLocales } from '../../../../packages/translations/locales';
 import { languageName } from '../../../../packages/translations/language-names';
 import type { Locale } from '../../../../packages/schema/types';
 import { useApp } from '../state/app-state';
-import { Button, Field, Label, Notice, Page, Stack } from '../components/ui';
+import { Button, Field, Label, Notice, Page, Stack, IconButton } from '../components/ui';
 import { LanguageList } from '../components/language-list';
 export default function Picker() {
   const { ready, settings, t, session, selectLanguage, storageError } = useApp();
@@ -15,18 +15,13 @@ export default function Picker() {
   if (!settings.setupDone) return <Redirect href="/setup" />;
   const choose = (id: Locale) => {
     selectLanguage(id);
-    router.push('/categories');
+    router.push('/introduction');
   };
   const ids = availableLocales
     .filter(
       (l) =>
         (!region || l.regions.includes(region)) &&
-        [
-          l.name,
-          l.autonym,
-          ...l.countries,
-          languageName(l.id, settings.uiLocale),
-        ]
+        [l.name, l.autonym, ...l.countries, languageName(l.id, settings.uiLocale)]
           .join(' ')
           .toLocaleLowerCase()
           .includes(query.toLocaleLowerCase()),
@@ -37,14 +32,13 @@ export default function Picker() {
       title={t.patientLanguage}
       back={false}
       actions={
-        <Button
+        <IconButton
           label={t.settings}
           icon="settings-outline"
           onPress={() => router.push('/settings')}
         />
       }
     >
-      <Notice text={t.draft} />
       {storageError && <Notice text={t.storageError} />}
       <Field
         accessibilityLabel={t.search}
@@ -83,6 +77,7 @@ export default function Picker() {
           ))}
         </Stack>
       )}
+      <Button label={t.worldMap} icon="map-outline" onPress={() => router.push('/map')} />
       <Button label={t.scanQr} icon="scan-outline" onPress={() => router.push('/transfer')} />
     </Page>
   );

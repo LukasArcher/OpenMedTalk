@@ -87,5 +87,10 @@
   "Asia": "Asia",
   "Americas": "Americas",
   "Oceania": "Oceania",
-  "bodyRegions": "Body regions"
+  "bodyRegions": "Body regions",
+  "aboutPurpose": "Fixed-phrase communication support for healthcare professionals and patients. Not a diagnostic or triage tool.",
+  "aboutTranslations": "The app contains AI-translated questions, answers and interface text. Independent linguistic review is incomplete, and translations may contain errors.",
+  "noResults": "No results",
+  "worldMap": "World map",
+  "countries": "Countries"
 }

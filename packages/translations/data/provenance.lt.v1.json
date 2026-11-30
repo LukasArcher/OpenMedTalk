@@ -1,0 +1,538 @@
+{
+  "version": "1.0.0-draft",
+  "locale": "lt",
+  "status": "ai_generated",
+  "sourceHash": "b78a5847631a11e09b4651ea5300d7541b89a65fce37a964e22419c6756b3467",
+  "translatedSourceHash": "19438fbaedc1b64005046613c87317e5e1afbabb19777ea02242fcf99b81ca2e",
+  "humanReviewed": false,
+  "clinicalValidation": false,
+  "batches": [
+    {
+      "batchId": "00-shared-01",
+      "candidateSha256": "b1645a085132e4d54c6c036c2410c07abd7cea07d563cebe8bc9608bf18fa862",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Lithuanian (Lietuvių), Latin script (LTR); clear, respectful, polite patient-facing register (formal \"Jūs\" for second-person address, standard plain-language anatomical terms and concise functional UI labels).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": []
+    },
+    {
+      "batchId": "00-shared-02",
+      "candidateSha256": "342179ab544b192c04d652d893f86c06590366869296c30e02e26d26fc30d54c",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Lithuanian (Lietuvių), Latin script (LTR); clear, respectful, polite patient-facing register (formal \"Jūs\" for second-person address, standard plain-language anatomical terms and concise functional UI labels).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "ui:merge",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: English says 'Merge answers' whereas Danish says 'Tilføj svar' ('Add answers'). Translated from canonical English ('Sujungti atsakymus') for consistency with ui:importWarning."
+        },
+        {
+          "entryId": "ui:importWarning",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: English refers to 'event IDs' whereas Danish refers to 'svar-id'er' ('answer IDs', matching ui:conflict). Translated from canonical English ('įvykių ID')."
+        },
+        {
+          "entryId": "navigation:toxic",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English 'Substances' is broad, whereas Danish 'Rusmidler' specifically means intoxicants/substances of abuse. Translated literally from English as 'Medžiagos', which can be broad as a standalone navigation label."
+        },
+        {
+          "entryId": "group:ABCDE.D",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy/clinical disambiguation: English uses the ABCDE mnemonic term 'Disability', whereas Danish uses 'Bevidsthed' ('Consciousness'). Translated as 'D  Neurologinė būklė' (neurological status) rather than literal 'Negalia' (chronic disability) to preserve clinical accuracy in the ABCDE context."
+        }
+      ]
+    },
+    {
+      "batchId": "00-shared-03",
+      "candidateSha256": "869983168c24079cdff79cbe030e4cac1eee400cf781226988f23cb67a260b62",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Lithuanian (Lietuvių), Latin script (LTR); clear, respectful, polite patient-facing register (formal \"Jūs\" for second-person address, standard plain-language anatomical terms and concise functional UI labels).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "group:OPQRST.S",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English uses 'Severity' while Danish uses 'Intensitet' ('Intensity'). Translated as 'S  Stiprumas', which fits symptom/pain severity in the OPQRST context."
+        },
+        {
+          "entryId": "group:OTHER.exam_response",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy/ambiguity: English says 'Examination response' (could refer to physical response or patient answers), whereas Danish says 'Svar ved undersøgelse' ('Answers during examination'). Translated as 'Atsakas apžiūros metu' to preserve the breadth of English 'response' in this log heading."
+        }
+      ]
+    },
+    {
+      "batchId": "01-clinical",
+      "candidateSha256": "3165009b140e647f484eb3f6782ed5b89275bf667f9668537c24bf01d69fe48a",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Lithuanian (Lietuvių), Latin script (LTR); clear, respectful, polite patient-facing register (formal \"Jūs\" for second-person address, standard plain-language anatomical terms and concise functional UI labels).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "general_001",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English asks 'Do you feel unwell?' while Danish asks 'Føler du dig syg?' ('Do you feel sick/ill?'). Translated from canonical English ('Ar blogai jaučiatės?')."
+        },
+        {
+          "entryId": "general_008",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English asks 'more than usual' while Danish asks 'usædvanligt meget' ('unusually much'). Translated from canonical English ('daugiau nei įprastai')."
+        },
+        {
+          "entryId": "pain_023",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: English includes 'sharp or stabbing' whereas Danish includes only 'stikkende' ('stabbing'). Translated both descriptors from canonical English ('aštrus ar duriantis')."
+        }
+      ]
+    },
+    {
+      "batchId": "02-clinical",
+      "candidateSha256": "c8336b4cee7127a02e362d6a0dba0a896aeda322376e8fc704da24809097f1ee",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Lithuanian (Lietuvių), Latin script (LTR); clear, respectful, polite patient-facing register (formal \"Jūs\" for second-person address, standard plain-language anatomical terms and concise functional UI labels).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "lungs_014",
+          "type": "source_discrepancy",
+          "explanation": "Minor source difference: English gives the full name and abbreviation 'chronic obstructive pulmonary disease (COPD)' while Danish uses only 'KOL'. Translated from canonical English with the standard Lithuanian name and abbreviation 'lėtinė obstrukcinė plaučių liga (LOPL)'."
+        },
+        {
+          "entryId": "abdomen_018",
+          "type": "ambiguity_or_clarification",
+          "explanation": "Linguistic disambiguation: A literal translation of 'keep fluids down' without specifying 'skrandyje' ('in the stomach') could be confused with urinary continence in Lithuanian; translated as 'Ar pavyko išlaikyti skysčius skrandyje?' to preserve the exact gastrointestinal meaning."
+        }
+      ]
+    },
+    {
+      "batchId": "03-clinical",
+      "candidateSha256": "9032b37e54de6cd39682a82ae294e16b45af065d10f3ccefd084ec0edaa00219",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Lithuanian (Lietuvių), Latin script (LTR); clear, respectful, polite patient-facing register (formal \"Jūs\" for second-person address, standard plain-language anatomical terms and concise functional UI labels).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "allergy_004",
+          "type": "source_discrepancy",
+          "explanation": "Minor source difference: English uses the common name 'aspirin' whereas Danish uses the generic chemical name 'acetylsalicylsyre'. Translated from canonical English as 'aspirinui', which is widely understood by Lithuanian patients."
+        }
+      ]
+    },
+    {
+      "batchId": "04-clinical",
+      "candidateSha256": "3b5a58c4f2d4879994fc8d821f7ed0415761090b1dd64324a73822410c99430d",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Lithuanian (Lietuvių), Latin script (LTR); clear, respectful, polite patient-facing register (formal \"Jūs\" for second-person address, standard plain-language anatomical terms and concise functional UI labels).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "intake_008",
+          "type": "ambiguity_or_clarification",
+          "explanation": "Linguistic nuance: English 'fasting' / Danish 'fastet' covers both clinical/general fasting and religious fasting; Lithuanian distinguishes 'badauti' (general/clinical fasting) from 'pasninkauti' (religious fasting). Translated as 'Ar badavote?', which is standard in clinical contexts."
+        },
+        {
+          "entryId": "trauma_001",
+          "type": "ambiguity_or_clarification",
+          "explanation": "Linguistic nuance: Lithuanian distinguishes falling on a level surface ('pargriūti') from falling from an elevation ('nukristi'). Translated using 'Ar kritote?' to encompass both types of falls neutrally."
+        }
+      ]
+    },
+    {
+      "batchId": "05-clinical",
+      "candidateSha256": "9cc9a8e9f2e5fe8f7c2db123ca7922cdd68ce57e6632686eca710819bf9e0213",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Lithuanian (Lietuvių), Latin script (LTR); clear, respectful, polite patient-facing register (formal \"Jūs\" for second-person address, standard plain-language anatomical terms and concise functional UI labels).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "toxic_005",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English specifies 'recreational drugs' whereas Danish uses 'rusmidler' ('intoxicants'). Translated as 'svaigiųjų medžiagų' ('intoxicating substances'), which is neutral and covers recreational/intoxicating drugs in patient-facing Lithuanian."
+        },
+        {
+          "entryId": "pediatric_003",
+          "type": "ambiguity_or_clarification",
+          "explanation": "Linguistic adaptation for unit compatibility: Translated as 'Koks yra vaiko amžius?' ('What is the child's age?') rather than 'Kiek metų...' ('How many years...') because responseType 'age' includes days, weeks, months, and years."
+        }
+      ]
+    },
+    {
+      "batchId": "06-clinical",
+      "candidateSha256": "8354e851d373625ba5649a414bc68aa186e2803dab67e9efebb20f7794a48079",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Lithuanian (Lietuvių), Latin script (LTR); clear, respectful, polite patient-facing register (formal \"Jūs\" for second-person address, standard plain-language anatomical terms and concise functional UI labels).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": []
+    }
+  ],
+  "aiReview": {
+    "reviewer": {
+      "provider": "OpenAI",
+      "humanReviewed": false,
+      "clinicalValidation": false
+    },
+    "scope": "Complete AI semantic entry and issue review; source/candidate provenance preserved. Independent human/clinical validation incomplete.",
+    "corrections": [
+      {
+        "locale": "lt",
+        "entryId": "heart_005",
+        "before": "Ar anksčiau esate jautę širdies plakimą?",
+        "after": "Ar anksčiau esate jautę stiprų ar neįprastą širdies plakimą?",
+        "reasons": [
+          "Final AI semantic review; see review-lt.json for rationale."
+        ]
+      },
+      {
+        "locale": "lt",
+        "entryId": "neuro_020",
+        "before": "Ar šiandien patyrėte traukulių priepuolį?",
+        "after": "Ar šiandien patyrėte epilepsijos priepuolį?",
+        "reasons": [
+          "Final AI semantic review; see review-lt.json for rationale."
+        ]
+      },
+      {
+        "locale": "lt",
+        "entryId": "pediatric_014",
+        "before": "Ar vaikui buvo traukulių?",
+        "after": "Ar vaikui buvo epilepsijos priepuolis?",
+        "reasons": [
+          "Final AI semantic review; see review-lt.json for rationale."
+        ]
+      }
+    ],
+    "issueDecisions": [
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 0,
+        "entryId": "ui:merge",
+        "originalIssue": {
+          "entryId": "ui:merge",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: English says 'Merge answers' whereas Danish says 'Tilføj svar' ('Add answers'). Translated from canonical English ('Sujungti atsakymus') for consistency with ui:importWarning."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "Sujungti atsakymus",
+        "literalDisplay": "Sujungti atsakymus",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 1,
+        "entryId": "ui:importWarning",
+        "originalIssue": {
+          "entryId": "ui:importWarning",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: English refers to 'event IDs' whereas Danish refers to 'svar-id'er' ('answer IDs', matching ui:conflict). Translated from canonical English ('įvykių ID')."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "Patikrinkite, ar šie atsakymai yra to paties paciento. Pakeitimas išvalo dabartinius atsakymus. Nesuderinamų įvykių ID sujungti negalima.",
+        "literalDisplay": "Patikrinkite, ar šie atsakymai yra to paties paciento. Pakeitimas išvalo dabartinius atsakymus. Nesuderinamų įvykių ID sujungti negalima.",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 2,
+        "entryId": "navigation:toxic",
+        "originalIssue": {
+          "entryId": "navigation:toxic",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English 'Substances' is broad, whereas Danish 'Rusmidler' specifically means intoxicants/substances of abuse. Translated literally from English as 'Medžiagos', which can be broad as a standalone navigation label."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "Medžiagos",
+        "literalDisplay": "Medžiagos",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 3,
+        "entryId": "group:ABCDE.D",
+        "originalIssue": {
+          "entryId": "group:ABCDE.D",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy/clinical disambiguation: English uses the ABCDE mnemonic term 'Disability', whereas Danish uses 'Bevidsthed' ('Consciousness'). Translated as 'D  Neurologinė būklė' (neurological status) rather than literal 'Negalia' (chronic disability) to preserve clinical accuracy in the ABCDE context."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "D  Neurologinė būklė",
+        "literalDisplay": "D  Neurologinė būklė",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 0,
+        "entryId": "group:OPQRST.S",
+        "originalIssue": {
+          "entryId": "group:OPQRST.S",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English uses 'Severity' while Danish uses 'Intensitet' ('Intensity'). Translated as 'S  Stiprumas', which fits symptom/pain severity in the OPQRST context."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "S  Stiprumas",
+        "literalDisplay": "S  Stiprumas",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 1,
+        "entryId": "group:OTHER.exam_response",
+        "originalIssue": {
+          "entryId": "group:OTHER.exam_response",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy/ambiguity: English says 'Examination response' (could refer to physical response or patient answers), whereas Danish says 'Svar ved undersøgelse' ('Answers during examination'). Translated as 'Atsakas apžiūros metu' to preserve the breadth of English 'response' in this log heading."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "Atsakas apžiūros metu",
+        "literalDisplay": "Atsakas apžiūros metu",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 0,
+        "entryId": "general_001",
+        "originalIssue": {
+          "entryId": "general_001",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English asks 'Do you feel unwell?' while Danish asks 'Føler du dig syg?' ('Do you feel sick/ill?'). Translated from canonical English ('Ar blogai jaučiatės?')."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "Ar blogai jaučiatės?",
+        "literalDisplay": "Ar blogai jaučiatės?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 1,
+        "entryId": "general_008",
+        "originalIssue": {
+          "entryId": "general_008",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English asks 'more than usual' while Danish asks 'usædvanligt meget' ('unusually much'). Translated from canonical English ('daugiau nei įprastai')."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "Ar prakaitavote daugiau nei įprastai?",
+        "literalDisplay": "Ar prakaitavote daugiau nei įprastai?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 2,
+        "entryId": "pain_023",
+        "originalIssue": {
+          "entryId": "pain_023",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: English includes 'sharp or stabbing' whereas Danish includes only 'stikkende' ('stabbing'). Translated both descriptors from canonical English ('aštrus ar duriantis')."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "Ar skausmas yra aštrus ar duriantis?",
+        "literalDisplay": "Ar skausmas yra aštrus ar duriantis?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 0,
+        "entryId": "lungs_014",
+        "originalIssue": {
+          "entryId": "lungs_014",
+          "type": "source_discrepancy",
+          "explanation": "Minor source difference: English gives the full name and abbreviation 'chronic obstructive pulmonary disease (COPD)' while Danish uses only 'KOL'. Translated from canonical English with the standard Lithuanian name and abbreviation 'lėtinė obstrukcinė plaučių liga (LOPL)'."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "Ar Jums diagnozuota lėtinė obstrukcinė plaučių liga (LOPL)?",
+        "literalDisplay": "Ar Jums diagnozuota lėtinė obstrukcinė plaučių liga (LOPL)?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 1,
+        "entryId": "abdomen_018",
+        "originalIssue": {
+          "entryId": "abdomen_018",
+          "type": "ambiguity_or_clarification",
+          "explanation": "Linguistic disambiguation: A literal translation of 'keep fluids down' without specifying 'skrandyje' ('in the stomach') could be confused with urinary continence in Lithuanian; translated as 'Ar pavyko išlaikyti skysčius skrandyje?' to preserve the exact gastrointestinal meaning."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: the reported grammatical or linguistic adaptation is acceptable for this context; no uncertainty is added to the patient text.",
+        "reason": "Retain the concrete wording: the reported grammatical or linguistic adaptation is acceptable for this context; no uncertainty is added to the patient text.",
+        "finalDisplayedText": "Ar pavyko išlaikyti skysčius skrandyje?",
+        "literalDisplay": "Ar pavyko išlaikyti skysčius skrandyje?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 0,
+        "entryId": "allergy_004",
+        "originalIssue": {
+          "entryId": "allergy_004",
+          "type": "source_discrepancy",
+          "explanation": "Minor source difference: English uses the common name 'aspirin' whereas Danish uses the generic chemical name 'acetylsalicylsyre'. Translated from canonical English as 'aspirinui', which is widely understood by Lithuanian patients."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "Ar esate alergiški aspirinui?",
+        "literalDisplay": "Ar esate alergiški aspirinui?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 0,
+        "entryId": "intake_008",
+        "originalIssue": {
+          "entryId": "intake_008",
+          "type": "ambiguity_or_clarification",
+          "explanation": "Linguistic nuance: English 'fasting' / Danish 'fastet' covers both clinical/general fasting and religious fasting; Lithuanian distinguishes 'badauti' (general/clinical fasting) from 'pasninkauti' (religious fasting). Translated as 'Ar badavote?', which is standard in clinical contexts."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: the reported grammatical or linguistic adaptation is acceptable for this context; no uncertainty is added to the patient text.",
+        "reason": "Retain the concrete wording: the reported grammatical or linguistic adaptation is acceptable for this context; no uncertainty is added to the patient text.",
+        "finalDisplayedText": "Ar badavote?",
+        "literalDisplay": "Ar badavote?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 1,
+        "entryId": "trauma_001",
+        "originalIssue": {
+          "entryId": "trauma_001",
+          "type": "ambiguity_or_clarification",
+          "explanation": "Linguistic nuance: Lithuanian distinguishes falling on a level surface ('pargriūti') from falling from an elevation ('nukristi'). Translated using 'Ar kritote?' to encompass both types of falls neutrally."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: the reported grammatical or linguistic adaptation is acceptable for this context; no uncertainty is added to the patient text.",
+        "reason": "Retain the concrete wording: the reported grammatical or linguistic adaptation is acceptable for this context; no uncertainty is added to the patient text.",
+        "finalDisplayedText": "Ar kritote?",
+        "literalDisplay": "Ar kritote?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 0,
+        "entryId": "toxic_005",
+        "originalIssue": {
+          "entryId": "toxic_005",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English specifies 'recreational drugs' whereas Danish uses 'rusmidler' ('intoxicants'). Translated as 'svaigiųjų medžiagų' ('intoxicating substances'), which is neutral and covers recreational/intoxicating drugs in patient-facing Lithuanian."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "Ar šiandien vartojote svaigiųjų medžiagų?",
+        "literalDisplay": "Ar šiandien vartojote svaigiųjų medžiagų?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 1,
+        "entryId": "pediatric_003",
+        "originalIssue": {
+          "entryId": "pediatric_003",
+          "type": "ambiguity_or_clarification",
+          "explanation": "Linguistic adaptation for unit compatibility: Translated as 'Koks yra vaiko amžius?' ('What is the child's age?') rather than 'Kiek metų...' ('How many years...') because responseType 'age' includes days, weeks, months, and years."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: the reported grammatical or linguistic adaptation is acceptable for this context; no uncertainty is added to the patient text.",
+        "reason": "Retain the concrete wording: the reported grammatical or linguistic adaptation is acceptable for this context; no uncertainty is added to the patient text.",
+        "finalDisplayedText": "Koks yra vaiko amžius?",
+        "literalDisplay": "Koks yra vaiko amžius?",
+        "residualNote": "Independent native-language review remains required."
+      }
+    ],
+    "residualUncertainty": [
+      "AI-only review; independent native-language and clinical validation remain incomplete. Seizure terms identify the event and do not assert an epilepsy diagnosis."
+    ],
+    "displayDecisionDate": "2026-11-30",
+    "displayDecision": "Use reviewed wording without inline uncertainty markers; internal limitations retained."
+  },
+  "additionalCopy": {
+    "provider": "OpenAI",
+    "humanReviewed": false,
+    "clinicalValidation": false,
+    "date": "2026-11-28",
+    "keys": [
+      "aboutPurpose",
+      "aboutTranslations",
+      "noResults",
+      "introLanguage",
+      "introExplanation",
+      "introLanguageName"
+    ]
+  }
+}

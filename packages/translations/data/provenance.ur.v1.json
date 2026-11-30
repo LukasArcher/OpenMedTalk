@@ -1,0 +1,644 @@
+{
+  "version": "1.0.0-draft",
+  "locale": "ur",
+  "status": "ai_generated",
+  "sourceHash": "b78a5847631a11e09b4651ea5300d7541b89a65fce37a964e22419c6756b3467",
+  "translatedSourceHash": "19438fbaedc1b64005046613c87317e5e1afbabb19777ea02242fcf99b81ca2e",
+  "humanReviewed": false,
+  "clinicalValidation": false,
+  "batches": [
+    {
+      "batchId": "00-shared-01",
+      "candidateSha256": "ab7ea242c688601256b8df56b3b546cc653c3f7994a790eb9748ee360f19e0cd",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Urdu (اردو) in Urdu Perso-Arabic script, plain patient-facing clinical language using polite/respectful register (آپ).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "patient:/responseTypes/body/regions/8/label",
+          "type": "terminology_note",
+          "explanation": "Translated 'Pelvis' using plain Urdu 'پیڑو', the standard patient-facing term for the pelvic region; in everyday speech some speakers overlap it with the lower abdomen, so clinical reviewers should confirm it remains clearly distinguished from 'پیٹ کا نچلا حصہ' on the body diagram."
+        },
+        {
+          "entryId": "patient:/responseTypes/body/regions/9/label",
+          "type": "terminology_note",
+          "explanation": "Translated 'Groin' descriptively as 'پیٹ اور ران کا جوڑ' ('junction of abdomen and thigh') to preserve plain, polite clinical Urdu, because single-word Urdu equivalents are either colloquial/impolite or obscure to patients."
+        },
+        {
+          "entryId": "ui:regions",
+          "type": "ambiguity",
+          "explanation": "Translated 'Regions' as 'علاقے' assuming geographic regions in the language selector context (adjacent to 'allLanguages'); if displayed for anatomical body regions instead, a more specific anatomical label may be preferable."
+        }
+      ]
+    },
+    {
+      "batchId": "00-shared-02",
+      "candidateSha256": "ce57bf258f76ad14189be51ac913f266804233ebafbb001698eec18418fee84b",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Urdu (اردو) in Urdu Perso-Arabic script, plain patient-facing clinical language using polite/respectful register (آپ).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "ui:importWarning",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: EN states 'event IDs' while DA states 'svar-id'er' ('answer IDs'). Translated following canonical EN as 'ایونٹ IDs'."
+        },
+        {
+          "entryId": "navigation:toxic",
+          "type": "source_discrepancy",
+          "explanation": "EN uses the broad term 'Substances' while DA uses 'Rusmidler' ('Intoxicants'). Translated as 'نشہ آور اشیا' ('intoxicating substances') to align with DA and clinical context; reviewers should confirm if broader wording is needed for non-intoxicating poisons/exposures."
+        },
+        {
+          "entryId": "group:ABCDE.D",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy between EN 'D  Disability' (ABCDE neurological status mnemonic) and DA 'D  Bevidsthed' ('Consciousness'). Translated as 'D  اعصابی حالت' ('Neurological status') to reflect clinical ABCDE meaning and avoid misleading literal 'معذوری' ('physical disability')."
+        },
+        {
+          "entryId": "group:ABCDE.E",
+          "type": "terminology_note",
+          "explanation": "The ABCDE heading 'Exposure' has no single concise Urdu word covering both physical exposure for inspection and environmental exposure; rendered using the clinical loanword 'E  ایکسپوژر' for clinician log clarity pending review."
+        }
+      ]
+    },
+    {
+      "batchId": "00-shared-03",
+      "candidateSha256": "4ece33d5741234b2a7eb0a61d6719ce2ab784df2f92881b6ad7a5bea7bbb7b06",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Urdu (اردو) in Urdu Perso-Arabic script, plain patient-facing clinical language using polite/respectful register (آپ).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": []
+    },
+    {
+      "batchId": "01-clinical",
+      "candidateSha256": "1307c6a590153d7c07e52b0babe4f5e3680c4c8abd78dbcce28749cb7ff69177",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Urdu (اردو) in Urdu Perso-Arabic script, plain patient-facing clinical language using polite/respectful register (آپ).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "general_001",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: EN uses 'unwell' while DA uses 'syg' ('sick'). Translated following canonical EN as 'کیا آپ کی طبیعت ناساز ہے؟'."
+        },
+        {
+          "entryId": "pain_023",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: EN asks 'sharp or stabbing' while DA asks only 'stikkende' ('stabbing'). Translated following canonical EN to preserve both 'sharp' and 'stabbing'."
+        }
+      ]
+    },
+    {
+      "batchId": "02-clinical",
+      "candidateSha256": "9ff08eb3ce34d29028fc602b7c63449a89feea6e9ca15f759c4e1f726547dcf9",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Urdu (اردو) in Urdu Perso-Arabic script, plain patient-facing clinical language using polite/respectful register (آپ).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "heart_010",
+          "type": "terminology_note",
+          "explanation": "Used the standard clinical loanword 'ہارٹ فیلئر' for 'heart failure' to avoid literal 'دل کی ناکامی' (which can be misread as cardiac arrest) or overly vague 'دل کی کمزوری'; clinical reviewers may verify lay comprehension."
+        },
+        {
+          "entryId": "neuro_020",
+          "type": "terminology_note",
+          "explanation": "Translated 'seizure' as 'جھٹکوں کا دورہ' (aligning with DA 'krampeanfald' / convulsive seizure) for lay clarity and to distinguish from cardiac or pain episodes ('دورہ'); note that non-convulsive seizures may not involve visible jerking."
+        }
+      ]
+    },
+    {
+      "batchId": "03-clinical",
+      "candidateSha256": "40c46fa60f1100b55f277a4d676c82cfb4f0047a73d0d40f94afd8a1bb5601dc",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Urdu (اردو) in Urdu Perso-Arabic script, plain patient-facing clinical language using polite/respectful register (آپ).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "skin_001",
+          "type": "terminology_note",
+          "explanation": "Translated 'rash' as plain Urdu 'جلد پر دانے' (skin eruptions/rash), the most widely understood patient-facing term; clinical reviewers should note it leans toward raised rashes, though flat red/purple spots are covered separately in skin_005_red and skin_005_purple."
+        },
+        {
+          "entryId": "allergy_004",
+          "type": "source_discrepancy",
+          "explanation": "Minor source naming difference: EN uses 'aspirin' while DA uses the generic chemical name 'acetylsalicylsyre'. Translated following canonical EN as 'اسپرین', which is the standard recognizable name for Urdu-speaking patients."
+        }
+      ]
+    },
+    {
+      "batchId": "04-clinical",
+      "candidateSha256": "f1ed723dfea3c3ef229ba0c1e69b025363a7c7bd92cd61fbd51dfa5986fb8eb1",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Urdu (اردو) in Urdu Perso-Arabic script, plain patient-facing clinical language using polite/respectful register (آپ).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "medication_004",
+          "type": "source_discrepancy",
+          "explanation": "Minor source wording difference: EN uses 'medication to reduce blood clotting' while DA uses 'blodfortyndende medicin' ('blood-thinning medicine'). Translated following canonical EN as 'خون جمنے کو کم کرنے والی دوا'."
+        },
+        {
+          "entryId": "intake_008",
+          "type": "terminology_note",
+          "explanation": "Urdu separates religious fasting ('روزہ') from non-religious or medical fasting ('فاقہ'). Translated as 'کیا آپ روزے یا فاقے سے رہے ہیں؟' to safely cover both contexts without missing clinically relevant fasting."
+        }
+      ]
+    },
+    {
+      "batchId": "05-clinical",
+      "candidateSha256": "736d7beb1b5a4f7a57f537eead9dc1970df320f7119603a9036171e53332a04b",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Urdu (اردو) in Urdu Perso-Arabic script, plain patient-facing clinical language using polite/respectful register (آپ).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "toxic_001",
+          "type": "terminology_note",
+          "explanation": "Used the neutral clinical term 'الکوحل' ('alcohol') across toxic_001–toxic_004_reduced to avoid social/religious stigma associated with 'شراب' and cover all alcoholic beverages; reviewers may verify lay comprehension across literacy levels."
+        },
+        {
+          "entryId": "psych_005_voices",
+          "type": "terminology_note",
+          "explanation": "Because Urdu 'آوازیں' covers both 'sounds' and 'voices', 'voices' was rendered explicitly as 'کسی کے بولنے کی ایسی آوازیں' ('voices of someone speaking') to preserve the clinical distinction from psych_005_sounds."
+        }
+      ]
+    },
+    {
+      "batchId": "06-clinical",
+      "candidateSha256": "706861b3f23f093439de8421d9fd4e5a44283560d3d91b98e046e8021129e443",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Urdu (اردو) in Urdu Perso-Arabic script, plain patient-facing clinical language using polite/respectful register (آپ).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "witness_010",
+          "type": "terminology_note",
+          "explanation": "Rendered 'CPR' as 'دل اور سانس کی بحالی (CPR)' (aligning with DA spelled-out 'hjertelungeredning' plus EN acronym 'CPR') so witnesses unfamiliar with the English acronym still understand this high-risk question."
+        },
+        {
+          "entryId": "exam_001",
+          "type": "register_note",
+          "explanation": "Urdu first-person singular verbs mark speaker gender ('چاہتا ہوں' masculine vs 'چاہتی ہوں' feminine). Used the standard unmarked Urdu default 'چاہتا ہوں' across exam_001–exam_010 and treatment_001–treatment_011 to preserve the exact singular 'I' vs plural 'We' distinction; reviewers may consider whether polite plural 'ہم ... چاہتے ہیں' is preferable for clinician gender neutrality."
+        },
+        {
+          "entryId": "treatment_010",
+          "type": "terminology_note",
+          "explanation": "Translated 'splint' using plain Urdu 'کھپچی'; clinical reviewers may check whether the English loanword 'سپلنٹ' is more widely recognized by patients in some regions."
+        }
+      ]
+    }
+  ],
+  "aiReview": {
+    "reviewer": {
+      "provider": "OpenAI",
+      "humanReviewed": false,
+      "clinicalValidation": false
+    },
+    "scope": "Complete AI semantic entry and issue review; source/candidate provenance preserved. Independent human/clinical validation incomplete.",
+    "corrections": [
+      {
+        "locale": "ur",
+        "entryId": "navigation:toxic",
+        "before": "نشہ آور اشیا",
+        "after": "مواد",
+        "reasons": [
+          "Final AI semantic review; see review-ur.json for rationale."
+        ]
+      },
+      {
+        "locale": "ur",
+        "entryId": "heart_005",
+        "before": "کیا آپ کو پہلے بھی دل کی تیز دھڑکن کی شکایت ہوئی ہے؟",
+        "after": "کیا آپ کو پہلے بھی دل کی دھڑکن غیر معمولی طور پر محسوس ہونے کی شکایت ہوئی ہے؟",
+        "reasons": [
+          "Final AI semantic review; see review-ur.json for rationale."
+        ]
+      },
+      {
+        "locale": "ur",
+        "entryId": "neuro_020",
+        "before": "کیا آپ کو آج جھٹکوں کا دورہ پڑا ہے؟",
+        "after": "کیا آپ کو آج سیژر (دورہ) پڑا ہے؟",
+        "reasons": [
+          "Final AI semantic review; see review-ur.json for rationale."
+        ]
+      },
+      {
+        "locale": "ur",
+        "entryId": "abdomen_010",
+        "before": "کیا آپ کی الٹی پسی ہوئی کافی جیسی نظر آئی ہے؟",
+        "after": "کیا آپ کی الٹی کافی کی بچی ہوئی تلچھٹ جیسی نظر آئی ہے؟",
+        "reasons": [
+          "Final AI semantic review; see review-ur.json for rationale."
+        ]
+      },
+      {
+        "locale": "ur",
+        "entryId": "pediatric_014",
+        "before": "کیا بچے کو جھٹکوں کا دورہ پڑا ہے؟",
+        "after": "کیا بچے کو سیژر (دورہ) پڑا ہے؟",
+        "reasons": [
+          "Final AI semantic review; see review-ur.json for rationale."
+        ]
+      }
+    ],
+    "issueDecisions": [
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 0,
+        "entryId": "patient:/responseTypes/body/regions/8/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/body/regions/8/label",
+          "type": "terminology_note",
+          "explanation": "Translated 'Pelvis' using plain Urdu 'پیڑو', the standard patient-facing term for the pelvic region; in everyday speech some speakers overlap it with the lower abdomen, so clinical reviewers should confirm it remains clearly distinguished from 'پیٹ کا نچلا حصہ' on the body diagram."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "پیڑو",
+        "finalDisplayedText": "پیڑو",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 1,
+        "entryId": "patient:/responseTypes/body/regions/9/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/body/regions/9/label",
+          "type": "terminology_note",
+          "explanation": "Translated 'Groin' descriptively as 'پیٹ اور ران کا جوڑ' ('junction of abdomen and thigh') to preserve plain, polite clinical Urdu, because single-word Urdu equivalents are either colloquial/impolite or obscure to patients."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "پیٹ اور ران کا جوڑ",
+        "finalDisplayedText": "پیٹ اور ران کا جوڑ",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 2,
+        "entryId": "ui:regions",
+        "originalIssue": {
+          "entryId": "ui:regions",
+          "type": "ambiguity",
+          "explanation": "Translated 'Regions' as 'علاقے' assuming geographic regions in the language selector context (adjacent to 'allLanguages'); if displayed for anatomical body regions instead, a more specific anatomical label may be preferable."
+        },
+        "decision": "accept",
+        "reason": "Retain the geographic regions label used by the language selector; body regions have a separate label.",
+        "rationale": "Retain the geographic regions label used by the language selector; body regions have a separate label.",
+        "literalDisplay": "علاقے",
+        "finalDisplayedText": "علاقے",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 0,
+        "entryId": "ui:importWarning",
+        "originalIssue": {
+          "entryId": "ui:importWarning",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: EN states 'event IDs' while DA states 'svar-id'er' ('answer IDs'). Translated following canonical EN as 'ایونٹ IDs'."
+        },
+        "decision": "accept",
+        "reason": "Retain the full patient-match and replacement warning; the event-ID clause follows canonical English, while ui:conflict separately concerns answer IDs.",
+        "rationale": "Retain the full patient-match and replacement warning; the event-ID clause follows canonical English, while ui:conflict separately concerns answer IDs.",
+        "literalDisplay": "تصدیق کریں کہ یہ جوابات ایک ہی مریض سے متعلق ہیں۔ تبدیل کرنے سے موجودہ جوابات صاف ہو جاتے ہیں۔ متصادم ایونٹ IDs کو ضم نہیں کیا جا سکتا۔",
+        "finalDisplayedText": "تصدیق کریں کہ یہ جوابات ایک ہی مریض سے متعلق ہیں۔ تبدیل کرنے سے موجودہ جوابات صاف ہو جاتے ہیں۔ متصادم ایونٹ IDs کو ضم نہیں کیا جا سکتا۔",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 1,
+        "entryId": "navigation:toxic",
+        "originalIssue": {
+          "entryId": "navigation:toxic",
+          "type": "source_discrepancy",
+          "explanation": "EN uses the broad term 'Substances' while DA uses 'Rusmidler' ('Intoxicants'). Translated as 'نشہ آور اشیا' ('intoxicating substances') to align with DA and clinical context; reviewers should confirm if broader wording is needed for non-intoxicating poisons/exposures."
+        },
+        "decision": "correct",
+        "reason": "Preserve the earlier broad substances heading; intoxicating substances excludes non-intoxicating poison exposures.",
+        "rationale": "Preserve the earlier broad substances heading; intoxicating substances excludes non-intoxicating poison exposures.",
+        "literalDisplay": "مواد",
+        "finalDisplayedText": "مواد",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 2,
+        "entryId": "group:ABCDE.D",
+        "originalIssue": {
+          "entryId": "group:ABCDE.D",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy between EN 'D  Disability' (ABCDE neurological status mnemonic) and DA 'D  Bevidsthed' ('Consciousness'). Translated as 'D  اعصابی حالت' ('Neurological status') to reflect clinical ABCDE meaning and avoid misleading literal 'معذوری' ('physical disability')."
+        },
+        "decision": "accept",
+        "reason": "Retain the neurological-status meaning of ABCDE Disability rather than the unrelated everyday sense of physical disability.",
+        "rationale": "Retain the neurological-status meaning of ABCDE Disability rather than the unrelated everyday sense of physical disability.",
+        "literalDisplay": "D  اعصابی حالت",
+        "finalDisplayedText": "D  اعصابی حالت",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 3,
+        "entryId": "group:ABCDE.E",
+        "originalIssue": {
+          "entryId": "group:ABCDE.E",
+          "type": "terminology_note",
+          "explanation": "The ABCDE heading 'Exposure' has no single concise Urdu word covering both physical exposure for inspection and environmental exposure; rendered using the clinical loanword 'E  ایکسپوژر' for clinician log clarity pending review."
+        },
+        "decision": "accept",
+        "reason": "Retain the concrete Exposure heading in its ABCDE context; the breadth of examination/environmental exposure remains an internal terminology-review concern.",
+        "rationale": "Retain the concrete Exposure heading in its ABCDE context; the breadth of examination/environmental exposure remains an internal terminology-review concern.",
+        "literalDisplay": "E  ایکسپوژر",
+        "finalDisplayedText": "E  ایکسپوژر",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 0,
+        "entryId": "general_001",
+        "originalIssue": {
+          "entryId": "general_001",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: EN uses 'unwell' while DA uses 'syg' ('sick'). Translated following canonical EN as 'کیا آپ کی طبیعت ناساز ہے؟'."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete wording: it preserves canonical English meaning, scope and polarity; the Danish co-reference does not require replacing it.",
+        "rationale": "Retain this concrete wording: it preserves canonical English meaning, scope and polarity; the Danish co-reference does not require replacing it.",
+        "literalDisplay": "کیا آپ کی طبیعت ناساز ہے؟",
+        "finalDisplayedText": "کیا آپ کی طبیعت ناساز ہے؟",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 1,
+        "entryId": "pain_023",
+        "originalIssue": {
+          "entryId": "pain_023",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: EN asks 'sharp or stabbing' while DA asks only 'stikkende' ('stabbing'). Translated following canonical EN to preserve both 'sharp' and 'stabbing'."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete wording: it preserves canonical English meaning, scope and polarity; the Danish co-reference does not require replacing it.",
+        "rationale": "Retain this concrete wording: it preserves canonical English meaning, scope and polarity; the Danish co-reference does not require replacing it.",
+        "literalDisplay": "کیا درد تیز یا چبھنے جیسا محسوس ہوتا ہے؟",
+        "finalDisplayedText": "کیا درد تیز یا چبھنے جیسا محسوس ہوتا ہے؟",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 0,
+        "entryId": "heart_010",
+        "originalIssue": {
+          "entryId": "heart_010",
+          "type": "terminology_note",
+          "explanation": "Used the standard clinical loanword 'ہارٹ فیلئر' for 'heart failure' to avoid literal 'دل کی ناکامی' (which can be misread as cardiac arrest) or overly vague 'دل کی کمزوری'; clinical reviewers may verify lay comprehension."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "کیا آپ میں ہارٹ فیلئر کی تشخیص ہوئی ہے؟",
+        "finalDisplayedText": "کیا آپ میں ہارٹ فیلئر کی تشخیص ہوئی ہے؟",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 1,
+        "entryId": "neuro_020",
+        "originalIssue": {
+          "entryId": "neuro_020",
+          "type": "terminology_note",
+          "explanation": "Translated 'seizure' as 'جھٹکوں کا دورہ' (aligning with DA 'krampeanfald' / convulsive seizure) for lay clarity and to distinguish from cardiac or pain episodes ('دورہ'); note that non-convulsive seizures may not involve visible jerking."
+        },
+        "decision": "correct",
+        "reason": "Use the seizure term without requiring jerking movements; canonical English is broader than the convulsive Danish reference.",
+        "rationale": "Use the seizure term without requiring jerking movements; canonical English is broader than the convulsive Danish reference.",
+        "literalDisplay": "کیا آپ کو آج سیژر (دورہ) پڑا ہے؟",
+        "finalDisplayedText": "کیا آپ کو آج سیژر (دورہ) پڑا ہے؟",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 0,
+        "entryId": "skin_001",
+        "originalIssue": {
+          "entryId": "skin_001",
+          "type": "terminology_note",
+          "explanation": "Translated 'rash' as plain Urdu 'جلد پر دانے' (skin eruptions/rash), the most widely understood patient-facing term; clinical reviewers should note it leans toward raised rashes, though flat red/purple spots are covered separately in skin_005_red and skin_005_purple."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "کیا آپ کی جلد پر دانے نکل آئے ہیں؟",
+        "finalDisplayedText": "کیا آپ کی جلد پر دانے نکل آئے ہیں؟",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 1,
+        "entryId": "allergy_004",
+        "originalIssue": {
+          "entryId": "allergy_004",
+          "type": "source_discrepancy",
+          "explanation": "Minor source naming difference: EN uses 'aspirin' while DA uses the generic chemical name 'acetylsalicylsyre'. Translated following canonical EN as 'اسپرین', which is the standard recognizable name for Urdu-speaking patients."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete wording: it preserves canonical English meaning, scope and polarity; the Danish co-reference does not require replacing it.",
+        "rationale": "Retain this concrete wording: it preserves canonical English meaning, scope and polarity; the Danish co-reference does not require replacing it.",
+        "literalDisplay": "کیا آپ کو اسپرین سے الرجی ہے؟",
+        "finalDisplayedText": "کیا آپ کو اسپرین سے الرجی ہے؟",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 0,
+        "entryId": "medication_004",
+        "originalIssue": {
+          "entryId": "medication_004",
+          "type": "source_discrepancy",
+          "explanation": "Minor source wording difference: EN uses 'medication to reduce blood clotting' while DA uses 'blodfortyndende medicin' ('blood-thinning medicine'). Translated following canonical EN as 'خون جمنے کو کم کرنے والی دوا'."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete wording: it preserves canonical English meaning, scope and polarity; the Danish co-reference does not require replacing it.",
+        "rationale": "Retain this concrete wording: it preserves canonical English meaning, scope and polarity; the Danish co-reference does not require replacing it.",
+        "literalDisplay": "کیا آپ خون جمنے کو کم کرنے والی دوا لیتے ہیں؟",
+        "finalDisplayedText": "کیا آپ خون جمنے کو کم کرنے والی دوا لیتے ہیں؟",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 1,
+        "entryId": "intake_008",
+        "originalIssue": {
+          "entryId": "intake_008",
+          "type": "terminology_note",
+          "explanation": "Urdu separates religious fasting ('روزہ') from non-religious or medical fasting ('فاقہ'). Translated as 'کیا آپ روزے یا فاقے سے رہے ہیں؟' to safely cover both contexts without missing clinically relevant fasting."
+        },
+        "decision": "accept",
+        "reason": "Retain this established fasting expression as the concrete displayed question. No religious purpose is added to the displayed text; procedural comprehension remains unvalidated.",
+        "rationale": "Retain this established fasting expression as the concrete displayed question. No religious purpose is added to the displayed text; procedural comprehension remains unvalidated.",
+        "literalDisplay": "کیا آپ روزے یا فاقے سے رہے ہیں؟",
+        "finalDisplayedText": "کیا آپ روزے یا فاقے سے رہے ہیں؟",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 0,
+        "entryId": "toxic_001",
+        "originalIssue": {
+          "entryId": "toxic_001",
+          "type": "terminology_note",
+          "explanation": "Used the neutral clinical term 'الکوحل' ('alcohol') across toxic_001–toxic_004_reduced to avoid social/religious stigma associated with 'شراب' and cover all alcoholic beverages; reviewers may verify lay comprehension across literacy levels."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "کیا آپ نے آج الکوحل پی ہے؟",
+        "finalDisplayedText": "کیا آپ نے آج الکوحل پی ہے؟",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 1,
+        "entryId": "psych_005_voices",
+        "originalIssue": {
+          "entryId": "psych_005_voices",
+          "type": "terminology_note",
+          "explanation": "Because Urdu 'آوازیں' covers both 'sounds' and 'voices', 'voices' was rendered explicitly as 'کسی کے بولنے کی ایسی آوازیں' ('voices of someone speaking') to preserve the clinical distinction from psych_005_sounds."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "کیا آپ کو کسی کے بولنے کی ایسی آوازیں سنائی دیتی ہیں جو دوسرے لوگ نہیں سنتے؟",
+        "finalDisplayedText": "کیا آپ کو کسی کے بولنے کی ایسی آوازیں سنائی دیتی ہیں جو دوسرے لوگ نہیں سنتے؟",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 0,
+        "entryId": "witness_010",
+        "originalIssue": {
+          "entryId": "witness_010",
+          "type": "terminology_note",
+          "explanation": "Rendered 'CPR' as 'دل اور سانس کی بحالی (CPR)' (aligning with DA spelled-out 'hjertelungeredning' plus EN acronym 'CPR') so witnesses unfamiliar with the English acronym still understand this high-risk question."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "کیا کسی نے اس شخص کو دل اور سانس کی بحالی (CPR) دی ہے؟",
+        "finalDisplayedText": "کیا کسی نے اس شخص کو دل اور سانس کی بحالی (CPR) دی ہے؟",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 1,
+        "entryId": "exam_001",
+        "originalIssue": {
+          "entryId": "exam_001",
+          "type": "register_note",
+          "explanation": "Urdu first-person singular verbs mark speaker gender ('چاہتا ہوں' masculine vs 'چاہتی ہوں' feminine). Used the standard unmarked Urdu default 'چاہتا ہوں' across exam_001–exam_010 and treatment_001–treatment_011 to preserve the exact singular 'I' vs plural 'We' distinction; reviewers may consider whether polite plural 'ہم ... چاہتے ہیں' is preferable for clinician gender neutrality."
+        },
+        "decision": "accept",
+        "reason": "Retain the concrete generic/default form without inventing speaker metadata, changing singular I to plural we, or adding alternatives to patient text.",
+        "rationale": "Retain the concrete generic/default form without inventing speaker metadata, changing singular I to plural we, or adding alternatives to patient text.",
+        "literalDisplay": "میں آپ کا بلڈ پریشر ناپنا چاہتا ہوں۔",
+        "finalDisplayedText": "میں آپ کا بلڈ پریشر ناپنا چاہتا ہوں۔",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 2,
+        "entryId": "treatment_010",
+        "originalIssue": {
+          "entryId": "treatment_010",
+          "type": "terminology_note",
+          "explanation": "Translated 'splint' using plain Urdu 'کھپچی'; clinical reviewers may check whether the English loanword 'سپلنٹ' is more widely recognized by patients in some regions."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "rationale": "Retain this concrete term or descriptive wording: it preserves the canonical source concept and the relevant distinction in context. The original regional/terminology concern is retained internally, not appended to patient text.",
+        "literalDisplay": "میں آپ کے جسم کے زخمی حصے کو کھپچی سے سہارا دینا چاہتا ہوں۔",
+        "finalDisplayedText": "میں آپ کے جسم کے زخمی حصے کو کھپچی سے سہارا دینا چاہتا ہوں۔",
+        "residualNote": "AI-only draft; no native linguistic, patient-comprehension or clinical validation. Original terminology/register concern remains for human review where applicable."
+      }
+    ],
+    "residualUncertainty": [
+      "سیژر (دورہ) retains the seizure concept without requiring convulsions; comprehension of the loanword needs native review.",
+      "Default masculine first-person clinician verb forms remain in examination/treatment statements; no clinician gender metadata or plural speaker is invented.",
+      "Rash wording can suggest raised eruptions; regional comprehension and recognition of flat rashes remain unvalidated.",
+      "Pelvis, groin, splint, heart failure and alcohol terminology require patient-comprehension review."
+    ],
+    "displayDecisionDate": "2026-11-30",
+    "displayDecision": "Use reviewed wording without inline uncertainty markers; internal limitations retained."
+  },
+  "additionalCopy": {
+    "provider": "OpenAI",
+    "humanReviewed": false,
+    "clinicalValidation": false,
+    "date": "2026-11-28",
+    "keys": [
+      "aboutPurpose",
+      "aboutTranslations",
+      "noResults",
+      "introLanguage",
+      "introExplanation",
+      "introLanguageName"
+    ]
+  }
+}

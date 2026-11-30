@@ -12,7 +12,7 @@ export function createEvent(
   timestamp: string,
 ): AnswerEvent {
   const item = itemById(itemId);
-  validateAnswer(item.responseType, answer);
+  validateAnswer(item.responseType, answer, item.allowedUnits);
   if (!id || !Number.isFinite(Date.parse(timestamp))) throw Error('Invalid event');
   return {
     id,

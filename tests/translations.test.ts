@@ -16,6 +16,38 @@ import groups from '../packages/translations/data/groups.v1.json';
 import type { Locale } from '../packages/schema/types';
 import { createEvent, answerText } from '../packages/clinical/session';
 import { assertRelease, catalog } from '../packages/clinical/catalog';
+const integratedLocales = locales
+  .filter((locale) => !['en', 'da', 'kl'].includes(locale.id))
+  .map((locale) => locale.id);
+it('bundles all complete candidate locales and excludes partial candidates', () => {
+  expect(availableLocales.map((locale) => locale.id).sort()).toEqual(
+    ['en', 'da', ...integratedLocales].sort(),
+  );
+  for (const id of integratedLocales) {
+    for (const item of source.items)
+      expect(patientText(item.id, item.sourceVersion, id as Locale).trim()).not.toBe('');
+  }
+  expect(patientText('neuro_017', 1, 'uk' as Locale)).toBe(
+    'Коли востаннє ви були у своєму звичайному стані?',
+  );
+  expect(() => patientText('thorax_001', 1, 'kl' as Locale)).toThrow();
+});
+it('offers Polish only as a complete development translation with literal answers', () => {
+  expect(availableLocales.some((locale) => locale.id === 'pl')).toBe(true);
+  for (const item of source.items)
+    expect(patientText(item.id, item.sourceVersion, 'pl').trim().length).toBeGreaterThan(0);
+  expect(patientText('thorax_001', 1, 'pl')).toBe('Czy odczuwa Pan/Pani ból w klatce piersiowej?');
+  const event = createEvent(
+    'synthetic-polish',
+    'thorax_001',
+    'pl',
+    { kind: 'choice', code: 'no' },
+    '2026-01-01T10:00:00.000Z',
+  );
+  expect(answerText(event, 'pl')).toBe('Nie');
+  expect(bundle.status).toBe('draft_not_for_clinical_use');
+  expect(() => assertRelease(catalog)).toThrow();
+});
 it('offers a complete German development bundle without opening clinical release', () => {
   expect(availableLocales.some((locale) => locale.id === 'de')).toBe(true);
   const locale = 'de' as Locale;
@@ -63,7 +95,7 @@ it('keeps the versioned UI registry and patient source snapshot synchronized', (
 });
 it('requires complete question, response, category and group labels without patient fallback', () => {
   expect(() => patientText('thorax_001', 99, 'en')).toThrow();
-  expect(() => patientText('thorax_001', 1, 'uk' as Locale)).toThrow();
+  expect(() => patientText('thorax_001', 1, 'kl' as Locale)).toThrow();
   for (const locale of availableLocales) {
     const id = locale.id as Locale;
     for (const spec of Object.values(patientResponseTypes)) {

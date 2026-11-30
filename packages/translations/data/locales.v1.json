@@ -47,7 +47,7 @@
       "Iraq",
       "Egypt"
     ],
-    "developmentAvailable": false
+    "developmentAvailable": true
   },
   {
     "id": "uk",
@@ -60,7 +60,7 @@
     "countries": [
       "Ukraine"
     ],
-    "developmentAvailable": false
+    "developmentAvailable": true
   },
   {
     "id": "pl",
@@ -73,7 +73,7 @@
     "countries": [
       "Poland"
     ],
-    "developmentAvailable": false
+    "developmentAvailable": true
   },
   {
     "id": "tr",
@@ -88,7 +88,7 @@
       "Türkiye",
       "Turkey"
     ],
-    "developmentAvailable": false
+    "developmentAvailable": true
   },
   {
     "id": "fa-IR",
@@ -101,7 +101,7 @@
     "countries": [
       "Iran"
     ],
-    "developmentAvailable": false
+    "developmentAvailable": true
   },
   {
     "id": "so",
@@ -114,7 +114,7 @@
     "countries": [
       "Somalia"
     ],
-    "developmentAvailable": false
+    "developmentAvailable": true
   },
   {
     "id": "ru",
@@ -128,7 +128,7 @@
     "countries": [
       "Russia"
     ],
-    "developmentAvailable": false
+    "developmentAvailable": true
   },
   {
     "id": "bs",
@@ -141,7 +141,7 @@
     "countries": [
       "Bosnia and Herzegovina"
     ],
-    "developmentAvailable": false
+    "developmentAvailable": true
   },
   {
     "id": "ro",
@@ -155,7 +155,7 @@
       "Romania",
       "Moldova"
     ],
-    "developmentAvailable": false
+    "developmentAvailable": true
   },
   {
     "id": "prs",
@@ -168,7 +168,7 @@
     "countries": [
       "Afghanistan"
     ],
-    "developmentAvailable": false
+    "developmentAvailable": true
   },
   {
     "id": "ps",
@@ -182,7 +182,7 @@
       "Afghanistan",
       "Pakistan"
     ],
-    "developmentAvailable": false
+    "developmentAvailable": true
   },
   {
     "id": "ckb",
@@ -196,7 +196,7 @@
       "Iraq",
       "Iran"
     ],
-    "developmentAvailable": false
+    "developmentAvailable": true
   },
   {
     "id": "ur",
@@ -210,7 +210,7 @@
       "Pakistan",
       "India"
     ],
-    "developmentAvailable": false
+    "developmentAvailable": true
   },
   {
     "id": "de",
@@ -239,7 +239,7 @@
       "Albania",
       "Kosovo"
     ],
-    "developmentAvailable": false
+    "developmentAvailable": true
   },
   {
     "id": "hr",
@@ -252,7 +252,7 @@
     "countries": [
       "Croatia"
     ],
-    "developmentAvailable": false
+    "developmentAvailable": true
   },
   {
     "id": "sr",
@@ -265,7 +265,7 @@
     "countries": [
       "Serbia"
     ],
-    "developmentAvailable": false
+    "developmentAvailable": true
   },
   {
     "id": "kmr",
@@ -280,7 +280,7 @@
       "Syria",
       "Iraq"
     ],
-    "developmentAvailable": false
+    "developmentAvailable": true
   },
   {
     "id": "ti",
@@ -294,7 +294,7 @@
       "Eritrea",
       "Ethiopia"
     ],
-    "developmentAvailable": false
+    "developmentAvailable": true
   },
   {
     "id": "am",
@@ -307,7 +307,7 @@
     "countries": [
       "Ethiopia"
     ],
-    "developmentAvailable": false
+    "developmentAvailable": true
   },
   {
     "id": "vi",
@@ -320,7 +320,7 @@
     "countries": [
       "Vietnam"
     ],
-    "developmentAvailable": false
+    "developmentAvailable": true
   },
   {
     "id": "zh-Hans",
@@ -334,7 +334,7 @@
       "China",
       "Singapore"
     ],
-    "developmentAvailable": false
+    "developmentAvailable": true
   },
   {
     "id": "th",
@@ -347,7 +347,7 @@
     "countries": [
       "Thailand"
     ],
-    "developmentAvailable": false
+    "developmentAvailable": true
   },
   {
     "id": "ta",
@@ -361,7 +361,7 @@
       "India",
       "Sri Lanka"
     ],
-    "developmentAvailable": false
+    "developmentAvailable": true
   },
   {
     "id": "hi",
@@ -374,7 +374,7 @@
     "countries": [
       "India"
     ],
-    "developmentAvailable": false
+    "developmentAvailable": true
   },
   {
     "id": "bn",
@@ -388,7 +388,7 @@
       "Bangladesh",
       "India"
     ],
-    "developmentAvailable": false
+    "developmentAvailable": true
   },
   {
     "id": "bg",
@@ -401,7 +401,7 @@
     "countries": [
       "Bulgaria"
     ],
-    "developmentAvailable": false
+    "developmentAvailable": true
   },
   {
     "id": "lt",
@@ -414,7 +414,7 @@
     "countries": [
       "Lithuania"
     ],
-    "developmentAvailable": false
+    "developmentAvailable": true
   },
   {
     "id": "fr",
@@ -431,7 +431,7 @@
       "Canada",
       "Belgium"
     ],
-    "developmentAvailable": false
+    "developmentAvailable": true
   },
   {
     "id": "es",
@@ -446,7 +446,7 @@
       "Spain",
       "Mexico"
     ],
-    "developmentAvailable": false
+    "developmentAvailable": true
   },
   {
     "id": "pt",
@@ -462,7 +462,7 @@
       "Portugal",
       "Brazil"
     ],
-    "developmentAvailable": false
+    "developmentAvailable": true
   },
   {
     "id": "it",
@@ -475,7 +475,7 @@
     "countries": [
       "Italy"
     ],
-    "developmentAvailable": false
+    "developmentAvailable": true
   },
   {
     "id": "el",
@@ -489,7 +489,7 @@
       "Greece",
       "Cyprus"
     ],
-    "developmentAvailable": false
+    "developmentAvailable": true
   },
   {
     "id": "hu",
@@ -502,7 +502,7 @@
     "countries": [
       "Hungary"
     ],
-    "developmentAvailable": false
+    "developmentAvailable": true
   },
   {
     "id": "cs",
@@ -515,7 +515,7 @@
     "countries": [
       "Czechia"
     ],
-    "developmentAvailable": false
+    "developmentAvailable": true
   },
   {
     "id": "sk",
@@ -528,7 +528,7 @@
     "countries": [
       "Slovakia"
     ],
-    "developmentAvailable": false
+    "developmentAvailable": true
   },
   {
     "id": "yue-Hant",
@@ -542,7 +542,7 @@
       "Hong Kong",
       "China"
     ],
-    "developmentAvailable": false
+    "developmentAvailable": true
   },
   {
     "id": "ka",
@@ -556,7 +556,7 @@
     "countries": [
       "Georgia"
     ],
-    "developmentAvailable": false
+    "developmentAvailable": true
   },
   {
     "id": "kl",
@@ -583,7 +583,7 @@
       "Kenya",
       "Tanzania"
     ],
-    "developmentAvailable": false
+    "developmentAvailable": true
   },
   {
     "id": "my",
@@ -596,7 +596,7 @@
     "countries": [
       "Myanmar"
     ],
-    "developmentAvailable": false
+    "developmentAvailable": true
   },
   {
     "id": "lv",
@@ -609,7 +609,7 @@
     "countries": [
       "Latvia"
     ],
-    "developmentAvailable": false
+    "developmentAvailable": true
   },
   {
     "id": "ne",
@@ -622,6 +622,6 @@
     "countries": [
       "Nepal"
     ],
-    "developmentAvailable": false
+    "developmentAvailable": true
   }
 ]

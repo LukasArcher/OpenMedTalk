@@ -1,0 +1,735 @@
+{
+  "version": "1.0.0-draft",
+  "locale": "el",
+  "status": "ai_generated",
+  "sourceHash": "b78a5847631a11e09b4651ea5300d7541b89a65fce37a964e22419c6756b3467",
+  "translatedSourceHash": "19438fbaedc1b64005046613c87317e5e1afbabb19777ea02242fcf99b81ca2e",
+  "humanReviewed": false,
+  "clinicalValidation": false,
+  "batches": [
+    {
+      "batchId": "00-shared-01",
+      "candidateSha256": "4c9b4d2805f8f49b30304f8cb22b3abf94b2076f8a2e463a3ce58857f20b3c7c",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Modern Greek (Νέα Ελληνικά), monotonic Greek script (Ελληνικό αλφάβητο), polite/respectful patient-facing register (2nd person plural where addressed) and concise functional UI labels",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "patient:/responseTypes/body/regions/2/label",
+          "type": "source_discrepancy",
+          "explanation": "English source uses 'Neck' whereas Danish co-reference uses 'Hals/nakke' (distinguishing throat/anterior neck from nape/posterior neck). Translated from canonical English as 'Λαιμός' (neck generally), noting that the posterior neck/nape specifically is 'αυχένας' in Greek."
+        }
+      ]
+    },
+    {
+      "batchId": "00-shared-02",
+      "candidateSha256": "75945aebe9dedf49eb7f69994bf0106b09d47e9d77fc8bf92a9a2490920b27d3",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Modern Greek (Νέα Ελληνικά), monotonic Greek script (Ελληνικό αλφάβητο), polite/respectful patient-facing register (2nd person plural where addressed) and concise functional UI labels",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "ui:merge",
+          "type": "source_discrepancy",
+          "explanation": "English source uses 'Merge answers' whereas Danish co-reference uses 'Tilføj svar' ('Add answers'). Translated from canonical English as 'Συγχώνευση απαντήσεων'."
+        },
+        {
+          "entryId": "ui:importWarning",
+          "type": "source_discrepancy",
+          "explanation": "English source refers to 'event IDs' whereas Danish co-reference refers to 'svar-id'er' ('answer IDs'). Translated from canonical English as 'αναγνωριστικά συμβάντων'."
+        },
+        {
+          "entryId": "navigation:urinary",
+          "type": "source_discrepancy",
+          "explanation": "English source uses 'Urinary symptoms' whereas Danish co-reference uses 'Urinveje' ('Urinary tract'). Translated from canonical English as 'Συμπτώματα ουροποιητικού'."
+        },
+        {
+          "entryId": "navigation:toxic",
+          "type": "source_discrepancy",
+          "explanation": "English source uses 'Substances' whereas Danish co-reference uses 'Rusmidler' ('Intoxicants'). Translated from canonical English as 'Ουσίες'."
+        },
+        {
+          "entryId": "group:ABCDE.D",
+          "type": "source_discrepancy",
+          "explanation": "English source uses 'D  Disability' whereas Danish co-reference uses 'D  Bevidsthed' ('D  Consciousness'). Translated using the standard Greek ABCDE clinical heading 'D  Νευρολογική κατάσταση'."
+        }
+      ]
+    },
+    {
+      "batchId": "00-shared-03",
+      "candidateSha256": "3004804e7d39d49293c6670e927ca6e070101b50640eb378329c5281ed509255",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Modern Greek (Νέα Ελληνικά), monotonic Greek script (Ελληνικό αλφάβητο), polite/respectful patient-facing register (2nd person plural where addressed) and concise functional UI labels",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "group:OPQRST.S",
+          "type": "source_discrepancy",
+          "explanation": "English source uses 'S  Severity' whereas Danish co-reference uses 'S  Intensitet' ('Intensity'). Translated from canonical English as 'S  Βαρύτητα'."
+        },
+        {
+          "entryId": "group:OTHER.care_preferences",
+          "type": "source_discrepancy",
+          "explanation": "English source uses 'Care preferences' whereas Danish co-reference uses 'Ønsker til behandling' ('Treatment wishes'). Translated from canonical English as 'Προτιμήσεις φροντίδας'."
+        },
+        {
+          "entryId": "group:OTHER.exam_response",
+          "type": "source_discrepancy",
+          "explanation": "English source uses 'Examination response' whereas Danish co-reference uses 'Svar ved undersøgelse' ('Answers during examination'). Translated from canonical English as 'Ανταπόκριση κατά την εξέταση'."
+        }
+      ]
+    },
+    {
+      "batchId": "01-clinical",
+      "candidateSha256": "3713a6a9b25aee2c42545001319a63526d7d7d456fa1162411a3d74fbac9d75a",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Modern Greek (Νέα Ελληνικά), monotonic Greek script (Ελληνικό αλφάβητο), polite/respectful patient-facing register (2nd person plural where addressed) and concise functional UI labels",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "intro_004",
+          "type": "grammatical_gender_unspecified",
+          "explanation": "Greek requires grammatical gender for 'nurse' (masculine 'νοσηλευτής' vs feminine 'νοσηλεύτρια'). Rendered with slash form 'Είμαι νοσηλευτής/νοσηλεύτρια.' because speaker gender is unspecified."
+        },
+        {
+          "entryId": "general_001",
+          "type": "source_discrepancy",
+          "explanation": "English source uses 'Do you feel unwell?' whereas Danish co-reference uses 'Føler du dig syg?' ('Do you feel sick?'). Translated from canonical English as 'Αισθάνεστε αδιαθεσία;'."
+        },
+        {
+          "entryId": "general_008",
+          "type": "source_discrepancy",
+          "explanation": "English source uses 'more than usual' whereas Danish co-reference uses 'usædvanligt meget' ('unusually much'). Translated from canonical English as 'περισσότερο από το συνηθισμένο'."
+        },
+        {
+          "entryId": "pain_023",
+          "type": "source_discrepancy",
+          "explanation": "English source uses 'sharp or stabbing' whereas Danish co-reference uses only 'stikkende' ('stabbing'). Translated from canonical English as 'οξύ ή διαπεραστικό'."
+        }
+      ]
+    },
+    {
+      "batchId": "02-clinical",
+      "candidateSha256": "389de8371ba7e042f468196b5a9672db438d4f82efaa7d02d1e278a8104bff25",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Modern Greek (Νέα Ελληνικά), monotonic Greek script (Ελληνικό αλφάβητο), polite/respectful patient-facing register (2nd person plural where addressed) and concise functional UI labels",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "head_019",
+          "type": "source_discrepancy",
+          "explanation": "English source uses general 'neck' whereas Danish co-reference uses 'nakken' (posterior neck/nape). Translated as 'αυχένα' ('Νιώθετε δύσκαμπτο τον αυχένα σας;'), which is the accurate anatomical term in Greek for nuchal rigidity."
+        },
+        {
+          "entryId": "lungs_005",
+          "type": "source_discrepancy",
+          "explanation": "English source uses 'short of breath' whereas Danish co-reference uses 'forpustet' ('out of breath'). Translated consistently with canonical English as 'δύσπνοια'."
+        },
+        {
+          "entryId": "lungs_012",
+          "type": "source_discrepancy",
+          "explanation": "English source uses 'short of breath' whereas Danish co-reference uses 'forpustet' ('out of breath'). Translated consistently with canonical English as 'δύσπνοια'."
+        }
+      ]
+    },
+    {
+      "batchId": "03-clinical",
+      "candidateSha256": "5733b915c86406c9b91ea0076a7cc7d6386300e006f02ad363b67c8a6974ff6d",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Modern Greek (Νέα Ελληνικά), monotonic Greek script (Ελληνικό αλφάβητο), polite/respectful patient-facing register (2nd person plural where addressed) and concise functional UI labels",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "back_001",
+          "type": "source_discrepancy",
+          "explanation": "English source uses general 'neck pain' whereas Danish co-reference uses 'ondt i nakken' (posterior neck/nape). Translated as 'αυχένα' ('Έχετε πόνο στον αυχένα;') to align with the 'Back and neck' category and Danish 'nakken'."
+        },
+        {
+          "entryId": "back_007",
+          "type": "source_discrepancy",
+          "explanation": "English source uses 'bladder' whereas Danish co-reference uses 'vandladning' ('urination'). Translated from canonical English as 'ουροδόχου κύστης'."
+        },
+        {
+          "entryId": "allergy_004",
+          "type": "source_discrepancy",
+          "explanation": "English source uses 'aspirin' whereas Danish co-reference uses the chemical name 'acetylsalicylsyre'. Translated from canonical English as 'ασπιρίνη', which is universally recognized by patients in Greek."
+        }
+      ]
+    },
+    {
+      "batchId": "04-clinical",
+      "candidateSha256": "e42a5ba1e7015ee8a4f0f56acc12710fa1b12528af76a1abd24517e9fb4837ea",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Modern Greek (Νέα Ελληνικά), monotonic Greek script (Ελληνικό αλφάβητο), polite/respectful patient-facing register (2nd person plural where addressed) and concise functional UI labels",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "medication_011",
+          "type": "source_discrepancy",
+          "explanation": "English source uses 'sleepy or sedated' whereas Danish co-reference uses only 'sløvende' ('sedating'). Translated from canonical English as 'υπνηλία ή καταστολή'."
+        },
+        {
+          "entryId": "history_006",
+          "type": "terminology_note",
+          "explanation": "Standard everyday Greek 'αιμοκάθαρση' literally denotes hemodialysis, though patients commonly use it for dialysis generally (peritoneal dialysis is 'περιτοναϊκή κάθαρση'). Translated with 'αιμοκάθαρση' for patient comprehensibility."
+        },
+        {
+          "entryId": "trauma_006",
+          "type": "source_discrepancy",
+          "explanation": "English source uses general 'neck' whereas Danish co-reference uses 'nakken' (posterior neck/nape). Translated as 'αυχένα' ('Χτυπήσατε τον αυχένα σας;') in line with trauma/cervical spine context and Danish 'nakken'."
+        }
+      ]
+    },
+    {
+      "batchId": "05-clinical",
+      "candidateSha256": "36a445b87f3555ce405685b825bb329012d2f7c7cd791709416afbb3db6ff405",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Modern Greek (Νέα Ελληνικά), monotonic Greek script (Ελληνικό αλφάβητο), polite/respectful patient-facing register (2nd person plural where addressed) and concise functional UI labels",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "trauma_010",
+          "type": "source_discrepancy",
+          "explanation": "English source uses 'the crash' whereas Danish co-reference uses 'ulykken' ('the accident'). Translated from canonical English as 'η σύγκρουση'."
+        },
+        {
+          "entryId": "toxic_005",
+          "type": "source_discrepancy",
+          "explanation": "English source uses 'recreational drugs' whereas Danish co-reference uses 'rusmidler' ('intoxicants'). Translated as 'ναρκωτικών ουσιών' for clear patient comprehension in Greek."
+        }
+      ]
+    },
+    {
+      "batchId": "06-clinical",
+      "candidateSha256": "94ac15ea7dd742dded9661c88b1345cec346686c4a39282e6b7a3b9ea32ba2e3",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Modern Greek (Νέα Ελληνικά), monotonic Greek script (Ελληνικό αλφάβητο), polite/respectful patient-facing register (2nd person plural where addressed) and concise functional UI labels",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "transport_016",
+          "type": "source_discrepancy",
+          "explanation": "English source uses 'what happens next' whereas Danish co-reference uses 'hvad der sker nu' ('what happens now'). Translated from canonical English as 'τι θα συμβεί στη συνέχεια'."
+        }
+      ]
+    }
+  ],
+  "aiReview": {
+    "reviewer": {
+      "provider": "OpenAI",
+      "humanReviewed": false,
+      "clinicalValidation": false
+    },
+    "scope": "Complete AI semantic entry and issue review; source/candidate provenance preserved. Independent human/clinical validation incomplete.",
+    "corrections": [
+      {
+        "locale": "el",
+        "entryId": "patient:/responseTypes/body/regions/20/label",
+        "before": "Δεξί πόδι",
+        "after": "Δεξί άκρο πόδι",
+        "reasons": [
+          "Final AI semantic review; see review-el.json for rationale."
+        ]
+      },
+      {
+        "locale": "el",
+        "entryId": "patient:/responseTypes/body/regions/32/label",
+        "before": "Αριστερό πόδι",
+        "after": "Αριστερό άκρο πόδι",
+        "reasons": [
+          "Final AI semantic review; see review-el.json for rationale."
+        ]
+      },
+      {
+        "locale": "el",
+        "entryId": "neuro_020",
+        "before": "Είχατε κρίση σπασμών σήμερα;",
+        "after": "Είχατε επιληπτική κρίση σήμερα;",
+        "reasons": [
+          "Final AI semantic review; see review-el.json for rationale."
+        ]
+      },
+      {
+        "locale": "el",
+        "entryId": "limbs_010_foot",
+        "before": "Αισθάνεστε το επηρεασμένο πόδι πιο κρύο από το συνηθισμένο;",
+        "after": "Αισθάνεστε το επηρεασμένο άκρο πόδι πιο κρύο από το συνηθισμένο;",
+        "reasons": [
+          "Final AI semantic review; see review-el.json for rationale."
+        ]
+      },
+      {
+        "locale": "el",
+        "entryId": "limbs_011_foot",
+        "before": "Έχει αλλάξει η αίσθηση στο επηρεασμένο πόδι;",
+        "after": "Έχει αλλάξει η αίσθηση στο επηρεασμένο άκρο πόδι;",
+        "reasons": [
+          "Final AI semantic review; see review-el.json for rationale."
+        ]
+      },
+      {
+        "locale": "el",
+        "entryId": "history_006",
+        "before": "Κάνετε αιμοκάθαρση;",
+        "after": "Υποβάλλεστε σε εξωνεφρική κάθαρση;",
+        "reasons": [
+          "Final AI semantic review; see review-el.json for rationale."
+        ]
+      },
+      {
+        "locale": "el",
+        "entryId": "history_007",
+        "before": "Έχετε παραλείψει μια προγραμματισμένη συνεδρία αιμοκάθαρσης;",
+        "after": "Έχετε παραλείψει μια προγραμματισμένη συνεδρία εξωνεφρικής κάθαρσης;",
+        "reasons": [
+          "Final AI semantic review; see review-el.json for rationale."
+        ]
+      },
+      {
+        "locale": "el",
+        "entryId": "psych_003",
+        "before": "Νιώθετε ανασφάλεια αυτή τη στιγμή;",
+        "after": "Νιώθετε ότι δεν είστε ασφαλής αυτή τη στιγμή;",
+        "reasons": [
+          "Final AI semantic review; see review-el.json for rationale."
+        ]
+      },
+      {
+        "locale": "el",
+        "entryId": "pediatric_014",
+        "before": "Είχε το παιδί κρίση σπασμών;",
+        "after": "Είχε το παιδί επιληπτική κρίση;",
+        "reasons": [
+          "Final AI semantic review; see review-el.json for rationale."
+        ]
+      }
+    ],
+    "issueDecisions": [
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 0,
+        "entryId": "patient:/responseTypes/body/regions/2/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/body/regions/2/label",
+          "type": "source_discrepancy",
+          "explanation": "English source uses 'Neck' whereas Danish co-reference uses 'Hals/nakke' (distinguishing throat/anterior neck from nape/posterior neck). Translated from canonical English as 'Λαιμός' (neck generally), noting that the posterior neck/nape specifically is 'αυχένας' in Greek."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Λαιμός",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 0,
+        "entryId": "ui:merge",
+        "originalIssue": {
+          "entryId": "ui:merge",
+          "type": "source_discrepancy",
+          "explanation": "English source uses 'Merge answers' whereas Danish co-reference uses 'Tilføj svar' ('Add answers'). Translated from canonical English as 'Συγχώνευση απαντήσεων'."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Συγχώνευση απαντήσεων",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 1,
+        "entryId": "ui:importWarning",
+        "originalIssue": {
+          "entryId": "ui:importWarning",
+          "type": "source_discrepancy",
+          "explanation": "English source refers to 'event IDs' whereas Danish co-reference refers to 'svar-id'er' ('answer IDs'). Translated from canonical English as 'αναγνωριστικά συμβάντων'."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Βεβαιωθείτε ότι αυτές οι απαντήσεις αφορούν τον ίδιο ασθενή. Η αντικατάσταση κάνει εκκαθάριση των τρεχουσών απαντήσεων. Τα αντικρουόμενα αναγνωριστικά συμβάντων δεν μπορούν να συγχωνευθούν.",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 2,
+        "entryId": "navigation:urinary",
+        "originalIssue": {
+          "entryId": "navigation:urinary",
+          "type": "source_discrepancy",
+          "explanation": "English source uses 'Urinary symptoms' whereas Danish co-reference uses 'Urinveje' ('Urinary tract'). Translated from canonical English as 'Συμπτώματα ουροποιητικού'."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Συμπτώματα ουροποιητικού",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 3,
+        "entryId": "navigation:toxic",
+        "originalIssue": {
+          "entryId": "navigation:toxic",
+          "type": "source_discrepancy",
+          "explanation": "English source uses 'Substances' whereas Danish co-reference uses 'Rusmidler' ('Intoxicants'). Translated from canonical English as 'Ουσίες'."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Ουσίες",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 4,
+        "entryId": "group:ABCDE.D",
+        "originalIssue": {
+          "entryId": "group:ABCDE.D",
+          "type": "source_discrepancy",
+          "explanation": "English source uses 'D  Disability' whereas Danish co-reference uses 'D  Bevidsthed' ('D  Consciousness'). Translated using the standard Greek ABCDE clinical heading 'D  Νευρολογική κατάσταση'."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "D  Νευρολογική κατάσταση",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 0,
+        "entryId": "group:OPQRST.S",
+        "originalIssue": {
+          "entryId": "group:OPQRST.S",
+          "type": "source_discrepancy",
+          "explanation": "English source uses 'S  Severity' whereas Danish co-reference uses 'S  Intensitet' ('Intensity'). Translated from canonical English as 'S  Βαρύτητα'."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "S  Βαρύτητα",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 1,
+        "entryId": "group:OTHER.care_preferences",
+        "originalIssue": {
+          "entryId": "group:OTHER.care_preferences",
+          "type": "source_discrepancy",
+          "explanation": "English source uses 'Care preferences' whereas Danish co-reference uses 'Ønsker til behandling' ('Treatment wishes'). Translated from canonical English as 'Προτιμήσεις φροντίδας'."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Προτιμήσεις φροντίδας",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 2,
+        "entryId": "group:OTHER.exam_response",
+        "originalIssue": {
+          "entryId": "group:OTHER.exam_response",
+          "type": "source_discrepancy",
+          "explanation": "English source uses 'Examination response' whereas Danish co-reference uses 'Svar ved undersøgelse' ('Answers during examination'). Translated from canonical English as 'Ανταπόκριση κατά την εξέταση'."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Ανταπόκριση κατά την εξέταση",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 0,
+        "entryId": "intro_004",
+        "originalIssue": {
+          "entryId": "intro_004",
+          "type": "grammatical_gender_unspecified",
+          "explanation": "Greek requires grammatical gender for 'nurse' (masculine 'νοσηλευτής' vs feminine 'νοσηλεύτρια'). Rendered with slash form 'Είμαι νοσηλευτής/νοσηλεύτρια.' because speaker gender is unspecified."
+        },
+        "decision": "accept",
+        "rationale": "Retain the explicit grammatical alternatives because the speaker gender is unspecified; no speaker identity is invented.",
+        "finalDisplayedText": "Είμαι νοσηλευτής/νοσηλεύτρια.",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 1,
+        "entryId": "general_001",
+        "originalIssue": {
+          "entryId": "general_001",
+          "type": "source_discrepancy",
+          "explanation": "English source uses 'Do you feel unwell?' whereas Danish co-reference uses 'Føler du dig syg?' ('Do you feel sick?'). Translated from canonical English as 'Αισθάνεστε αδιαθεσία;'."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Αισθάνεστε αδιαθεσία;",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 2,
+        "entryId": "general_008",
+        "originalIssue": {
+          "entryId": "general_008",
+          "type": "source_discrepancy",
+          "explanation": "English source uses 'more than usual' whereas Danish co-reference uses 'usædvanligt meget' ('unusually much'). Translated from canonical English as 'περισσότερο από το συνηθισμένο'."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Έχετε ιδρώσει περισσότερο από το συνηθισμένο;",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 3,
+        "entryId": "pain_023",
+        "originalIssue": {
+          "entryId": "pain_023",
+          "type": "source_discrepancy",
+          "explanation": "English source uses 'sharp or stabbing' whereas Danish co-reference uses only 'stikkende' ('stabbing'). Translated from canonical English as 'οξύ ή διαπεραστικό'."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Νιώθετε τον πόνο οξύ ή διαπεραστικό;",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 0,
+        "entryId": "head_019",
+        "originalIssue": {
+          "entryId": "head_019",
+          "type": "source_discrepancy",
+          "explanation": "English source uses general 'neck' whereas Danish co-reference uses 'nakken' (posterior neck/nape). Translated as 'αυχένα' ('Νιώθετε δύσκαμπτο τον αυχένα σας;'), which is the accurate anatomical term in Greek for nuchal rigidity."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Νιώθετε δύσκαμπτο τον αυχένα σας;",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 1,
+        "entryId": "lungs_005",
+        "originalIssue": {
+          "entryId": "lungs_005",
+          "type": "source_discrepancy",
+          "explanation": "English source uses 'short of breath' whereas Danish co-reference uses 'forpustet' ('out of breath'). Translated consistently with canonical English as 'δύσπνοια'."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Έχετε μεγαλύτερη δύσπνοια κατά τη σωματική δραστηριότητα;",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 2,
+        "entryId": "lungs_012",
+        "originalIssue": {
+          "entryId": "lungs_012",
+          "type": "source_discrepancy",
+          "explanation": "English source uses 'short of breath' whereas Danish co-reference uses 'forpustet' ('out of breath'). Translated consistently with canonical English as 'δύσπνοια'."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Έχετε περισσότερη δύσπνοια από το συνηθισμένο;",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 0,
+        "entryId": "back_001",
+        "originalIssue": {
+          "entryId": "back_001",
+          "type": "source_discrepancy",
+          "explanation": "English source uses general 'neck pain' whereas Danish co-reference uses 'ondt i nakken' (posterior neck/nape). Translated as 'αυχένα' ('Έχετε πόνο στον αυχένα;') to align with the 'Back and neck' category and Danish 'nakken'."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Έχετε πόνο στον αυχένα;",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 1,
+        "entryId": "back_007",
+        "originalIssue": {
+          "entryId": "back_007",
+          "type": "source_discrepancy",
+          "explanation": "English source uses 'bladder' whereas Danish co-reference uses 'vandladning' ('urination'). Translated from canonical English as 'ουροδόχου κύστης'."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Έχετε χάσει πρόσφατα τον έλεγχο της ουροδόχου κύστης σας;",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 2,
+        "entryId": "allergy_004",
+        "originalIssue": {
+          "entryId": "allergy_004",
+          "type": "source_discrepancy",
+          "explanation": "English source uses 'aspirin' whereas Danish co-reference uses the chemical name 'acetylsalicylsyre'. Translated from canonical English as 'ασπιρίνη', which is universally recognized by patients in Greek."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Έχετε αλλεργία στην ασπιρίνη;",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 0,
+        "entryId": "medication_011",
+        "originalIssue": {
+          "entryId": "medication_011",
+          "type": "source_discrepancy",
+          "explanation": "English source uses 'sleepy or sedated' whereas Danish co-reference uses only 'sløvende' ('sedating'). Translated from canonical English as 'υπνηλία ή καταστολή'."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Παίρνετε φάρμακο που σας προκαλεί υπνηλία ή καταστολή;",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 1,
+        "entryId": "history_006",
+        "originalIssue": {
+          "entryId": "history_006",
+          "type": "terminology_note",
+          "explanation": "Standard everyday Greek 'αιμοκάθαρση' literally denotes hemodialysis, though patients commonly use it for dialysis generally (peritoneal dialysis is 'περιτοναϊκή κάθαρση'). Translated with 'αιμοκάθαρση' for patient comprehensibility."
+        },
+        "decision": "revise",
+        "rationale": "Keep dialysis broad; hemodialysis alone excludes peritoneal dialysis.",
+        "finalDisplayedText": "Υποβάλλεστε σε εξωνεφρική κάθαρση;",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 2,
+        "entryId": "trauma_006",
+        "originalIssue": {
+          "entryId": "trauma_006",
+          "type": "source_discrepancy",
+          "explanation": "English source uses general 'neck' whereas Danish co-reference uses 'nakken' (posterior neck/nape). Translated as 'αυχένα' ('Χτυπήσατε τον αυχένα σας;') in line with trauma/cervical spine context and Danish 'nakken'."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Χτυπήσατε τον αυχένα σας;",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 0,
+        "entryId": "trauma_010",
+        "originalIssue": {
+          "entryId": "trauma_010",
+          "type": "source_discrepancy",
+          "explanation": "English source uses 'the crash' whereas Danish co-reference uses 'ulykken' ('the accident'). Translated from canonical English as 'η σύγκρουση'."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Βρισκόσασταν μέσα σε όχημα όταν συνέβη η σύγκρουση;",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 1,
+        "entryId": "toxic_005",
+        "originalIssue": {
+          "entryId": "toxic_005",
+          "type": "source_discrepancy",
+          "explanation": "English source uses 'recreational drugs' whereas Danish co-reference uses 'rusmidler' ('intoxicants'). Translated as 'ναρκωτικών ουσιών' for clear patient comprehension in Greek."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Έχετε κάνει χρήση ναρκωτικών ουσιών σήμερα;",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 0,
+        "entryId": "transport_016",
+        "originalIssue": {
+          "entryId": "transport_016",
+          "type": "source_discrepancy",
+          "explanation": "English source uses 'what happens next' whereas Danish co-reference uses 'hvad der sker nu' ('what happens now'). Translated from canonical English as 'τι θα συμβεί στη συνέχεια'."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Θα θέλατε να σας εξηγήσουμε τι θα συμβεί στη συνέχεια;",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      }
+    ],
+    "residualUncertainty": [
+      "AI-only wording review; independent native-language and clinical validation remain incomplete.",
+      "Seizure wording describes the seizure event, including nonconvulsive events; it does not establish a diagnosis of epilepsy.",
+      "Source clinical-release status and generator provenance remain unchanged."
+    ],
+    "displayDecisionDate": "2026-11-30",
+    "displayDecision": "Use reviewed wording without inline uncertainty markers; internal limitations retained."
+  },
+  "additionalCopy": {
+    "provider": "OpenAI",
+    "humanReviewed": false,
+    "clinicalValidation": false,
+    "date": "2026-11-28",
+    "keys": [
+      "aboutPurpose",
+      "aboutTranslations",
+      "noResults",
+      "introLanguage",
+      "introExplanation",
+      "introLanguageName"
+    ]
+  }
+}

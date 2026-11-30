@@ -1,0 +1,1409 @@
+{
+  "version": "1.0.0-draft",
+  "locale": "sq",
+  "status": "ai_generated",
+  "sourceHash": "b78a5847631a11e09b4651ea5300d7541b89a65fce37a964e22419c6756b3467",
+  "translatedSourceHash": "19438fbaedc1b64005046613c87317e5e1afbabb19777ea02242fcf99b81ca2e",
+  "humanReviewed": false,
+  "clinicalValidation": false,
+  "batches": [
+    {
+      "batchId": "00-shared-01",
+      "candidateSha256": "1164d7c12e1ec89e2193b48dd79d0f82b18177ce94306eb274cc3d2ac52d5a71",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Albanian (Shqip, Latn), polite formal patient-facing register (Ju); concise standard UI labels",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": []
+    },
+    {
+      "batchId": "00-shared-02",
+      "candidateSha256": "560d2750a06ae01b756aac09086d85a5710a4911d60f3068c9b0f2978205b519",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Albanian (Shqip, Latn), polite formal patient-facing register (Ju); concise standard UI labels",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "ui:importWarning",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: English says 'event IDs' whereas Danish says 'svar-id'er' (answer IDs). Translated canonical English ('ID-të e ngjarjeve')."
+        },
+        {
+          "entryId": "navigation:toxic",
+          "type": "source_discrepancy",
+          "explanation": "Source scope difference: English uses neutral 'Substances' whereas Danish uses narrower 'Rusmidler' (intoxicants). Translated canonical English ('Substancat')."
+        },
+        {
+          "entryId": "group:ABCDE.D",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy and clinical term adaptation: English uses ABCDE 'Disability' whereas Danish uses 'Bevidsthed' (Consciousness). Translated as 'D  Gjendja neurologjike' (neurological status) to preserve emergency ABCDE meaning and avoid misreading as chronic disability."
+        }
+      ]
+    },
+    {
+      "batchId": "00-shared-03",
+      "candidateSha256": "b8d0dd5f13f300d79a1292b9d95a241f631ab63a01c2c1821d722b892848564b",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Albanian (Shqip, Latn), polite formal patient-facing register (Ju); concise standard UI labels",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "group:SAMPLER.P",
+          "type": "source_discrepancy",
+          "explanation": "English 'Past medical history' is broader than Danish 'Tidligere sygdomme' ('Previous illnesses'). Translated from canonical English."
+        },
+        {
+          "entryId": "group:OPQRST.S",
+          "type": "source_discrepancy",
+          "explanation": "English 'Severity' differs slightly in clinical scope from Danish 'Intensitet' ('Intensity'). Translated from canonical English ('Ashpërsia')."
+        },
+        {
+          "entryId": "group:OTHER.care_preferences",
+          "type": "source_discrepancy",
+          "explanation": "English 'Care preferences' is broader than Danish 'Ønsker til behandling' ('Wishes for treatment'). Translated from canonical English."
+        },
+        {
+          "entryId": "group:OTHER.safety",
+          "type": "source_discrepancy",
+          "explanation": "English 'Safety' differs in nuance from Danish 'Tryghed' ('sense of security / feeling safe'). Translated from canonical English ('Siguria')."
+        }
+      ]
+    },
+    {
+      "batchId": "01-clinical",
+      "candidateSha256": "e337449bd0b244ee88211e149a364f4247c0d4e9c8f91943706d6b01bc2b648a",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Albanian (Shqip, Latn), polite formal patient-facing register (Ju); concise standard UI labels",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "intro_002",
+          "type": "source_discrepancy",
+          "explanation": "English 'I work on the ambulance crew.' vs Danish 'Jeg arbejder i ambulancen.' ('I work in the ambulance.'). Translated from canonical English."
+        },
+        {
+          "entryId": "intro_003",
+          "type": "gender_neutrality",
+          "explanation": "Albanian 'mjek' is the unmarked generic form used when speaker gender is unspecified; feminine is 'mjeke'."
+        },
+        {
+          "entryId": "intro_004",
+          "type": "gender_neutrality",
+          "explanation": "Albanian 'infermier' is the unmarked generic form used when speaker gender is unspecified; feminine is 'infermiere'."
+        },
+        {
+          "entryId": "general_001",
+          "type": "source_discrepancy",
+          "explanation": "English 'Do you feel unwell?' vs Danish 'Føler du dig syg?' ('Do you feel sick/ill?'). Translated from canonical English using positive polarity ('A ndiheni keq?') to avoid yes/no ambiguity."
+        },
+        {
+          "entryId": "general_002",
+          "type": "gender_neutrality",
+          "explanation": "Albanian predicative adjective agrees with patient gender ('i/e lodhur' used as gender is unspecified)."
+        },
+        {
+          "entryId": "general_003",
+          "type": "gender_neutrality",
+          "explanation": "Albanian predicative adjective agrees with patient gender ('i/e dobët' used as gender is unspecified)."
+        },
+        {
+          "entryId": "general_008",
+          "type": "source_discrepancy",
+          "explanation": "English 'more than usual' vs Danish 'usædvanligt meget' ('unusually much'). Translated from canonical English."
+        },
+        {
+          "entryId": "general_013",
+          "type": "gender_neutrality",
+          "explanation": "Albanian predicative adjective agrees with patient gender ('i/e etur' used as gender is unspecified)."
+        },
+        {
+          "entryId": "general_014",
+          "type": "gender_neutrality",
+          "explanation": "Albanian predicative adjective agrees with patient gender ('i/e sëmurë' used as gender is unspecified)."
+        },
+        {
+          "entryId": "pain_023",
+          "type": "source_discrepancy",
+          "explanation": "English 'sharp or stabbing' vs Danish 'stikkende' ('stabbing'). Translated from canonical English."
+        }
+      ]
+    },
+    {
+      "batchId": "02-clinical",
+      "candidateSha256": "5a77e451f41325ce50a1192827010458c7f7682667ef12b52e4fbdf3fb4f746f",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Albanian (Shqip, Latn), polite formal patient-facing register (Ju); concise standard UI labels",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "thorax_008",
+          "type": "source_discrepancy",
+          "explanation": "English 'neck' vs Danish 'halsen' (which can mean throat or front of neck). Translated from canonical English ('qafë')."
+        },
+        {
+          "entryId": "heart_010",
+          "type": "source_discrepancy",
+          "explanation": "English 'Have you been diagnosed with...' vs Danish 'Har du kendt...' ('Do you have known...'). Translated from canonical English."
+        },
+        {
+          "entryId": "heart_011",
+          "type": "source_discrepancy",
+          "explanation": "English 'Have you been diagnosed with...' vs Danish 'Har du en kendt...' ('Do you have a known...'). Translated from canonical English."
+        },
+        {
+          "entryId": "heart_012",
+          "type": "source_discrepancy",
+          "explanation": "English 'Have you been diagnosed with...' vs Danish 'Har du kendt...' ('Do you have known...'). Translated from canonical English."
+        },
+        {
+          "entryId": "lungs_013",
+          "type": "source_discrepancy",
+          "explanation": "English 'Have you been diagnosed with...' vs Danish 'Har du kendt...' ('Do you have known...'). Translated from canonical English."
+        },
+        {
+          "entryId": "lungs_014",
+          "type": "source_discrepancy",
+          "explanation": "English 'Have you been diagnosed with chronic obstructive pulmonary disease (COPD)?' vs Danish 'Har du kendt KOL?'. Translated from canonical English using the standard Albanian acronym SPOK."
+        },
+        {
+          "entryId": "neuro_022",
+          "type": "gender_neutrality",
+          "explanation": "Albanian predicative adjective agrees with patient gender ('i/e hutuar' used as gender is unspecified)."
+        },
+        {
+          "entryId": "neuro_023",
+          "type": "gender_neutrality",
+          "explanation": "Albanian predicative adjective agrees with patient gender ('i/e përgjumur' used as gender is unspecified)."
+        },
+        {
+          "entryId": "neuro_024",
+          "type": "source_discrepancy",
+          "explanation": "English 'Have you been diagnosed with...' vs Danish 'Har du kendt...' ('Do you have known...'). Translated from canonical English."
+        }
+      ]
+    },
+    {
+      "batchId": "03-clinical",
+      "candidateSha256": "8dd78acc1ac1bf97b1e67f3b9de22b0c196ef6b38bc7932e8f6de2fa7beb06a1",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Albanian (Shqip, Latn), polite formal patient-facing register (Ju); concise standard UI labels",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "urinary_003",
+          "type": "source_discrepancy",
+          "explanation": "English 'Have you seen blood in your urine?' vs Danish 'Har du blod i urinen?' ('Do you have blood in your urine?'). Translated from canonical English."
+        },
+        {
+          "entryId": "pregnancy_005",
+          "type": "source_discrepancy",
+          "explanation": "English 'When is your expected due date?' vs Danish 'Hvornår forventer du at føde?' ('When do you expect to give birth?'). Translated from canonical English."
+        },
+        {
+          "entryId": "back_007",
+          "type": "source_discrepancy",
+          "explanation": "English 'control of your bladder' vs Danish 'kontrollen over din vandladning' ('control of your urination'). Translated from canonical English."
+        },
+        {
+          "entryId": "skin_001",
+          "type": "linguistic_note",
+          "explanation": "Albanian uses 'skuqje në lëkurë' as the plain patient-facing term for 'rash', as there is no single everyday Albanian noun covering all rash morphologies without expanding the phrase."
+        },
+        {
+          "entryId": "skin_010",
+          "type": "linguistic_note",
+          "explanation": "Uses 'skuqja në lëkurë' consistently with skin_001."
+        },
+        {
+          "entryId": "allergy_004",
+          "type": "source_discrepancy",
+          "explanation": "English 'aspirin' vs Danish 'acetylsalicylsyre'. Translated from canonical English ('aspirinës')."
+        }
+      ]
+    },
+    {
+      "batchId": "04-clinical",
+      "candidateSha256": "9528029002a21bde4c4cb98af5529c3fdacbfc6877c627da9150ed93564b0fb5",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Albanian (Shqip, Latn), polite formal patient-facing register (Ju); concise standard UI labels",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "medication_004",
+          "type": "source_discrepancy",
+          "explanation": "English 'to reduce blood clotting' vs Danish 'blodfortyndende' ('blood-thinning'). Translated from canonical English."
+        },
+        {
+          "entryId": "medication_014",
+          "type": "source_discrepancy",
+          "explanation": "English 'Have you missed...' vs Danish 'Har du glemt...' ('Have you forgotten...'). Translated from canonical English ('keni lënë pa marrë')."
+        },
+        {
+          "entryId": "history_005",
+          "type": "source_discrepancy",
+          "explanation": "English 'Have you been diagnosed with...' vs Danish 'Har du kendt...' ('Do you have known...'). Translated from canonical English."
+        },
+        {
+          "entryId": "history_008",
+          "type": "source_discrepancy",
+          "explanation": "English 'Have you been diagnosed with...' vs Danish 'Har du kendt...' ('Do you have known...'). Translated from canonical English."
+        },
+        {
+          "entryId": "history_009",
+          "type": "source_discrepancy",
+          "explanation": "English 'Have you been diagnosed with...' vs Danish 'Har du en kendt...' ('Do you have a known...'). Translated from canonical English."
+        },
+        {
+          "entryId": "history_016",
+          "type": "source_discrepancy",
+          "explanation": "English 'Have you been diagnosed with a mental health condition?' vs Danish 'Har du en kendt psykisk lidelse?'. Translated from canonical English."
+        },
+        {
+          "entryId": "history_017",
+          "type": "source_discrepancy",
+          "explanation": "English 'Have you been diagnosed with a neurological condition?' vs Danish 'Har du en kendt neurologisk sygdom?'. Translated from canonical English."
+        },
+        {
+          "entryId": "intake_008",
+          "type": "linguistic_note",
+          "explanation": "Albanian 'agjëruar' directly translates 'fasting', though in everyday Albanian it can carry a religious-fasting connotation in addition to clinical fasting."
+        },
+        {
+          "entryId": "events_010",
+          "type": "gender_neutrality",
+          "explanation": "Albanian predicative adjective agrees with referent gender ('i/e sëmurë' used as gender is unspecified)."
+        },
+        {
+          "entryId": "events_012_bed",
+          "type": "gender_neutrality",
+          "explanation": "Albanian predicative adjective agrees with patient gender ('i/e detyruar' used as gender is unspecified)."
+        },
+        {
+          "entryId": "trauma_007",
+          "type": "gender_neutrality",
+          "explanation": "Albanian predicative adjective agrees with patient gender ('i/e vetëdijshëm' used as gender is unspecified)."
+        }
+      ]
+    },
+    {
+      "batchId": "05-clinical",
+      "candidateSha256": "75d1342eaa5ebb3f094b5beae73e9e7534d8e612ba481b35241ce9516c9e00ac",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Albanian (Shqip, Latn), polite formal patient-facing register (Ju); concise standard UI labels",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "trauma_010",
+          "type": "source_discrepancy",
+          "explanation": "English 'crash' vs Danish 'ulykken' ('accident'). Translated from canonical English ('përplasja')."
+        },
+        {
+          "entryId": "trauma_014",
+          "type": "gender_neutrality",
+          "explanation": "Albanian predicative adjective agrees with patient gender ('i/e bllokuar' used as gender is unspecified)."
+        },
+        {
+          "entryId": "toxic_005",
+          "type": "source_discrepancy",
+          "explanation": "English 'recreational drugs' vs Danish 'rusmidler' ('intoxicants'). Translated from canonical English ('droga rekreative')."
+        },
+        {
+          "entryId": "psych_002",
+          "type": "gender_neutrality",
+          "explanation": "Albanian predicative adjective agrees with patient gender ('i/e trishtuar' used as gender is unspecified)."
+        },
+        {
+          "entryId": "psych_003",
+          "type": "gender_neutrality",
+          "explanation": "Albanian predicative adjective agrees with patient gender ('i/e pasigurt' used as gender is unspecified)."
+        },
+        {
+          "entryId": "psych_016",
+          "type": "source_discrepancy",
+          "explanation": "English 'receiving care from a mental health professional' vs Danish 'i kontakt med en psykiatrisk behandler'. Translated from canonical English."
+        },
+        {
+          "entryId": "safety_002",
+          "type": "gender_neutrality",
+          "explanation": "Albanian predicative adjective agrees with patient gender ('i/e sigurt' used as gender is unspecified)."
+        },
+        {
+          "entryId": "pediatric_014",
+          "type": "source_discrepancy",
+          "explanation": "English 'a seizure' (singular) vs Danish 'kramper' (plural). Translated from canonical English ('një krizë konvulsive')."
+        },
+        {
+          "entryId": "pediatric_023",
+          "type": "source_discrepancy",
+          "explanation": "English 'medical conditions' vs Danish 'sygdomme' ('illnesses'). Translated from canonical English ('gjendje mjekësore')."
+        },
+        {
+          "entryId": "witness_003",
+          "type": "gender_neutrality",
+          "explanation": "Albanian possessive agrees with the referred person's gender ('e tij/saj' used as gender is unspecified)."
+        }
+      ]
+    },
+    {
+      "batchId": "06-clinical",
+      "candidateSha256": "473412aa6133f16c0a8309769d5517c896379702333fa784417efc37ff2fe654",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Albanian (Shqip, Latn), polite formal patient-facing register (Ju); concise standard UI labels",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "witness_008",
+          "type": "gender_neutrality",
+          "explanation": "Albanian predicative adjective agrees with the referred person's gender ('i/e hutuar' used as gender is unspecified)."
+        },
+        {
+          "entryId": "treatment_014_food",
+          "type": "source_discrepancy",
+          "explanation": "English 'until we have agreed that you may' vs Danish 'indtil vi har aftalt det' ('until we have agreed upon it'). Translated from canonical English."
+        },
+        {
+          "entryId": "treatment_014_drink",
+          "type": "source_discrepancy",
+          "explanation": "English 'until we have agreed that you may' vs Danish 'indtil vi har aftalt det' ('until we have agreed upon it'). Translated from canonical English."
+        },
+        {
+          "entryId": "transport_016",
+          "type": "source_discrepancy",
+          "explanation": "English 'what happens next' vs Danish 'hvad der sker nu' ('what happens now'). Translated from canonical English ('çfarë ndodh më pas')."
+        }
+      ]
+    }
+  ],
+  "aiReview": {
+    "reviewer": {
+      "provider": "OpenAI",
+      "humanReviewed": false,
+      "clinicalValidation": false
+    },
+    "scope": "Complete AI semantic entry and issue review; source/candidate provenance preserved. Independent human/clinical validation incomplete.",
+    "corrections": [
+      {
+        "locale": "sq",
+        "entryId": "general_007",
+        "before": "A keni pasur të dridhura nga të ftohtët?",
+        "after": "A keni pasur të dridhura?",
+        "reasons": [
+          "Final AI semantic review; see review-sq.json for rationale."
+        ]
+      },
+      {
+        "locale": "sq",
+        "entryId": "neuro_020",
+        "before": "A keni pasur një krizë konvulsive sot?",
+        "after": "A keni pasur një krizë epileptike sot?",
+        "reasons": [
+          "Final AI semantic review; see review-sq.json for rationale."
+        ]
+      },
+      {
+        "locale": "sq",
+        "entryId": "trauma_007",
+        "before": "A ishit i/e vetëdijshëm gjatë gjithë ngjarjes?",
+        "after": "A ishit i vetëdijshëm / e vetëdijshme gjatë gjithë ngjarjes?",
+        "reasons": [
+          "Final AI semantic review; see review-sq.json for rationale."
+        ]
+      },
+      {
+        "locale": "sq",
+        "entryId": "pediatric_014",
+        "before": "A ka pasur fëmija një krizë konvulsive?",
+        "after": "A ka pasur fëmija një krizë epileptike?",
+        "reasons": [
+          "Final AI semantic review; see review-sq.json for rationale."
+        ]
+      }
+    ],
+    "issueDecisions": [
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 0,
+        "entryId": "ui:importWarning",
+        "originalIssue": {
+          "entryId": "ui:importWarning",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: English says 'event IDs' whereas Danish says 'svar-id'er' (answer IDs). Translated canonical English ('ID-të e ngjarjeve')."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "Verifikoni që këto përgjigje i përkasin të njëjtit pacient. Zëvendësimi pastron përgjigjet aktuale. ID-të e ngjarjeve në konflikt nuk mund të bashkohen.",
+        "literalDisplay": "Verifikoni që këto përgjigje i përkasin të njëjtit pacient. Zëvendësimi pastron përgjigjet aktuale. ID-të e ngjarjeve në konflikt nuk mund të bashkohen.",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 1,
+        "entryId": "navigation:toxic",
+        "originalIssue": {
+          "entryId": "navigation:toxic",
+          "type": "source_discrepancy",
+          "explanation": "Source scope difference: English uses neutral 'Substances' whereas Danish uses narrower 'Rusmidler' (intoxicants). Translated canonical English ('Substancat')."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "Substancat",
+        "literalDisplay": "Substancat",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 2,
+        "entryId": "group:ABCDE.D",
+        "originalIssue": {
+          "entryId": "group:ABCDE.D",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy and clinical term adaptation: English uses ABCDE 'Disability' whereas Danish uses 'Bevidsthed' (Consciousness). Translated as 'D  Gjendja neurologjike' (neurological status) to preserve emergency ABCDE meaning and avoid misreading as chronic disability."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "D  Gjendja neurologjike",
+        "literalDisplay": "D  Gjendja neurologjike",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 0,
+        "entryId": "group:SAMPLER.P",
+        "originalIssue": {
+          "entryId": "group:SAMPLER.P",
+          "type": "source_discrepancy",
+          "explanation": "English 'Past medical history' is broader than Danish 'Tidligere sygdomme' ('Previous illnesses'). Translated from canonical English."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "P  Historia e mëparshme mjekësore",
+        "literalDisplay": "P  Historia e mëparshme mjekësore",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 1,
+        "entryId": "group:OPQRST.S",
+        "originalIssue": {
+          "entryId": "group:OPQRST.S",
+          "type": "source_discrepancy",
+          "explanation": "English 'Severity' differs slightly in clinical scope from Danish 'Intensitet' ('Intensity'). Translated from canonical English ('Ashpërsia')."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "S  Ashpërsia",
+        "literalDisplay": "S  Ashpërsia",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 2,
+        "entryId": "group:OTHER.care_preferences",
+        "originalIssue": {
+          "entryId": "group:OTHER.care_preferences",
+          "type": "source_discrepancy",
+          "explanation": "English 'Care preferences' is broader than Danish 'Ønsker til behandling' ('Wishes for treatment'). Translated from canonical English."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "Preferencat e kujdesit",
+        "literalDisplay": "Preferencat e kujdesit",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 3,
+        "entryId": "group:OTHER.safety",
+        "originalIssue": {
+          "entryId": "group:OTHER.safety",
+          "type": "source_discrepancy",
+          "explanation": "English 'Safety' differs in nuance from Danish 'Tryghed' ('sense of security / feeling safe'). Translated from canonical English ('Siguria')."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "Siguria",
+        "literalDisplay": "Siguria",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 0,
+        "entryId": "intro_002",
+        "originalIssue": {
+          "entryId": "intro_002",
+          "type": "source_discrepancy",
+          "explanation": "English 'I work on the ambulance crew.' vs Danish 'Jeg arbejder i ambulancen.' ('I work in the ambulance.'). Translated from canonical English."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "Punoj në ekipin e ambulancës.",
+        "literalDisplay": "Punoj në ekipin e ambulancës.",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 1,
+        "entryId": "intro_003",
+        "originalIssue": {
+          "entryId": "intro_003",
+          "type": "gender_neutrality",
+          "explanation": "Albanian 'mjek' is the unmarked generic form used when speaker gender is unspecified; feminine is 'mjeke'."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: the reported grammatical or linguistic adaptation is acceptable for this context; no uncertainty is added to the patient text.",
+        "reason": "Retain the concrete wording: the reported grammatical or linguistic adaptation is acceptable for this context; no uncertainty is added to the patient text.",
+        "finalDisplayedText": "Jam mjek.",
+        "literalDisplay": "Jam mjek.",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 2,
+        "entryId": "intro_004",
+        "originalIssue": {
+          "entryId": "intro_004",
+          "type": "gender_neutrality",
+          "explanation": "Albanian 'infermier' is the unmarked generic form used when speaker gender is unspecified; feminine is 'infermiere'."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: the reported grammatical or linguistic adaptation is acceptable for this context; no uncertainty is added to the patient text.",
+        "reason": "Retain the concrete wording: the reported grammatical or linguistic adaptation is acceptable for this context; no uncertainty is added to the patient text.",
+        "finalDisplayedText": "Jam infermier.",
+        "literalDisplay": "Jam infermier.",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 3,
+        "entryId": "general_001",
+        "originalIssue": {
+          "entryId": "general_001",
+          "type": "source_discrepancy",
+          "explanation": "English 'Do you feel unwell?' vs Danish 'Føler du dig syg?' ('Do you feel sick/ill?'). Translated from canonical English using positive polarity ('A ndiheni keq?') to avoid yes/no ambiguity."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "A ndiheni keq?",
+        "literalDisplay": "A ndiheni keq?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 4,
+        "entryId": "general_002",
+        "originalIssue": {
+          "entryId": "general_002",
+          "type": "gender_neutrality",
+          "explanation": "Albanian predicative adjective agrees with patient gender ('i/e lodhur' used as gender is unspecified)."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: the reported grammatical or linguistic adaptation is acceptable for this context; no uncertainty is added to the patient text.",
+        "reason": "Retain the concrete wording: the reported grammatical or linguistic adaptation is acceptable for this context; no uncertainty is added to the patient text.",
+        "finalDisplayedText": "A jeni më i/e lodhur se zakonisht?",
+        "literalDisplay": "A jeni më i/e lodhur se zakonisht?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 5,
+        "entryId": "general_003",
+        "originalIssue": {
+          "entryId": "general_003",
+          "type": "gender_neutrality",
+          "explanation": "Albanian predicative adjective agrees with patient gender ('i/e dobët' used as gender is unspecified)."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: the reported grammatical or linguistic adaptation is acceptable for this context; no uncertainty is added to the patient text.",
+        "reason": "Retain the concrete wording: the reported grammatical or linguistic adaptation is acceptable for this context; no uncertainty is added to the patient text.",
+        "finalDisplayedText": "A ndiheni i/e dobët në të gjithë trupin?",
+        "literalDisplay": "A ndiheni i/e dobët në të gjithë trupin?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 6,
+        "entryId": "general_008",
+        "originalIssue": {
+          "entryId": "general_008",
+          "type": "source_discrepancy",
+          "explanation": "English 'more than usual' vs Danish 'usædvanligt meget' ('unusually much'). Translated from canonical English."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "A keni djersitur më shumë se zakonisht?",
+        "literalDisplay": "A keni djersitur më shumë se zakonisht?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 7,
+        "entryId": "general_013",
+        "originalIssue": {
+          "entryId": "general_013",
+          "type": "gender_neutrality",
+          "explanation": "Albanian predicative adjective agrees with patient gender ('i/e etur' used as gender is unspecified)."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: the reported grammatical or linguistic adaptation is acceptable for this context; no uncertainty is added to the patient text.",
+        "reason": "Retain the concrete wording: the reported grammatical or linguistic adaptation is acceptable for this context; no uncertainty is added to the patient text.",
+        "finalDisplayedText": "A ndiheni shumë i/e etur?",
+        "literalDisplay": "A ndiheni shumë i/e etur?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 8,
+        "entryId": "general_014",
+        "originalIssue": {
+          "entryId": "general_014",
+          "type": "gender_neutrality",
+          "explanation": "Albanian predicative adjective agrees with patient gender ('i/e sëmurë' used as gender is unspecified)."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: the reported grammatical or linguistic adaptation is acceptable for this context; no uncertainty is added to the patient text.",
+        "reason": "Retain the concrete wording: the reported grammatical or linguistic adaptation is acceptable for this context; no uncertainty is added to the patient text.",
+        "finalDisplayedText": "A keni qenë i/e sëmurë në ditët para kësaj?",
+        "literalDisplay": "A keni qenë i/e sëmurë në ditët para kësaj?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 9,
+        "entryId": "pain_023",
+        "originalIssue": {
+          "entryId": "pain_023",
+          "type": "source_discrepancy",
+          "explanation": "English 'sharp or stabbing' vs Danish 'stikkende' ('stabbing'). Translated from canonical English."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "A ndihet dhimbja e mprehtë ose therëse?",
+        "literalDisplay": "A ndihet dhimbja e mprehtë ose therëse?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 0,
+        "entryId": "thorax_008",
+        "originalIssue": {
+          "entryId": "thorax_008",
+          "type": "source_discrepancy",
+          "explanation": "English 'neck' vs Danish 'halsen' (which can mean throat or front of neck). Translated from canonical English ('qafë')."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "A përhapet dhimbja në qafë?",
+        "literalDisplay": "A përhapet dhimbja në qafë?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 1,
+        "entryId": "heart_010",
+        "originalIssue": {
+          "entryId": "heart_010",
+          "type": "source_discrepancy",
+          "explanation": "English 'Have you been diagnosed with...' vs Danish 'Har du kendt...' ('Do you have known...'). Translated from canonical English."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "A jeni diagnostikuar me pamjaftueshmëri të zemrës?",
+        "literalDisplay": "A jeni diagnostikuar me pamjaftueshmëri të zemrës?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 2,
+        "entryId": "heart_011",
+        "originalIssue": {
+          "entryId": "heart_011",
+          "type": "source_discrepancy",
+          "explanation": "English 'Have you been diagnosed with...' vs Danish 'Har du en kendt...' ('Do you have a known...'). Translated from canonical English."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "A jeni diagnostikuar me çrregullim të ritmit të zemrës?",
+        "literalDisplay": "A jeni diagnostikuar me çrregullim të ritmit të zemrës?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 3,
+        "entryId": "heart_012",
+        "originalIssue": {
+          "entryId": "heart_012",
+          "type": "source_discrepancy",
+          "explanation": "English 'Have you been diagnosed with...' vs Danish 'Har du kendt...' ('Do you have known...'). Translated from canonical English."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "A jeni diagnostikuar me tension të lartë të gjakut?",
+        "literalDisplay": "A jeni diagnostikuar me tension të lartë të gjakut?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 4,
+        "entryId": "lungs_013",
+        "originalIssue": {
+          "entryId": "lungs_013",
+          "type": "source_discrepancy",
+          "explanation": "English 'Have you been diagnosed with...' vs Danish 'Har du kendt...' ('Do you have known...'). Translated from canonical English."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "A jeni diagnostikuar me astmë?",
+        "literalDisplay": "A jeni diagnostikuar me astmë?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 5,
+        "entryId": "lungs_014",
+        "originalIssue": {
+          "entryId": "lungs_014",
+          "type": "source_discrepancy",
+          "explanation": "English 'Have you been diagnosed with chronic obstructive pulmonary disease (COPD)?' vs Danish 'Har du kendt KOL?'. Translated from canonical English using the standard Albanian acronym SPOK."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "A jeni diagnostikuar me sëmundje pulmonare obstruktive kronike (SPOK)?",
+        "literalDisplay": "A jeni diagnostikuar me sëmundje pulmonare obstruktive kronike (SPOK)?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 6,
+        "entryId": "neuro_022",
+        "originalIssue": {
+          "entryId": "neuro_022",
+          "type": "gender_neutrality",
+          "explanation": "Albanian predicative adjective agrees with patient gender ('i/e hutuar' used as gender is unspecified)."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: the reported grammatical or linguistic adaptation is acceptable for this context; no uncertainty is added to the patient text.",
+        "reason": "Retain the concrete wording: the reported grammatical or linguistic adaptation is acceptable for this context; no uncertainty is added to the patient text.",
+        "finalDisplayedText": "A ndiheni më i/e hutuar se zakonisht?",
+        "literalDisplay": "A ndiheni më i/e hutuar se zakonisht?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 7,
+        "entryId": "neuro_023",
+        "originalIssue": {
+          "entryId": "neuro_023",
+          "type": "gender_neutrality",
+          "explanation": "Albanian predicative adjective agrees with patient gender ('i/e përgjumur' used as gender is unspecified)."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: the reported grammatical or linguistic adaptation is acceptable for this context; no uncertainty is added to the patient text.",
+        "reason": "Retain the concrete wording: the reported grammatical or linguistic adaptation is acceptable for this context; no uncertainty is added to the patient text.",
+        "finalDisplayedText": "A ndiheni më i/e përgjumur se zakonisht?",
+        "literalDisplay": "A ndiheni më i/e përgjumur se zakonisht?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 8,
+        "entryId": "neuro_024",
+        "originalIssue": {
+          "entryId": "neuro_024",
+          "type": "source_discrepancy",
+          "explanation": "English 'Have you been diagnosed with...' vs Danish 'Har du kendt...' ('Do you have known...'). Translated from canonical English."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "A jeni diagnostikuar me epilepsi?",
+        "literalDisplay": "A jeni diagnostikuar me epilepsi?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 0,
+        "entryId": "urinary_003",
+        "originalIssue": {
+          "entryId": "urinary_003",
+          "type": "source_discrepancy",
+          "explanation": "English 'Have you seen blood in your urine?' vs Danish 'Har du blod i urinen?' ('Do you have blood in your urine?'). Translated from canonical English."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "A keni parë gjak në urinën tuaj?",
+        "literalDisplay": "A keni parë gjak në urinën tuaj?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 1,
+        "entryId": "pregnancy_005",
+        "originalIssue": {
+          "entryId": "pregnancy_005",
+          "type": "source_discrepancy",
+          "explanation": "English 'When is your expected due date?' vs Danish 'Hvornår forventer du at føde?' ('When do you expect to give birth?'). Translated from canonical English."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "Cila është data e parashikuar e lindjes suaj?",
+        "literalDisplay": "Cila është data e parashikuar e lindjes suaj?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 2,
+        "entryId": "back_007",
+        "originalIssue": {
+          "entryId": "back_007",
+          "type": "source_discrepancy",
+          "explanation": "English 'control of your bladder' vs Danish 'kontrollen over din vandladning' ('control of your urination'). Translated from canonical English."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "A e keni humbur së fundmi kontrollin mbi fshikëzën e urinës?",
+        "literalDisplay": "A e keni humbur së fundmi kontrollin mbi fshikëzën e urinës?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 3,
+        "entryId": "skin_001",
+        "originalIssue": {
+          "entryId": "skin_001",
+          "type": "linguistic_note",
+          "explanation": "Albanian uses 'skuqje në lëkurë' as the plain patient-facing term for 'rash', as there is no single everyday Albanian noun covering all rash morphologies without expanding the phrase."
+        },
+        "decision": "accept",
+        "rationale": "Retain skuqje në lëkurë: Eastern Health Albanian clinical communication cards pair RASH with SKUQJE. Morphological breadth still needs independent native clinical review.",
+        "reason": "Retain skuqje në lëkurë: Eastern Health Albanian clinical communication cards pair RASH with SKUQJE. Morphological breadth still needs independent native clinical review.",
+        "finalDisplayedText": "A ju është shfaqur skuqje në lëkurë?",
+        "literalDisplay": "A ju është shfaqur skuqje në lëkurë?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 4,
+        "entryId": "skin_010",
+        "originalIssue": {
+          "entryId": "skin_010",
+          "type": "linguistic_note",
+          "explanation": "Uses 'skuqja në lëkurë' consistently with skin_001."
+        },
+        "decision": "accept",
+        "rationale": "Retain skuqje në lëkurë: Eastern Health Albanian clinical communication cards pair RASH with SKUQJE. Morphological breadth still needs independent native clinical review.",
+        "reason": "Retain skuqje në lëkurë: Eastern Health Albanian clinical communication cards pair RASH with SKUQJE. Morphological breadth still needs independent native clinical review.",
+        "finalDisplayedText": "A u shfaq papritur skuqja në lëkurë?",
+        "literalDisplay": "A u shfaq papritur skuqja në lëkurë?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 5,
+        "entryId": "allergy_004",
+        "originalIssue": {
+          "entryId": "allergy_004",
+          "type": "source_discrepancy",
+          "explanation": "English 'aspirin' vs Danish 'acetylsalicylsyre'. Translated from canonical English ('aspirinës')."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "A keni alergji ndaj aspirinës?",
+        "literalDisplay": "A keni alergji ndaj aspirinës?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 0,
+        "entryId": "medication_004",
+        "originalIssue": {
+          "entryId": "medication_004",
+          "type": "source_discrepancy",
+          "explanation": "English 'to reduce blood clotting' vs Danish 'blodfortyndende' ('blood-thinning'). Translated from canonical English."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "A merrni medikamente për të ulur mpiksjen e gjakut?",
+        "literalDisplay": "A merrni medikamente për të ulur mpiksjen e gjakut?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 1,
+        "entryId": "medication_014",
+        "originalIssue": {
+          "entryId": "medication_014",
+          "type": "source_discrepancy",
+          "explanation": "English 'Have you missed...' vs Danish 'Har du glemt...' ('Have you forgotten...'). Translated from canonical English ('keni lënë pa marrë')."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "A keni lënë pa marrë ndonjë nga medikamentet tuaja të zakonshme?",
+        "literalDisplay": "A keni lënë pa marrë ndonjë nga medikamentet tuaja të zakonshme?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 2,
+        "entryId": "history_005",
+        "originalIssue": {
+          "entryId": "history_005",
+          "type": "source_discrepancy",
+          "explanation": "English 'Have you been diagnosed with...' vs Danish 'Har du kendt...' ('Do you have known...'). Translated from canonical English."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "A jeni diagnostikuar me sëmundje të veshkave?",
+        "literalDisplay": "A jeni diagnostikuar me sëmundje të veshkave?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 3,
+        "entryId": "history_008",
+        "originalIssue": {
+          "entryId": "history_008",
+          "type": "source_discrepancy",
+          "explanation": "English 'Have you been diagnosed with...' vs Danish 'Har du kendt...' ('Do you have known...'). Translated from canonical English."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "A jeni diagnostikuar me sëmundje të mëlçisë?",
+        "literalDisplay": "A jeni diagnostikuar me sëmundje të mëlçisë?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 4,
+        "entryId": "history_009",
+        "originalIssue": {
+          "entryId": "history_009",
+          "type": "source_discrepancy",
+          "explanation": "English 'Have you been diagnosed with...' vs Danish 'Har du en kendt...' ('Do you have a known...'). Translated from canonical English."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "A jeni diagnostikuar me çrregullim të gjakderdhjes?",
+        "literalDisplay": "A jeni diagnostikuar me çrregullim të gjakderdhjes?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 5,
+        "entryId": "history_016",
+        "originalIssue": {
+          "entryId": "history_016",
+          "type": "source_discrepancy",
+          "explanation": "English 'Have you been diagnosed with a mental health condition?' vs Danish 'Har du en kendt psykisk lidelse?'. Translated from canonical English."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "A jeni diagnostikuar me një gjendje të shëndetit mendor?",
+        "literalDisplay": "A jeni diagnostikuar me një gjendje të shëndetit mendor?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 6,
+        "entryId": "history_017",
+        "originalIssue": {
+          "entryId": "history_017",
+          "type": "source_discrepancy",
+          "explanation": "English 'Have you been diagnosed with a neurological condition?' vs Danish 'Har du en kendt neurologisk sygdom?'. Translated from canonical English."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "A jeni diagnostikuar me një gjendje neurologjike?",
+        "literalDisplay": "A jeni diagnostikuar me një gjendje neurologjike?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 7,
+        "entryId": "intake_008",
+        "originalIssue": {
+          "entryId": "intake_008",
+          "type": "linguistic_note",
+          "explanation": "Albanian 'agjëruar' directly translates 'fasting', though in everyday Albanian it can carry a religious-fasting connotation in addition to clinical fasting."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: the reported grammatical or linguistic adaptation is acceptable for this context; no uncertainty is added to the patient text.",
+        "reason": "Retain the concrete wording: the reported grammatical or linguistic adaptation is acceptable for this context; no uncertainty is added to the patient text.",
+        "finalDisplayedText": "A keni agjëruar?",
+        "literalDisplay": "A keni agjëruar?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 8,
+        "entryId": "events_010",
+        "originalIssue": {
+          "entryId": "events_010",
+          "type": "gender_neutrality",
+          "explanation": "Albanian predicative adjective agrees with referent gender ('i/e sëmurë' used as gender is unspecified)."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: the reported grammatical or linguistic adaptation is acceptable for this context; no uncertainty is added to the patient text.",
+        "reason": "Retain the concrete wording: the reported grammatical or linguistic adaptation is acceptable for this context; no uncertainty is added to the patient text.",
+        "finalDisplayedText": "A keni pasur kontakt të afërt me dikë që ka qenë i/e sëmurë?",
+        "literalDisplay": "A keni pasur kontakt të afërt me dikë që ka qenë i/e sëmurë?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 9,
+        "entryId": "events_012_bed",
+        "originalIssue": {
+          "entryId": "events_012_bed",
+          "type": "gender_neutrality",
+          "explanation": "Albanian predicative adjective agrees with patient gender ('i/e detyruar' used as gender is unspecified)."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: the reported grammatical or linguistic adaptation is acceptable for this context; no uncertainty is added to the patient text.",
+        "reason": "Retain the concrete wording: the reported grammatical or linguistic adaptation is acceptable for this context; no uncertainty is added to the patient text.",
+        "finalDisplayedText": "A keni qenë së fundmi i/e detyruar të qëndroni në shtrat për disa ditë?",
+        "literalDisplay": "A keni qenë së fundmi i/e detyruar të qëndroni në shtrat për disa ditë?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 10,
+        "entryId": "trauma_007",
+        "originalIssue": {
+          "entryId": "trauma_007",
+          "type": "gender_neutrality",
+          "explanation": "Albanian predicative adjective agrees with patient gender ('i/e vetëdijshëm' used as gender is unspecified)."
+        },
+        "decision": "correct",
+        "rationale": "Provide grammatically complete masculine and feminine forms.",
+        "reason": "Provide grammatically complete masculine and feminine forms.",
+        "finalDisplayedText": "A ishit i vetëdijshëm / e vetëdijshme gjatë gjithë ngjarjes?",
+        "literalDisplay": "A ishit i vetëdijshëm / e vetëdijshme gjatë gjithë ngjarjes?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 0,
+        "entryId": "trauma_010",
+        "originalIssue": {
+          "entryId": "trauma_010",
+          "type": "source_discrepancy",
+          "explanation": "English 'crash' vs Danish 'ulykken' ('accident'). Translated from canonical English ('përplasja')."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "A ishit brenda një automjeti kur ndodhi përplasja?",
+        "literalDisplay": "A ishit brenda një automjeti kur ndodhi përplasja?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 1,
+        "entryId": "trauma_014",
+        "originalIssue": {
+          "entryId": "trauma_014",
+          "type": "gender_neutrality",
+          "explanation": "Albanian predicative adjective agrees with patient gender ('i/e bllokuar' used as gender is unspecified)."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: the reported grammatical or linguistic adaptation is acceptable for this context; no uncertainty is added to the patient text.",
+        "reason": "Retain the concrete wording: the reported grammatical or linguistic adaptation is acceptable for this context; no uncertainty is added to the patient text.",
+        "finalDisplayedText": "A ishit i/e bllokuar?",
+        "literalDisplay": "A ishit i/e bllokuar?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 2,
+        "entryId": "toxic_005",
+        "originalIssue": {
+          "entryId": "toxic_005",
+          "type": "source_discrepancy",
+          "explanation": "English 'recreational drugs' vs Danish 'rusmidler' ('intoxicants'). Translated from canonical English ('droga rekreative')."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "A keni përdorur droga rekreative sot?",
+        "literalDisplay": "A keni përdorur droga rekreative sot?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 3,
+        "entryId": "psych_002",
+        "originalIssue": {
+          "entryId": "psych_002",
+          "type": "gender_neutrality",
+          "explanation": "Albanian predicative adjective agrees with patient gender ('i/e trishtuar' used as gender is unspecified)."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: the reported grammatical or linguistic adaptation is acceptable for this context; no uncertainty is added to the patient text.",
+        "reason": "Retain the concrete wording: the reported grammatical or linguistic adaptation is acceptable for this context; no uncertainty is added to the patient text.",
+        "finalDisplayedText": "A ndiheni shumë i/e trishtuar në këtë moment?",
+        "literalDisplay": "A ndiheni shumë i/e trishtuar në këtë moment?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 4,
+        "entryId": "psych_003",
+        "originalIssue": {
+          "entryId": "psych_003",
+          "type": "gender_neutrality",
+          "explanation": "Albanian predicative adjective agrees with patient gender ('i/e pasigurt' used as gender is unspecified)."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: the reported grammatical or linguistic adaptation is acceptable for this context; no uncertainty is added to the patient text.",
+        "reason": "Retain the concrete wording: the reported grammatical or linguistic adaptation is acceptable for this context; no uncertainty is added to the patient text.",
+        "finalDisplayedText": "A ndiheni i/e pasigurt në këtë moment?",
+        "literalDisplay": "A ndiheni i/e pasigurt në këtë moment?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 5,
+        "entryId": "psych_016",
+        "originalIssue": {
+          "entryId": "psych_016",
+          "type": "source_discrepancy",
+          "explanation": "English 'receiving care from a mental health professional' vs Danish 'i kontakt med en psykiatrisk behandler'. Translated from canonical English."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "A jeni duke marrë aktualisht kujdes nga një profesionist i shëndetit mendor?",
+        "literalDisplay": "A jeni duke marrë aktualisht kujdes nga një profesionist i shëndetit mendor?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 6,
+        "entryId": "safety_002",
+        "originalIssue": {
+          "entryId": "safety_002",
+          "type": "gender_neutrality",
+          "explanation": "Albanian predicative adjective agrees with patient gender ('i/e sigurt' used as gender is unspecified)."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: the reported grammatical or linguistic adaptation is acceptable for this context; no uncertainty is added to the patient text.",
+        "reason": "Retain the concrete wording: the reported grammatical or linguistic adaptation is acceptable for this context; no uncertainty is added to the patient text.",
+        "finalDisplayedText": "A ndiheni i/e sigurt aty ku jetoni?",
+        "literalDisplay": "A ndiheni i/e sigurt aty ku jetoni?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 7,
+        "entryId": "pediatric_014",
+        "originalIssue": {
+          "entryId": "pediatric_014",
+          "type": "source_discrepancy",
+          "explanation": "English 'a seizure' (singular) vs Danish 'kramper' (plural). Translated from canonical English ('një krizë konvulsive')."
+        },
+        "decision": "correct",
+        "rationale": "Preserve the broad seizure concept instead of specifying a convulsive seizure.",
+        "reason": "Preserve the broad seizure concept instead of specifying a convulsive seizure.",
+        "finalDisplayedText": "A ka pasur fëmija një krizë epileptike?",
+        "literalDisplay": "A ka pasur fëmija një krizë epileptike?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 8,
+        "entryId": "pediatric_023",
+        "originalIssue": {
+          "entryId": "pediatric_023",
+          "type": "source_discrepancy",
+          "explanation": "English 'medical conditions' vs Danish 'sygdomme' ('illnesses'). Translated from canonical English ('gjendje mjekësore')."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "A ka fëmija ndonjë gjendje mjekësore të njohur?",
+        "literalDisplay": "A ka fëmija ndonjë gjendje mjekësore të njohur?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 9,
+        "entryId": "witness_003",
+        "originalIssue": {
+          "entryId": "witness_003",
+          "type": "gender_neutrality",
+          "explanation": "Albanian possessive agrees with the referred person's gender ('e tij/saj' used as gender is unspecified)."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: the reported grammatical or linguistic adaptation is acceptable for this context; no uncertainty is added to the patient text.",
+        "reason": "Retain the concrete wording: the reported grammatical or linguistic adaptation is acceptable for this context; no uncertainty is added to the patient text.",
+        "finalDisplayedText": "Kur e patë herën e fundit personin në gjendjen e tij/saj të zakonshme?",
+        "literalDisplay": "Kur e patë herën e fundit personin në gjendjen e tij/saj të zakonshme?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 0,
+        "entryId": "witness_008",
+        "originalIssue": {
+          "entryId": "witness_008",
+          "type": "gender_neutrality",
+          "explanation": "Albanian predicative adjective agrees with the referred person's gender ('i/e hutuar' used as gender is unspecified)."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: the reported grammatical or linguistic adaptation is acceptable for this context; no uncertainty is added to the patient text.",
+        "reason": "Retain the concrete wording: the reported grammatical or linguistic adaptation is acceptable for this context; no uncertainty is added to the patient text.",
+        "finalDisplayedText": "A ka qenë personi i/e hutuar që nga ngjarja?",
+        "literalDisplay": "A ka qenë personi i/e hutuar që nga ngjarja?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 1,
+        "entryId": "treatment_014_food",
+        "originalIssue": {
+          "entryId": "treatment_014_food",
+          "type": "source_discrepancy",
+          "explanation": "English 'until we have agreed that you may' vs Danish 'indtil vi har aftalt det' ('until we have agreed upon it'). Translated from canonical English."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "Prisni para se të hani derisa të kemi rënë dakord që mundeni.",
+        "literalDisplay": "Prisni para se të hani derisa të kemi rënë dakord që mundeni.",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 2,
+        "entryId": "treatment_014_drink",
+        "originalIssue": {
+          "entryId": "treatment_014_drink",
+          "type": "source_discrepancy",
+          "explanation": "English 'until we have agreed that you may' vs Danish 'indtil vi har aftalt det' ('until we have agreed upon it'). Translated from canonical English."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "Prisni para se të pini derisa të kemi rënë dakord që mundeni.",
+        "literalDisplay": "Prisni para se të pini derisa të kemi rënë dakord që mundeni.",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 3,
+        "entryId": "transport_016",
+        "originalIssue": {
+          "entryId": "transport_016",
+          "type": "source_discrepancy",
+          "explanation": "English 'what happens next' vs Danish 'hvad der sker nu' ('what happens now'). Translated from canonical English ('çfarë ndodh më pas')."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "A dëshironi t'ju shpjegojmë se çfarë ndodh më pas?",
+        "literalDisplay": "A dëshironi t'ju shpjegojmë se çfarë ndodh më pas?",
+        "residualNote": "Independent native-language review remains required."
+      }
+    ],
+    "residualUncertainty": [
+      "AI-only review; independent native-language and clinical validation remain incomplete. Seizure terms identify the event and do not assert an epilepsy diagnosis."
+    ],
+    "displayDecisionDate": "2026-11-30",
+    "displayDecision": "Use reviewed wording without inline uncertainty markers; internal limitations retained."
+  },
+  "additionalCopy": {
+    "provider": "OpenAI",
+    "humanReviewed": false,
+    "clinicalValidation": false,
+    "date": "2026-11-28",
+    "keys": [
+      "aboutPurpose",
+      "aboutTranslations",
+      "noResults",
+      "introLanguage",
+      "introExplanation",
+      "introLanguageName"
+    ]
+  }
+}

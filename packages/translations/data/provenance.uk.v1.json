@@ -1,0 +1,536 @@
+{
+  "version": "1.0.0-draft",
+  "locale": "uk",
+  "status": "ai_generated",
+  "sourceHash": "b78a5847631a11e09b4651ea5300d7541b89a65fce37a964e22419c6756b3467",
+  "translatedSourceHash": "19438fbaedc1b64005046613c87317e5e1afbabb19777ea02242fcf99b81ca2e",
+  "humanReviewed": false,
+  "clinicalValidation": false,
+  "batches": [
+    {
+      "batchId": "00-shared-01",
+      "candidateSha256": "84dc456033924a72239546a99506d3887201ab2d1962ea6ca706d50d8c923d5c",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Ukrainian (Українська), Cyrillic script, polite/formal (Ви); plain patient-facing language and concise functional UI labels",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "patient:/responseTypes/glucose/units/0/label",
+          "type": "localization_note",
+          "explanation": "Preserved international unit symbol 'mmol/L' verbatim per unit-preservation instructions; Ukrainian clinical contexts also commonly use Cyrillic 'ммоль/л'."
+        },
+        {
+          "entryId": "patient:/responseTypes/glucose/units/1/label",
+          "type": "localization_note",
+          "explanation": "Preserved international unit symbol 'mg/dL' verbatim per unit-preservation instructions; Ukrainian clinical contexts also commonly use Cyrillic 'мг/дл'."
+        }
+      ]
+    },
+    {
+      "batchId": "00-shared-02",
+      "candidateSha256": "28b5eea06d635b691a90bd58784e6de0bc84d81a63f200c6b482f7f4a14af312",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Ukrainian (Українська), Cyrillic script, polite/formal (Ви); plain patient-facing language and concise functional UI labels",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "ui:importWarning",
+          "type": "source_discrepancy",
+          "explanation": "Minor terminology discrepancy between EN ('event IDs') and DA ('svar-id'er' / answer IDs); translated following canonical EN ('ідентифікатори подій')."
+        },
+        {
+          "entryId": "ui:date",
+          "type": "format_token_discrepancy",
+          "explanation": "EN uses format token 'YYYY-MM-DD' while DA localizes it to 'ÅÅÅÅ-MM-DD'; preserved 'YYYY-MM-DD' verbatim per instructions."
+        },
+        {
+          "entryId": "ui:datetime",
+          "type": "format_token_discrepancy",
+          "explanation": "EN uses format token 'YYYY-MM-DDTHH:mm' while DA localizes it to 'ÅÅÅÅ-MM-DDTHH:mm'; preserved 'YYYY-MM-DDTHH:mm' verbatim per instructions."
+        },
+        {
+          "entryId": "navigation:toxic",
+          "type": "source_discrepancy",
+          "explanation": "Scope discrepancy between EN ('Substances') and DA ('Rusmidler' / intoxicants); translated following canonical EN ('Речовини')."
+        },
+        {
+          "entryId": "group:ABCDE.D",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy between EN ('Disability', standard ABCDE heading) and DA ('Bevidsthed' / Consciousness); translated as 'D  Неврологічний стан' to align with Ukrainian clinical ABCDE terminology and avoid the non-clinical sense of disability."
+        }
+      ]
+    },
+    {
+      "batchId": "00-shared-03",
+      "candidateSha256": "9c9892fd3617dcf80d6d34608c18cc1d3f75ffdadb148732381ca765bf8da874",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Ukrainian (Українська), Cyrillic script, polite/formal (Ви); plain patient-facing language and concise functional UI labels",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": []
+    },
+    {
+      "batchId": "01-clinical",
+      "candidateSha256": "d2a44fe80ccc6fe4525c505edf627f0fdc1c72916ebf9d5c3912c5c933eee3a4",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Ukrainian (Українська), Cyrillic script, polite/formal (Ви); plain patient-facing language and concise functional UI labels",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "intro_004",
+          "type": "gender_ambiguity",
+          "explanation": "Ukrainian has no single gender-neutral everyday noun for 'nurse'; translated as 'Я медсестра / медбрат.' to avoid gender assumption."
+        },
+        {
+          "entryId": "general_001",
+          "type": "source_discrepancy",
+          "explanation": "Minor nuance difference between EN ('unwell') and DA ('syg' / ill); translated following canonical EN ('Чи почуваєтеся ви зле?')."
+        },
+        {
+          "entryId": "pain_023",
+          "type": "source_discrepancy",
+          "explanation": "EN specifies 'sharp or stabbing' while DA only says 'stikkende' (stabbing); translated following canonical EN ('гострий або колючий')."
+        }
+      ]
+    },
+    {
+      "batchId": "02-clinical",
+      "candidateSha256": "2e70149c2db8ad95049d96f0e3a4c944e2c916ee405332bc75223564c50d4e01",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Ukrainian (Українська), Cyrillic script, polite/formal (Ви); plain patient-facing language and concise functional UI labels",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": []
+    },
+    {
+      "batchId": "03-clinical",
+      "candidateSha256": "021ea0b25ef77e974a03b8b6c3477eb1c3077f6cc7a64cab77c091dfdaa53892",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Ukrainian (Українська), Cyrillic script, polite/formal (Ви); plain patient-facing language and concise functional UI labels",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "urinary_013",
+          "type": "localization_note",
+          "explanation": "Used standard Ukrainian anatomical term 'калитка' for scrotum; clinical reviewers may consider whether the widely understood colloquial variant 'мошонка' is preferable for lay comprehension."
+        },
+        {
+          "entryId": "allergy_004",
+          "type": "source_discrepancy",
+          "explanation": "EN uses 'aspirin' whereas DA uses the generic name 'acetylsalicylsyre'; translated following canonical EN ('аспірин')."
+        }
+      ]
+    },
+    {
+      "batchId": "04-clinical",
+      "candidateSha256": "b7aac98479b94c5211a0944023854cd4880fa0f7ed31dedaa0e57a0f4c465557",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Ukrainian (Українська), Cyrillic script, polite/formal (Ви); plain patient-facing language and concise functional UI labels",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "medication_014",
+          "type": "source_discrepancy",
+          "explanation": "Minor nuance discrepancy between EN ('missed') and DA ('glemt' / forgotten); translated following canonical EN ('пропустили')."
+        },
+        {
+          "entryId": "intake_008",
+          "type": "localization_note",
+          "explanation": "Translated 'Have you been fasting?' as 'Чи утримувалися ви від їжі?' to cover both medical and religious fasting neutrally, since Ukrainian distinguishes 'поститися' (religious fasting) and 'голодувати' (fasting/starving)."
+        }
+      ]
+    },
+    {
+      "batchId": "05-clinical",
+      "candidateSha256": "22cc27463635a1230c9d648e37bbea4919b95470c0e4ef3d4f01ba7c93e1da9f",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Ukrainian (Українська), Cyrillic script, polite/formal (Ви); plain patient-facing language and concise functional UI labels",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "trauma_014",
+          "type": "source_discrepancy",
+          "explanation": "Minor nuance difference between EN ('trapped') and DA ('fastklemt' / pinned); translated as 'Чи були ви затиснуті?' for trauma entrapment."
+        },
+        {
+          "entryId": "toxic_005",
+          "type": "source_discrepancy",
+          "explanation": "Scope nuance between EN ('recreational drugs') and DA ('rusmidler' / intoxicants); translated as 'наркотичні речовини' to stay close to canonical EN in plain Ukrainian."
+        }
+      ]
+    },
+    {
+      "batchId": "06-clinical",
+      "candidateSha256": "04a0c7b34094d19d69b84c7ed8e7d68298f44715ef85bcc61fb6eb12ff32be4f",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Ukrainian (Українська), Cyrillic script, polite/formal (Ви); plain patient-facing language and concise functional UI labels",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "exam_030",
+          "type": "gender_ambiguity",
+          "explanation": "Ukrainian past-tense subjunctive with first-person singular ('щоб я ...') requires grammatical gender agreement for the speaker; translated as 'Чи хочете ви, щоб я зараз припинив / припинила огляд?' to avoid assuming clinician gender."
+        }
+      ]
+    }
+  ],
+  "aiReview": {
+    "reviewer": {
+      "provider": "OpenAI",
+      "humanReviewed": false,
+      "clinicalValidation": false
+    },
+    "scope": "Complete AI semantic entry and issue review; source/candidate provenance preserved. Independent human/clinical validation incomplete.",
+    "corrections": [
+      {
+        "locale": "uk",
+        "entryId": "neuro_017",
+        "before": "Коли востаннє ви почувалися як зазвичай?",
+        "after": "Коли востаннє ви були у своєму звичайному стані?",
+        "reasons": [
+          "Final AI semantic review; see review-uk.json for rationale."
+        ]
+      },
+      {
+        "locale": "uk",
+        "entryId": "allergy_008",
+        "before": "Чи є у вас алергія на укуси комах?",
+        "after": "Чи є у вас алергія на ужалення комах?",
+        "reasons": [
+          "Final AI semantic review; see review-uk.json for rationale."
+        ]
+      },
+      {
+        "locale": "uk",
+        "entryId": "history_009",
+        "before": "Чи діагностували у вас порушення згортання крові?",
+        "after": "Чи діагностували у вас захворювання, що спричиняє підвищену кровоточивість?",
+        "reasons": [
+          "Final AI semantic review; see review-uk.json for rationale."
+        ]
+      },
+      {
+        "locale": "uk",
+        "entryId": "trauma_014",
+        "before": "Чи були ви затиснуті?",
+        "after": "Чи опинилися ви в пастці?",
+        "reasons": [
+          "Final AI semantic review; see review-uk.json for rationale."
+        ]
+      }
+    ],
+    "issueDecisions": [
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 0,
+        "entryId": "patient:/responseTypes/glucose/units/0/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/glucose/units/0/label",
+          "type": "localization_note",
+          "explanation": "Preserved international unit symbol 'mmol/L' verbatim per unit-preservation instructions; Ukrainian clinical contexts also commonly use Cyrillic 'ммоль/л'."
+        },
+        "decision": "accept",
+        "rationale": "Concrete Ukrainian wording retains canonical English meaning, required token/unit, or grammatical register; the documented source nuance does not require changing this displayed wording.",
+        "finalDisplayedText": "mmol/L",
+        "residualNote": "Independent linguistic and clinical review remains incomplete."
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 1,
+        "entryId": "patient:/responseTypes/glucose/units/1/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/glucose/units/1/label",
+          "type": "localization_note",
+          "explanation": "Preserved international unit symbol 'mg/dL' verbatim per unit-preservation instructions; Ukrainian clinical contexts also commonly use Cyrillic 'мг/дл'."
+        },
+        "decision": "accept",
+        "rationale": "Concrete Ukrainian wording retains canonical English meaning, required token/unit, or grammatical register; the documented source nuance does not require changing this displayed wording.",
+        "finalDisplayedText": "mg/dL",
+        "residualNote": "Independent linguistic and clinical review remains incomplete."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 0,
+        "entryId": "ui:importWarning",
+        "originalIssue": {
+          "entryId": "ui:importWarning",
+          "type": "source_discrepancy",
+          "explanation": "Minor terminology discrepancy between EN ('event IDs') and DA ('svar-id'er' / answer IDs); translated following canonical EN ('ідентифікатори подій')."
+        },
+        "decision": "accept",
+        "rationale": "Concrete Ukrainian wording retains canonical English meaning, required token/unit, or grammatical register; the documented source nuance does not require changing this displayed wording.",
+        "finalDisplayedText": "Перевірте, що ці відповіді стосуються того самого пацієнта. Заміна очищає поточні відповіді. Конфліктні ідентифікатори подій не можна об’єднати.",
+        "residualNote": "Independent linguistic and clinical review remains incomplete."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 1,
+        "entryId": "ui:date",
+        "originalIssue": {
+          "entryId": "ui:date",
+          "type": "format_token_discrepancy",
+          "explanation": "EN uses format token 'YYYY-MM-DD' while DA localizes it to 'ÅÅÅÅ-MM-DD'; preserved 'YYYY-MM-DD' verbatim per instructions."
+        },
+        "decision": "accept",
+        "rationale": "Concrete Ukrainian wording retains canonical English meaning, required token/unit, or grammatical register; the documented source nuance does not require changing this displayed wording.",
+        "finalDisplayedText": "Дата (YYYY-MM-DD)",
+        "residualNote": "Independent linguistic and clinical review remains incomplete."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 2,
+        "entryId": "ui:datetime",
+        "originalIssue": {
+          "entryId": "ui:datetime",
+          "type": "format_token_discrepancy",
+          "explanation": "EN uses format token 'YYYY-MM-DDTHH:mm' while DA localizes it to 'ÅÅÅÅ-MM-DDTHH:mm'; preserved 'YYYY-MM-DDTHH:mm' verbatim per instructions."
+        },
+        "decision": "accept",
+        "rationale": "Concrete Ukrainian wording retains canonical English meaning, required token/unit, or grammatical register; the documented source nuance does not require changing this displayed wording.",
+        "finalDisplayedText": "Місцева дата/час (YYYY-MM-DDTHH:mm)",
+        "residualNote": "Independent linguistic and clinical review remains incomplete."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 3,
+        "entryId": "navigation:toxic",
+        "originalIssue": {
+          "entryId": "navigation:toxic",
+          "type": "source_discrepancy",
+          "explanation": "Scope discrepancy between EN ('Substances') and DA ('Rusmidler' / intoxicants); translated following canonical EN ('Речовини')."
+        },
+        "decision": "accept",
+        "rationale": "Concrete Ukrainian wording retains canonical English meaning, required token/unit, or grammatical register; the documented source nuance does not require changing this displayed wording.",
+        "finalDisplayedText": "Речовини",
+        "residualNote": "Independent linguistic and clinical review remains incomplete."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 4,
+        "entryId": "group:ABCDE.D",
+        "originalIssue": {
+          "entryId": "group:ABCDE.D",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy between EN ('Disability', standard ABCDE heading) and DA ('Bevidsthed' / Consciousness); translated as 'D  Неврологічний стан' to align with Ukrainian clinical ABCDE terminology and avoid the non-clinical sense of disability."
+        },
+        "decision": "accept",
+        "rationale": "Concrete Ukrainian wording retains canonical English meaning, required token/unit, or grammatical register; the documented source nuance does not require changing this displayed wording.",
+        "finalDisplayedText": "D  Неврологічний стан",
+        "residualNote": "Independent linguistic and clinical review remains incomplete."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 0,
+        "entryId": "intro_004",
+        "originalIssue": {
+          "entryId": "intro_004",
+          "type": "gender_ambiguity",
+          "explanation": "Ukrainian has no single gender-neutral everyday noun for 'nurse'; translated as 'Я медсестра / медбрат.' to avoid gender assumption."
+        },
+        "decision": "accept",
+        "rationale": "Concrete Ukrainian wording retains canonical English meaning, required token/unit, or grammatical register; the documented source nuance does not require changing this displayed wording.",
+        "finalDisplayedText": "Я медсестра / медбрат.",
+        "residualNote": "Independent linguistic and clinical review remains incomplete."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 1,
+        "entryId": "general_001",
+        "originalIssue": {
+          "entryId": "general_001",
+          "type": "source_discrepancy",
+          "explanation": "Minor nuance difference between EN ('unwell') and DA ('syg' / ill); translated following canonical EN ('Чи почуваєтеся ви зле?')."
+        },
+        "decision": "accept",
+        "rationale": "Concrete Ukrainian wording retains canonical English meaning, required token/unit, or grammatical register; the documented source nuance does not require changing this displayed wording.",
+        "finalDisplayedText": "Чи почуваєтеся ви зле?",
+        "residualNote": "Independent linguistic and clinical review remains incomplete."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 2,
+        "entryId": "pain_023",
+        "originalIssue": {
+          "entryId": "pain_023",
+          "type": "source_discrepancy",
+          "explanation": "EN specifies 'sharp or stabbing' while DA only says 'stikkende' (stabbing); translated following canonical EN ('гострий або колючий')."
+        },
+        "decision": "accept",
+        "rationale": "Concrete Ukrainian wording retains canonical English meaning, required token/unit, or grammatical register; the documented source nuance does not require changing this displayed wording.",
+        "finalDisplayedText": "Чи відчувається біль як гострий або колючий?",
+        "residualNote": "Independent linguistic and clinical review remains incomplete."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 0,
+        "entryId": "urinary_013",
+        "originalIssue": {
+          "entryId": "urinary_013",
+          "type": "localization_note",
+          "explanation": "Used standard Ukrainian anatomical term 'калитка' for scrotum; clinical reviewers may consider whether the widely understood colloquial variant 'мошонка' is preferable for lay comprehension."
+        },
+        "decision": "accept",
+        "rationale": "Concrete Ukrainian wording retains canonical English meaning, required token/unit, or grammatical register; the documented source nuance does not require changing this displayed wording.",
+        "finalDisplayedText": "Чи є у вас набряк калитки?",
+        "residualNote": "Independent linguistic and clinical review remains incomplete; anatomical калитка comprehension needs human confirmation."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 1,
+        "entryId": "allergy_004",
+        "originalIssue": {
+          "entryId": "allergy_004",
+          "type": "source_discrepancy",
+          "explanation": "EN uses 'aspirin' whereas DA uses the generic name 'acetylsalicylsyre'; translated following canonical EN ('аспірин')."
+        },
+        "decision": "accept",
+        "rationale": "Concrete Ukrainian wording retains canonical English meaning, required token/unit, or grammatical register; the documented source nuance does not require changing this displayed wording.",
+        "finalDisplayedText": "Чи є у вас алергія на аспірин?",
+        "residualNote": "Independent linguistic and clinical review remains incomplete."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 0,
+        "entryId": "medication_014",
+        "originalIssue": {
+          "entryId": "medication_014",
+          "type": "source_discrepancy",
+          "explanation": "Minor nuance discrepancy between EN ('missed') and DA ('glemt' / forgotten); translated following canonical EN ('пропустили')."
+        },
+        "decision": "accept",
+        "rationale": "Concrete Ukrainian wording retains canonical English meaning, required token/unit, or grammatical register; the documented source nuance does not require changing this displayed wording.",
+        "finalDisplayedText": "Чи пропустили ви прийом якихось зі своїх звичайних ліків?",
+        "residualNote": "Independent linguistic and clinical review remains incomplete."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 1,
+        "entryId": "intake_008",
+        "originalIssue": {
+          "entryId": "intake_008",
+          "type": "localization_note",
+          "explanation": "Translated 'Have you been fasting?' as 'Чи утримувалися ви від їжі?' to cover both medical and religious fasting neutrally, since Ukrainian distinguishes 'поститися' (religious fasting) and 'голодувати' (fasting/starving)."
+        },
+        "decision": "accept",
+        "rationale": "Concrete Ukrainian wording retains canonical English meaning, required token/unit, or grammatical register; the documented source nuance does not require changing this displayed wording.",
+        "finalDisplayedText": "Чи утримувалися ви від їжі?",
+        "residualNote": "Independent linguistic and clinical review remains incomplete."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 0,
+        "entryId": "trauma_014",
+        "originalIssue": {
+          "entryId": "trauma_014",
+          "type": "source_discrepancy",
+          "explanation": "Minor nuance difference between EN ('trapped') and DA ('fastklemt' / pinned); translated as 'Чи були ви затиснуті?' for trauma entrapment."
+        },
+        "decision": "correct",
+        "rationale": "Preserve broad trapped meaning rather than narrowing to physically pinned/затиснуті.",
+        "finalDisplayedText": "Чи опинилися ви в пастці?",
+        "residualNote": "Independent linguistic and clinical review remains incomplete."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 1,
+        "entryId": "toxic_005",
+        "originalIssue": {
+          "entryId": "toxic_005",
+          "type": "source_discrepancy",
+          "explanation": "Scope nuance between EN ('recreational drugs') and DA ('rusmidler' / intoxicants); translated as 'наркотичні речовини' to stay close to canonical EN in plain Ukrainian."
+        },
+        "decision": "accept",
+        "rationale": "Concrete Ukrainian wording retains canonical English meaning, required token/unit, or grammatical register; the documented source nuance does not require changing this displayed wording.",
+        "finalDisplayedText": "Чи вживали ви сьогодні наркотичні речовини?",
+        "residualNote": "Independent linguistic and clinical review remains incomplete."
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 0,
+        "entryId": "exam_030",
+        "originalIssue": {
+          "entryId": "exam_030",
+          "type": "gender_ambiguity",
+          "explanation": "Ukrainian past-tense subjunctive with first-person singular ('щоб я ...') requires grammatical gender agreement for the speaker; translated as 'Чи хочете ви, щоб я зараз припинив / припинила огляд?' to avoid assuming clinician gender."
+        },
+        "decision": "accept",
+        "rationale": "Concrete Ukrainian wording retains canonical English meaning, required token/unit, or grammatical register; the documented source nuance does not require changing this displayed wording.",
+        "finalDisplayedText": "Чи хочете ви, щоб я зараз припинив / припинила огляд?",
+        "residualNote": "Independent linguistic and clinical review remains incomplete."
+      }
+    ],
+    "residualUncertainty": [
+      "Everyday судомний напад seizure wording warrants human confirmation for non-convulsive seizure scope.",
+      "Standard anatomical калитка is retained for scrotum; patient comprehension remains unvalidated.",
+      "Regional terminology and comprehension remain unvalidated."
+    ],
+    "displayDecisionDate": "2026-11-30",
+    "displayDecision": "Use reviewed wording without inline uncertainty markers; internal limitations retained."
+  },
+  "additionalCopy": {
+    "provider": "OpenAI",
+    "humanReviewed": false,
+    "clinicalValidation": false,
+    "date": "2026-11-28",
+    "keys": [
+      "aboutPurpose",
+      "aboutTranslations",
+      "noResults",
+      "introLanguage",
+      "introExplanation",
+      "introLanguageName"
+    ]
+  }
+}

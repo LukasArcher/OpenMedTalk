@@ -1,0 +1,658 @@
+{
+  "version": "1.0.0-draft",
+  "locale": "vi",
+  "status": "ai_generated",
+  "sourceHash": "b78a5847631a11e09b4651ea5300d7541b89a65fce37a964e22419c6756b3467",
+  "translatedSourceHash": "19438fbaedc1b64005046613c87317e5e1afbabb19777ea02242fcf99b81ca2e",
+  "humanReviewed": false,
+  "clinicalValidation": false,
+  "batches": [
+    {
+      "batchId": "00-shared-01",
+      "candidateSha256": "3dbfa456c5e45f05973ffba5797a33fe1b13028202ee45df4d44af8904add75e",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Vietnamese (Tiếng Việt), neutral, respectful, plain patient-facing register. Concise functional labels for UI controls, units, and response options (subjectless 'Có'/'Không', 'Không biết'/'Không hiểu' for universal applicability to patients or proxies; when second-person address is required in other batches, polite neutral 'bạn' with respectful framing).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": []
+    },
+    {
+      "batchId": "00-shared-02",
+      "candidateSha256": "7ce155a2bc0eca5973e781d9e694fc3dc9fa8e5801d1b2156375167238a84615",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Vietnamese (Tiếng Việt), neutral, respectful, plain patient-facing register. Concise functional labels for UI controls, units, and response options (subjectless 'Có'/'Không', 'Không biết'/'Không hiểu' for universal applicability to patients or proxies; when second-person address is required in other batches, polite neutral 'bạn' with respectful framing).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "ui:merge",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English uses 'Merge answers' while Danish uses 'Tilføj svar' ('Add answers'). Translated canonical English ('Gộp câu trả lời')."
+        },
+        {
+          "entryId": "ui:importWarning",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English refers to 'Conflicting event IDs' while Danish refers to 'Modstridende svar-id'er' ('Conflicting answer IDs', matching ui:conflict). Translated canonical English ('ID sự kiện')."
+        },
+        {
+          "entryId": "ui:transferError",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: English says 'scan a different transfer' while Danish says 'scanne et andet forløb' ('scan another session'). Translated canonical English ('một lần chuyển khác')."
+        },
+        {
+          "entryId": "navigation:toxic",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English 'Substances' is broader than Danish 'Rusmidler' (intoxicants/recreational substances). Translated as 'Chất kích thích' in line with clinical substance-use history, though this is narrower than general chemical/toxic substances."
+        },
+        {
+          "entryId": "group:ABCDE.D",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English uses the ABCDE heading 'D  Disability' (neurological status) while Danish uses 'D  Bevidsthed' ('Consciousness'). Translated as 'D  Thần kinh' (standard Vietnamese ABCDE clinical heading for neurological disability), avoiding literal 'Khuyết tật' which would be misleading."
+        }
+      ]
+    },
+    {
+      "batchId": "00-shared-03",
+      "candidateSha256": "aa836a4fd23a702e61260cd4eb9d3e7a07abaffc6c640a1fc2428c7bf2baa71b",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Vietnamese (Tiếng Việt), neutral, respectful, plain patient-facing register. Concise functional labels for UI controls, units, and response options (subjectless 'Có'/'Không', 'Không biết'/'Không hiểu' for universal applicability to patients or proxies; when second-person address is required in other batches, polite neutral 'bạn' with respectful framing).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "group:OTHER.care_preferences",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: English says 'Care preferences' (broader care), while Danish says 'Ønsker til behandling' ('Treatment preferences'). Translated canonical English ('Mong muốn về chăm sóc')."
+        },
+        {
+          "entryId": "group:OTHER.exam_response",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English says 'Examination response' while Danish says 'Svar ved undersøgelse' ('Answers during examination'). Translated canonical English ('Phản hồi khi thăm khám')."
+        }
+      ]
+    },
+    {
+      "batchId": "01-clinical",
+      "candidateSha256": "d3f30d817053d0ddbe8f0907041331bac4a590fa34cd1211bb9d555cdcc8dc20",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Vietnamese (Tiếng Việt), neutral, respectful, plain patient-facing register. Concise functional labels for UI controls, units, and response options (subjectless 'Có'/'Không', 'Không biết'/'Không hiểu' for universal applicability to patients or proxies; when second-person address is required in other batches, polite neutral 'bạn' with respectful framing).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "general_001",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English uses 'feel unwell' while Danish uses 'føler du dig syg' ('feel sick/ill'). Translated canonical English ('cảm thấy không khỏe')."
+        },
+        {
+          "entryId": "pain_023",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: English asks 'sharp or stabbing' while Danish asks only 'stikkende' ('stabbing/pricking'). Translated canonical English ('nhói hoặc như dao đâm')."
+        }
+      ]
+    },
+    {
+      "batchId": "02-clinical",
+      "candidateSha256": "550b4eaaa07ae1d0abef729697dce2744f6c3757171cfd5f2b97bea3cde151a6",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Vietnamese (Tiếng Việt), neutral, respectful, plain patient-facing register. Concise functional labels for UI controls, units, and response options (subjectless 'Có'/'Không', 'Không biết'/'Không hiểu' for universal applicability to patients or proxies; when second-person address is required in other batches, polite neutral 'bạn' with respectful framing).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "lungs_014",
+          "type": "terminology_note",
+          "explanation": "Source localization note: English spells out 'chronic obstructive pulmonary disease (COPD)' while Danish uses the Danish acronym 'KOL'. Translated with the full Vietnamese term and internationally standard '(COPD)'."
+        },
+        {
+          "entryId": "lungs_021_gas",
+          "type": "linguistic_ambiguity",
+          "explanation": "Linguistic ambiguity: 'gas' in Vietnamese is commonly associated with 'khí ga' (cooking gas/LPG) in lay usage; translated as 'chất khí' to preserve the broader clinical sense of gas exposure."
+        }
+      ]
+    },
+    {
+      "batchId": "03-clinical",
+      "candidateSha256": "60a3e74403b8f1dba239891ad3237af39d82f830e5bec575a63d519fd0e23fa0",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Vietnamese (Tiếng Việt), neutral, respectful, plain patient-facing register. Concise functional labels for UI controls, units, and response options (subjectless 'Có'/'Không', 'Không biết'/'Không hiểu' for universal applicability to patients or proxies; when second-person address is required in other batches, polite neutral 'bạn' with respectful framing).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "allergy_004",
+          "type": "source_discrepancy",
+          "explanation": "Source naming difference: English uses 'aspirin' while Danish uses the generic chemical name 'acetylsalicylsyre'. Preserved canonical English 'aspirin' (widely recognized by patients in Vietnam)."
+        }
+      ]
+    },
+    {
+      "batchId": "04-clinical",
+      "candidateSha256": "d3a7097ed201a6dd743883028e3deedaefc7549734f6595c4cc97e9b9b3c83a6",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Vietnamese (Tiếng Việt), neutral, respectful, plain patient-facing register. Concise functional labels for UI controls, units, and response options (subjectless 'Có'/'Không', 'Không biết'/'Không hiểu' for universal applicability to patients or proxies; when second-person address is required in other batches, polite neutral 'bạn' with respectful framing).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "medication_011",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: English asks 'sleepy or sedated' while Danish asks 'sløvende' ('sedating'). Translated canonical English ('gây buồn ngủ hoặc an thần')."
+        },
+        {
+          "entryId": "medication_014",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: English asks 'Have you missed...' while Danish asks 'Har du glemt...' ('Have you forgotten...'). Translated canonical English using 'bỏ sót' without assuming why a dose was missed."
+        }
+      ]
+    },
+    {
+      "batchId": "05-clinical",
+      "candidateSha256": "5737e2af85325ca1e92a20b6542223410ea40fe7e58412ed0504be359345ebc6",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Vietnamese (Tiếng Việt), neutral, respectful, plain patient-facing register. Concise functional labels for UI controls, units, and response options (subjectless 'Có'/'Không', 'Không biết'/'Không hiểu' for universal applicability to patients or proxies; when second-person address is required in other batches, polite neutral 'bạn' with respectful framing).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "trauma_010",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: English says 'when the crash occurred' while Danish says 'da ulykken skete' ('when the accident occurred'). Translated canonical English ('vụ va chạm')."
+        },
+        {
+          "entryId": "toxic_007",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: English says 'swallowed' while Danish says 'indtaget' ('ingested/taken'). Translated canonical English ('nuốt phải')."
+        }
+      ]
+    },
+    {
+      "batchId": "06-clinical",
+      "candidateSha256": "04eddaa971b41fed628496cef0240b2af10375c59c20be626c4951643dfe9842",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Vietnamese (Tiếng Việt), neutral, respectful, plain patient-facing register. Concise functional labels for UI controls, units, and response options (subjectless 'Có'/'Không', 'Không biết'/'Không hiểu' for universal applicability to patients or proxies; when second-person address is required in other batches, polite neutral 'bạn' with respectful framing).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "treatment_001",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: English specifies 'vein' while Danish uses the broader term 'blodåre' ('blood vessel'). Translated canonical English ('tĩnh mạch')."
+        },
+        {
+          "entryId": "treatment_004",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: English specifies 'vein' while Danish uses the broader term 'blodåre' ('blood vessel'). Translated canonical English ('tĩnh mạch')."
+        },
+        {
+          "entryId": "transport_016",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: English says 'what happens next' while Danish says 'hvad der sker nu' ('what happens now'). Translated canonical English ('những gì sẽ diễn ra tiếp theo')."
+        }
+      ]
+    }
+  ],
+  "aiReview": {
+    "reviewer": {
+      "provider": "OpenAI",
+      "humanReviewed": false,
+      "clinicalValidation": false
+    },
+    "scope": "Complete AI semantic entry and issue review; source/candidate provenance preserved. Independent human/clinical validation incomplete.",
+    "corrections": [
+      {
+        "locale": "vi",
+        "entryId": "navigation:toxic",
+        "before": "Chất kích thích",
+        "after": "Các chất",
+        "reasons": [
+          "Final AI semantic review; see review-vi.json for rationale."
+        ]
+      },
+      {
+        "locale": "vi",
+        "entryId": "medication_004",
+        "before": "Bạn có dùng thuốc chống đông máu không?",
+        "after": "Bạn có dùng thuốc làm giảm khả năng đông máu không?",
+        "reasons": [
+          "Final AI semantic review; see review-vi.json for rationale."
+        ]
+      },
+      {
+        "locale": "vi",
+        "entryId": "history_006",
+        "before": "Bạn có đang lọc máu không?",
+        "after": "Bạn có đang điều trị bằng thẩm tách (lọc thận) không?",
+        "reasons": [
+          "Final AI semantic review; see review-vi.json for rationale."
+        ]
+      },
+      {
+        "locale": "vi",
+        "entryId": "history_007",
+        "before": "Bạn có bị lỡ một buổi lọc máu theo lịch hẹn không?",
+        "after": "Bạn có bỏ lỡ một lần điều trị thẩm tách (lọc thận) theo lịch hẹn không?",
+        "reasons": [
+          "Final AI semantic review; see review-vi.json for rationale."
+        ]
+      },
+      {
+        "locale": "vi",
+        "entryId": "toxic_004_stopped",
+        "before": "Gần đây bạn có ngừng uống đồ uống có cồn như thường lệ không?",
+        "after": "Gần đây bạn có ngừng thói quen uống đồ uống có cồn thường ngày không?",
+        "reasons": [
+          "Final AI semantic review; see review-vi.json for rationale."
+        ]
+      },
+      {
+        "locale": "vi",
+        "entryId": "toxic_005",
+        "before": "Hôm nay bạn có sử dụng chất kích thích không?",
+        "after": "Hôm nay bạn có dùng chất tác động tâm thần với mục đích giải trí không?",
+        "reasons": [
+          "Final AI semantic review; see review-vi.json for rationale."
+        ]
+      },
+      {
+        "locale": "vi",
+        "entryId": "treatment_002",
+        "before": "Bạn có thể cảm thấy kim châm nhẹ trong chốc lát.",
+        "after": "Bạn có thể cảm thấy kim châm trong chốc lát.",
+        "reasons": [
+          "Final AI semantic review; see review-vi.json for rationale."
+        ]
+      },
+      {
+        "locale": "vi",
+        "entryId": "treatment_014_food",
+        "before": "Hãy đợi chưa ăn cho đến khi chúng ta thống nhất rằng bạn có thể ăn.",
+        "after": "Hãy chờ đến khi chúng ta thống nhất rằng bạn có thể ăn rồi mới ăn.",
+        "reasons": [
+          "Final AI semantic review; see review-vi.json for rationale."
+        ]
+      },
+      {
+        "locale": "vi",
+        "entryId": "treatment_014_drink",
+        "before": "Hãy đợi chưa uống cho đến khi chúng ta thống nhất rằng bạn có thể uống.",
+        "after": "Hãy chờ đến khi chúng ta thống nhất rằng bạn có thể uống rồi mới uống.",
+        "reasons": [
+          "Final AI semantic review; see review-vi.json for rationale."
+        ]
+      }
+    ],
+    "issueDecisions": [
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 0,
+        "entryId": "ui:merge",
+        "originalIssue": {
+          "entryId": "ui:merge",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English uses 'Merge answers' while Danish uses 'Tilføj svar' ('Add answers'). Translated canonical English ('Gộp câu trả lời')."
+        },
+        "decision": "accept",
+        "rationale": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "reason": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "finalDisplayedText": "Gộp câu trả lời",
+        "literalDisplay": "Gộp câu trả lời",
+        "residualNote": "AI wording review only; independent linguistic and clinical validation remains incomplete."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 1,
+        "entryId": "ui:importWarning",
+        "originalIssue": {
+          "entryId": "ui:importWarning",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English refers to 'Conflicting event IDs' while Danish refers to 'Modstridende svar-id'er' ('Conflicting answer IDs', matching ui:conflict). Translated canonical English ('ID sự kiện')."
+        },
+        "decision": "accept",
+        "rationale": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "reason": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "finalDisplayedText": "Xác minh rằng các câu trả lời này thuộc về cùng một bệnh nhân. Thay thế sẽ xóa các câu trả lời hiện tại. Các ID sự kiện xung đột không thể được gộp.",
+        "literalDisplay": "Xác minh rằng các câu trả lời này thuộc về cùng một bệnh nhân. Thay thế sẽ xóa các câu trả lời hiện tại. Các ID sự kiện xung đột không thể được gộp.",
+        "residualNote": "AI wording review only; independent linguistic and clinical validation remains incomplete."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 2,
+        "entryId": "ui:transferError",
+        "originalIssue": {
+          "entryId": "ui:transferError",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: English says 'scan a different transfer' while Danish says 'scanne et andet forløb' ('scan another session'). Translated canonical English ('một lần chuyển khác')."
+        },
+        "decision": "accept",
+        "rationale": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "reason": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "finalDisplayedText": "Chuyển dữ liệu bị từ chối. Kiểm tra phiên bản, các phần và giá trị; đặt lại để quét một lần chuyển khác.",
+        "literalDisplay": "Chuyển dữ liệu bị từ chối. Kiểm tra phiên bản, các phần và giá trị; đặt lại để quét một lần chuyển khác.",
+        "residualNote": "AI wording review only; independent linguistic and clinical validation remains incomplete."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 3,
+        "entryId": "navigation:toxic",
+        "originalIssue": {
+          "entryId": "navigation:toxic",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English 'Substances' is broader than Danish 'Rusmidler' (intoxicants/recreational substances). Translated as 'Chất kích thích' in line with clinical substance-use history, though this is narrower than general chemical/toxic substances."
+        },
+        "decision": "correct",
+        "rationale": "Preserve canonical broad Substances label instead of narrowing to stimulants.",
+        "reason": "Preserve canonical broad Substances label instead of narrowing to stimulants.",
+        "finalDisplayedText": "Các chất",
+        "literalDisplay": "Các chất",
+        "residualNote": "AI wording review only; independent linguistic and clinical validation remains incomplete."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 4,
+        "entryId": "group:ABCDE.D",
+        "originalIssue": {
+          "entryId": "group:ABCDE.D",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English uses the ABCDE heading 'D  Disability' (neurological status) while Danish uses 'D  Bevidsthed' ('Consciousness'). Translated as 'D  Thần kinh' (standard Vietnamese ABCDE clinical heading for neurological disability), avoiding literal 'Khuyết tật' which would be misleading."
+        },
+        "decision": "accept",
+        "rationale": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "reason": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "finalDisplayedText": "D  Thần kinh",
+        "literalDisplay": "D  Thần kinh",
+        "residualNote": "AI wording review only; independent linguistic and clinical validation remains incomplete."
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 0,
+        "entryId": "group:OTHER.care_preferences",
+        "originalIssue": {
+          "entryId": "group:OTHER.care_preferences",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: English says 'Care preferences' (broader care), while Danish says 'Ønsker til behandling' ('Treatment preferences'). Translated canonical English ('Mong muốn về chăm sóc')."
+        },
+        "decision": "accept",
+        "rationale": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "reason": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "finalDisplayedText": "Mong muốn về chăm sóc",
+        "literalDisplay": "Mong muốn về chăm sóc",
+        "residualNote": "AI wording review only; independent linguistic and clinical validation remains incomplete."
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 1,
+        "entryId": "group:OTHER.exam_response",
+        "originalIssue": {
+          "entryId": "group:OTHER.exam_response",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English says 'Examination response' while Danish says 'Svar ved undersøgelse' ('Answers during examination'). Translated canonical English ('Phản hồi khi thăm khám')."
+        },
+        "decision": "accept",
+        "rationale": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "reason": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "finalDisplayedText": "Phản hồi khi thăm khám",
+        "literalDisplay": "Phản hồi khi thăm khám",
+        "residualNote": "AI wording review only; independent linguistic and clinical validation remains incomplete."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 0,
+        "entryId": "general_001",
+        "originalIssue": {
+          "entryId": "general_001",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English uses 'feel unwell' while Danish uses 'føler du dig syg' ('feel sick/ill'). Translated canonical English ('cảm thấy không khỏe')."
+        },
+        "decision": "accept",
+        "rationale": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "reason": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "finalDisplayedText": "Bạn có cảm thấy không khỏe không?",
+        "literalDisplay": "Bạn có cảm thấy không khỏe không?",
+        "residualNote": "AI wording review only; independent linguistic and clinical validation remains incomplete."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 1,
+        "entryId": "pain_023",
+        "originalIssue": {
+          "entryId": "pain_023",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: English asks 'sharp or stabbing' while Danish asks only 'stikkende' ('stabbing/pricking'). Translated canonical English ('nhói hoặc như dao đâm')."
+        },
+        "decision": "accept",
+        "rationale": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "reason": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "finalDisplayedText": "Cơn đau có cảm giác nhói hoặc như dao đâm không?",
+        "literalDisplay": "Cơn đau có cảm giác nhói hoặc như dao đâm không?",
+        "residualNote": "AI wording review only; independent linguistic and clinical validation remains incomplete."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 0,
+        "entryId": "lungs_014",
+        "originalIssue": {
+          "entryId": "lungs_014",
+          "type": "terminology_note",
+          "explanation": "Source localization note: English spells out 'chronic obstructive pulmonary disease (COPD)' while Danish uses the Danish acronym 'KOL'. Translated with the full Vietnamese term and internationally standard '(COPD)'."
+        },
+        "decision": "accept",
+        "rationale": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "reason": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "finalDisplayedText": "Bạn có từng được chẩn đoán mắc bệnh phổi tắc nghẽn mạn tính (COPD) không?",
+        "literalDisplay": "Bạn có từng được chẩn đoán mắc bệnh phổi tắc nghẽn mạn tính (COPD) không?",
+        "residualNote": "AI wording review only; independent linguistic and clinical validation remains incomplete."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 1,
+        "entryId": "lungs_021_gas",
+        "originalIssue": {
+          "entryId": "lungs_021_gas",
+          "type": "linguistic_ambiguity",
+          "explanation": "Linguistic ambiguity: 'gas' in Vietnamese is commonly associated with 'khí ga' (cooking gas/LPG) in lay usage; translated as 'chất khí' to preserve the broader clinical sense of gas exposure."
+        },
+        "decision": "accept",
+        "rationale": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "reason": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "finalDisplayedText": "Bạn có bị tiếp xúc với chất khí không?",
+        "literalDisplay": "Bạn có bị tiếp xúc với chất khí không?",
+        "residualNote": "AI wording review only; independent linguistic and clinical validation remains incomplete."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 0,
+        "entryId": "allergy_004",
+        "originalIssue": {
+          "entryId": "allergy_004",
+          "type": "source_discrepancy",
+          "explanation": "Source naming difference: English uses 'aspirin' while Danish uses the generic chemical name 'acetylsalicylsyre'. Preserved canonical English 'aspirin' (widely recognized by patients in Vietnam)."
+        },
+        "decision": "accept",
+        "rationale": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "reason": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "finalDisplayedText": "Bạn có bị dị ứng với aspirin không?",
+        "literalDisplay": "Bạn có bị dị ứng với aspirin không?",
+        "residualNote": "AI wording review only; independent linguistic and clinical validation remains incomplete."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 0,
+        "entryId": "medication_011",
+        "originalIssue": {
+          "entryId": "medication_011",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: English asks 'sleepy or sedated' while Danish asks 'sløvende' ('sedating'). Translated canonical English ('gây buồn ngủ hoặc an thần')."
+        },
+        "decision": "accept",
+        "rationale": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "reason": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "finalDisplayedText": "Bạn có dùng thuốc gây buồn ngủ hoặc an thần không?",
+        "literalDisplay": "Bạn có dùng thuốc gây buồn ngủ hoặc an thần không?",
+        "residualNote": "AI wording review only; independent linguistic and clinical validation remains incomplete."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 1,
+        "entryId": "medication_014",
+        "originalIssue": {
+          "entryId": "medication_014",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: English asks 'Have you missed...' while Danish asks 'Har du glemt...' ('Have you forgotten...'). Translated canonical English using 'bỏ sót' without assuming why a dose was missed."
+        },
+        "decision": "accept",
+        "rationale": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "reason": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "finalDisplayedText": "Bạn có bỏ sót loại thuốc thường ngày nào của mình không?",
+        "literalDisplay": "Bạn có bỏ sót loại thuốc thường ngày nào của mình không?",
+        "residualNote": "AI wording review only; independent linguistic and clinical validation remains incomplete."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 0,
+        "entryId": "trauma_010",
+        "originalIssue": {
+          "entryId": "trauma_010",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: English says 'when the crash occurred' while Danish says 'da ulykken skete' ('when the accident occurred'). Translated canonical English ('vụ va chạm')."
+        },
+        "decision": "accept",
+        "rationale": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "reason": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "finalDisplayedText": "Khi vụ va chạm xảy ra, bạn có đang ở bên trong phương tiện không?",
+        "literalDisplay": "Khi vụ va chạm xảy ra, bạn có đang ở bên trong phương tiện không?",
+        "residualNote": "AI wording review only; independent linguistic and clinical validation remains incomplete."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 1,
+        "entryId": "toxic_007",
+        "originalIssue": {
+          "entryId": "toxic_007",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: English says 'swallowed' while Danish says 'indtaget' ('ingested/taken'). Translated canonical English ('nuốt phải')."
+        },
+        "decision": "accept",
+        "rationale": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "reason": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "finalDisplayedText": "Bạn có nuốt phải chất nào có thể gây độc không?",
+        "literalDisplay": "Bạn có nuốt phải chất nào có thể gây độc không?",
+        "residualNote": "AI wording review only; independent linguistic and clinical validation remains incomplete."
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 0,
+        "entryId": "treatment_001",
+        "originalIssue": {
+          "entryId": "treatment_001",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: English specifies 'vein' while Danish uses the broader term 'blodåre' ('blood vessel'). Translated canonical English ('tĩnh mạch')."
+        },
+        "decision": "accept",
+        "rationale": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "reason": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "finalDisplayedText": "Tôi muốn đặt một ống thông nhựa nhỏ vào tĩnh mạch của bạn.",
+        "literalDisplay": "Tôi muốn đặt một ống thông nhựa nhỏ vào tĩnh mạch của bạn.",
+        "residualNote": "AI wording review only; independent linguistic and clinical validation remains incomplete."
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 1,
+        "entryId": "treatment_004",
+        "originalIssue": {
+          "entryId": "treatment_004",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: English specifies 'vein' while Danish uses the broader term 'blodåre' ('blood vessel'). Translated canonical English ('tĩnh mạch')."
+        },
+        "decision": "accept",
+        "rationale": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "reason": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "finalDisplayedText": "Tôi muốn truyền dịch cho bạn qua đường tĩnh mạch.",
+        "literalDisplay": "Tôi muốn truyền dịch cho bạn qua đường tĩnh mạch.",
+        "residualNote": "AI wording review only; independent linguistic and clinical validation remains incomplete."
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 2,
+        "entryId": "transport_016",
+        "originalIssue": {
+          "entryId": "transport_016",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: English says 'what happens next' while Danish says 'hvad der sker nu' ('what happens now'). Translated canonical English ('những gì sẽ diễn ra tiếp theo')."
+        },
+        "decision": "accept",
+        "rationale": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "reason": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "finalDisplayedText": "Bạn có muốn chúng tôi giải thích những gì sẽ diễn ra tiếp theo không?",
+        "literalDisplay": "Bạn có muốn chúng tôi giải thích những gì sẽ diễn ra tiếp theo không?",
+        "residualNote": "AI wording review only; independent linguistic and clinical validation remains incomplete."
+      }
+    ],
+    "residualUncertainty": [
+      "All clinical source and translated wording remains draft and requires independent linguistic, clinical and patient-comprehension review.",
+      "Seizure/convulsion terms follow conventional patient wording and Danish convulsion co-reference; the broader English seizure scope, including nonconvulsive events, needs qualified source/translation review.",
+      "Clinical category Substances remains broad in accordance with canonical English; navigation terminology and local patient comprehension require contextual review."
+    ],
+    "displayDecisionDate": "2026-11-30",
+    "displayDecision": "Use reviewed wording without inline uncertainty markers; internal limitations retained."
+  },
+  "additionalCopy": {
+    "provider": "OpenAI",
+    "humanReviewed": false,
+    "clinicalValidation": false,
+    "date": "2026-11-28",
+    "keys": [
+      "aboutPurpose",
+      "aboutTranslations",
+      "noResults",
+      "introLanguage",
+      "introExplanation",
+      "introLanguageName"
+    ]
+  }
+}

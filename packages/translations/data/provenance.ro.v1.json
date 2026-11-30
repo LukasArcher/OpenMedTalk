@@ -1,0 +1,409 @@
+{
+  "version": "1.0.0-draft",
+  "locale": "ro",
+  "status": "ai_generated",
+  "sourceHash": "b78a5847631a11e09b4651ea5300d7541b89a65fce37a964e22419c6756b3467",
+  "translatedSourceHash": "19438fbaedc1b64005046613c87317e5e1afbabb19777ea02242fcf99b81ca2e",
+  "humanReviewed": false,
+  "clinicalValidation": false,
+  "batches": [
+    {
+      "batchId": "00-shared-01",
+      "candidateSha256": "341104ec4ff50639793d289bfec5e2e8614f6e5540ae14ec4966f217c5e8f47a",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Romanian (Română), Latin script (comma-below ș/ț), polite formal patient-facing register (dumneavoastră) and concise functional UI labels",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": []
+    },
+    {
+      "batchId": "00-shared-02",
+      "candidateSha256": "4eb59e7327b72bc65a79b8c74a75c40abfc6e28902dcca46d5f42297ec6769b0",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Romanian (Română), Latin script (comma-below ș/ț), polite formal patient-facing register (dumneavoastră) and concise functional UI labels",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "ui:importWarning",
+          "type": "source_discrepancy",
+          "explanation": "English refers to \"Conflicting event IDs\" whereas Danish says \"Modstridende svar-id'er\" (\"Conflicting answer IDs\"). Translated faithfully from canonical English (\"ID-urile de eveniment\")."
+        },
+        {
+          "entryId": "navigation:toxic",
+          "type": "source_discrepancy",
+          "explanation": "English uses the broader term \"Substances\" while Danish uses \"Rusmidler\" (intoxicants/recreational substances). Translated from canonical English as \"Substanțe\"."
+        },
+        {
+          "entryId": "group:ABCDE.D",
+          "type": "source_discrepancy",
+          "explanation": "English uses the ABCDE term \"Disability\" whereas Danish uses \"Bevidsthed\" (\"Consciousness\"). Rendered as \"D  Status neurologic\", which is standard in Romanian ABCDE terminology, does not imply an inferred finding, and avoids the Romanian sense of \"dizabilitate\" as chronic disability."
+        }
+      ]
+    },
+    {
+      "batchId": "00-shared-03",
+      "candidateSha256": "0ea296890d2fd3ca79bf2a9183a851818b4650008233e9ed58e447cdd5b2c162",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Romanian (Română), Latin script (comma-below ș/ț), polite formal patient-facing register (dumneavoastră) and concise functional UI labels",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": []
+    },
+    {
+      "batchId": "01-clinical",
+      "candidateSha256": "faef2a06dc2ba3517ea0ab80c0d4cd3a019025f15d1549aa564643482bac9d41",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Romanian (Română), Latin script (comma-below ș/ț), polite formal patient-facing register (dumneavoastră) and concise functional UI labels",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "pain_023",
+          "type": "source_discrepancy",
+          "explanation": "English asks \"sharp or stabbing\" whereas Danish only has \"stikkende\" (\"stabbing\"). Both qualities from canonical English are preserved in Romanian (\"ascuțită sau înțepătoare\")."
+        }
+      ]
+    },
+    {
+      "batchId": "02-clinical",
+      "candidateSha256": "7995acda4684f795eebc1fdec8db497cb2fd102cb184bc3a31b63a90e8689f0f",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Romanian (Română), Latin script (comma-below ș/ț), polite formal patient-facing register (dumneavoastră) and concise functional UI labels",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": []
+    },
+    {
+      "batchId": "03-clinical",
+      "candidateSha256": "1525feb6041d2b04a59373d9d2335ba63e8c9958ff03767eca37240c4a5e065b",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Romanian (Română), Latin script (comma-below ș/ț), polite formal patient-facing register (dumneavoastră) and concise functional UI labels",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "allergy_004",
+          "type": "source_discrepancy",
+          "explanation": "English uses \"aspirin\" whereas Danish uses the generic substance name \"acetylsalicylsyre\". Translated from canonical English as \"aspirină\", the standard patient-facing term in Romanian (generic INN in Romanian is \"acid acetilsalicilic\")."
+        }
+      ]
+    },
+    {
+      "batchId": "04-clinical",
+      "candidateSha256": "f6221aef1e00af36811d642295589a370c299359304310e49cea0f27847ca122",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Romanian (Română), Latin script (comma-below ș/ț), polite formal patient-facing register (dumneavoastră) and concise functional UI labels",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "medication_014",
+          "type": "source_discrepancy",
+          "explanation": "English asks whether the patient \"missed\" usual medication (for any reason), whereas Danish specifically says \"glemt\" (\"forgotten\"). Translated from canonical English (\"Ați omis...\") to preserve the broader meaning."
+        },
+        {
+          "entryId": "intake_008",
+          "type": "cultural_or_linguistic_ambiguity",
+          "explanation": "In Romanian cultural usage, \"post\" often denotes Orthodox religious fasting (abstaining from animal products while still eating vegan meals) rather than total abstention from food. Translated as \"Ați ținut post alimentar?\", but flagged for clinical review regarding potential patient misunderstanding."
+        }
+      ]
+    },
+    {
+      "batchId": "05-clinical",
+      "candidateSha256": "e9678c8cfbad90eeed109d9b6131518c5b7412746474e0652211c9c144e95bfa",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Romanian (Română), Latin script (comma-below ș/ț), polite formal patient-facing register (dumneavoastră) and concise functional UI labels",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "toxic_005",
+          "type": "source_discrepancy",
+          "explanation": "English specifies \"recreational drugs\" whereas Danish uses the broader term \"rusmidler\" (intoxicants). Translated faithfully from canonical English as \"droguri recreative\"."
+        },
+        {
+          "entryId": "psych_016",
+          "type": "source_discrepancy",
+          "explanation": "English asks about a \"mental health professional\" (broad), whereas Danish specifies \"psykiatrisk behandler\" (psychiatric clinician). Translated from canonical English as \"specialist în sănătate mintală\"."
+        }
+      ]
+    },
+    {
+      "batchId": "06-clinical",
+      "candidateSha256": "0d9c36cdf57c36389fb364199da33d6d297e71ba4e66e263536e7cc9d11de351",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Romanian (Română), Latin script (comma-below ș/ț), polite formal patient-facing register (dumneavoastră) and concise functional UI labels",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": []
+    }
+  ],
+  "aiReview": {
+    "reviewer": {
+      "provider": "OpenAI",
+      "humanReviewed": false,
+      "clinicalValidation": false
+    },
+    "scope": "Complete AI semantic entry and issue review; source/candidate provenance preserved. Independent human/clinical validation incomplete.",
+    "corrections": [
+      {
+        "locale": "ro",
+        "entryId": "ui:undo",
+        "before": "Anulare ultimul răspuns",
+        "after": "Anularea ultimului răspuns",
+        "reasons": [
+          "Final AI semantic review; see review-ro.json for rationale."
+        ]
+      },
+      {
+        "locale": "ro",
+        "entryId": "medication_017",
+        "before": "Ați luat mai multe medicamente decât v-a fost prescris?",
+        "after": "Ați luat o cantitate mai mare de medicamente decât vi s-a prescris?",
+        "reasons": [
+          "Final AI semantic review; see review-ro.json for rationale."
+        ]
+      },
+      {
+        "locale": "ro",
+        "entryId": "intake_008",
+        "before": "Ați ținut post alimentar?",
+        "after": "V-ați abținut de la mâncare?",
+        "reasons": [
+          "Final AI semantic review; see review-ro.json for rationale."
+        ]
+      },
+      {
+        "locale": "ro",
+        "entryId": "witness_006",
+        "before": "Ați văzut mișcări bruște și necontrolate ale corpului persoanei?",
+        "after": "Ați văzut mișcări sacadate și necontrolate ale corpului persoanei?",
+        "reasons": [
+          "Final AI semantic review; see review-ro.json for rationale."
+        ]
+      },
+      {
+        "locale": "ro",
+        "entryId": "witness_007",
+        "before": "Cât timp au durat mișcările bruște și necontrolate?",
+        "after": "Cât timp au durat mișcările sacadate și necontrolate?",
+        "reasons": [
+          "Final AI semantic review; see review-ro.json for rationale."
+        ]
+      },
+      {
+        "locale": "ro",
+        "entryId": "treatment_017",
+        "before": "V-ați simțit mai bine de la tratament?",
+        "after": "V-ați simțit mai bine de când ați primit tratamentul?",
+        "reasons": [
+          "Final AI semantic review; see review-ro.json for rationale."
+        ]
+      },
+      {
+        "locale": "ro",
+        "entryId": "treatment_018",
+        "before": "V-ați simțit mai rău de la tratament?",
+        "after": "V-ați simțit mai rău de când ați primit tratamentul?",
+        "reasons": [
+          "Final AI semantic review; see review-ro.json for rationale."
+        ]
+      }
+    ],
+    "issueDecisions": [
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 0,
+        "entryId": "ui:importWarning",
+        "originalIssue": {
+          "entryId": "ui:importWarning",
+          "type": "source_discrepancy",
+          "explanation": "English refers to \"Conflicting event IDs\" whereas Danish says \"Modstridende svar-id'er\" (\"Conflicting answer IDs\"). Translated faithfully from canonical English (\"ID-urile de eveniment\")."
+        },
+        "decision": "accept",
+        "rationale": "Retain the canonical English meaning already expressed in Romanian; the Danish source nuance does not require a wording change.",
+        "finalDisplayedText": "Verificați dacă aceste răspunsuri privesc același pacient. Înlocuirea șterge răspunsurile curente. ID-urile de eveniment aflate în conflict nu pot fi îmbinate.",
+        "residualNote": "Independent linguistic and clinical review remains incomplete."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 1,
+        "entryId": "navigation:toxic",
+        "originalIssue": {
+          "entryId": "navigation:toxic",
+          "type": "source_discrepancy",
+          "explanation": "English uses the broader term \"Substances\" while Danish uses \"Rusmidler\" (intoxicants/recreational substances). Translated from canonical English as \"Substanțe\"."
+        },
+        "decision": "accept",
+        "rationale": "Retain the canonical English meaning already expressed in Romanian; the Danish source nuance does not require a wording change.",
+        "finalDisplayedText": "Substanțe",
+        "residualNote": "Independent linguistic and clinical review remains incomplete."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 2,
+        "entryId": "group:ABCDE.D",
+        "originalIssue": {
+          "entryId": "group:ABCDE.D",
+          "type": "source_discrepancy",
+          "explanation": "English uses the ABCDE term \"Disability\" whereas Danish uses \"Bevidsthed\" (\"Consciousness\"). Rendered as \"D  Status neurologic\", which is standard in Romanian ABCDE terminology, does not imply an inferred finding, and avoids the Romanian sense of \"dizabilitate\" as chronic disability."
+        },
+        "decision": "accept",
+        "rationale": "Retain functional neurological-status heading for ABCDE D; literal chronic-disability wording would mislead in this context.",
+        "finalDisplayedText": "D  Status neurologic",
+        "residualNote": "Independent linguistic and clinical review remains incomplete."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 0,
+        "entryId": "pain_023",
+        "originalIssue": {
+          "entryId": "pain_023",
+          "type": "source_discrepancy",
+          "explanation": "English asks \"sharp or stabbing\" whereas Danish only has \"stikkende\" (\"stabbing\"). Both qualities from canonical English are preserved in Romanian (\"ascuțită sau înțepătoare\")."
+        },
+        "decision": "accept",
+        "rationale": "Retain the canonical English meaning already expressed in Romanian; the Danish source nuance does not require a wording change.",
+        "finalDisplayedText": "Durerea se simte ascuțită sau înțepătoare?",
+        "residualNote": "Independent linguistic and clinical review remains incomplete."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 0,
+        "entryId": "allergy_004",
+        "originalIssue": {
+          "entryId": "allergy_004",
+          "type": "source_discrepancy",
+          "explanation": "English uses \"aspirin\" whereas Danish uses the generic substance name \"acetylsalicylsyre\". Translated from canonical English as \"aspirină\", the standard patient-facing term in Romanian (generic INN in Romanian is \"acid acetilsalicilic\")."
+        },
+        "decision": "accept",
+        "rationale": "Retain the canonical English meaning already expressed in Romanian; the Danish source nuance does not require a wording change.",
+        "finalDisplayedText": "Aveți alergie la aspirină?",
+        "residualNote": "Independent linguistic and clinical review remains incomplete."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 0,
+        "entryId": "medication_014",
+        "originalIssue": {
+          "entryId": "medication_014",
+          "type": "source_discrepancy",
+          "explanation": "English asks whether the patient \"missed\" usual medication (for any reason), whereas Danish specifically says \"glemt\" (\"forgotten\"). Translated from canonical English (\"Ați omis...\") to preserve the broader meaning."
+        },
+        "decision": "accept",
+        "rationale": "Retain the canonical English meaning already expressed in Romanian; the Danish source nuance does not require a wording change.",
+        "finalDisplayedText": "Ați omis vreunul dintre medicamentele dumneavoastră obișnuite?",
+        "residualNote": "Independent linguistic and clinical review remains incomplete."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 1,
+        "entryId": "intake_008",
+        "originalIssue": {
+          "entryId": "intake_008",
+          "type": "cultural_or_linguistic_ambiguity",
+          "explanation": "In Romanian cultural usage, \"post\" often denotes Orthodox religious fasting (abstaining from animal products while still eating vegan meals) rather than total abstention from food. Translated as \"Ați ținut post alimentar?\", but flagged for clinical review regarding potential patient misunderstanding."
+        },
+        "decision": "correct",
+        "rationale": "Avoid Romanian religious post implying dietary restriction while continuing to eat; ask about abstention from food without adding a reason or duration.",
+        "finalDisplayedText": "V-ați abținut de la mâncare?",
+        "residualNote": "Independent linguistic and clinical review remains incomplete."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 0,
+        "entryId": "toxic_005",
+        "originalIssue": {
+          "entryId": "toxic_005",
+          "type": "source_discrepancy",
+          "explanation": "English specifies \"recreational drugs\" whereas Danish uses the broader term \"rusmidler\" (intoxicants). Translated faithfully from canonical English as \"droguri recreative\"."
+        },
+        "decision": "accept",
+        "rationale": "Retain the canonical English meaning already expressed in Romanian; the Danish source nuance does not require a wording change.",
+        "finalDisplayedText": "Ați consumat droguri recreative astăzi?",
+        "residualNote": "Independent linguistic and clinical review remains incomplete."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 1,
+        "entryId": "psych_016",
+        "originalIssue": {
+          "entryId": "psych_016",
+          "type": "source_discrepancy",
+          "explanation": "English asks about a \"mental health professional\" (broad), whereas Danish specifies \"psykiatrisk behandler\" (psychiatric clinician). Translated from canonical English as \"specialist în sănătate mintală\"."
+        },
+        "decision": "accept",
+        "rationale": "Retain the canonical English meaning already expressed in Romanian; the Danish source nuance does not require a wording change.",
+        "finalDisplayedText": "Primiți în prezent îngrijire din partea unui specialist în sănătate mintală?",
+        "residualNote": "Independent linguistic and clinical review remains incomplete."
+      }
+    ],
+    "residualUncertainty": [
+      "Romanian patient comprehension and regional terminology require independent linguistic and clinical review.",
+      "ABCDE D uses functional Romanian neurological-status terminology; this AI review does not certify clinical terminology.",
+      "The fasting wording asks about abstention from food; source does not specify duration, indication or fluids, and none is added."
+    ],
+    "displayDecisionDate": "2026-11-30",
+    "displayDecision": "Use reviewed wording without inline uncertainty markers; internal limitations retained."
+  },
+  "additionalCopy": {
+    "provider": "OpenAI",
+    "humanReviewed": false,
+    "clinicalValidation": false,
+    "date": "2026-11-28",
+    "keys": [
+      "aboutPurpose",
+      "aboutTranslations",
+      "noResults",
+      "introLanguage",
+      "introExplanation",
+      "introLanguageName"
+    ]
+  }
+}

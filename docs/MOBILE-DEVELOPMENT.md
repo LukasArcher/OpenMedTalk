@@ -4,7 +4,7 @@ This is an internal development build. All clinical material remains draft, not 
 
 ## Run
 
-Use Node 24 and pnpm 11.28.11 with the repository's isolated dependency layout. Hoisted reinstalls repeatedly failed on this Windows workspace with both 11.1.3 and 11.28.11. Expo's standard monorepo resolver supports isolated installs. From the repository root:
+Use Node 24 and pnpm 11.28.11 with the repository's isolated dependency layout. From the repository root:
 
 ```sh
 pnpm install --frozen-lockfile
@@ -29,7 +29,7 @@ npx --yes @expo/agent-cli@latest prebuild --platform android --no-install
 $env:EXPO_NO_TELEMETRY = '1'
 $env:CMAKE_VERSION = '3.31.6'
 Set-Location android
-.\gradlew.bat :app:assembleRelease '-PreactNativeArchitectures=arm64-v8a' '-Pandroid.cmakeVersion=3.31.6' '-Pandroid.enableMinifyInReleaseBuilds=false' --no-daemon --max-workers=2
+.\gradlew.bat :app:createBundleReleaseJsAndAssets --rerun :app:assembleRelease '-PreactNativeArchitectures=arm64-v8a' '-Pandroid.cmakeVersion=3.31.6' '-Pandroid.enableMinifyInReleaseBuilds=false' --no-daemon --max-workers=2
 ```
 
 Quote dotted Gradle properties in PowerShell; an unquoted `-Pandroid.cmakeVersion=...` is split into different arguments. The output is `apps/mobile/android/app/build/outputs/apk/release/app-release.apk`. This arm64 build targets 64-bit ARM Android phones, Android 7.0/API 24 or newer. The Android release variant embeds JavaScript/assets and uses the generated local debug certificate for internal testing; it is not a clinical release or a store-signed distribution. No Metro server or Expo Go is required by the embedded bundle. Generated native files and local APK artifacts are ignored by Git.
@@ -39,7 +39,7 @@ The internal APK command disables Android R8 shrinking/obfuscation for this buil
 ## Versioned content
 
 - `docs/clinical/source-library-v0.2.draft.json`: authoritative structural source. v0.1 is never imported.
-- `packages/translations/data/patient.v0.2.draft.json`: separate versioned patient question and response bundle with the actual English/Danish source and a German AI-generated development draft. All 579 German texts and response labels remain unreviewed. `provenance.de.v1.json` records the single-model generation; no independent second translation, back-translation or human validation has occurred. `pnpm data:source-drafts` deliberately replaces this development snapshot from the current seed, including removing German; do not run it over independently edited translations.
+- `packages/translations/data/patient.v0.2.draft.json`: versioned questions, responses and introductions for 44 languages. Per-locale provenance records generation, AI review and remaining limitations. Human and clinical validation are incomplete. `pnpm data:source-drafts` replaces the multilingual snapshot with source-only data; do not run it over reviewed translations.
 - `ui.<locale>.v1.json`: UI dictionaries. `pnpm data:ui` assembles the statically bundled UI registry; commit source and bundle together. No runtime network or dynamic evaluation is used.
 - `language-names.v1.json`: localized names for all 45 language targets in each bundled UI locale. `pnpm data:ui` generates these with Node's CLDR data alongside the UI registry. The app reads the versioned JSON; it never calls `Intl.DisplayNames`, which is unavailable on Hermes. Commit this file when adding a UI locale.
 - `navigation.v1.json` and `groups.v1.json`: localized category and literal-log headings.
@@ -63,4 +63,31 @@ Project code remains MPL-2.0 under the root LICENSE. `apps/mobile/EXPO-TEMPLATE-
 
 The body diagram is an authored development schematic with front/back landmarks and anatomical laterality, plus an accessible region selector. It is not independently reviewed medical artwork. Clinical review, validated translations, native accessibility/RTL/dynamic-type, airplane-mode cold start, app-switcher privacy and real camera interoperability remain release gates. Record actual execution results in IMPLEMENTATION.md, never infer them from a successful bundle.
 
-The earlier Android assembly failed in react-native-worklets with the old CMake/Ninja long-path handling. Using SDK CMake 3.31.6/Ninja 1.12.1 resolved native compilation. The internal arm64 APK has now assembled and passed signature, alignment, manifest and embedded-content verification; see IMPLEMENTATION.md for the exact artifact/hash. Its R8 optimization is disabled through the build command only; an optimized native assembly remains unverified. An earlier Expo Go launch attempt was inconclusive. Physical-device runtime/privacy/offline tests remain open. iOS assembly requires macOS and has not been executed here.
+Local Android assembly and signature, alignment, manifest and embedded-content checks have passed; artifact details are in IMPLEMENTATION.md. R8 optimization is disabled for the test APK, and optimized native assembly remains unverified. iOS assembly requires macOS and has not been run.
+
+## Import completed AI candidates
+
+From the repository root, with the exported source packets and reviewed candidate artifacts present:
+
+```powershell
+pnpm data:import-candidates --check
+pnpm data:import-candidates
+pnpm data:ui
+pnpm check
+```
+
+The default review manifest is `artifacts/translation-reviewed/openai-2026-11-27/REVIEW.json`; pass a different review path as the first positional argument when importing a later batch. The importer checks that candidate paths stay inside `artifacts/translation-reviewed` and validates all locales before writing any data. Candidate artifacts are ignored local inputs; resulting runtime dictionaries and provenance are versioned. Reimport preserves separately authored About keys and the previous Polish GPT draft provenance. Do not use `data:source-drafts` to refresh a multilingual bundle: that older source-only generator replaces target translations.
+
+The app offers 44 complete locales: EN/DA source plus 42 translated sets. Greenlandic is archived. Both introduction texts and all UI, patient and navigation strings are required for a selectable locale. Separately authored About, no-results and map labels retain their own provenance and survive reimport. AI origin and validation limitations are disclosed on About; clipboard/QR warnings remain at export.
+
+Force the JavaScript/Hermes bundle task as shown when rebuilding after shared-package changes: Gradle can otherwise consider a bundle up to date when only files outside apps/mobile changed. The remaining native tasks retain their caches. Verify the actual APK content hash after assembly. Numeric inputs accept Western, Arabic-Indic and Persian digits (including Arabic decimal separators); grouped/ambiguous values remain rejected.
+
+## Android test candidate 0.2.1
+
+The test APK retains `org.openmedtalk.internal` and the existing signing identity for upgrades. Final store identity, signing, packages, submission and iOS builds are deferred. Store publication and clinical approval are not implied by a successful build.
+
+The country map uses bundled Natural Earth 5.1.2 geography and CLDR 48 language associations. Regenerate it with `pnpm exec tsx scripts/build-geography.ts`. Source hashes, mapping exceptions and licenses are in `packages/geography`; the Unicode notice is available from About. Country names are generated at build time because Hermes has no `Intl.DisplayNames`. Search provides an accessible alternative for small territories. No map SDK, online tiles or location permission is used.
+
+The workspace minimatch override pins the affected transitive dependency to 11.0.1 for GHSA-g3hv-75wg-m249. Install with the committed lockfile before prebuilding. Optional-peer path changes can invalidate native build caches.
+
+After every successful APK build, preserve the original, create a versioned artifact and SHA-256 sidecar, then copy both to the configured Dropbox folder. Compare source and destination hashes before delivery; never overwrite a different artifact under the same filename.

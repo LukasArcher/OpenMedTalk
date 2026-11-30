@@ -1,0 +1,37 @@
+{
+  "version": "1.0.0-draft",
+  "date": "2026-11-27",
+  "provider": "OpenAI",
+  "model": "Codex; exact serving revision unavailable",
+  "status": "ai_generated",
+  "humanReviewed": false,
+  "clinicalValidation": false,
+  "sourceLocale": "en",
+  "sourceText": {
+    "aboutPurpose": "Fixed-phrase communication support for healthcare professionals and patients. Not a diagnostic or triage tool.",
+    "aboutTranslations": "The app contains AI-translated questions, answers and interface text. Independent linguistic review is incomplete, and translations may contain errors."
+  },
+  "locales": [
+    "en",
+    "da",
+    "de",
+    "pl",
+    "ar",
+    "bs",
+    "ckb",
+    "fa-IR",
+    "prs",
+    "ps",
+    "ro",
+    "ru",
+    "so",
+    "tr",
+    "uk",
+    "ur"
+  ],
+  "keys": [
+    "aboutPurpose",
+    "aboutTranslations"
+  ],
+  "method": "Two localized About paragraphs authored after the Gemini candidate import; not attributed to Gemini. Source and translation review pending."
+}

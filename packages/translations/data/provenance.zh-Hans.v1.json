@@ -1,0 +1,1088 @@
+{
+  "version": "1.0.0-draft",
+  "locale": "zh-Hans",
+  "status": "ai_generated",
+  "sourceHash": "b78a5847631a11e09b4651ea5300d7541b89a65fce37a964e22419c6756b3467",
+  "translatedSourceHash": "19438fbaedc1b64005046613c87317e5e1afbabb19777ea02242fcf99b81ca2e",
+  "humanReviewed": false,
+  "clinicalValidation": false,
+  "batches": [
+    {
+      "batchId": "00-shared-01",
+      "candidateSha256": "ae9f64ccf37a55268c6b491597efb86ca3a4bdefec256d2ada59941092439d63",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Plain, respectful Simplified Chinese (简体中文), polite register (您) for patient-facing communication and concise standard UI labels.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "patient:/responseTypes/body/regions/2/label",
+          "type": "source_discrepancy",
+          "explanation": "EN specifies \"Neck\" while DA specifies \"Hals/nakke\" (anterior/lateral neck and posterior nape). Translated as \"颈部\", which covers the full neck in Chinese."
+        },
+        {
+          "entryId": "patient:/responseTypes/age/units/3/label",
+          "type": "localization_adaptation",
+          "explanation": "EN \"Years\" / DA \"År\" in an age-unit context is translated as \"岁\" (years of age) rather than \"年\" (calendar/duration years), as \"岁\" is the standard patient-facing age unit in Chinese."
+        },
+        {
+          "entryId": "ui:regions",
+          "type": "ambiguity",
+          "explanation": "Source \"Regions\" / \"Regioner\" lacks explicit UI context distinguishing geographic/language regions from body regions; translated as \"地区\" (geographic regions) given its placement next to language-picker labels."
+        },
+        {
+          "entryId": "ui:categories",
+          "type": "key_label_mismatch",
+          "explanation": "Entry ID is \"ui:categories\", while both EN (\"Questions\") and DA (\"Spørgsmål\") state \"Questions\". Translated from the EN/DA text as \"问题\"."
+        },
+        {
+          "entryId": "ui:system",
+          "type": "source_discrepancy",
+          "explanation": "EN uses \"System\" while DA uses \"Følg system\" (\"Follow system\"). Translated as \"跟随系统\", standard Simplified Chinese UI wording for system theme mode."
+        }
+      ]
+    },
+    {
+      "batchId": "00-shared-02",
+      "candidateSha256": "ba9a16da545cdadba3124958680058c0c2532276fa5b63fceaf368e6db03684d",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Plain, respectful Simplified Chinese (简体中文), polite register (您) for patient-facing communication and concise standard UI labels.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "ui:merge",
+          "type": "source_discrepancy",
+          "explanation": "EN says \"Merge answers\" whereas DA says \"Tilføj svar\" (\"Add answers\"). Translated from canonical EN as \"合并回答\", consistent with the merge semantics in ui:importWarning."
+        },
+        {
+          "entryId": "ui:importWarning",
+          "type": "source_discrepancy",
+          "explanation": "EN refers to \"event IDs\" whereas DA refers to \"svar-id'er\" (\"answer IDs\"). Translated from canonical EN as \"事件 ID\"."
+        },
+        {
+          "entryId": "ui:transferError",
+          "type": "source_discrepancy",
+          "explanation": "EN says \"scan a different transfer\" whereas DA says \"scanne et andet forløb\" (\"scan a different session\"). Translated from canonical EN as \"扫描其他传输内容\"."
+        },
+        {
+          "entryId": "navigation:general",
+          "type": "source_discrepancy",
+          "explanation": "EN says \"General symptoms\" whereas DA says \"Alment\" (\"General\"). Translated from canonical EN as \"一般症状\"."
+        },
+        {
+          "entryId": "navigation:urinary",
+          "type": "source_discrepancy",
+          "explanation": "EN says \"Urinary symptoms\" whereas DA says \"Urinveje\" (\"Urinary tract\"). Translated from canonical EN as \"泌尿症状\"."
+        },
+        {
+          "entryId": "navigation:history",
+          "type": "source_discrepancy",
+          "explanation": "EN says \"Medical history\" whereas DA says \"Tidligere sygdomme\" (\"Previous illnesses\"). Translated from canonical EN as \"病史\"."
+        },
+        {
+          "entryId": "navigation:toxic",
+          "type": "source_discrepancy",
+          "explanation": "EN uses broad \"Substances\" while DA uses specific \"Rusmidler\" (\"Intoxicants / substances of abuse\"). Literal Chinese \"物质\" (from EN) is broad without further context; flagged for clinical/terminology alignment."
+        },
+        {
+          "entryId": "navigation:psych",
+          "type": "source_discrepancy",
+          "explanation": "EN says \"Mental health\" whereas DA says \"Psykisk tilstand\" (\"Mental state\"). Translated from canonical EN as \"心理健康\"."
+        },
+        {
+          "entryId": "navigation:safety",
+          "type": "source_discrepancy",
+          "explanation": "EN says \"Safety\" whereas DA says \"Tryghed\" (\"Security / sense of safety\"). Translated from canonical EN as \"安全\"."
+        },
+        {
+          "entryId": "group:ABCDE.D",
+          "type": "source_discrepancy",
+          "explanation": "EN says \"Disability\" (ABCDE D-step) whereas DA says \"Bevidsthed\" (\"Consciousness\"). Translated from canonical EN as \"D  神经功能障碍\" (keeping the two spaces after D)."
+        }
+      ]
+    },
+    {
+      "batchId": "00-shared-03",
+      "candidateSha256": "1bdb1575dc2f500110e5141b51e87ca6cfde64ccb5483d50808fead8e0673f73",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Plain, respectful Simplified Chinese (简体中文), polite register (您) for patient-facing communication and concise standard UI labels.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "group:SAMPLER.P",
+          "type": "source_discrepancy",
+          "explanation": "EN specifies \"Past medical history\" while DA says \"Tidligere sygdomme\" (\"Previous illnesses\"). Translated from canonical EN as \"P  既往病史\" (preserving two spaces after P)."
+        },
+        {
+          "entryId": "group:OPQRST.S",
+          "type": "source_discrepancy",
+          "explanation": "EN specifies \"Severity\" while DA specifies \"Intensitet\" (\"Intensity\"). Translated from canonical EN as \"S  严重程度\" (preserving two spaces after S)."
+        },
+        {
+          "entryId": "group:OTHER.demographics",
+          "type": "key_label_mismatch",
+          "explanation": "Entry ID is \"group:OTHER.demographics\", while both EN (\"Child age\") and DA (\"Barnets alder\") specifically refer to child age. Translated from EN/DA text as \"儿童年龄\"."
+        },
+        {
+          "entryId": "group:OTHER.care_preferences",
+          "type": "source_discrepancy",
+          "explanation": "EN specifies \"Care preferences\" while DA specifies \"Ønsker til behandling\" (\"Treatment preferences\"). Translated from canonical EN as \"照护意愿\"."
+        },
+        {
+          "entryId": "group:OTHER.exam_response",
+          "type": "ambiguity",
+          "explanation": "EN \"Examination response\" could mean clinical response to examination or patient answers during examination; DA \"Svar ved undersøgelse\" (\"Answers during examination\") clarifies it refers to patient log answers. Translated as \"检查时的回答\"."
+        },
+        {
+          "entryId": "group:OTHER.safety",
+          "type": "source_discrepancy",
+          "explanation": "EN says \"Safety\" whereas DA says \"Tryghed\" (\"Security / sense of safety\"). Translated from canonical EN as \"安全\"."
+        }
+      ]
+    },
+    {
+      "batchId": "01-clinical",
+      "candidateSha256": "b1016217663fe736bfe3dfbe693a35d5c170633230878c72cd40128db804ac6a",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Plain, respectful Simplified Chinese (简体中文), polite register (您) for patient-facing communication and concise standard UI labels.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "general_001",
+          "type": "source_discrepancy",
+          "explanation": "EN asks \"Do you feel unwell?\" while DA asks \"Føler du dig syg?\" (\"Do you feel sick/ill?\"). Translated from canonical EN as \"您觉得身体不舒服吗？\"."
+        },
+        {
+          "entryId": "general_008",
+          "type": "source_discrepancy",
+          "explanation": "EN asks \"more than usual\" while DA asks \"usædvanligt meget\" (\"unusually much\"). Translated from canonical EN as \"您出汗比平时多吗？\"."
+        },
+        {
+          "entryId": "pain_023",
+          "type": "source_discrepancy",
+          "explanation": "EN asks \"sharp or stabbing\" while DA asks only \"stikkende\" (\"stabbing\"). Translated from canonical EN as \"这种疼痛感觉像是锐痛或刺痛吗？\"."
+        },
+        {
+          "entryId": "airway_002",
+          "type": "idiom_adaptation",
+          "explanation": "Idiomatic EN (\"Did something go down the wrong way?\") and DA (\"Har du fået noget galt i halsen?\") translated plainly for airway safety as \"有东西呛进气管里了吗？\"."
+        }
+      ]
+    },
+    {
+      "batchId": "02-clinical",
+      "candidateSha256": "7581155a30b237f754268f8825d03dc5ae05cd4087695c840746c4cb6bfcc1af",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Plain, respectful Simplified Chinese (简体中文), polite register (您) for patient-facing communication and concise standard UI labels.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "heart_009",
+          "type": "source_discrepancy",
+          "explanation": "EN uses \"heart attack\" while DA uses \"blodprop i hjertet\" (\"blood clot in the heart\"). Translated from canonical EN as \"您以前有过心脏病发作吗？\"."
+        },
+        {
+          "entryId": "heart_010",
+          "type": "source_discrepancy",
+          "explanation": "EN asks \"Have you been diagnosed with...\" while DA asks \"Har du kendt...\" (\"Do you have known...\") here and in similar history items (heart_011, heart_012, lungs_013, lungs_014, neuro_024). Translated faithfully from canonical EN as \"您曾被诊断患有……吗？\"."
+        },
+        {
+          "entryId": "lungs_021_gas",
+          "type": "ambiguity",
+          "explanation": "EN/DA \"gas\" is ambiguous without context (e.g., toxic gas, natural/cooking gas, industrial gas). Translated literally as \"气体\" (\"您接触过气体吗？\") without expanding clinical scope."
+        },
+        {
+          "entryId": "neuro_020",
+          "type": "source_discrepancy",
+          "explanation": "EN uses \"seizure\" while DA uses \"krampeanfald\" (\"convulsive seizure\"). Translated as \"抽搐发作\" to remain plain and avoid assuming an epilepsy diagnosis."
+        }
+      ]
+    },
+    {
+      "batchId": "03-clinical",
+      "candidateSha256": "9fe1465e259b7331e68d2f92ec02130a58a0d8126d7f115e5ad77c4d1a0660c9",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Plain, respectful Simplified Chinese (简体中文), polite register (您) for patient-facing communication and concise standard UI labels.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "urinary_003",
+          "type": "source_discrepancy",
+          "explanation": "EN asks \"Have you seen blood in your urine?\" while DA asks \"Har du blod i urinen?\" (\"Do you have blood in your urine?\"). Translated from canonical EN as \"您看到过尿液中有血吗？\"."
+        },
+        {
+          "entryId": "back_009",
+          "type": "source_discrepancy",
+          "explanation": "EN specifies \"spinal surgery\" while DA specifies \"rygoperation\" (\"back surgery\"). Translated from canonical EN as \"您以前做过脊柱手术吗？\"."
+        },
+        {
+          "entryId": "allergy_004",
+          "type": "source_discrepancy",
+          "explanation": "EN uses \"aspirin\" while DA uses \"acetylsalicylsyre\". In Simplified Chinese, \"阿司匹林\" is the standard universal clinical and patient-facing name."
+        }
+      ]
+    },
+    {
+      "batchId": "04-clinical",
+      "candidateSha256": "8e7b96c0bfd2328b744dfa86c40bf8f81daca52651813985b7f3325e118b8dd9",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Plain, respectful Simplified Chinese (简体中文), polite register (您) for patient-facing communication and concise standard UI labels.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "intake_008",
+          "type": "ambiguity",
+          "explanation": "\"Fasting\" / \"fastet\" can refer to medical fasting (e.g., pre-procedure) or religious/voluntary fasting. Translated neutrally as \"您一直在禁食吗？\"."
+        },
+        {
+          "entryId": "events_013",
+          "type": "terminology_clarity",
+          "explanation": "EN/DA specify \"tobacco\" (\"smoke tobacco\" / \"ryger du tobak\") to distinguish from other smoked substances. Translated as \"您抽烟（烟草）吗？\" to preserve the tobacco qualifier clearly."
+        },
+        {
+          "entryId": "trauma_001",
+          "type": "ambiguity",
+          "explanation": "\"Fallen\" / \"faldet\" covers both ground-level falls and falls from a height (explored in trauma_002). Translated plainly as \"您摔倒了吗？\"."
+        }
+      ]
+    },
+    {
+      "batchId": "05-clinical",
+      "candidateSha256": "be19185d0b1e7266c7d956a43e1bfe09d4a2a838bf8292269628788443f80d79",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Plain, respectful Simplified Chinese (简体中文), polite register (您) for patient-facing communication and concise standard UI labels.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "trauma_010",
+          "type": "source_discrepancy",
+          "explanation": "EN says \"when the crash occurred\" while DA says \"da ulykken skete\" (\"when the accident occurred\"). Translated from canonical EN as \"撞车发生时您在车辆内吗？\"."
+        },
+        {
+          "entryId": "toxic_005",
+          "type": "source_discrepancy",
+          "explanation": "EN says \"recreational drugs\" while DA says \"rusmidler\" (\"intoxicants\"). Translated as \"您今天使用过毒品或娱乐性致醉物质吗？\" to remain unambiguous in Simplified Chinese."
+        },
+        {
+          "entryId": "psych_016",
+          "type": "source_discrepancy",
+          "explanation": "EN says \"receiving care from a mental health professional\" while DA says \"i kontakt med en psykiatrisk behandler\" (\"in contact with a psychiatric practitioner\"). Translated from canonical EN as \"您目前正在接受心理健康专业人员的照护吗？\"."
+        },
+        {
+          "entryId": "pediatric_014",
+          "type": "source_discrepancy",
+          "explanation": "EN says \"seizure\" while DA says \"kramper\" (\"convulsions\"). Translated consistently with neuro_020 as \"孩子有过抽搐发作吗？\"."
+        }
+      ]
+    },
+    {
+      "batchId": "06-clinical",
+      "candidateSha256": "79ec8fffc0a196112af8f4185da560d0ee9200bbc41da382323a77980f105aa4",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Plain, respectful Simplified Chinese (简体中文), polite register (您) for patient-facing communication and concise standard UI labels.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "treatment_014_food",
+          "type": "register_safety",
+          "explanation": "EN says \"until we have agreed that you may\" and DA says \"indtil vi har aftalt det\". Translated as an instruction to wait until confirmation without implying consent (\"请先不要吃东西，等我们确认您可以吃的时候再吃。\"). Same applies to treatment_014_drink."
+        },
+        {
+          "entryId": "transport_013",
+          "type": "ambiguity",
+          "explanation": "\"Securing your home\" / \"sikre dit hjem\" is slightly broad (e.g., locking up, turning off stove). Translated neutrally without narrowing as \"您需要帮忙确认并保障家中安全吗？\"."
+        },
+        {
+          "entryId": "transport_016",
+          "type": "source_discrepancy",
+          "explanation": "EN says \"what happens next\" whereas DA says \"hvad der sker nu\" (\"what happens now\"). Translated from canonical EN as \"接下来会发生什么\"."
+        }
+      ]
+    }
+  ],
+  "aiReview": {
+    "reviewer": {
+      "provider": "OpenAI",
+      "humanReviewed": false,
+      "clinicalValidation": false
+    },
+    "scope": "Complete AI semantic entry and issue review; source/candidate provenance preserved. Independent human/clinical validation incomplete.",
+    "corrections": [
+      {
+        "locale": "zh-Hans",
+        "entryId": "heart_009",
+        "before": "您以前有过心脏病发作吗？",
+        "after": "您以前有过心肌梗死（心脏病发作）吗？",
+        "reasons": [
+          "Final AI semantic review; see review-zh-Hans.json for rationale."
+        ]
+      },
+      {
+        "locale": "zh-Hans",
+        "entryId": "witness_008",
+        "before": "事发后那个人一直处于迷糊状态吗？",
+        "after": "事发后那个人出现过迷糊的情况吗？",
+        "reasons": [
+          "Final AI semantic review; see review-zh-Hans.json for rationale."
+        ]
+      },
+      {
+        "locale": "zh-Hans",
+        "entryId": "exam_023",
+        "before": "请握紧我的手。",
+        "after": "请握紧我的双手。",
+        "reasons": [
+          "Final AI semantic review; see review-zh-Hans.json for rationale."
+        ]
+      }
+    ],
+    "issueDecisions": [
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 0,
+        "entryId": "patient:/responseTypes/body/regions/2/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/body/regions/2/label",
+          "type": "source_discrepancy",
+          "explanation": "EN specifies \"Neck\" while DA specifies \"Hals/nakke\" (anterior/lateral neck and posterior nape). Translated as \"颈部\", which covers the full neck in Chinese."
+        },
+        "decision": "accept",
+        "rationale": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "reason": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "finalDisplayedText": "颈部",
+        "literalDisplay": "颈部",
+        "residualNote": "AI wording review only; independent linguistic and clinical validation remains incomplete."
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 1,
+        "entryId": "patient:/responseTypes/age/units/3/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/age/units/3/label",
+          "type": "localization_adaptation",
+          "explanation": "EN \"Years\" / DA \"År\" in an age-unit context is translated as \"岁\" (years of age) rather than \"年\" (calendar/duration years), as \"岁\" is the standard patient-facing age unit in Chinese."
+        },
+        "decision": "accept",
+        "rationale": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "reason": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "finalDisplayedText": "岁",
+        "literalDisplay": "岁",
+        "residualNote": "AI wording review only; independent linguistic and clinical validation remains incomplete."
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 2,
+        "entryId": "ui:regions",
+        "originalIssue": {
+          "entryId": "ui:regions",
+          "type": "ambiguity",
+          "explanation": "Source \"Regions\" / \"Regioner\" lacks explicit UI context distinguishing geographic/language regions from body regions; translated as \"地区\" (geographic regions) given its placement next to language-picker labels."
+        },
+        "decision": "accept",
+        "rationale": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "reason": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "finalDisplayedText": "地区",
+        "literalDisplay": "地区",
+        "residualNote": "AI wording review only; independent linguistic and clinical validation remains incomplete."
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 3,
+        "entryId": "ui:categories",
+        "originalIssue": {
+          "entryId": "ui:categories",
+          "type": "key_label_mismatch",
+          "explanation": "Entry ID is \"ui:categories\", while both EN (\"Questions\") and DA (\"Spørgsmål\") state \"Questions\". Translated from the EN/DA text as \"问题\"."
+        },
+        "decision": "accept",
+        "rationale": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "reason": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "finalDisplayedText": "问题",
+        "literalDisplay": "问题",
+        "residualNote": "AI wording review only; independent linguistic and clinical validation remains incomplete."
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 4,
+        "entryId": "ui:system",
+        "originalIssue": {
+          "entryId": "ui:system",
+          "type": "source_discrepancy",
+          "explanation": "EN uses \"System\" while DA uses \"Følg system\" (\"Follow system\"). Translated as \"跟随系统\", standard Simplified Chinese UI wording for system theme mode."
+        },
+        "decision": "accept",
+        "rationale": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "reason": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "finalDisplayedText": "跟随系统",
+        "literalDisplay": "跟随系统",
+        "residualNote": "AI wording review only; independent linguistic and clinical validation remains incomplete."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 0,
+        "entryId": "ui:merge",
+        "originalIssue": {
+          "entryId": "ui:merge",
+          "type": "source_discrepancy",
+          "explanation": "EN says \"Merge answers\" whereas DA says \"Tilføj svar\" (\"Add answers\"). Translated from canonical EN as \"合并回答\", consistent with the merge semantics in ui:importWarning."
+        },
+        "decision": "accept",
+        "rationale": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "reason": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "finalDisplayedText": "合并回答",
+        "literalDisplay": "合并回答",
+        "residualNote": "AI wording review only; independent linguistic and clinical validation remains incomplete."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 1,
+        "entryId": "ui:importWarning",
+        "originalIssue": {
+          "entryId": "ui:importWarning",
+          "type": "source_discrepancy",
+          "explanation": "EN refers to \"event IDs\" whereas DA refers to \"svar-id'er\" (\"answer IDs\"). Translated from canonical EN as \"事件 ID\"."
+        },
+        "decision": "accept",
+        "rationale": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "reason": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "finalDisplayedText": "请核实这些回答涉及同一位患者。替换会清除当前回答。存在冲突的事件 ID 无法合并。",
+        "literalDisplay": "请核实这些回答涉及同一位患者。替换会清除当前回答。存在冲突的事件 ID 无法合并。",
+        "residualNote": "AI wording review only; independent linguistic and clinical validation remains incomplete."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 2,
+        "entryId": "ui:transferError",
+        "originalIssue": {
+          "entryId": "ui:transferError",
+          "type": "source_discrepancy",
+          "explanation": "EN says \"scan a different transfer\" whereas DA says \"scanne et andet forløb\" (\"scan a different session\"). Translated from canonical EN as \"扫描其他传输内容\"."
+        },
+        "decision": "accept",
+        "rationale": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "reason": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "finalDisplayedText": "传输被拒绝。请检查版本、分段和数值；重置后可扫描其他传输内容。",
+        "literalDisplay": "传输被拒绝。请检查版本、分段和数值；重置后可扫描其他传输内容。",
+        "residualNote": "AI wording review only; independent linguistic and clinical validation remains incomplete."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 3,
+        "entryId": "navigation:general",
+        "originalIssue": {
+          "entryId": "navigation:general",
+          "type": "source_discrepancy",
+          "explanation": "EN says \"General symptoms\" whereas DA says \"Alment\" (\"General\"). Translated from canonical EN as \"一般症状\"."
+        },
+        "decision": "accept",
+        "rationale": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "reason": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "finalDisplayedText": "一般症状",
+        "literalDisplay": "一般症状",
+        "residualNote": "AI wording review only; independent linguistic and clinical validation remains incomplete."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 4,
+        "entryId": "navigation:urinary",
+        "originalIssue": {
+          "entryId": "navigation:urinary",
+          "type": "source_discrepancy",
+          "explanation": "EN says \"Urinary symptoms\" whereas DA says \"Urinveje\" (\"Urinary tract\"). Translated from canonical EN as \"泌尿症状\"."
+        },
+        "decision": "accept",
+        "rationale": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "reason": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "finalDisplayedText": "泌尿症状",
+        "literalDisplay": "泌尿症状",
+        "residualNote": "AI wording review only; independent linguistic and clinical validation remains incomplete."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 5,
+        "entryId": "navigation:history",
+        "originalIssue": {
+          "entryId": "navigation:history",
+          "type": "source_discrepancy",
+          "explanation": "EN says \"Medical history\" whereas DA says \"Tidligere sygdomme\" (\"Previous illnesses\"). Translated from canonical EN as \"病史\"."
+        },
+        "decision": "accept",
+        "rationale": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "reason": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "finalDisplayedText": "病史",
+        "literalDisplay": "病史",
+        "residualNote": "AI wording review only; independent linguistic and clinical validation remains incomplete."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 6,
+        "entryId": "navigation:toxic",
+        "originalIssue": {
+          "entryId": "navigation:toxic",
+          "type": "source_discrepancy",
+          "explanation": "EN uses broad \"Substances\" while DA uses specific \"Rusmidler\" (\"Intoxicants / substances of abuse\"). Literal Chinese \"物质\" (from EN) is broad without further context; flagged for clinical/terminology alignment."
+        },
+        "decision": "accept",
+        "rationale": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "reason": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "finalDisplayedText": "物质",
+        "literalDisplay": "物质",
+        "residualNote": "AI wording review only; independent linguistic and clinical validation remains incomplete."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 7,
+        "entryId": "navigation:psych",
+        "originalIssue": {
+          "entryId": "navigation:psych",
+          "type": "source_discrepancy",
+          "explanation": "EN says \"Mental health\" whereas DA says \"Psykisk tilstand\" (\"Mental state\"). Translated from canonical EN as \"心理健康\"."
+        },
+        "decision": "accept",
+        "rationale": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "reason": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "finalDisplayedText": "心理健康",
+        "literalDisplay": "心理健康",
+        "residualNote": "AI wording review only; independent linguistic and clinical validation remains incomplete."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 8,
+        "entryId": "navigation:safety",
+        "originalIssue": {
+          "entryId": "navigation:safety",
+          "type": "source_discrepancy",
+          "explanation": "EN says \"Safety\" whereas DA says \"Tryghed\" (\"Security / sense of safety\"). Translated from canonical EN as \"安全\"."
+        },
+        "decision": "accept",
+        "rationale": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "reason": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "finalDisplayedText": "安全",
+        "literalDisplay": "安全",
+        "residualNote": "AI wording review only; independent linguistic and clinical validation remains incomplete."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 9,
+        "entryId": "group:ABCDE.D",
+        "originalIssue": {
+          "entryId": "group:ABCDE.D",
+          "type": "source_discrepancy",
+          "explanation": "EN says \"Disability\" (ABCDE D-step) whereas DA says \"Bevidsthed\" (\"Consciousness\"). Translated from canonical EN as \"D  神经功能障碍\" (keeping the two spaces after D)."
+        },
+        "decision": "accept",
+        "rationale": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "reason": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "finalDisplayedText": "D  神经功能障碍",
+        "literalDisplay": "D  神经功能障碍",
+        "residualNote": "AI wording review only; independent linguistic and clinical validation remains incomplete."
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 0,
+        "entryId": "group:SAMPLER.P",
+        "originalIssue": {
+          "entryId": "group:SAMPLER.P",
+          "type": "source_discrepancy",
+          "explanation": "EN specifies \"Past medical history\" while DA says \"Tidligere sygdomme\" (\"Previous illnesses\"). Translated from canonical EN as \"P  既往病史\" (preserving two spaces after P)."
+        },
+        "decision": "accept",
+        "rationale": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "reason": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "finalDisplayedText": "P  既往病史",
+        "literalDisplay": "P  既往病史",
+        "residualNote": "AI wording review only; independent linguistic and clinical validation remains incomplete."
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 1,
+        "entryId": "group:OPQRST.S",
+        "originalIssue": {
+          "entryId": "group:OPQRST.S",
+          "type": "source_discrepancy",
+          "explanation": "EN specifies \"Severity\" while DA specifies \"Intensitet\" (\"Intensity\"). Translated from canonical EN as \"S  严重程度\" (preserving two spaces after S)."
+        },
+        "decision": "accept",
+        "rationale": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "reason": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "finalDisplayedText": "S  严重程度",
+        "literalDisplay": "S  严重程度",
+        "residualNote": "AI wording review only; independent linguistic and clinical validation remains incomplete."
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 2,
+        "entryId": "group:OTHER.demographics",
+        "originalIssue": {
+          "entryId": "group:OTHER.demographics",
+          "type": "key_label_mismatch",
+          "explanation": "Entry ID is \"group:OTHER.demographics\", while both EN (\"Child age\") and DA (\"Barnets alder\") specifically refer to child age. Translated from EN/DA text as \"儿童年龄\"."
+        },
+        "decision": "accept",
+        "rationale": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "reason": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "finalDisplayedText": "儿童年龄",
+        "literalDisplay": "儿童年龄",
+        "residualNote": "AI wording review only; independent linguistic and clinical validation remains incomplete."
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 3,
+        "entryId": "group:OTHER.care_preferences",
+        "originalIssue": {
+          "entryId": "group:OTHER.care_preferences",
+          "type": "source_discrepancy",
+          "explanation": "EN specifies \"Care preferences\" while DA specifies \"Ønsker til behandling\" (\"Treatment preferences\"). Translated from canonical EN as \"照护意愿\"."
+        },
+        "decision": "accept",
+        "rationale": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "reason": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "finalDisplayedText": "照护意愿",
+        "literalDisplay": "照护意愿",
+        "residualNote": "AI wording review only; independent linguistic and clinical validation remains incomplete."
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 4,
+        "entryId": "group:OTHER.exam_response",
+        "originalIssue": {
+          "entryId": "group:OTHER.exam_response",
+          "type": "ambiguity",
+          "explanation": "EN \"Examination response\" could mean clinical response to examination or patient answers during examination; DA \"Svar ved undersøgelse\" (\"Answers during examination\") clarifies it refers to patient log answers. Translated as \"检查时的回答\"."
+        },
+        "decision": "accept",
+        "rationale": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "reason": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "finalDisplayedText": "检查时的回答",
+        "literalDisplay": "检查时的回答",
+        "residualNote": "AI wording review only; independent linguistic and clinical validation remains incomplete."
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 5,
+        "entryId": "group:OTHER.safety",
+        "originalIssue": {
+          "entryId": "group:OTHER.safety",
+          "type": "source_discrepancy",
+          "explanation": "EN says \"Safety\" whereas DA says \"Tryghed\" (\"Security / sense of safety\"). Translated from canonical EN as \"安全\"."
+        },
+        "decision": "accept",
+        "rationale": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "reason": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "finalDisplayedText": "安全",
+        "literalDisplay": "安全",
+        "residualNote": "AI wording review only; independent linguistic and clinical validation remains incomplete."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 0,
+        "entryId": "general_001",
+        "originalIssue": {
+          "entryId": "general_001",
+          "type": "source_discrepancy",
+          "explanation": "EN asks \"Do you feel unwell?\" while DA asks \"Føler du dig syg?\" (\"Do you feel sick/ill?\"). Translated from canonical EN as \"您觉得身体不舒服吗？\"."
+        },
+        "decision": "accept",
+        "rationale": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "reason": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "finalDisplayedText": "您觉得身体不舒服吗？",
+        "literalDisplay": "您觉得身体不舒服吗？",
+        "residualNote": "AI wording review only; independent linguistic and clinical validation remains incomplete."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 1,
+        "entryId": "general_008",
+        "originalIssue": {
+          "entryId": "general_008",
+          "type": "source_discrepancy",
+          "explanation": "EN asks \"more than usual\" while DA asks \"usædvanligt meget\" (\"unusually much\"). Translated from canonical EN as \"您出汗比平时多吗？\"."
+        },
+        "decision": "accept",
+        "rationale": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "reason": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "finalDisplayedText": "您出汗比平时多吗？",
+        "literalDisplay": "您出汗比平时多吗？",
+        "residualNote": "AI wording review only; independent linguistic and clinical validation remains incomplete."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 2,
+        "entryId": "pain_023",
+        "originalIssue": {
+          "entryId": "pain_023",
+          "type": "source_discrepancy",
+          "explanation": "EN asks \"sharp or stabbing\" while DA asks only \"stikkende\" (\"stabbing\"). Translated from canonical EN as \"这种疼痛感觉像是锐痛或刺痛吗？\"."
+        },
+        "decision": "accept",
+        "rationale": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "reason": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "finalDisplayedText": "这种疼痛感觉像是锐痛或刺痛吗？",
+        "literalDisplay": "这种疼痛感觉像是锐痛或刺痛吗？",
+        "residualNote": "AI wording review only; independent linguistic and clinical validation remains incomplete."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 3,
+        "entryId": "airway_002",
+        "originalIssue": {
+          "entryId": "airway_002",
+          "type": "idiom_adaptation",
+          "explanation": "Idiomatic EN (\"Did something go down the wrong way?\") and DA (\"Har du fået noget galt i halsen?\") translated plainly for airway safety as \"有东西呛进气管里了吗？\"."
+        },
+        "decision": "accept",
+        "rationale": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "reason": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "finalDisplayedText": "有东西呛进气管里了吗？",
+        "literalDisplay": "有东西呛进气管里了吗？",
+        "residualNote": "AI wording review only; independent linguistic and clinical validation remains incomplete."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 0,
+        "entryId": "heart_009",
+        "originalIssue": {
+          "entryId": "heart_009",
+          "type": "source_discrepancy",
+          "explanation": "EN uses \"heart attack\" while DA uses \"blodprop i hjertet\" (\"blood clot in the heart\"). Translated from canonical EN as \"您以前有过心脏病发作吗？\"."
+        },
+        "decision": "correct",
+        "rationale": "Make heart attack specific; generic heart disease attack wording alone can encompass other cardiac events.",
+        "reason": "Make heart attack specific; generic heart disease attack wording alone can encompass other cardiac events.",
+        "finalDisplayedText": "您以前有过心肌梗死（心脏病发作）吗？",
+        "literalDisplay": "您以前有过心肌梗死（心脏病发作）吗？",
+        "residualNote": "AI wording review only; independent linguistic and clinical validation remains incomplete."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 1,
+        "entryId": "heart_010",
+        "originalIssue": {
+          "entryId": "heart_010",
+          "type": "source_discrepancy",
+          "explanation": "EN asks \"Have you been diagnosed with...\" while DA asks \"Har du kendt...\" (\"Do you have known...\") here and in similar history items (heart_011, heart_012, lungs_013, lungs_014, neuro_024). Translated faithfully from canonical EN as \"您曾被诊断患有……吗？\"."
+        },
+        "decision": "accept",
+        "rationale": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "reason": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "finalDisplayedText": "您曾被诊断患有心力衰竭吗？",
+        "literalDisplay": "您曾被诊断患有心力衰竭吗？",
+        "residualNote": "AI wording review only; independent linguistic and clinical validation remains incomplete."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 2,
+        "entryId": "lungs_021_gas",
+        "originalIssue": {
+          "entryId": "lungs_021_gas",
+          "type": "ambiguity",
+          "explanation": "EN/DA \"gas\" is ambiguous without context (e.g., toxic gas, natural/cooking gas, industrial gas). Translated literally as \"气体\" (\"您接触过气体吗？\") without expanding clinical scope."
+        },
+        "decision": "accept",
+        "rationale": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "reason": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "finalDisplayedText": "您接触过气体吗？",
+        "literalDisplay": "您接触过气体吗？",
+        "residualNote": "AI wording review only; independent linguistic and clinical validation remains incomplete."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 3,
+        "entryId": "neuro_020",
+        "originalIssue": {
+          "entryId": "neuro_020",
+          "type": "source_discrepancy",
+          "explanation": "EN uses \"seizure\" while DA uses \"krampeanfald\" (\"convulsive seizure\"). Translated as \"抽搐发作\" to remain plain and avoid assuming an epilepsy diagnosis."
+        },
+        "decision": "accept",
+        "rationale": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "reason": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "finalDisplayedText": "您今天有过抽搐发作吗？",
+        "literalDisplay": "您今天有过抽搐发作吗？",
+        "residualNote": "AI wording review only; independent linguistic and clinical validation remains incomplete."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 0,
+        "entryId": "urinary_003",
+        "originalIssue": {
+          "entryId": "urinary_003",
+          "type": "source_discrepancy",
+          "explanation": "EN asks \"Have you seen blood in your urine?\" while DA asks \"Har du blod i urinen?\" (\"Do you have blood in your urine?\"). Translated from canonical EN as \"您看到过尿液中有血吗？\"."
+        },
+        "decision": "accept",
+        "rationale": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "reason": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "finalDisplayedText": "您看到过尿液中有血吗？",
+        "literalDisplay": "您看到过尿液中有血吗？",
+        "residualNote": "AI wording review only; independent linguistic and clinical validation remains incomplete."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 1,
+        "entryId": "back_009",
+        "originalIssue": {
+          "entryId": "back_009",
+          "type": "source_discrepancy",
+          "explanation": "EN specifies \"spinal surgery\" while DA specifies \"rygoperation\" (\"back surgery\"). Translated from canonical EN as \"您以前做过脊柱手术吗？\"."
+        },
+        "decision": "accept",
+        "rationale": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "reason": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "finalDisplayedText": "您以前做过脊柱手术吗？",
+        "literalDisplay": "您以前做过脊柱手术吗？",
+        "residualNote": "AI wording review only; independent linguistic and clinical validation remains incomplete."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 2,
+        "entryId": "allergy_004",
+        "originalIssue": {
+          "entryId": "allergy_004",
+          "type": "source_discrepancy",
+          "explanation": "EN uses \"aspirin\" while DA uses \"acetylsalicylsyre\". In Simplified Chinese, \"阿司匹林\" is the standard universal clinical and patient-facing name."
+        },
+        "decision": "accept",
+        "rationale": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "reason": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "finalDisplayedText": "您对阿司匹林过敏吗？",
+        "literalDisplay": "您对阿司匹林过敏吗？",
+        "residualNote": "AI wording review only; independent linguistic and clinical validation remains incomplete."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 0,
+        "entryId": "intake_008",
+        "originalIssue": {
+          "entryId": "intake_008",
+          "type": "ambiguity",
+          "explanation": "\"Fasting\" / \"fastet\" can refer to medical fasting (e.g., pre-procedure) or religious/voluntary fasting. Translated neutrally as \"您一直在禁食吗？\"."
+        },
+        "decision": "accept",
+        "rationale": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "reason": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "finalDisplayedText": "您一直在禁食吗？",
+        "literalDisplay": "您一直在禁食吗？",
+        "residualNote": "AI wording review only; independent linguistic and clinical validation remains incomplete."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 1,
+        "entryId": "events_013",
+        "originalIssue": {
+          "entryId": "events_013",
+          "type": "terminology_clarity",
+          "explanation": "EN/DA specify \"tobacco\" (\"smoke tobacco\" / \"ryger du tobak\") to distinguish from other smoked substances. Translated as \"您抽烟（烟草）吗？\" to preserve the tobacco qualifier clearly."
+        },
+        "decision": "accept",
+        "rationale": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "reason": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "finalDisplayedText": "您抽烟（烟草）吗？",
+        "literalDisplay": "您抽烟（烟草）吗？",
+        "residualNote": "AI wording review only; independent linguistic and clinical validation remains incomplete."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 2,
+        "entryId": "trauma_001",
+        "originalIssue": {
+          "entryId": "trauma_001",
+          "type": "ambiguity",
+          "explanation": "\"Fallen\" / \"faldet\" covers both ground-level falls and falls from a height (explored in trauma_002). Translated plainly as \"您摔倒了吗？\"."
+        },
+        "decision": "accept",
+        "rationale": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "reason": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "finalDisplayedText": "您摔倒了吗？",
+        "literalDisplay": "您摔倒了吗？",
+        "residualNote": "AI wording review only; independent linguistic and clinical validation remains incomplete."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 0,
+        "entryId": "trauma_010",
+        "originalIssue": {
+          "entryId": "trauma_010",
+          "type": "source_discrepancy",
+          "explanation": "EN says \"when the crash occurred\" while DA says \"da ulykken skete\" (\"when the accident occurred\"). Translated from canonical EN as \"撞车发生时您在车辆内吗？\"."
+        },
+        "decision": "accept",
+        "rationale": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "reason": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "finalDisplayedText": "撞车发生时您在车辆内吗？",
+        "literalDisplay": "撞车发生时您在车辆内吗？",
+        "residualNote": "AI wording review only; independent linguistic and clinical validation remains incomplete."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 1,
+        "entryId": "toxic_005",
+        "originalIssue": {
+          "entryId": "toxic_005",
+          "type": "source_discrepancy",
+          "explanation": "EN says \"recreational drugs\" while DA says \"rusmidler\" (\"intoxicants\"). Translated as \"您今天使用过毒品或娱乐性致醉物质吗？\" to remain unambiguous in Simplified Chinese."
+        },
+        "decision": "accept",
+        "rationale": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "reason": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "finalDisplayedText": "您今天使用过毒品或娱乐性致醉物质吗？",
+        "literalDisplay": "您今天使用过毒品或娱乐性致醉物质吗？",
+        "residualNote": "AI wording review only; independent linguistic and clinical validation remains incomplete."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 2,
+        "entryId": "psych_016",
+        "originalIssue": {
+          "entryId": "psych_016",
+          "type": "source_discrepancy",
+          "explanation": "EN says \"receiving care from a mental health professional\" while DA says \"i kontakt med en psykiatrisk behandler\" (\"in contact with a psychiatric practitioner\"). Translated from canonical EN as \"您目前正在接受心理健康专业人员的照护吗？\"."
+        },
+        "decision": "accept",
+        "rationale": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "reason": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "finalDisplayedText": "您目前正在接受心理健康专业人员的照护吗？",
+        "literalDisplay": "您目前正在接受心理健康专业人员的照护吗？",
+        "residualNote": "AI wording review only; independent linguistic and clinical validation remains incomplete."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 3,
+        "entryId": "pediatric_014",
+        "originalIssue": {
+          "entryId": "pediatric_014",
+          "type": "source_discrepancy",
+          "explanation": "EN says \"seizure\" while DA says \"kramper\" (\"convulsions\"). Translated consistently with neuro_020 as \"孩子有过抽搐发作吗？\"."
+        },
+        "decision": "accept",
+        "rationale": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "reason": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "finalDisplayedText": "孩子有过抽搐发作吗？",
+        "literalDisplay": "孩子有过抽搐发作吗？",
+        "residualNote": "AI wording review only; independent linguistic and clinical validation remains incomplete."
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 0,
+        "entryId": "treatment_014_food",
+        "originalIssue": {
+          "entryId": "treatment_014_food",
+          "type": "register_safety",
+          "explanation": "EN says \"until we have agreed that you may\" and DA says \"indtil vi har aftalt det\". Translated as an instruction to wait until confirmation without implying consent (\"请先不要吃东西，等我们确认您可以吃的时候再吃。\"). Same applies to treatment_014_drink."
+        },
+        "decision": "accept",
+        "rationale": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "reason": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "finalDisplayedText": "请先不要吃东西，等我们确认您可以吃的时候再吃。",
+        "literalDisplay": "请先不要吃东西，等我们确认您可以吃的时候再吃。",
+        "residualNote": "AI wording review only; independent linguistic and clinical validation remains incomplete."
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 1,
+        "entryId": "transport_013",
+        "originalIssue": {
+          "entryId": "transport_013",
+          "type": "ambiguity",
+          "explanation": "\"Securing your home\" / \"sikre dit hjem\" is slightly broad (e.g., locking up, turning off stove). Translated neutrally without narrowing as \"您需要帮忙确认并保障家中安全吗？\"."
+        },
+        "decision": "accept",
+        "rationale": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "reason": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "finalDisplayedText": "您需要帮忙确认并保障家中安全吗？",
+        "literalDisplay": "您需要帮忙确认并保障家中安全吗？",
+        "residualNote": "AI wording review only; independent linguistic and clinical validation remains incomplete."
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 2,
+        "entryId": "transport_016",
+        "originalIssue": {
+          "entryId": "transport_016",
+          "type": "source_discrepancy",
+          "explanation": "EN says \"what happens next\" whereas DA says \"hvad der sker nu\" (\"what happens now\"). Translated from canonical EN as \"接下来会发生什么\"."
+        },
+        "decision": "accept",
+        "rationale": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "reason": "Retain this concrete wording after comparison with canonical English and Danish co-reference; the reported source nuance or terminology choice does not require a patient-string change.",
+        "finalDisplayedText": "您希望我们向您说明接下来会发生什么吗？",
+        "literalDisplay": "您希望我们向您说明接下来会发生什么吗？",
+        "residualNote": "AI wording review only; independent linguistic and clinical validation remains incomplete."
+      }
+    ],
+    "residualUncertainty": [
+      "All clinical source and translated wording remains draft and requires independent linguistic, clinical and patient-comprehension review.",
+      "Seizure/convulsion terms follow conventional patient wording and Danish convulsion co-reference; the broader English seizure scope, including nonconvulsive events, needs qualified source/translation review.",
+      "Clinical category Substances remains broad in accordance with canonical English; navigation terminology and local patient comprehension require contextual review."
+    ],
+    "displayDecisionDate": "2026-11-30",
+    "displayDecision": "Use reviewed wording without inline uncertainty markers; internal limitations retained."
+  },
+  "additionalCopy": {
+    "provider": "OpenAI",
+    "humanReviewed": false,
+    "clinicalValidation": false,
+    "date": "2026-11-28",
+    "keys": [
+      "aboutPurpose",
+      "aboutTranslations",
+      "noResults",
+      "introLanguage",
+      "introExplanation",
+      "introLanguageName"
+    ]
+  }
+}

@@ -1,0 +1,1540 @@
+{
+  "version": "1.0.0-draft",
+  "locale": "am",
+  "status": "ai_generated",
+  "sourceHash": "b78a5847631a11e09b4651ea5300d7541b89a65fce37a964e22419c6756b3467",
+  "translatedSourceHash": "19438fbaedc1b64005046613c87317e5e1afbabb19777ea02242fcf99b81ca2e",
+  "humanReviewed": false,
+  "clinicalValidation": false,
+  "batches": [
+    {
+      "batchId": "00-shared-01",
+      "candidateSha256": "134938af7a2099f40492025a8105690f2444e96a439dd9c05fe9f4a116b4e932",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Amharic (አማርኛ) in Ge'ez script, polite/respectful register (እርስዎ) for patient-facing prompts and interactive controls, with plain concise labels for UI and anatomical terms.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "patient:/responseTypes/body/regions/2/label",
+          "type": "source_discrepancy",
+          "explanation": "Minor source phrasing difference: English uses 'Neck' while Danish uses 'Hals/nakke' (front and back of neck). Amharic 'አንገት' covers the entire neck."
+        },
+        {
+          "entryId": "patient:/responseTypes/body/regions/8/label",
+          "type": "terminology_ambiguity",
+          "explanation": "In everyday Amharic, 'ዳሌ' is used for both hip and pelvis. Translated as 'የዳሌ አካባቢ' (pelvic area) to keep 'Pelvis' distinct from 'Right/Left hip' ('ቀኝ/ግራ ዳሌ')."
+        },
+        {
+          "entryId": "patient:/responseTypes/body/regions/20/label",
+          "type": "terminology_ambiguity",
+          "explanation": "In everyday Amharic, 'እግር' can refer to either the leg or the foot; here it is paired with 'የታችኛው እግር' (lower leg) to indicate the foot."
+        },
+        {
+          "entryId": "patient:/responseTypes/body/regions/32/label",
+          "type": "terminology_ambiguity",
+          "explanation": "In everyday Amharic, 'እግር' can refer to either the leg or the foot; here it is paired with 'የታችኛው እግር' (lower leg) to indicate the foot."
+        },
+        {
+          "entryId": "patient:/responseTypes/body/regions/22/label",
+          "type": "terminology_ambiguity",
+          "explanation": "Amharic 'ሽንጥ' denotes the flank/loin/waist side and may overlap colloquially with the waist or upper hip."
+        },
+        {
+          "entryId": "patient:/responseTypes/body/regions/34/label",
+          "type": "terminology_ambiguity",
+          "explanation": "Amharic 'ሽንጥ' denotes the flank/loin/waist side and may overlap colloquially with the waist or upper hip."
+        },
+        {
+          "entryId": "ui:about",
+          "type": "ui_conciseness",
+          "explanation": "Amharic 'ስለ' is a preposition ('about') that ordinarily precedes a noun, used standalone here to match concise UI label structure without adding extra words."
+        },
+        {
+          "entryId": "ui:system",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: English uses the noun 'System' while Danish uses the imperative 'Følg system' ('Follow system'). Translated to match canonical English ('ስርዓት')."
+        }
+      ]
+    },
+    {
+      "batchId": "00-shared-02",
+      "candidateSha256": "d2d798b2ad33f23e2e97512b2590ae191cd3a30065c88a2d1804e99067036daa",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Amharic (አማርኛ) in Ge'ez script, polite/respectful register (እርስዎ) for patient-facing prompts and interactive controls, with plain concise labels for UI and anatomical terms.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "ui:showQr",
+          "type": "source_discrepancy",
+          "explanation": "Minor source phrasing difference: English uses 'Show QR' while Danish uses 'Vis QR-kode' ('Show QR code'). Translated to match canonical English ('QR ያሳዩ')."
+        },
+        {
+          "entryId": "ui:merge",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: English uses 'Merge answers' while Danish uses 'Tilføj svar' ('Add answers'). Translated to match canonical English ('መልሶችን ያዋህዱ')."
+        },
+        {
+          "entryId": "ui:importWarning",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English refers to 'Conflicting event IDs' while Danish refers to 'Modstridende svar-id'er' ('Conflicting answer IDs'). Translated to match canonical English ('የክስተት መለያዎች')."
+        },
+        {
+          "entryId": "ui:transferError",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English says 'scan a different transfer' while Danish says 'scanne et andet forløb' ('scan a different session'). Translated to match canonical English ('ሌላ ማስተላለፍ')."
+        },
+        {
+          "entryId": "navigation:general",
+          "type": "source_discrepancy",
+          "explanation": "Minor source difference: English uses 'General symptoms' while Danish uses 'Alment' ('General'). Translated to match canonical English ('አጠቃላይ ምልክቶች')."
+        },
+        {
+          "entryId": "navigation:urinary",
+          "type": "source_discrepancy",
+          "explanation": "Minor source difference: English uses 'Urinary symptoms' while Danish uses 'Urinveje' ('Urinary tract'). Translated to match canonical English ('የሽንት ምልክቶች')."
+        },
+        {
+          "entryId": "navigation:history",
+          "type": "source_discrepancy",
+          "explanation": "Minor source difference: English uses 'Medical history' while Danish uses 'Tidligere sygdomme' ('Previous illnesses'). Translated to match canonical English ('የህክምና ታሪክ')."
+        },
+        {
+          "entryId": "navigation:toxic",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy and ambiguity: English uses broad 'Substances' while Danish uses 'Rusmidler' ('Intoxicants/drugs'). Translated literally as 'ንጥረ ነገሮች' to match English, which may sound chemical rather than toxicological in Amharic; clinician review recommended."
+        },
+        {
+          "entryId": "navigation:psych",
+          "type": "source_discrepancy",
+          "explanation": "Minor source difference: English uses 'Mental health' while Danish uses 'Psykisk tilstand' ('Psychological state'). Translated to match canonical English ('የአእምሮ ጤና')."
+        },
+        {
+          "entryId": "group:ABCDE.D",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy and clinical nuance: English uses 'Disability' (standard ABCDE neurological deficit/status heading) while Danish uses 'Bevidsthed' ('Consciousness'). Translated as 'D  የነርቭ እክል' (neurological impairment/deficit) to avoid the permanent-handicap connotation of 'የአካል ጉዳት'; clinical review recommended."
+        },
+        {
+          "entryId": "group:ABCDE.E",
+          "type": "terminology_ambiguity",
+          "explanation": "Clinical nuance: Amharic 'ተጋላጭነት' literally translates 'Exposure' (both EN 'Exposure' and DA 'Eksponering'), though in everyday Amharic it often implies susceptibility/exposure to risk rather than undressing/exposing the body for examination."
+        }
+      ]
+    },
+    {
+      "batchId": "00-shared-03",
+      "candidateSha256": "9d305b5daaedad4c7fe52b296f0fdef61736baae21062a240530478733721e9a",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Amharic (አማርኛ) in Ge'ez script, polite/respectful register (እርስዎ) for patient-facing prompts and interactive controls, with plain concise labels for UI and anatomical terms.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "group:SAMPLER.P",
+          "type": "source_discrepancy",
+          "explanation": "Minor source phrasing difference: English uses 'Past medical history' while Danish uses 'Tidligere sygdomme' ('Previous illnesses'). Translated to match canonical English ('P  የቀድሞ የህክምና ታሪክ')."
+        },
+        {
+          "entryId": "group:SAMPLER.L",
+          "type": "terminology_ambiguity",
+          "explanation": "Amharic 'የመጨረሻ አወሳሰድ' literally translates 'Last intake', though standalone 'አወሳሰድ' (intake) is slightly abstract in Amharic without specifying food, fluids, or medication. Kept concise to avoid expanding source content."
+        },
+        {
+          "entryId": "group:OPQRST.P",
+          "type": "terminology_ambiguity",
+          "explanation": "'Provocation' is a technical OPQRST clinical heading; translated as 'P  ቀስቃሽ ሁኔታ' (provoking/triggering factor) to preserve clinical meaning in Amharic."
+        },
+        {
+          "entryId": "group:OPQRST.Q",
+          "type": "terminology_ambiguity",
+          "explanation": "In OPQRST, 'Quality' refers to symptom character rather than goodness/standard ('ጥራት'). Translated as 'Q  ባህሪ' (character/nature) to avoid mistranslation."
+        },
+        {
+          "entryId": "group:OPQRST.R",
+          "type": "source_discrepancy",
+          "explanation": "Minor source phrasing difference: English uses 'Region / radiation' while Danish uses 'Placering / udstråling' ('Location / radiation'). Translated as 'R  ቦታ / መሰራጨት' (area/location / spreading)."
+        },
+        {
+          "entryId": "group:OPQRST.S",
+          "type": "source_discrepancy",
+          "explanation": "Minor source difference: English uses 'Severity' while Danish uses 'Intensitet' ('Intensity'). Translated to match canonical English ('S  ክብደት')."
+        },
+        {
+          "entryId": "group:OTHER.care_preferences",
+          "type": "source_discrepancy",
+          "explanation": "Minor source difference: English uses 'Care preferences' while Danish uses 'Ønsker til behandling' ('Treatment wishes/preferences'). Translated to match canonical English ('የእንክብካቤ ምርጫዎች')."
+        }
+      ]
+    },
+    {
+      "batchId": "01-clinical",
+      "candidateSha256": "7161a84cb7bbb620f2bd759def022aa0caddcd61f597091514c849440b135cee",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Amharic (አማርኛ) in Ge'ez script, polite/respectful register (እርስዎ) for patient-facing prompts and interactive controls, with plain concise labels for UI and anatomical terms.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "general_001",
+          "type": "source_discrepancy",
+          "explanation": "Minor source difference: English uses 'unwell' while Danish uses 'syg' ('sick'). Also, Amharic 'ህመም' can mean either illness or pain; translated as 'የጤና መታወክ ይሰማዎታል?' (do you feel unwell / a health disturbance) to stay positive for Yes/No response and distinct from pain."
+        },
+        {
+          "entryId": "general_008",
+          "type": "source_discrepancy",
+          "explanation": "Minor source difference: English uses 'more than usual' while Danish uses 'usædvanligt meget' ('unusually much'). Translated to match canonical English ('ከወትሮው በላይ')."
+        },
+        {
+          "entryId": "pain_023",
+          "type": "source_discrepancy",
+          "explanation": "Minor source difference: English uses 'sharp or stabbing' while Danish uses 'stikkende' ('stabbing'). Translated to match canonical English ('ስለታም ወይም እንደ መውጋት')."
+        },
+        {
+          "entryId": "airway_002",
+          "type": "terminology_ambiguity",
+          "explanation": "Translated with the idiomatic Amharic expression 'ትን ብሎዎታል?' for something going down the wrong way (choking/aspiration during swallowing); clinician review recommended to confirm regional comprehension."
+        }
+      ]
+    },
+    {
+      "batchId": "02-clinical",
+      "candidateSha256": "345f60aa15705a41a80665699293c218c24a320623908b278c21d6efc84a47d3",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Amharic (አማርኛ) in Ge'ez script, polite/respectful register (እርስዎ) for patient-facing prompts and interactive controls, with plain concise labels for UI and anatomical terms.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "heart_009",
+          "type": "terminology_ambiguity",
+          "explanation": "In colloquial Amharic, 'የልብ ድካም' is sometimes used loosely for both heart attack and heart failure. Translated as 'የልብ ጥቃት' here to distinguish it from 'የልብ ድካም' (heart failure) in heart_010; clinician review recommended."
+        },
+        {
+          "entryId": "heart_010",
+          "type": "source_discrepancy",
+          "explanation": "Minor source difference: English asks 'Have you been diagnosed with...' while Danish asks 'Har du kendt...' ('Do you have known...'). Translated to match canonical English ('በምርመራ ተነግሮዎታል?'). Same pattern applies to heart_011, heart_012, lungs_013, lungs_014, neuro_024."
+        },
+        {
+          "entryId": "heart_013",
+          "type": "terminology_ambiguity",
+          "explanation": "No single native Amharic term exists for 'pacemaker'; translated descriptively with transliteration ('የልብ ምት መቆጣጠሪያ (ፔስሜከር)') for patient comprehension."
+        },
+        {
+          "entryId": "heart_017",
+          "type": "terminology_ambiguity",
+          "explanation": "No single native Amharic term exists for 'bypass surgery'; translated descriptively as 'የልብ የደም ቧንቧ ማለፊያ ቀዶ ጥገና' ('heart blood-vessel bypass surgery')."
+        },
+        {
+          "entryId": "lungs_014",
+          "type": "source_discrepancy",
+          "explanation": "Minor source difference: English includes both the full name and acronym '(COPD)' while Danish uses 'KOL'. Retained '(COPD)' alongside the descriptive Amharic phrase 'ሥር የሰደደ የሳንባ መዘጋት በሽታ (COPD)'."
+        },
+        {
+          "entryId": "neuro_020",
+          "type": "terminology_ambiguity",
+          "explanation": "Amharic lacks a single lay term that cleanly separates generalized seizure from rigors/chills; translated as 'የሰውነት መንቀጥቀጥ ህመም' (body-shaking illness/attack), which relies on clinical context to stay distinct from chills (general_007)."
+        },
+        {
+          "entryId": "neuro_025",
+          "type": "terminology_ambiguity",
+          "explanation": "Used the loanword 'ስትሮክ' (stroke), which is common in Ethiopian clinical communication; may require verbal clarification for patients unfamiliar with the loanword."
+        }
+      ]
+    },
+    {
+      "batchId": "03-clinical",
+      "candidateSha256": "1d978f728699224d09d115e2f7df763d0c57adce517708fe89086f06bf0afb7a",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Amharic (አማርኛ) in Ge'ez script, polite/respectful register (እርስዎ) for patient-facing prompts and interactive controls, with plain concise labels for UI and anatomical terms.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "abdomen_023",
+          "type": "terminology_ambiguity",
+          "explanation": "Used the medical loanword 'ኸርኒያ' (hernia), as there is no single unambiguous lay Amharic term; clinician clarification may be needed for some patients."
+        },
+        {
+          "entryId": "urinary_015",
+          "type": "terminology_ambiguity",
+          "explanation": "Amharic 'ብልት' (genitals/vagina) is broader than English 'vagina' / Danish 'skeden', though contextually clear when asking about vaginal bleeding and period."
+        },
+        {
+          "entryId": "pregnancy_005",
+          "type": "source_discrepancy",
+          "explanation": "Minor source phrasing difference: English uses 'expected due date' while Danish uses 'Hvornår forventer du at føde?' ('When do you expect to give birth?'). Translated as 'የሚወልዱበት የሚጠበቅ ቀን መቼ ነው?' ('When is the expected date you will give birth?')."
+        },
+        {
+          "entryId": "back_007",
+          "type": "source_discrepancy",
+          "explanation": "Minor source difference: English refers to 'your bladder' while Danish refers to 'din vandladning' ('your urination'). Translated to match canonical English ('የሽንት ፊኛዎን')."
+        },
+        {
+          "entryId": "limbs_010_foot",
+          "type": "terminology_ambiguity",
+          "explanation": "In everyday Amharic, 'እግር' can mean either leg or foot; context with limbs_010_hand and limbs_008 distinguishes them, though 'እግር' remains slightly broad. Same applies to limbs_011_foot."
+        },
+        {
+          "entryId": "allergy_004",
+          "type": "source_discrepancy",
+          "explanation": "Source naming difference: English uses the common brand/generic name 'aspirin' while Danish uses the chemical name 'acetylsalicylsyre'. Transliterated in Ge'ez script as 'አስፕሪን' to match canonical English."
+        },
+        {
+          "entryId": "allergy_006",
+          "type": "terminology_ambiguity",
+          "explanation": "Transliterated 'latex' in Ge'ez script as 'ላቴክስ'; this material name may be unfamiliar to lay Amharic speakers without explanation (e.g., rubber gloves)."
+        }
+      ]
+    },
+    {
+      "batchId": "04-clinical",
+      "candidateSha256": "d2466a61068309b55e6a7954cf38e8b917055389d162e4928b89e6d1c33eea10",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Amharic (አማርኛ) in Ge'ez script, polite/respectful register (እርስዎ) for patient-facing prompts and interactive controls, with plain concise labels for UI and anatomical terms.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "allergy_010",
+          "type": "terminology_ambiguity",
+          "explanation": "No single native Amharic term exists for 'adrenaline auto-injector'; translated descriptively as 'የአድሬናሊን ራስ-ሰር መወጊያ መርፌ'. Same phrasing used in allergy_011 and allergy_012."
+        },
+        {
+          "entryId": "medication_004",
+          "type": "source_discrepancy",
+          "explanation": "Minor source difference: English says 'to reduce blood clotting' while Danish says 'blodfortyndende' ('blood-thinning'). Translated to match canonical English ('የደም መርጋትን የሚቀንስ')."
+        },
+        {
+          "entryId": "medication_010",
+          "type": "terminology_ambiguity",
+          "explanation": "Amharic 'ድብርት' can refer both to everyday low mood and clinical depression; used 'ለድብርት ህመም' ('for depressive illness') to clarify medical context."
+        },
+        {
+          "entryId": "medication_014",
+          "type": "source_discrepancy",
+          "explanation": "Minor source difference: English says 'missed' while Danish says 'glemt' ('forgotten'). Translated to match canonical English ('የዘለሉት', missed/skipped)."
+        },
+        {
+          "entryId": "history_006",
+          "type": "terminology_ambiguity",
+          "explanation": "Translated 'dialysis' as 'የኩላሊት እጥበት (ዳያሊሲስ)', combining the standard Ethiopian patient-facing phrase ('kidney washing') with the transliterated medical term. Same used in history_007."
+        },
+        {
+          "entryId": "metabolic_012",
+          "type": "terminology_ambiguity",
+          "explanation": "Transliterated 'ketones' as 'ኬቶኖችን'; this biochemical term may be unfamiliar to lay patients not trained in diabetes self-monitoring."
+        }
+      ]
+    },
+    {
+      "batchId": "05-clinical",
+      "candidateSha256": "d767faa5e6d9a8c9f9b37bbcda358f09e76832872f76352b91c8ba6be758bed6",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Amharic (አማርኛ) in Ge'ez script, polite/respectful register (እርስዎ) for patient-facing prompts and interactive controls, with plain concise labels for UI and anatomical terms.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "toxic_005",
+          "type": "source_discrepancy",
+          "explanation": "Source nuance: English uses 'recreational drugs' while Danish uses 'rusmidler' ('intoxicants'). Translated as 'አነቃቂ ወይም አደንዛዥ ዕጾችን' (stimulant or narcotic drugs/substances) to cover local context clearly."
+        },
+        {
+          "entryId": "psych_005_voices",
+          "type": "terminology_ambiguity",
+          "explanation": "In Amharic, 'ድምጽ' covers both 'sound' and 'voice'. Translated psych_005_sounds as 'ድምጾች' (sounds) and psych_005_voices as 'የንግግር ድምጾች' (speech voices) to preserve the clinical distinction."
+        },
+        {
+          "entryId": "pediatric_003",
+          "type": "grammar_gender_neutrality",
+          "explanation": "Used masculine-default singular 'ልጁ' ('the child') across pediatric caregiver questions; in Amharic, 'ልጁ' serves as the unmarked gender-neutral grammatical form for a child of unspecified sex."
+        },
+        {
+          "entryId": "pediatric_021_nappy",
+          "type": "terminology_ambiguity",
+          "explanation": "Used the widely understood loanword 'ዳይፐር' (diaper/nappy), which is standard in urban and clinical Amharic. Same used in pediatric_022."
+        }
+      ]
+    },
+    {
+      "batchId": "06-clinical",
+      "candidateSha256": "a1b8b1a185f5e32b3a5e22124c21080972d9ebdc389b6c36ec57a72f4c5118ce",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Amharic (አማርኛ) in Ge'ez script, polite/respectful register (እርስዎ) for patient-facing prompts and interactive controls, with plain concise labels for UI and anatomical terms.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "witness_010",
+          "type": "terminology_ambiguity",
+          "explanation": "Translated 'CPR' descriptively with transliteration ('የልብና የሳንባ ህይወት አድን እርዳታ (ሲፒአር)') in Ge'ez script for clarity to lay witnesses."
+        },
+        {
+          "entryId": "witness_012",
+          "type": "terminology_ambiguity",
+          "explanation": "'Usual level of functioning' translated concisely as 'የተለመደ የአቅም ደረጃ' (usual level of ability/capacity); may benefit from clinician clarification depending on context (mobility, cognition, daily activities)."
+        },
+        {
+          "entryId": "exam_025",
+          "type": "terminology_ambiguity",
+          "explanation": "Amharic 'ጣቶች' refers to both fingers and toes; translated explicitly as 'የእግር ጣቶችዎን' (toes) here and 'የእጅ ጣቶችዎን' (fingers) in exam_026 to keep them unambiguous."
+        },
+        {
+          "entryId": "treatment_001",
+          "type": "terminology_ambiguity",
+          "explanation": "Translated 'plastic cannula' as 'የፕላስቲክ ቱቦ (ካኑላ)' combining plain Amharic ('plastic tube') with the transliterated medical term."
+        },
+        {
+          "entryId": "treatment_010",
+          "type": "terminology_ambiguity",
+          "explanation": "Translated 'splint' as 'መደገፊያ (ስፕሊንት)' combining plain Amharic ('support') with the transliterated medical term."
+        },
+        {
+          "entryId": "transport_016",
+          "type": "source_discrepancy",
+          "explanation": "Minor source difference: English asks 'what happens next' while Danish asks 'hvad der sker nu' ('what happens now'). Translated to match canonical English ('ቀጥሎ ምን እንደሚሆን')."
+        }
+      ]
+    }
+  ],
+  "aiReview": {
+    "reviewer": {
+      "provider": "OpenAI",
+      "humanReviewed": false,
+      "clinicalValidation": false
+    },
+    "scope": "Complete AI semantic entry and issue review; source/candidate provenance preserved. Independent human/clinical validation incomplete.",
+    "corrections": [
+      {
+        "locale": "am",
+        "entryId": "ui:about",
+        "before": "ስለ",
+        "after": "ስለ መተግበሪያው",
+        "reasons": [
+          "Final AI semantic review; see review-am.json for rationale."
+        ]
+      },
+      {
+        "locale": "am",
+        "entryId": "group:ABCDE.E",
+        "before": "E  ተጋላጭነት",
+        "after": "E  ሰውነትን መግለጥ",
+        "reasons": [
+          "Final AI semantic review; see review-am.json for rationale."
+        ]
+      },
+      {
+        "locale": "am",
+        "entryId": "airway_012",
+        "before": "ችግሮቹ የጀመሩት እየበሉ እያለ ነው?",
+        "after": "ችግሮቹ የጀመሩት እየበሉ እያሉ ነው?",
+        "reasons": [
+          "Final AI semantic review; see review-am.json for rationale."
+        ]
+      },
+      {
+        "locale": "am",
+        "entryId": "heart_006",
+        "before": "ቀዝቃዛ ላብ አልቦዎት ነበር?",
+        "after": "ቀዝቃዛ ላብ ነበረብዎት?",
+        "reasons": [
+          "Final AI semantic review; see review-am.json for rationale."
+        ]
+      },
+      {
+        "locale": "am",
+        "entryId": "urinary_015",
+        "before": "በብልትዎ በኩል ደም ይፈስዎታል?",
+        "after": "ከሴት ብልትዎ ደም ይፈስዎታል?",
+        "reasons": [
+          "Final AI semantic review; see review-am.json for rationale."
+        ]
+      },
+      {
+        "locale": "am",
+        "entryId": "urinary_016",
+        "before": "በብልትዎ በኩል የሚፈሰው ደም ከተለመደው የወር አበባዎ የበለጠ ነው?",
+        "after": "ከሴት ብልትዎ የሚፈሰው ደም ከተለመደው የወር አበባዎ የበለጠ ነው?",
+        "reasons": [
+          "Final AI semantic review; see review-am.json for rationale."
+        ]
+      },
+      {
+        "locale": "am",
+        "entryId": "events_003",
+        "before": "ምልክቶቹ የጀመሩት እያረፉ እያለ ነው?",
+        "after": "ምልክቶቹ የጀመሩት እያረፉ እያሉ ነው?",
+        "reasons": [
+          "Final AI semantic review; see review-am.json for rationale."
+        ]
+      },
+      {
+        "locale": "am",
+        "entryId": "events_004",
+        "before": "ምልክቶቹ የጀመሩት አካላዊ እንቅስቃሴ እያደረጉ እያለ ነው?",
+        "after": "ምልክቶቹ የጀመሩት አካላዊ እንቅስቃሴ እያደረጉ እያሉ ነው?",
+        "reasons": [
+          "Final AI semantic review; see review-am.json for rationale."
+        ]
+      },
+      {
+        "locale": "am",
+        "entryId": "events_005",
+        "before": "ምልክቶቹ የጀመሩት ምግብ እየበሉ እያለ ነው?",
+        "after": "ምልክቶቹ የጀመሩት ምግብ እየበሉ እያሉ ነው?",
+        "reasons": [
+          "Final AI semantic review; see review-am.json for rationale."
+        ]
+      },
+      {
+        "locale": "am",
+        "entryId": "treatment_014_food",
+        "before": "መብላት እንደሚችሉ እስክንነጋገር ድረስ ምግብ ከመብላት ይቆዩ።",
+        "after": "መብላት እንደሚችሉ እስክንስማማ ድረስ ከመብላት ይቆዩ።",
+        "reasons": [
+          "Final AI semantic review; see review-am.json for rationale."
+        ]
+      },
+      {
+        "locale": "am",
+        "entryId": "treatment_014_drink",
+        "before": "መጠጣት እንደሚችሉ እስክንነጋገር ድረስ ከመጠጣት ይቆዩ።",
+        "after": "መጠጣት እንደሚችሉ እስክንስማማ ድረስ ከመጠጣት ይቆዩ።",
+        "reasons": [
+          "Final AI semantic review; see review-am.json for rationale."
+        ]
+      }
+    ],
+    "issueDecisions": [
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 0,
+        "entryId": "patient:/responseTypes/body/regions/2/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/body/regions/2/label",
+          "type": "source_discrepancy",
+          "explanation": "Minor source phrasing difference: English uses 'Neck' while Danish uses 'Hals/nakke' (front and back of neck). Amharic 'አንገት' covers the entire neck."
+        },
+        "decision": "accept",
+        "reason": "Retain the displayed wording for canonical English: Neck Danish is a co-reference and does not override that scope.",
+        "rationale": "Retain the displayed wording for canonical English: Neck Danish is a co-reference and does not override that scope.",
+        "literalDisplay": "አንገት",
+        "finalDisplayedText": "አንገት",
+        "residualNote": "Source discrepancy is retained in the original issue metadata; no human review is claimed."
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 1,
+        "entryId": "patient:/responseTypes/body/regions/8/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/body/regions/8/label",
+          "type": "terminology_ambiguity",
+          "explanation": "In everyday Amharic, 'ዳሌ' is used for both hip and pelvis. Translated as 'የዳሌ አካባቢ' (pelvic area) to keep 'Pelvis' distinct from 'Right/Left hip' ('ቀኝ/ግራ ዳሌ')."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete draft for canonical English: Pelvis The wording preserves the intended question/label in its displayed context.",
+        "rationale": "Retain this concrete draft for canonical English: Pelvis The wording preserves the intended question/label in its displayed context.",
+        "literalDisplay": "የዳሌ አካባቢ",
+        "finalDisplayedText": "የዳሌ አካባቢ",
+        "residualNote": "Terminology/register and patient comprehension remain unvalidated; the original issue is retained for native linguistic/clinical review."
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 2,
+        "entryId": "patient:/responseTypes/body/regions/20/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/body/regions/20/label",
+          "type": "terminology_ambiguity",
+          "explanation": "In everyday Amharic, 'እግር' can refer to either the leg or the foot; here it is paired with 'የታችኛው እግር' (lower leg) to indicate the foot."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete draft for canonical English: Right foot The wording preserves the intended question/label in its displayed context.",
+        "rationale": "Retain this concrete draft for canonical English: Right foot The wording preserves the intended question/label in its displayed context.",
+        "literalDisplay": "ቀኝ እግር",
+        "finalDisplayedText": "ቀኝ እግር",
+        "residualNote": "Terminology/register and patient comprehension remain unvalidated; the original issue is retained for native linguistic/clinical review."
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 3,
+        "entryId": "patient:/responseTypes/body/regions/32/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/body/regions/32/label",
+          "type": "terminology_ambiguity",
+          "explanation": "In everyday Amharic, 'እግር' can refer to either the leg or the foot; here it is paired with 'የታችኛው እግር' (lower leg) to indicate the foot."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete draft for canonical English: Left foot The wording preserves the intended question/label in its displayed context.",
+        "rationale": "Retain this concrete draft for canonical English: Left foot The wording preserves the intended question/label in its displayed context.",
+        "literalDisplay": "ግራ እግር",
+        "finalDisplayedText": "ግራ እግር",
+        "residualNote": "Terminology/register and patient comprehension remain unvalidated; the original issue is retained for native linguistic/clinical review."
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 4,
+        "entryId": "patient:/responseTypes/body/regions/22/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/body/regions/22/label",
+          "type": "terminology_ambiguity",
+          "explanation": "Amharic 'ሽንጥ' denotes the flank/loin/waist side and may overlap colloquially with the waist or upper hip."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete draft for canonical English: Right flank The wording preserves the intended question/label in its displayed context.",
+        "rationale": "Retain this concrete draft for canonical English: Right flank The wording preserves the intended question/label in its displayed context.",
+        "literalDisplay": "ቀኝ ሽንጥ",
+        "finalDisplayedText": "ቀኝ ሽንጥ",
+        "residualNote": "Terminology/register and patient comprehension remain unvalidated; the original issue is retained for native linguistic/clinical review."
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 5,
+        "entryId": "patient:/responseTypes/body/regions/34/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/body/regions/34/label",
+          "type": "terminology_ambiguity",
+          "explanation": "Amharic 'ሽንጥ' denotes the flank/loin/waist side and may overlap colloquially with the waist or upper hip."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete draft for canonical English: Left flank The wording preserves the intended question/label in its displayed context.",
+        "rationale": "Retain this concrete draft for canonical English: Left flank The wording preserves the intended question/label in its displayed context.",
+        "literalDisplay": "ግራ ሽንጥ",
+        "finalDisplayedText": "ግራ ሽንጥ",
+        "residualNote": "Terminology/register and patient comprehension remain unvalidated; the original issue is retained for native linguistic/clinical review."
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 6,
+        "entryId": "ui:about",
+        "originalIssue": {
+          "entryId": "ui:about",
+          "type": "ui_conciseness",
+          "explanation": "Amharic 'ስለ' is a preposition ('about') that ordinarily precedes a noun, used standalone here to match concise UI label structure without adding extra words."
+        },
+        "decision": "correct",
+        "reason": "Complete the standalone About label; the original was only a preposition.",
+        "rationale": "Complete the standalone About label; the original was only a preposition.",
+        "literalDisplay": "ስለ መተግበሪያው",
+        "finalDisplayedText": "ስለ መተግበሪያው",
+        "residualNote": "The corrected wording remains an AI draft; native patient comprehension and clinical terminology have not been validated."
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 7,
+        "entryId": "ui:system",
+        "originalIssue": {
+          "entryId": "ui:system",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: English uses the noun 'System' while Danish uses the imperative 'Følg system' ('Follow system'). Translated to match canonical English ('ስርዓት')."
+        },
+        "decision": "accept",
+        "reason": "Retain the displayed wording for canonical English: System Danish is a co-reference and does not override that scope.",
+        "rationale": "Retain the displayed wording for canonical English: System Danish is a co-reference and does not override that scope.",
+        "literalDisplay": "ስርዓት",
+        "finalDisplayedText": "ስርዓት",
+        "residualNote": "Source discrepancy is retained in the original issue metadata; no human review is claimed."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 0,
+        "entryId": "ui:showQr",
+        "originalIssue": {
+          "entryId": "ui:showQr",
+          "type": "source_discrepancy",
+          "explanation": "Minor source phrasing difference: English uses 'Show QR' while Danish uses 'Vis QR-kode' ('Show QR code'). Translated to match canonical English ('QR ያሳዩ')."
+        },
+        "decision": "accept",
+        "reason": "Retain the displayed wording for canonical English: Show QR Danish is a co-reference and does not override that scope.",
+        "rationale": "Retain the displayed wording for canonical English: Show QR Danish is a co-reference and does not override that scope.",
+        "literalDisplay": "QR ያሳዩ",
+        "finalDisplayedText": "QR ያሳዩ",
+        "residualNote": "Source discrepancy is retained in the original issue metadata; no human review is claimed."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 1,
+        "entryId": "ui:merge",
+        "originalIssue": {
+          "entryId": "ui:merge",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: English uses 'Merge answers' while Danish uses 'Tilføj svar' ('Add answers'). Translated to match canonical English ('መልሶችን ያዋህዱ')."
+        },
+        "decision": "accept",
+        "reason": "Retain the displayed wording for canonical English: Merge answers Danish is a co-reference and does not override that scope.",
+        "rationale": "Retain the displayed wording for canonical English: Merge answers Danish is a co-reference and does not override that scope.",
+        "literalDisplay": "መልሶችን ያዋህዱ",
+        "finalDisplayedText": "መልሶችን ያዋህዱ",
+        "residualNote": "Source discrepancy is retained in the original issue metadata; no human review is claimed."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 2,
+        "entryId": "ui:importWarning",
+        "originalIssue": {
+          "entryId": "ui:importWarning",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English refers to 'Conflicting event IDs' while Danish refers to 'Modstridende svar-id'er' ('Conflicting answer IDs'). Translated to match canonical English ('የክስተት መለያዎች')."
+        },
+        "decision": "accept",
+        "reason": "Retain the displayed wording for canonical English: Verify that these answers concern the same patient. Replace clears current answers. Conflicting event IDs cannot be merged. Danish is a co-reference and does not override that scope.",
+        "rationale": "Retain the displayed wording for canonical English: Verify that these answers concern the same patient. Replace clears current answers. Conflicting event IDs cannot be merged. Danish is a co-reference and does not override that scope.",
+        "literalDisplay": "እነዚህ መልሶች የአንድን ታካሚ ብቻ መሆናቸውን ያረጋግጡ። መተካት የአሁኖቹን መልሶች ያጸዳል። የሚጋጩ የክስተት መለያዎች ሊዋሃዱ አይችሉም።",
+        "finalDisplayedText": "እነዚህ መልሶች የአንድን ታካሚ ብቻ መሆናቸውን ያረጋግጡ። መተካት የአሁኖቹን መልሶች ያጸዳል። የሚጋጩ የክስተት መለያዎች ሊዋሃዱ አይችሉም።",
+        "residualNote": "Source discrepancy is retained in the original issue metadata; no human review is claimed."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 3,
+        "entryId": "ui:transferError",
+        "originalIssue": {
+          "entryId": "ui:transferError",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English says 'scan a different transfer' while Danish says 'scanne et andet forløb' ('scan a different session'). Translated to match canonical English ('ሌላ ማስተላለፍ')."
+        },
+        "decision": "accept",
+        "reason": "Retain the displayed wording for canonical English: Transfer rejected. Check version, chunks and values; reset to scan a different transfer. Danish is a co-reference and does not override that scope.",
+        "rationale": "Retain the displayed wording for canonical English: Transfer rejected. Check version, chunks and values; reset to scan a different transfer. Danish is a co-reference and does not override that scope.",
+        "literalDisplay": "ማስተላለፉ ውድቅ ተደርጓል። ስሪቱን፣ ክፍሎቹን እና ዋጋዎቹን ያረጋግጡ፤ ሌላ ማስተላለፍ ለመቃኘት ዳግም ያስጀምሩ።",
+        "finalDisplayedText": "ማስተላለፉ ውድቅ ተደርጓል። ስሪቱን፣ ክፍሎቹን እና ዋጋዎቹን ያረጋግጡ፤ ሌላ ማስተላለፍ ለመቃኘት ዳግም ያስጀምሩ።",
+        "residualNote": "Source discrepancy is retained in the original issue metadata; no human review is claimed."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 4,
+        "entryId": "navigation:general",
+        "originalIssue": {
+          "entryId": "navigation:general",
+          "type": "source_discrepancy",
+          "explanation": "Minor source difference: English uses 'General symptoms' while Danish uses 'Alment' ('General'). Translated to match canonical English ('አጠቃላይ ምልክቶች')."
+        },
+        "decision": "accept",
+        "reason": "Retain the displayed wording for canonical English: General symptoms Danish is a co-reference and does not override that scope.",
+        "rationale": "Retain the displayed wording for canonical English: General symptoms Danish is a co-reference and does not override that scope.",
+        "literalDisplay": "አጠቃላይ ምልክቶች",
+        "finalDisplayedText": "አጠቃላይ ምልክቶች",
+        "residualNote": "Source discrepancy is retained in the original issue metadata; no human review is claimed."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 5,
+        "entryId": "navigation:urinary",
+        "originalIssue": {
+          "entryId": "navigation:urinary",
+          "type": "source_discrepancy",
+          "explanation": "Minor source difference: English uses 'Urinary symptoms' while Danish uses 'Urinveje' ('Urinary tract'). Translated to match canonical English ('የሽንት ምልክቶች')."
+        },
+        "decision": "accept",
+        "reason": "Retain the displayed wording for canonical English: Urinary symptoms Danish is a co-reference and does not override that scope.",
+        "rationale": "Retain the displayed wording for canonical English: Urinary symptoms Danish is a co-reference and does not override that scope.",
+        "literalDisplay": "የሽንት ምልክቶች",
+        "finalDisplayedText": "የሽንት ምልክቶች",
+        "residualNote": "Source discrepancy is retained in the original issue metadata; no human review is claimed."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 6,
+        "entryId": "navigation:history",
+        "originalIssue": {
+          "entryId": "navigation:history",
+          "type": "source_discrepancy",
+          "explanation": "Minor source difference: English uses 'Medical history' while Danish uses 'Tidligere sygdomme' ('Previous illnesses'). Translated to match canonical English ('የህክምና ታሪክ')."
+        },
+        "decision": "accept",
+        "reason": "Retain the displayed wording for canonical English: Medical history Danish is a co-reference and does not override that scope.",
+        "rationale": "Retain the displayed wording for canonical English: Medical history Danish is a co-reference and does not override that scope.",
+        "literalDisplay": "የህክምና ታሪክ",
+        "finalDisplayedText": "የህክምና ታሪክ",
+        "residualNote": "Source discrepancy is retained in the original issue metadata; no human review is claimed."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 7,
+        "entryId": "navigation:toxic",
+        "originalIssue": {
+          "entryId": "navigation:toxic",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy and ambiguity: English uses broad 'Substances' while Danish uses 'Rusmidler' ('Intoxicants/drugs'). Translated literally as 'ንጥረ ነገሮች' to match English, which may sound chemical rather than toxicological in Amharic; clinician review recommended."
+        },
+        "decision": "accept",
+        "reason": "Retain the displayed wording for canonical English: Substances Danish is a co-reference and does not override that scope.",
+        "rationale": "Retain the displayed wording for canonical English: Substances Danish is a co-reference and does not override that scope.",
+        "literalDisplay": "ንጥረ ነገሮች",
+        "finalDisplayedText": "ንጥረ ነገሮች",
+        "residualNote": "Source discrepancy is retained in the original issue metadata; no human review is claimed."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 8,
+        "entryId": "navigation:psych",
+        "originalIssue": {
+          "entryId": "navigation:psych",
+          "type": "source_discrepancy",
+          "explanation": "Minor source difference: English uses 'Mental health' while Danish uses 'Psykisk tilstand' ('Psychological state'). Translated to match canonical English ('የአእምሮ ጤና')."
+        },
+        "decision": "accept",
+        "reason": "Retain the displayed wording for canonical English: Mental health Danish is a co-reference and does not override that scope.",
+        "rationale": "Retain the displayed wording for canonical English: Mental health Danish is a co-reference and does not override that scope.",
+        "literalDisplay": "የአእምሮ ጤና",
+        "finalDisplayedText": "የአእምሮ ጤና",
+        "residualNote": "Source discrepancy is retained in the original issue metadata; no human review is claimed."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 9,
+        "entryId": "group:ABCDE.D",
+        "originalIssue": {
+          "entryId": "group:ABCDE.D",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy and clinical nuance: English uses 'Disability' (standard ABCDE neurological deficit/status heading) while Danish uses 'Bevidsthed' ('Consciousness'). Translated as 'D  የነርቭ እክል' (neurological impairment/deficit) to avoid the permanent-handicap connotation of 'የአካል ጉዳት'; clinical review recommended."
+        },
+        "decision": "accept",
+        "reason": "Retain the displayed wording for canonical English: D  Disability Danish is a co-reference and does not override that scope.",
+        "rationale": "Retain the displayed wording for canonical English: D  Disability Danish is a co-reference and does not override that scope.",
+        "literalDisplay": "D  የነርቭ እክል",
+        "finalDisplayedText": "D  የነርቭ እክል",
+        "residualNote": "Source discrepancy is retained in the original issue metadata; no human review is claimed."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 10,
+        "entryId": "group:ABCDE.E",
+        "originalIssue": {
+          "entryId": "group:ABCDE.E",
+          "type": "terminology_ambiguity",
+          "explanation": "Clinical nuance: Amharic 'ተጋላጭነት' literally translates 'Exposure' (both EN 'Exposure' and DA 'Eksponering'), though in everyday Amharic it often implies susceptibility/exposure to risk rather than undressing/exposing the body for examination."
+        },
+        "decision": "correct",
+        "reason": "Use uncovering the body for the ABCDE Exposure heading, rather than susceptibility to risk.",
+        "rationale": "Use uncovering the body for the ABCDE Exposure heading, rather than susceptibility to risk.",
+        "literalDisplay": "E  ሰውነትን መግለጥ",
+        "finalDisplayedText": "E  ሰውነትን መግለጥ",
+        "residualNote": "The corrected wording remains an AI draft; native patient comprehension and clinical terminology have not been validated."
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 0,
+        "entryId": "group:SAMPLER.P",
+        "originalIssue": {
+          "entryId": "group:SAMPLER.P",
+          "type": "source_discrepancy",
+          "explanation": "Minor source phrasing difference: English uses 'Past medical history' while Danish uses 'Tidligere sygdomme' ('Previous illnesses'). Translated to match canonical English ('P  የቀድሞ የህክምና ታሪክ')."
+        },
+        "decision": "accept",
+        "reason": "Retain the displayed wording for canonical English: P  Past medical history Danish is a co-reference and does not override that scope.",
+        "rationale": "Retain the displayed wording for canonical English: P  Past medical history Danish is a co-reference and does not override that scope.",
+        "literalDisplay": "P  የቀድሞ የህክምና ታሪክ",
+        "finalDisplayedText": "P  የቀድሞ የህክምና ታሪክ",
+        "residualNote": "Source discrepancy is retained in the original issue metadata; no human review is claimed."
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 1,
+        "entryId": "group:SAMPLER.L",
+        "originalIssue": {
+          "entryId": "group:SAMPLER.L",
+          "type": "terminology_ambiguity",
+          "explanation": "Amharic 'የመጨረሻ አወሳሰድ' literally translates 'Last intake', though standalone 'አወሳሰድ' (intake) is slightly abstract in Amharic without specifying food, fluids, or medication. Kept concise to avoid expanding source content."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete draft for canonical English: L  Last intake The wording preserves the intended question/label in its displayed context.",
+        "rationale": "Retain this concrete draft for canonical English: L  Last intake The wording preserves the intended question/label in its displayed context.",
+        "literalDisplay": "L  የመጨረሻ አወሳሰድ",
+        "finalDisplayedText": "L  የመጨረሻ አወሳሰድ",
+        "residualNote": "Terminology/register and patient comprehension remain unvalidated; the original issue is retained for native linguistic/clinical review."
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 2,
+        "entryId": "group:OPQRST.P",
+        "originalIssue": {
+          "entryId": "group:OPQRST.P",
+          "type": "terminology_ambiguity",
+          "explanation": "'Provocation' is a technical OPQRST clinical heading; translated as 'P  ቀስቃሽ ሁኔታ' (provoking/triggering factor) to preserve clinical meaning in Amharic."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete draft for canonical English: P  Provocation The wording preserves the intended question/label in its displayed context.",
+        "rationale": "Retain this concrete draft for canonical English: P  Provocation The wording preserves the intended question/label in its displayed context.",
+        "literalDisplay": "P  ቀስቃሽ ሁኔታ",
+        "finalDisplayedText": "P  ቀስቃሽ ሁኔታ",
+        "residualNote": "Terminology/register and patient comprehension remain unvalidated; the original issue is retained for native linguistic/clinical review."
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 3,
+        "entryId": "group:OPQRST.Q",
+        "originalIssue": {
+          "entryId": "group:OPQRST.Q",
+          "type": "terminology_ambiguity",
+          "explanation": "In OPQRST, 'Quality' refers to symptom character rather than goodness/standard ('ጥራት'). Translated as 'Q  ባህሪ' (character/nature) to avoid mistranslation."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete draft for canonical English: Q  Quality The wording preserves the intended question/label in its displayed context.",
+        "rationale": "Retain this concrete draft for canonical English: Q  Quality The wording preserves the intended question/label in its displayed context.",
+        "literalDisplay": "Q  ባህሪ",
+        "finalDisplayedText": "Q  ባህሪ",
+        "residualNote": "Terminology/register and patient comprehension remain unvalidated; the original issue is retained for native linguistic/clinical review."
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 4,
+        "entryId": "group:OPQRST.R",
+        "originalIssue": {
+          "entryId": "group:OPQRST.R",
+          "type": "source_discrepancy",
+          "explanation": "Minor source phrasing difference: English uses 'Region / radiation' while Danish uses 'Placering / udstråling' ('Location / radiation'). Translated as 'R  ቦታ / መሰራጨት' (area/location / spreading)."
+        },
+        "decision": "accept",
+        "reason": "Retain the displayed wording for canonical English: R  Region / radiation Danish is a co-reference and does not override that scope.",
+        "rationale": "Retain the displayed wording for canonical English: R  Region / radiation Danish is a co-reference and does not override that scope.",
+        "literalDisplay": "R  ቦታ / መሰራጨት",
+        "finalDisplayedText": "R  ቦታ / መሰራጨት",
+        "residualNote": "Source discrepancy is retained in the original issue metadata; no human review is claimed."
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 5,
+        "entryId": "group:OPQRST.S",
+        "originalIssue": {
+          "entryId": "group:OPQRST.S",
+          "type": "source_discrepancy",
+          "explanation": "Minor source difference: English uses 'Severity' while Danish uses 'Intensitet' ('Intensity'). Translated to match canonical English ('S  ክብደት')."
+        },
+        "decision": "accept",
+        "reason": "Retain the displayed wording for canonical English: S  Severity Danish is a co-reference and does not override that scope.",
+        "rationale": "Retain the displayed wording for canonical English: S  Severity Danish is a co-reference and does not override that scope.",
+        "literalDisplay": "S  ክብደት",
+        "finalDisplayedText": "S  ክብደት",
+        "residualNote": "Source discrepancy is retained in the original issue metadata; no human review is claimed."
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 6,
+        "entryId": "group:OTHER.care_preferences",
+        "originalIssue": {
+          "entryId": "group:OTHER.care_preferences",
+          "type": "source_discrepancy",
+          "explanation": "Minor source difference: English uses 'Care preferences' while Danish uses 'Ønsker til behandling' ('Treatment wishes/preferences'). Translated to match canonical English ('የእንክብካቤ ምርጫዎች')."
+        },
+        "decision": "accept",
+        "reason": "Retain the displayed wording for canonical English: Care preferences Danish is a co-reference and does not override that scope.",
+        "rationale": "Retain the displayed wording for canonical English: Care preferences Danish is a co-reference and does not override that scope.",
+        "literalDisplay": "የእንክብካቤ ምርጫዎች",
+        "finalDisplayedText": "የእንክብካቤ ምርጫዎች",
+        "residualNote": "Source discrepancy is retained in the original issue metadata; no human review is claimed."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 0,
+        "entryId": "general_001",
+        "originalIssue": {
+          "entryId": "general_001",
+          "type": "source_discrepancy",
+          "explanation": "Minor source difference: English uses 'unwell' while Danish uses 'syg' ('sick'). Also, Amharic 'ህመም' can mean either illness or pain; translated as 'የጤና መታወክ ይሰማዎታል?' (do you feel unwell / a health disturbance) to stay positive for Yes/No response and distinct from pain."
+        },
+        "decision": "accept",
+        "reason": "Retain the displayed wording for canonical English: Do you feel unwell? Danish is a co-reference and does not override that scope.",
+        "rationale": "Retain the displayed wording for canonical English: Do you feel unwell? Danish is a co-reference and does not override that scope.",
+        "literalDisplay": "የጤና መታወክ ይሰማዎታል?",
+        "finalDisplayedText": "የጤና መታወክ ይሰማዎታል?",
+        "residualNote": "Source discrepancy is retained in the original issue metadata; no human review is claimed."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 1,
+        "entryId": "general_008",
+        "originalIssue": {
+          "entryId": "general_008",
+          "type": "source_discrepancy",
+          "explanation": "Minor source difference: English uses 'more than usual' while Danish uses 'usædvanligt meget' ('unusually much'). Translated to match canonical English ('ከወትሮው በላይ')."
+        },
+        "decision": "accept",
+        "reason": "Retain the displayed wording for canonical English: Have you been sweating more than usual? Danish is a co-reference and does not override that scope.",
+        "rationale": "Retain the displayed wording for canonical English: Have you been sweating more than usual? Danish is a co-reference and does not override that scope.",
+        "literalDisplay": "ከወትሮው በላይ ያልብዎት ነበር?",
+        "finalDisplayedText": "ከወትሮው በላይ ያልብዎት ነበር?",
+        "residualNote": "Source discrepancy is retained in the original issue metadata; no human review is claimed."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 2,
+        "entryId": "pain_023",
+        "originalIssue": {
+          "entryId": "pain_023",
+          "type": "source_discrepancy",
+          "explanation": "Minor source difference: English uses 'sharp or stabbing' while Danish uses 'stikkende' ('stabbing'). Translated to match canonical English ('ስለታም ወይም እንደ መውጋት')."
+        },
+        "decision": "accept",
+        "reason": "Retain the displayed wording for canonical English: Does the pain feel sharp or stabbing? Danish is a co-reference and does not override that scope.",
+        "rationale": "Retain the displayed wording for canonical English: Does the pain feel sharp or stabbing? Danish is a co-reference and does not override that scope.",
+        "literalDisplay": "ህመሙ ስለታም ወይም እንደ መውጋት ያለ ስሜት አለው?",
+        "finalDisplayedText": "ህመሙ ስለታም ወይም እንደ መውጋት ያለ ስሜት አለው?",
+        "residualNote": "Source discrepancy is retained in the original issue metadata; no human review is claimed."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 3,
+        "entryId": "airway_002",
+        "originalIssue": {
+          "entryId": "airway_002",
+          "type": "terminology_ambiguity",
+          "explanation": "Translated with the idiomatic Amharic expression 'ትን ብሎዎታል?' for something going down the wrong way (choking/aspiration during swallowing); clinician review recommended to confirm regional comprehension."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete draft for canonical English: Did something go down the wrong way? The wording preserves the intended question/label in its displayed context.",
+        "rationale": "Retain this concrete draft for canonical English: Did something go down the wrong way? The wording preserves the intended question/label in its displayed context.",
+        "literalDisplay": "የሆነ ነገር ትን ብሎዎታል?",
+        "finalDisplayedText": "የሆነ ነገር ትን ብሎዎታል?",
+        "residualNote": "Terminology/register and patient comprehension remain unvalidated; the original issue is retained for native linguistic/clinical review."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 0,
+        "entryId": "heart_009",
+        "originalIssue": {
+          "entryId": "heart_009",
+          "type": "terminology_ambiguity",
+          "explanation": "In colloquial Amharic, 'የልብ ድካም' is sometimes used loosely for both heart attack and heart failure. Translated as 'የልብ ጥቃት' here to distinguish it from 'የልብ ድካም' (heart failure) in heart_010; clinician review recommended."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete draft for canonical English: Have you previously had a heart attack? The wording preserves the intended question/label in its displayed context.",
+        "rationale": "Retain this concrete draft for canonical English: Have you previously had a heart attack? The wording preserves the intended question/label in its displayed context.",
+        "literalDisplay": "ከዚህ በፊት የልብ ጥቃት አጋጥሞዎት ነበር?",
+        "finalDisplayedText": "ከዚህ በፊት የልብ ጥቃት አጋጥሞዎት ነበር?",
+        "residualNote": "Terminology/register and patient comprehension remain unvalidated; the original issue is retained for native linguistic/clinical review."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 1,
+        "entryId": "heart_010",
+        "originalIssue": {
+          "entryId": "heart_010",
+          "type": "source_discrepancy",
+          "explanation": "Minor source difference: English asks 'Have you been diagnosed with...' while Danish asks 'Har du kendt...' ('Do you have known...'). Translated to match canonical English ('በምርመራ ተነግሮዎታል?'). Same pattern applies to heart_011, heart_012, lungs_013, lungs_014, neuro_024."
+        },
+        "decision": "accept",
+        "reason": "Retain the displayed wording for canonical English: Have you been diagnosed with heart failure? Danish is a co-reference and does not override that scope.",
+        "rationale": "Retain the displayed wording for canonical English: Have you been diagnosed with heart failure? Danish is a co-reference and does not override that scope.",
+        "literalDisplay": "የልብ ድካም እንዳለብዎት በምርመራ ተነግሮዎታል?",
+        "finalDisplayedText": "የልብ ድካም እንዳለብዎት በምርመራ ተነግሮዎታል?",
+        "residualNote": "Source discrepancy is retained in the original issue metadata; no human review is claimed."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 2,
+        "entryId": "heart_013",
+        "originalIssue": {
+          "entryId": "heart_013",
+          "type": "terminology_ambiguity",
+          "explanation": "No single native Amharic term exists for 'pacemaker'; translated descriptively with transliteration ('የልብ ምት መቆጣጠሪያ (ፔስሜከር)') for patient comprehension."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete draft for canonical English: Do you have a pacemaker? The wording preserves the intended question/label in its displayed context.",
+        "rationale": "Retain this concrete draft for canonical English: Do you have a pacemaker? The wording preserves the intended question/label in its displayed context.",
+        "literalDisplay": "የልብ ምት መቆጣጠሪያ (ፔስሜከር) አለዎት?",
+        "finalDisplayedText": "የልብ ምት መቆጣጠሪያ (ፔስሜከር) አለዎት?",
+        "residualNote": "Terminology/register and patient comprehension remain unvalidated; the original issue is retained for native linguistic/clinical review."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 3,
+        "entryId": "heart_017",
+        "originalIssue": {
+          "entryId": "heart_017",
+          "type": "terminology_ambiguity",
+          "explanation": "No single native Amharic term exists for 'bypass surgery'; translated descriptively as 'የልብ የደም ቧንቧ ማለፊያ ቀዶ ጥገና' ('heart blood-vessel bypass surgery')."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete draft for canonical English: Have you previously had heart bypass surgery? The wording preserves the intended question/label in its displayed context.",
+        "rationale": "Retain this concrete draft for canonical English: Have you previously had heart bypass surgery? The wording preserves the intended question/label in its displayed context.",
+        "literalDisplay": "ከዚህ በፊት የልብ የደም ቧንቧ ማለፊያ ቀዶ ጥገና አድርገው ነበር?",
+        "finalDisplayedText": "ከዚህ በፊት የልብ የደም ቧንቧ ማለፊያ ቀዶ ጥገና አድርገው ነበር?",
+        "residualNote": "Terminology/register and patient comprehension remain unvalidated; the original issue is retained for native linguistic/clinical review."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 4,
+        "entryId": "lungs_014",
+        "originalIssue": {
+          "entryId": "lungs_014",
+          "type": "source_discrepancy",
+          "explanation": "Minor source difference: English includes both the full name and acronym '(COPD)' while Danish uses 'KOL'. Retained '(COPD)' alongside the descriptive Amharic phrase 'ሥር የሰደደ የሳንባ መዘጋት በሽታ (COPD)'."
+        },
+        "decision": "accept",
+        "reason": "Retain the displayed wording for canonical English: Have you been diagnosed with chronic obstructive pulmonary disease (COPD)? Danish is a co-reference and does not override that scope.",
+        "rationale": "Retain the displayed wording for canonical English: Have you been diagnosed with chronic obstructive pulmonary disease (COPD)? Danish is a co-reference and does not override that scope.",
+        "literalDisplay": "ሥር የሰደደ የሳንባ መዘጋት በሽታ (COPD) እንዳለብዎት በምርመራ ተነግሮዎታል?",
+        "finalDisplayedText": "ሥር የሰደደ የሳንባ መዘጋት በሽታ (COPD) እንዳለብዎት በምርመራ ተነግሮዎታል?",
+        "residualNote": "Source discrepancy is retained in the original issue metadata; no human review is claimed."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 5,
+        "entryId": "neuro_020",
+        "originalIssue": {
+          "entryId": "neuro_020",
+          "type": "terminology_ambiguity",
+          "explanation": "Amharic lacks a single lay term that cleanly separates generalized seizure from rigors/chills; translated as 'የሰውነት መንቀጥቀጥ ህመም' (body-shaking illness/attack), which relies on clinical context to stay distinct from chills (general_007)."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete draft for canonical English: Have you had a seizure today? The wording preserves the intended question/label in its displayed context.",
+        "rationale": "Retain this concrete draft for canonical English: Have you had a seizure today? The wording preserves the intended question/label in its displayed context.",
+        "literalDisplay": "ዛሬ የሰውነት መንቀጥቀጥ ህመም አጋጥሞዎታል?",
+        "finalDisplayedText": "ዛሬ የሰውነት መንቀጥቀጥ ህመም አጋጥሞዎታል?",
+        "residualNote": "High-priority native review: the shaking/convulsive wording may not cover nonconvulsive seizures and may overlap non-seizure shaking. It is not a validated equivalent for the full English seizure scope."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 6,
+        "entryId": "neuro_025",
+        "originalIssue": {
+          "entryId": "neuro_025",
+          "type": "terminology_ambiguity",
+          "explanation": "Used the loanword 'ስትሮክ' (stroke), which is common in Ethiopian clinical communication; may require verbal clarification for patients unfamiliar with the loanword."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete draft for canonical English: Have you previously had a stroke? The wording preserves the intended question/label in its displayed context.",
+        "rationale": "Retain this concrete draft for canonical English: Have you previously had a stroke? The wording preserves the intended question/label in its displayed context.",
+        "literalDisplay": "ከዚህ በፊት ስትሮክ አጋጥሞዎት ነበር?",
+        "finalDisplayedText": "ከዚህ በፊት ስትሮክ አጋጥሞዎት ነበር?",
+        "residualNote": "Terminology/register and patient comprehension remain unvalidated; the original issue is retained for native linguistic/clinical review."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 0,
+        "entryId": "abdomen_023",
+        "originalIssue": {
+          "entryId": "abdomen_023",
+          "type": "terminology_ambiguity",
+          "explanation": "Used the medical loanword 'ኸርኒያ' (hernia), as there is no single unambiguous lay Amharic term; clinician clarification may be needed for some patients."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete draft for canonical English: Do you have a known hernia? The wording preserves the intended question/label in its displayed context.",
+        "rationale": "Retain this concrete draft for canonical English: Do you have a known hernia? The wording preserves the intended question/label in its displayed context.",
+        "literalDisplay": "የሚያውቁት ኸርኒያ አለብዎት?",
+        "finalDisplayedText": "የሚያውቁት ኸርኒያ አለብዎት?",
+        "residualNote": "Terminology/register and patient comprehension remain unvalidated; the original issue is retained for native linguistic/clinical review."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 1,
+        "entryId": "urinary_015",
+        "originalIssue": {
+          "entryId": "urinary_015",
+          "type": "terminology_ambiguity",
+          "explanation": "Amharic 'ብልት' (genitals/vagina) is broader than English 'vagina' / Danish 'skeden', though contextually clear when asking about vaginal bleeding and period."
+        },
+        "decision": "correct",
+        "reason": "Specify the female genital/vaginal site rather than unspecified genitals.",
+        "rationale": "Specify the female genital/vaginal site rather than unspecified genitals.",
+        "literalDisplay": "ከሴት ብልትዎ ደም ይፈስዎታል?",
+        "finalDisplayedText": "ከሴት ብልትዎ ደም ይፈስዎታል?",
+        "residualNote": "The corrected wording remains an AI draft; native patient comprehension and clinical terminology have not been validated."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 2,
+        "entryId": "pregnancy_005",
+        "originalIssue": {
+          "entryId": "pregnancy_005",
+          "type": "source_discrepancy",
+          "explanation": "Minor source phrasing difference: English uses 'expected due date' while Danish uses 'Hvornår forventer du at føde?' ('When do you expect to give birth?'). Translated as 'የሚወልዱበት የሚጠበቅ ቀን መቼ ነው?' ('When is the expected date you will give birth?')."
+        },
+        "decision": "accept",
+        "reason": "Retain the displayed wording for canonical English: When is your expected due date? Danish is a co-reference and does not override that scope.",
+        "rationale": "Retain the displayed wording for canonical English: When is your expected due date? Danish is a co-reference and does not override that scope.",
+        "literalDisplay": "የሚወልዱበት የሚጠበቅ ቀን መቼ ነው?",
+        "finalDisplayedText": "የሚወልዱበት የሚጠበቅ ቀን መቼ ነው?",
+        "residualNote": "Source discrepancy is retained in the original issue metadata; no human review is claimed."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 3,
+        "entryId": "back_007",
+        "originalIssue": {
+          "entryId": "back_007",
+          "type": "source_discrepancy",
+          "explanation": "Minor source difference: English refers to 'your bladder' while Danish refers to 'din vandladning' ('your urination'). Translated to match canonical English ('የሽንት ፊኛዎን')."
+        },
+        "decision": "accept",
+        "reason": "Retain the displayed wording for canonical English: Have you recently lost control of your bladder? Danish is a co-reference and does not override that scope.",
+        "rationale": "Retain the displayed wording for canonical English: Have you recently lost control of your bladder? Danish is a co-reference and does not override that scope.",
+        "literalDisplay": "በቅርቡ የሽንት ፊኛዎን የመቆጣጠር ችሎታዎን አጥተዋል?",
+        "finalDisplayedText": "በቅርቡ የሽንት ፊኛዎን የመቆጣጠር ችሎታዎን አጥተዋል?",
+        "residualNote": "Source discrepancy is retained in the original issue metadata; no human review is claimed."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 4,
+        "entryId": "limbs_010_foot",
+        "originalIssue": {
+          "entryId": "limbs_010_foot",
+          "type": "terminology_ambiguity",
+          "explanation": "In everyday Amharic, 'እግር' can mean either leg or foot; context with limbs_010_hand and limbs_008 distinguishes them, though 'እግር' remains slightly broad. Same applies to limbs_011_foot."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete draft for canonical English: Does the affected foot feel colder than usual? The wording preserves the intended question/label in its displayed context.",
+        "rationale": "Retain this concrete draft for canonical English: Does the affected foot feel colder than usual? The wording preserves the intended question/label in its displayed context.",
+        "literalDisplay": "ችግር ያለበት እግርዎ ከወትሮው የበለጠ ይቀዘቅዛል?",
+        "finalDisplayedText": "ችግር ያለበት እግርዎ ከወትሮው የበለጠ ይቀዘቅዛል?",
+        "residualNote": "Terminology/register and patient comprehension remain unvalidated; the original issue is retained for native linguistic/clinical review."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 5,
+        "entryId": "allergy_004",
+        "originalIssue": {
+          "entryId": "allergy_004",
+          "type": "source_discrepancy",
+          "explanation": "Source naming difference: English uses the common brand/generic name 'aspirin' while Danish uses the chemical name 'acetylsalicylsyre'. Transliterated in Ge'ez script as 'አስፕሪን' to match canonical English."
+        },
+        "decision": "accept",
+        "reason": "Retain the displayed wording for canonical English: Are you allergic to aspirin? Danish is a co-reference and does not override that scope.",
+        "rationale": "Retain the displayed wording for canonical English: Are you allergic to aspirin? Danish is a co-reference and does not override that scope.",
+        "literalDisplay": "ለአስፕሪን አለርጂ አለብዎት?",
+        "finalDisplayedText": "ለአስፕሪን አለርጂ አለብዎት?",
+        "residualNote": "Source discrepancy is retained in the original issue metadata; no human review is claimed."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 6,
+        "entryId": "allergy_006",
+        "originalIssue": {
+          "entryId": "allergy_006",
+          "type": "terminology_ambiguity",
+          "explanation": "Transliterated 'latex' in Ge'ez script as 'ላቴክስ'; this material name may be unfamiliar to lay Amharic speakers without explanation (e.g., rubber gloves)."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete draft for canonical English: Are you allergic to latex? The wording preserves the intended question/label in its displayed context.",
+        "rationale": "Retain this concrete draft for canonical English: Are you allergic to latex? The wording preserves the intended question/label in its displayed context.",
+        "literalDisplay": "ለላቴክስ አለርጂ አለብዎት?",
+        "finalDisplayedText": "ለላቴክስ አለርጂ አለብዎት?",
+        "residualNote": "Terminology/register and patient comprehension remain unvalidated; the original issue is retained for native linguistic/clinical review."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 0,
+        "entryId": "allergy_010",
+        "originalIssue": {
+          "entryId": "allergy_010",
+          "type": "terminology_ambiguity",
+          "explanation": "No single native Amharic term exists for 'adrenaline auto-injector'; translated descriptively as 'የአድሬናሊን ራስ-ሰር መወጊያ መርፌ'. Same phrasing used in allergy_011 and allergy_012."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete draft for canonical English: Do you have an adrenaline auto-injector for allergic reactions? The wording preserves the intended question/label in its displayed context.",
+        "rationale": "Retain this concrete draft for canonical English: Do you have an adrenaline auto-injector for allergic reactions? The wording preserves the intended question/label in its displayed context.",
+        "literalDisplay": "ለአለርጂ ምላሾች የሚሆን የአድሬናሊን ራስ-ሰር መወጊያ መርፌ አለዎት?",
+        "finalDisplayedText": "ለአለርጂ ምላሾች የሚሆን የአድሬናሊን ራስ-ሰር መወጊያ መርፌ አለዎት?",
+        "residualNote": "Terminology/register and patient comprehension remain unvalidated; the original issue is retained for native linguistic/clinical review."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 1,
+        "entryId": "medication_004",
+        "originalIssue": {
+          "entryId": "medication_004",
+          "type": "source_discrepancy",
+          "explanation": "Minor source difference: English says 'to reduce blood clotting' while Danish says 'blodfortyndende' ('blood-thinning'). Translated to match canonical English ('የደም መርጋትን የሚቀንስ')."
+        },
+        "decision": "accept",
+        "reason": "Retain the displayed wording for canonical English: Do you take medication to reduce blood clotting? Danish is a co-reference and does not override that scope.",
+        "rationale": "Retain the displayed wording for canonical English: Do you take medication to reduce blood clotting? Danish is a co-reference and does not override that scope.",
+        "literalDisplay": "የደም መርጋትን የሚቀንስ መድሃኒት ይወስዳሉ?",
+        "finalDisplayedText": "የደም መርጋትን የሚቀንስ መድሃኒት ይወስዳሉ?",
+        "residualNote": "Source discrepancy is retained in the original issue metadata; no human review is claimed."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 2,
+        "entryId": "medication_010",
+        "originalIssue": {
+          "entryId": "medication_010",
+          "type": "terminology_ambiguity",
+          "explanation": "Amharic 'ድብርት' can refer both to everyday low mood and clinical depression; used 'ለድብርት ህመም' ('for depressive illness') to clarify medical context."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete draft for canonical English: Do you take medication for depression? The wording preserves the intended question/label in its displayed context.",
+        "rationale": "Retain this concrete draft for canonical English: Do you take medication for depression? The wording preserves the intended question/label in its displayed context.",
+        "literalDisplay": "ለድብርት ህመም መድሃኒት ይወስዳሉ?",
+        "finalDisplayedText": "ለድብርት ህመም መድሃኒት ይወስዳሉ?",
+        "residualNote": "Terminology/register and patient comprehension remain unvalidated; the original issue is retained for native linguistic/clinical review."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 3,
+        "entryId": "medication_014",
+        "originalIssue": {
+          "entryId": "medication_014",
+          "type": "source_discrepancy",
+          "explanation": "Minor source difference: English says 'missed' while Danish says 'glemt' ('forgotten'). Translated to match canonical English ('የዘለሉት', missed/skipped)."
+        },
+        "decision": "accept",
+        "reason": "Retain the displayed wording for canonical English: Have you missed any of your usual medication? Danish is a co-reference and does not override that scope.",
+        "rationale": "Retain the displayed wording for canonical English: Have you missed any of your usual medication? Danish is a co-reference and does not override that scope.",
+        "literalDisplay": "ከተለመደው መድሃኒትዎ ውስጥ የዘለሉት አለ?",
+        "finalDisplayedText": "ከተለመደው መድሃኒትዎ ውስጥ የዘለሉት አለ?",
+        "residualNote": "Source discrepancy is retained in the original issue metadata; no human review is claimed."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 4,
+        "entryId": "history_006",
+        "originalIssue": {
+          "entryId": "history_006",
+          "type": "terminology_ambiguity",
+          "explanation": "Translated 'dialysis' as 'የኩላሊት እጥበት (ዳያሊሲስ)', combining the standard Ethiopian patient-facing phrase ('kidney washing') with the transliterated medical term. Same used in history_007."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete draft for canonical English: Do you receive dialysis? The wording preserves the intended question/label in its displayed context.",
+        "rationale": "Retain this concrete draft for canonical English: Do you receive dialysis? The wording preserves the intended question/label in its displayed context.",
+        "literalDisplay": "የኩላሊት እጥበት (ዳያሊሲስ) ያደርጋሉ?",
+        "finalDisplayedText": "የኩላሊት እጥበት (ዳያሊሲስ) ያደርጋሉ?",
+        "residualNote": "Terminology/register and patient comprehension remain unvalidated; the original issue is retained for native linguistic/clinical review."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 5,
+        "entryId": "metabolic_012",
+        "originalIssue": {
+          "entryId": "metabolic_012",
+          "type": "terminology_ambiguity",
+          "explanation": "Transliterated 'ketones' as 'ኬቶኖችን'; this biochemical term may be unfamiliar to lay patients not trained in diabetes self-monitoring."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete draft for canonical English: Have you measured ketones today? The wording preserves the intended question/label in its displayed context.",
+        "rationale": "Retain this concrete draft for canonical English: Have you measured ketones today? The wording preserves the intended question/label in its displayed context.",
+        "literalDisplay": "ዛሬ ኬቶኖችን ለክተዋል?",
+        "finalDisplayedText": "ዛሬ ኬቶኖችን ለክተዋል?",
+        "residualNote": "Terminology/register and patient comprehension remain unvalidated; the original issue is retained for native linguistic/clinical review."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 0,
+        "entryId": "toxic_005",
+        "originalIssue": {
+          "entryId": "toxic_005",
+          "type": "source_discrepancy",
+          "explanation": "Source nuance: English uses 'recreational drugs' while Danish uses 'rusmidler' ('intoxicants'). Translated as 'አነቃቂ ወይም አደንዛዥ ዕጾችን' (stimulant or narcotic drugs/substances) to cover local context clearly."
+        },
+        "decision": "accept",
+        "reason": "Retain the displayed wording for canonical English: Have you used recreational drugs today? Danish is a co-reference and does not override that scope.",
+        "rationale": "Retain the displayed wording for canonical English: Have you used recreational drugs today? Danish is a co-reference and does not override that scope.",
+        "literalDisplay": "ዛሬ አነቃቂ ወይም አደንዛዥ ዕጾችን ተጠቅመዋል?",
+        "finalDisplayedText": "ዛሬ አነቃቂ ወይም አደንዛዥ ዕጾችን ተጠቅመዋል?",
+        "residualNote": "Source discrepancy is retained in the original issue metadata; no human review is claimed."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 1,
+        "entryId": "psych_005_voices",
+        "originalIssue": {
+          "entryId": "psych_005_voices",
+          "type": "terminology_ambiguity",
+          "explanation": "In Amharic, 'ድምጽ' covers both 'sound' and 'voice'. Translated psych_005_sounds as 'ድምጾች' (sounds) and psych_005_voices as 'የንግግር ድምጾች' (speech voices) to preserve the clinical distinction."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete draft for canonical English: Do you hear voices that other people do not hear? The wording preserves the intended question/label in its displayed context.",
+        "rationale": "Retain this concrete draft for canonical English: Do you hear voices that other people do not hear? The wording preserves the intended question/label in its displayed context.",
+        "literalDisplay": "ሌሎች ሰዎች የማይሰሟቸውን የንግግር ድምጾች ይሰማሉ?",
+        "finalDisplayedText": "ሌሎች ሰዎች የማይሰሟቸውን የንግግር ድምጾች ይሰማሉ?",
+        "residualNote": "Terminology/register and patient comprehension remain unvalidated; the original issue is retained for native linguistic/clinical review."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 2,
+        "entryId": "pediatric_003",
+        "originalIssue": {
+          "entryId": "pediatric_003",
+          "type": "grammar_gender_neutrality",
+          "explanation": "Used masculine-default singular 'ልጁ' ('the child') across pediatric caregiver questions; in Amharic, 'ልጁ' serves as the unmarked gender-neutral grammatical form for a child of unspecified sex."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete draft for canonical English: How old is the child? The wording preserves the intended question/label in its displayed context.",
+        "rationale": "Retain this concrete draft for canonical English: How old is the child? The wording preserves the intended question/label in its displayed context.",
+        "literalDisplay": "የልጁ ዕድሜ ስንት ነው?",
+        "finalDisplayedText": "የልጁ ዕድሜ ስንት ነው?",
+        "residualNote": "Terminology/register and patient comprehension remain unvalidated; the original issue is retained for native linguistic/clinical review."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 3,
+        "entryId": "pediatric_021_nappy",
+        "originalIssue": {
+          "entryId": "pediatric_021_nappy",
+          "type": "terminology_ambiguity",
+          "explanation": "Used the widely understood loanword 'ዳይፐር' (diaper/nappy), which is standard in urban and clinical Amharic. Same used in pediatric_022."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete draft for canonical English: When did the child last have a wet nappy? The wording preserves the intended question/label in its displayed context.",
+        "rationale": "Retain this concrete draft for canonical English: When did the child last have a wet nappy? The wording preserves the intended question/label in its displayed context.",
+        "literalDisplay": "ልጁ ለመጨረሻ ጊዜ የረጠበ ዳይፐር የነበረው መቼ ነበር?",
+        "finalDisplayedText": "ልጁ ለመጨረሻ ጊዜ የረጠበ ዳይፐር የነበረው መቼ ነበር?",
+        "residualNote": "Terminology/register and patient comprehension remain unvalidated; the original issue is retained for native linguistic/clinical review."
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 0,
+        "entryId": "witness_010",
+        "originalIssue": {
+          "entryId": "witness_010",
+          "type": "terminology_ambiguity",
+          "explanation": "Translated 'CPR' descriptively with transliteration ('የልብና የሳንባ ህይወት አድን እርዳታ (ሲፒአር)') in Ge'ez script for clarity to lay witnesses."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete draft for canonical English: Has anyone performed CPR on the person? The wording preserves the intended question/label in its displayed context.",
+        "rationale": "Retain this concrete draft for canonical English: Has anyone performed CPR on the person? The wording preserves the intended question/label in its displayed context.",
+        "literalDisplay": "ለግለሰቡ የልብና የሳንባ ህይወት አድን እርዳታ (ሲፒአር) የሰጠ ሰው አለ?",
+        "finalDisplayedText": "ለግለሰቡ የልብና የሳንባ ህይወት አድን እርዳታ (ሲፒአር) የሰጠ ሰው አለ?",
+        "residualNote": "Terminology/register and patient comprehension remain unvalidated; the original issue is retained for native linguistic/clinical review."
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 1,
+        "entryId": "witness_012",
+        "originalIssue": {
+          "entryId": "witness_012",
+          "type": "terminology_ambiguity",
+          "explanation": "'Usual level of functioning' translated concisely as 'የተለመደ የአቅም ደረጃ' (usual level of ability/capacity); may benefit from clinician clarification depending on context (mobility, cognition, daily activities)."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete draft for canonical English: Do you know the person's usual level of functioning? The wording preserves the intended question/label in its displayed context.",
+        "rationale": "Retain this concrete draft for canonical English: Do you know the person's usual level of functioning? The wording preserves the intended question/label in its displayed context.",
+        "literalDisplay": "የግለሰቡን የተለመደ የአቅም ደረጃ ያውቃሉ?",
+        "finalDisplayedText": "የግለሰቡን የተለመደ የአቅም ደረጃ ያውቃሉ?",
+        "residualNote": "Terminology/register and patient comprehension remain unvalidated; the original issue is retained for native linguistic/clinical review."
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 2,
+        "entryId": "exam_025",
+        "originalIssue": {
+          "entryId": "exam_025",
+          "type": "terminology_ambiguity",
+          "explanation": "Amharic 'ጣቶች' refers to both fingers and toes; translated explicitly as 'የእግር ጣቶችዎን' (toes) here and 'የእጅ ጣቶችዎን' (fingers) in exam_026 to keep them unambiguous."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete draft for canonical English: Move your toes if you can. The wording preserves the intended question/label in its displayed context.",
+        "rationale": "Retain this concrete draft for canonical English: Move your toes if you can. The wording preserves the intended question/label in its displayed context.",
+        "literalDisplay": "የሚችሉ ከሆነ የእግር ጣቶችዎን ያንቀሳቅሱ።",
+        "finalDisplayedText": "የሚችሉ ከሆነ የእግር ጣቶችዎን ያንቀሳቅሱ።",
+        "residualNote": "Terminology/register and patient comprehension remain unvalidated; the original issue is retained for native linguistic/clinical review."
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 3,
+        "entryId": "treatment_001",
+        "originalIssue": {
+          "entryId": "treatment_001",
+          "type": "terminology_ambiguity",
+          "explanation": "Translated 'plastic cannula' as 'የፕላስቲክ ቱቦ (ካኑላ)' combining plain Amharic ('plastic tube') with the transliterated medical term."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete draft for canonical English: I would like to place a small plastic cannula into a vein. The wording preserves the intended question/label in its displayed context.",
+        "rationale": "Retain this concrete draft for canonical English: I would like to place a small plastic cannula into a vein. The wording preserves the intended question/label in its displayed context.",
+        "literalDisplay": "በደም ስርዎ ውስጥ ትንሽ የፕላስቲክ ቱቦ (ካኑላ) ማስገባት እፈልጋለሁ።",
+        "finalDisplayedText": "በደም ስርዎ ውስጥ ትንሽ የፕላስቲክ ቱቦ (ካኑላ) ማስገባት እፈልጋለሁ።",
+        "residualNote": "Terminology/register and patient comprehension remain unvalidated; the original issue is retained for native linguistic/clinical review."
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 4,
+        "entryId": "treatment_010",
+        "originalIssue": {
+          "entryId": "treatment_010",
+          "type": "terminology_ambiguity",
+          "explanation": "Translated 'splint' as 'መደገፊያ (ስፕሊንት)' combining plain Amharic ('support') with the transliterated medical term."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete draft for canonical English: I would like to support the injured part of your body with a splint. The wording preserves the intended question/label in its displayed context.",
+        "rationale": "Retain this concrete draft for canonical English: I would like to support the injured part of your body with a splint. The wording preserves the intended question/label in its displayed context.",
+        "literalDisplay": "ጉዳት የደረሰበትን የሰውነትዎን ክፍል በመደገፊያ (ስፕሊንት) መደገፍ እፈልጋለሁ።",
+        "finalDisplayedText": "ጉዳት የደረሰበትን የሰውነትዎን ክፍል በመደገፊያ (ስፕሊንት) መደገፍ እፈልጋለሁ።",
+        "residualNote": "Terminology/register and patient comprehension remain unvalidated; the original issue is retained for native linguistic/clinical review."
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 5,
+        "entryId": "transport_016",
+        "originalIssue": {
+          "entryId": "transport_016",
+          "type": "source_discrepancy",
+          "explanation": "Minor source difference: English asks 'what happens next' while Danish asks 'hvad der sker nu' ('what happens now'). Translated to match canonical English ('ቀጥሎ ምን እንደሚሆን')."
+        },
+        "decision": "accept",
+        "reason": "Retain the displayed wording for canonical English: Would you like us to explain what happens next? Danish is a co-reference and does not override that scope.",
+        "rationale": "Retain the displayed wording for canonical English: Would you like us to explain what happens next? Danish is a co-reference and does not override that scope.",
+        "literalDisplay": "ቀጥሎ ምን እንደሚሆን እንድናስረዳዎት ይፈልጋሉ?",
+        "finalDisplayedText": "ቀጥሎ ምን እንደሚሆን እንድናስረዳዎት ይፈልጋሉ?",
+        "residualNote": "Source discrepancy is retained in the original issue metadata; no human review is claimed."
+      }
+    ],
+    "residualUncertainty": [
+      "AI-only wording review does not establish fluency, native comprehension, human review or clinical validation.",
+      "Seizure terminology (neuro_020 and pediatric_014) remains a high-priority unresolved semantic limitation: convulsive/shaking language may exclude nonconvulsive seizures.",
+      "Foot/leg and some upper/lower limb terminology overlap in everyday usage; body-map context does not establish linguistic validation.",
+      "Clinical device/medicine loanwords, heartburn and anatomical labels require native clinical comprehension review.",
+      "Five new text additions are AI drafts; no human review or runtime import is claimed."
+    ],
+    "displayDecisionDate": "2026-11-30",
+    "displayDecision": "Use reviewed wording without inline uncertainty markers; internal limitations retained."
+  },
+  "additionalCopy": {
+    "provider": "OpenAI",
+    "humanReviewed": false,
+    "clinicalValidation": false,
+    "date": "2026-11-28",
+    "keys": [
+      "aboutPurpose",
+      "aboutTranslations",
+      "noResults",
+      "introLanguage",
+      "introExplanation",
+      "introLanguageName"
+    ]
+  }
+}

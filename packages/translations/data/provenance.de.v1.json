@@ -2,26 +2,1484 @@
   "version": "1.0.0-draft",
   "locale": "de",
   "status": "ai_generated",
-  "scope": "development_only_not_for_patient_use",
-  "date": "2026-11-26",
-  "vendor": "OpenAI",
-  "model": "GPT-6 (Codex; exact serving model revision unavailable)",
-  "promptVersion": "openmedtalk-de-development-v1",
-  "sourceVersion": "0.2.0-draft",
-  "sourceHash": "19438fbaedc1b64005046613c87317e5e1afbabb19777ea02242fcf99b81ca2e",
-  "sourceLocales": [
-    "en",
-    "da"
-  ],
-  "patientItemCount": 579,
-  "independentSecondTranslation": false,
-  "backTranslation": false,
+  "sourceHash": "b78a5847631a11e09b4651ea5300d7541b89a65fce37a964e22419c6756b3467",
+  "translatedSourceHash": "19438fbaedc1b64005046613c87317e5e1afbabb19777ea02242fcf99b81ca2e",
   "humanReviewed": false,
   "clinicalValidation": false,
-  "method": "Single AI-authored German draft from repository English source and Danish co-reference; formal Sie. Self-check only, not independent review. Includes patient questions/instructions, response labels, UI, navigation, groups.",
-  "remainingReview": [
-    "Independent linguistic and clinical review of every question and answer bundle",
-    "Patient comprehension and device layout testing",
-    "Source ambiguities remain subject to source review; no clinical release approval"
-  ]
+  "batches": [
+    {
+      "batchId": "00-shared-01",
+      "candidateSha256": "20d9e0263f4bb70141c3691bf6ea9a16e9ca7365fb8004149d8404acaea843ad",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard German (Deutsch), polite/formal (Sie), plain patient-facing clinical terminology and concise functional UI labels",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "patient:/responseTypes/body/regions/2/label",
+          "type": "lexical_split",
+          "explanation": "English uses 'Neck' while Danish specifies 'Hals/nakke' because Germanic languages distinguish the anterior/lateral neck ('Hals') from the posterior neck ('Nacken'). Translated as 'Hals/Nacken' to cover both front and back body-map views unambiguously."
+        },
+        {
+          "entryId": "patient:/responseTypes/body/regions/5/label",
+          "type": "source_discrepancy",
+          "explanation": "Minor specificity difference: English uses 'Lower back' while Danish uses 'Lænd' (lumbar region). Followed canonical English with plain patient-facing German 'Unterer Rücken'."
+        },
+        {
+          "entryId": "ui:system",
+          "type": "source_discrepancy",
+          "explanation": "Minor wording difference: English uses 'System' while Danish uses 'Følg system' ('Follow system'). Followed canonical English with standard German UI label 'System'."
+        }
+      ]
+    },
+    {
+      "batchId": "00-shared-02",
+      "candidateSha256": "8a83aeea813f4e48f89a1c4f0e1736a5048017c94a9c4722dce3368a156a372f",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard German (Deutsch), polite/formal (Sie), plain patient-facing clinical terminology and concise functional UI labels",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "ui:merge",
+          "type": "source_discrepancy",
+          "explanation": "Minor source difference: English uses 'Merge answers' while Danish uses 'Tilføj svar' ('Add answers'). Followed canonical English ('Antworten zusammenführen'), which also aligns with 'merged' in ui:importWarning."
+        },
+        {
+          "entryId": "ui:importWarning",
+          "type": "source_discrepancy",
+          "explanation": "Source terminology difference: English refers to 'event IDs' while Danish refers to 'svar-id'er' ('answer IDs', matching ui:conflict). Followed canonical English ('Ereignis-IDs')."
+        },
+        {
+          "entryId": "ui:date",
+          "type": "source_discrepancy",
+          "explanation": "Danish localized the year token to 'ÅÅÅÅ-MM-DD', whereas English uses 'YYYY-MM-DD'. Preserved canonical 'YYYY-MM-DD' verbatim per format-token rules."
+        },
+        {
+          "entryId": "ui:datetime",
+          "type": "source_discrepancy",
+          "explanation": "Danish localized the year token to 'ÅÅÅÅ-MM-DDTHH:mm', whereas English uses 'YYYY-MM-DDTHH:mm'. Preserved canonical 'YYYY-MM-DDTHH:mm' verbatim per format-token rules."
+        },
+        {
+          "entryId": "navigation:toxic",
+          "type": "source_discrepancy",
+          "explanation": "Scope difference between sources: English 'Substances' is broad (covering toxins, drugs, alcohol, chemicals), while Danish 'Rusmidler' specifically denotes intoxicants/recreational drugs and alcohol. Followed canonical English ('Substanzen')."
+        },
+        {
+          "entryId": "navigation:psych",
+          "type": "source_discrepancy",
+          "explanation": "Minor framing difference: English uses 'Mental health' while Danish uses 'Psykisk tilstand' ('Mental state'). Followed canonical English ('Psychische Gesundheit')."
+        },
+        {
+          "entryId": "group:ABCDE.D",
+          "type": "source_discrepancy",
+          "explanation": "English uses standard ABCDE mnemonic 'Disability' while Danish uses 'Bevidsthed' ('Consciousness'). Literal German 'Behinderung' would be clinically misleading in ABCDE; translated using standard German ABCDE clinical heading 'Neurologischer Status'."
+        }
+      ]
+    },
+    {
+      "batchId": "00-shared-03",
+      "candidateSha256": "53f9cf3e849619e1e2bc36e6bd324080e0208542eed0f3dad1383eddbda2c17e",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard German (Deutsch), polite/formal (Sie), plain patient-facing clinical terminology and concise functional UI labels",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "group:SAMPLER.L",
+          "type": "disambiguation",
+          "explanation": "Translated 'Last intake' as 'Letzte orale Aufnahme' because bare German 'Aufnahme' is ambiguous with hospital admission ('Krankenhausaufnahme')."
+        },
+        {
+          "entryId": "group:OTHER.exam_response",
+          "type": "disambiguation",
+          "explanation": "English 'Examination response' is slightly ambiguous between physiological response and patient answers; following the section context ('Literal question/answer log section heading; not an inferred finding') and Danish co-reference ('Svar ved undersøgelse'), translated as 'Antworten bei der Untersuchung'."
+        }
+      ]
+    },
+    {
+      "batchId": "01-clinical",
+      "candidateSha256": "47cd687adde53b716ac3658cb3bbe790c94fafb7c9c23a6ff821168a7f47f466",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard German (Deutsch), polite/formal (Sie), plain patient-facing clinical terminology and concise functional UI labels",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "intro_003",
+          "type": "grammatical_gender",
+          "explanation": "German distinguishes grammatical gender for 'doctor' ('Ärztin' vs. 'Arzt'). Used 'Ich bin Ärztin/Arzt.' so the phrase remains accurate regardless of the clinician's gender."
+        },
+        {
+          "entryId": "intro_004",
+          "type": "grammatical_gender",
+          "explanation": "German traditional titles for 'nurse' are gendered. Used the official gender-neutral term 'Pflegefachkraft' ('Ich bin Pflegefachkraft.')."
+        },
+        {
+          "entryId": "general_001",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English uses 'unwell' while Danish uses 'syg' ('sick/ill'). Followed canonical English ('Fühlen Sie sich unwohl?')."
+        },
+        {
+          "entryId": "pain_023",
+          "type": "source_discrepancy",
+          "explanation": "Source difference: English asks 'sharp or stabbing' while Danish asks only 'stikkende' ('stabbing'). Followed canonical English ('scharf oder stechend')."
+        }
+      ]
+    },
+    {
+      "batchId": "02-clinical",
+      "candidateSha256": "6c92d4bd4ca083b8fdc0abbf7dbf563af724e2a6f2f2a245e0ff38f957ecfa6b",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard German (Deutsch), polite/formal (Sie), plain patient-facing clinical terminology and concise functional UI labels",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "head_019",
+          "type": "source_ambiguity",
+          "explanation": "English 'neck' is broader than Danish 'nakken' (specifically the back of the neck/nape). Translated as 'Nacken' in German to match the Danish co-reference and clinical context (category 'head', nuchal rigidity)."
+        },
+        {
+          "entryId": "heart_010",
+          "type": "source_disagreement",
+          "explanation": "English asks 'Have you been diagnosed with heart failure?' whereas Danish asks 'Har du kendt hjertesvigt?' ('Do you have known heart failure?'). Translated following canonical English."
+        },
+        {
+          "entryId": "heart_011",
+          "type": "source_disagreement",
+          "explanation": "English asks 'Have you been diagnosed with a heart rhythm disorder?' whereas Danish asks 'Har du en kendt hjerterytmeforstyrrelse?' ('Do you have a known heart rhythm disorder?'). Translated following canonical English."
+        },
+        {
+          "entryId": "heart_012",
+          "type": "source_disagreement",
+          "explanation": "English asks 'Have you been diagnosed with high blood pressure?' whereas Danish asks 'Har du kendt forhøjet blodtryk?' ('Do you have known high blood pressure?'). Translated following canonical English."
+        },
+        {
+          "entryId": "heart_015",
+          "type": "source_disagreement",
+          "explanation": "Danish adds 'dig' ('to you'), which is not present in canonical English ('Has your implanted defibrillator delivered a shock?'). Translated following canonical English."
+        },
+        {
+          "entryId": "lungs_013",
+          "type": "source_disagreement",
+          "explanation": "English asks 'Have you been diagnosed with asthma?' whereas Danish asks 'Har du kendt astma?' ('Do you have known asthma?'). Translated following canonical English."
+        },
+        {
+          "entryId": "lungs_014",
+          "type": "source_disagreement",
+          "explanation": "English asks 'Have you been diagnosed with chronic obstructive pulmonary disease (COPD)?' whereas Danish asks 'Har du kendt KOL?' ('Do you have known COPD?'). Translated following canonical English."
+        },
+        {
+          "entryId": "neuro_024",
+          "type": "source_disagreement",
+          "explanation": "English asks 'Have you been diagnosed with epilepsy?' whereas Danish asks 'Har du kendt epilepsi?' ('Do you have known epilepsy?'). Translated following canonical English."
+        },
+        {
+          "entryId": "abdomen_004",
+          "type": "source_disagreement",
+          "explanation": "English asks causally ('Does having a bowel movement reduce the abdominal pain?') whereas Danish asks temporally ('Bliver mavesmerten mindre efter afføring?' / 'after a bowel movement'). Translated following canonical English."
+        },
+        {
+          "entryId": "abdomen_011",
+          "type": "source_disagreement",
+          "explanation": "English uses present perfect ('Have you had diarrhoea?') whereas Danish uses present tense ('Har du diarré?'). Translated following canonical English."
+        }
+      ]
+    },
+    {
+      "batchId": "03-clinical",
+      "candidateSha256": "eb2d79ddfbcdf329068e4b0c6d3222430a40e38df21efd57bc6b6eac69bd6655",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard German (Deutsch), polite/formal (Sie), plain patient-facing clinical terminology and concise functional UI labels",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "abdomen_023",
+          "type": "terminology_ambiguity",
+          "explanation": "Plain German 'Bruch' alone is ambiguous with a bone fracture ('Knochenbruch'). Translated as 'Eingeweidebruch' to unambiguously convey abdominal/visceral hernia without adding parenthetical medical terms."
+        },
+        {
+          "entryId": "urinary_003",
+          "type": "source_disagreement",
+          "explanation": "English asks 'Have you seen blood in your urine?' whereas Danish asks 'Har du blod i urinen?' ('Do you have blood in your urine?'). Translated following canonical English."
+        },
+        {
+          "entryId": "pregnancy_005",
+          "type": "source_disagreement",
+          "explanation": "English asks 'When is your expected due date?' whereas Danish asks 'Hvornår forventer du at føde?' ('When do you expect to give birth?'). Translated following canonical English."
+        },
+        {
+          "entryId": "back_001",
+          "type": "source_ambiguity",
+          "explanation": "English 'neck' is broader than Danish 'nakken' (specifically the back of the neck/nape). Translated as 'Nackenschmerzen' to match the Danish co-reference and category 'back'."
+        },
+        {
+          "entryId": "back_007",
+          "type": "source_disagreement",
+          "explanation": "English asks about 'control of your bladder' whereas Danish asks about 'kontrollen over din vandladning' ('control of your urination'). Translated following canonical English."
+        },
+        {
+          "entryId": "back_009",
+          "type": "source_disagreement",
+          "explanation": "English specifies 'spinal surgery' whereas Danish says 'rygoperation' ('back surgery'). Translated following canonical English ('Operation an der Wirbelsäule')."
+        },
+        {
+          "entryId": "skin_003",
+          "type": "source_disagreement",
+          "explanation": "English uses singular 'swelling' whereas Danish uses plural 'hævelser'. Translated following canonical English."
+        },
+        {
+          "entryId": "allergy_004",
+          "type": "source_disagreement",
+          "explanation": "English uses 'aspirin' whereas Danish uses the generic active ingredient 'acetylsalicylsyre'. In German, 'Aspirin' is a specific brand name rather than the generic drug name ('Acetylsalicylsäure'). Translated literally following canonical English ('Aspirin') and flagged for clinical review."
+        }
+      ]
+    },
+    {
+      "batchId": "04-clinical",
+      "candidateSha256": "fa70939e877732e1a900f3d777b35bb4090d20ac0d6f81a39fca974a76e874d8",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard German (Deutsch), polite/formal (Sie), plain patient-facing clinical terminology and concise functional UI labels",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "medication_004",
+          "type": "source_disagreement",
+          "explanation": "English asks about medication 'to reduce blood clotting', whereas Danish uses the colloquial term 'blodfortyndende medicin' ('blood-thinning medicine'). Translated following canonical English."
+        },
+        {
+          "entryId": "medication_011",
+          "type": "source_disagreement",
+          "explanation": "English specifies two states ('sleepy or sedated') whereas Danish uses a single term ('sløvende'). Translated following canonical English."
+        },
+        {
+          "entryId": "medication_014",
+          "type": "source_disagreement",
+          "explanation": "English uses 'missed' (neutral as to whether intentional or accidental), whereas Danish uses 'glemt at tage' ('forgotten to take'). Translated neutrally following canonical English ('ausgelassen')."
+        },
+        {
+          "entryId": "medication_016",
+          "type": "source_disagreement",
+          "explanation": "English asks 'Has the dose of any of your medication recently changed?' whereas Danish asks 'Er din medicindosis blevet ændret for nylig?' ('Has your medication dose recently changed?'). Translated following canonical English."
+        },
+        {
+          "entryId": "history_005",
+          "type": "source_disagreement",
+          "explanation": "English asks 'Have you been diagnosed with kidney disease?' whereas Danish asks 'Har du kendt nyresygdom?' ('Do you have known kidney disease?'). Translated following canonical English."
+        },
+        {
+          "entryId": "history_008",
+          "type": "source_disagreement",
+          "explanation": "English asks 'Have you been diagnosed with liver disease?' whereas Danish asks 'Har du kendt leversygdom?' ('Do you have known liver disease?'). Translated following canonical English."
+        },
+        {
+          "entryId": "history_009",
+          "type": "source_disagreement",
+          "explanation": "English asks 'Have you been diagnosed with a bleeding disorder?' whereas Danish asks 'Har du en kendt blødningssygdom?' ('Do you have a known bleeding disorder?'). Translated following canonical English."
+        },
+        {
+          "entryId": "history_016",
+          "type": "source_disagreement",
+          "explanation": "English asks 'Have you been diagnosed with a mental health condition?' whereas Danish asks 'Har du en kendt psykisk lidelse?' ('Do you have a known mental illness?'). Translated following canonical English."
+        },
+        {
+          "entryId": "history_017",
+          "type": "source_disagreement",
+          "explanation": "English asks 'Have you been diagnosed with a neurological condition?' whereas Danish asks 'Har du en kendt neurologisk sygdom?' ('Do you have a known neurological disease?'). Translated following canonical English."
+        },
+        {
+          "entryId": "trauma_006",
+          "type": "source_ambiguity",
+          "explanation": "English 'neck' is broader than Danish 'nakken' (specifically the back of the neck/nape). Translated as 'Nacken' to match the Danish co-reference."
+        }
+      ]
+    },
+    {
+      "batchId": "05-clinical",
+      "candidateSha256": "22dd00cadc3c921b0aeff0c36ce1534679584326909dda381c374977ca615c82",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard German (Deutsch), polite/formal (Sie), plain patient-facing clinical terminology and concise functional UI labels",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "trauma_010",
+          "type": "source_disagreement",
+          "explanation": "English specifies 'when the crash occurred' whereas Danish uses the broader 'da ulykken skete' ('when the accident happened'). Translated as 'Unfall' to cover both single-vehicle and multi-vehicle crashes naturally in plain German."
+        },
+        {
+          "entryId": "toxic_005",
+          "type": "source_disagreement",
+          "explanation": "English specifies 'recreational drugs' whereas Danish uses the broader 'rusmidler' ('intoxicants'). Translated as 'Rauschmittel' (neutral clinical German term)."
+        },
+        {
+          "entryId": "toxic_007",
+          "type": "source_disagreement",
+          "explanation": "English specifies 'swallowed' whereas Danish uses the broader 'indtaget' ('ingested/taken'). Translated following canonical English ('geschluckt')."
+        },
+        {
+          "entryId": "psych_016",
+          "type": "source_disagreement",
+          "explanation": "English asks 'Are you currently receiving care from a mental health professional?' whereas Danish asks 'Er du i kontakt med en psykiatrisk behandler?' ('Are you in contact with a psychiatric practitioner?'). Translated following canonical English."
+        },
+        {
+          "entryId": "pediatric_014",
+          "type": "source_disagreement",
+          "explanation": "English uses singular 'a seizure' whereas Danish uses plural 'kramper'. Translated following canonical English singular ('einen Krampfanfall')."
+        },
+        {
+          "entryId": "pediatric_025",
+          "type": "source_disagreement",
+          "explanation": "English asks 'Does the child take medication regularly?' whereas Danish asks 'Får barnet fast medicin?' ('Does the child receive medication regularly?'). Translated following canonical English ('Nimmt')."
+        }
+      ]
+    },
+    {
+      "batchId": "06-clinical",
+      "candidateSha256": "9a25f371a16c8aae671830a1bb67c6f914b6741bf5862cfb32a1d424b047e289",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard German (Deutsch), polite/formal (Sie), plain patient-facing clinical terminology and concise functional UI labels",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "treatment_014_food",
+          "type": "source_disagreement",
+          "explanation": "English specifies 'until we have agreed that you may' whereas Danish uses the shorter 'indtil vi har aftalt det' ('until we have agreed on it'). Translated following canonical English."
+        },
+        {
+          "entryId": "treatment_014_drink",
+          "type": "source_disagreement",
+          "explanation": "English specifies 'until we have agreed that you may' whereas Danish uses the shorter 'indtil vi har aftalt det' ('until we have agreed on it'). Translated following canonical English."
+        },
+        {
+          "entryId": "treatment_019",
+          "type": "source_disagreement",
+          "explanation": "English asks 'Have you developed new symptoms after the treatment?' whereas Danish asks in present tense 'Har du nye symptomer efter behandlingen?' ('Do you have new symptoms after the treatment?'). Translated following canonical English."
+        },
+        {
+          "entryId": "transport_016",
+          "type": "source_disagreement",
+          "explanation": "English asks 'what happens next' whereas Danish asks 'hvad der sker nu' ('what happens now'). Translated following canonical English ('was als Nächstes passiert')."
+        }
+      ]
+    }
+  ],
+  "aiReview": {
+    "reviewer": {
+      "provider": "OpenAI",
+      "humanReviewed": false,
+      "clinicalValidation": false
+    },
+    "scope": "Complete AI semantic entry and issue review; source/candidate provenance preserved. Independent human/clinical validation incomplete.",
+    "corrections": [
+      {
+        "locale": "de",
+        "entryId": "head_019",
+        "before": "Fühlt sich Ihr Nacken steif an?",
+        "after": "Fühlt sich Ihr Hals- oder Nackenbereich steif an?",
+        "reasons": [
+          "Final AI semantic review; see review-de.json for rationale."
+        ]
+      },
+      {
+        "locale": "de",
+        "entryId": "back_001",
+        "before": "Haben Sie Nackenschmerzen?",
+        "after": "Haben Sie Schmerzen im Hals- oder Nackenbereich?",
+        "reasons": [
+          "Final AI semantic review; see review-de.json for rationale."
+        ]
+      },
+      {
+        "locale": "de",
+        "entryId": "trauma_006",
+        "before": "Haben Sie sich den Nacken gestoßen?",
+        "after": "Haben Sie sich den Hals oder Nacken gestoßen?",
+        "reasons": [
+          "Final AI semantic review; see review-de.json for rationale."
+        ]
+      },
+      {
+        "locale": "de",
+        "entryId": "trauma_015",
+        "before": "Hat ein schwerer Gegenstand einen Teil Ihres Körpers eingeklemmt?",
+        "after": "Hat ein schwerer Gegenstand einen Teil Ihres Körpers zusammengedrückt?",
+        "reasons": [
+          "Final AI semantic review; see review-de.json for rationale."
+        ]
+      }
+    ],
+    "issueDecisions": [
+      {
+        "file": "de_gemini_00-shared-01.json",
+        "issueIndex": 0,
+        "entryId": "patient:/responseTypes/body/regions/2/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/body/regions/2/label",
+          "type": "lexical_split",
+          "explanation": "English uses 'Neck' while Danish specifies 'Hals/nakke' because Germanic languages distinguish the anterior/lateral neck ('Hals') from the posterior neck ('Nacken'). Translated as 'Hals/Nacken' to cover both front and back body-map views unambiguously."
+        },
+        "source": {
+          "en": "Neck",
+          "da": "Hals/nakke"
+        },
+        "decision": "accept",
+        "reason": "The target denotes anatomical neck rather than internal throat; German Hals/Nacken explicitly covers front and back.",
+        "displayedText": "Hals/Nacken",
+        "residualUncertainty": null
+      },
+      {
+        "file": "de_gemini_00-shared-01.json",
+        "issueIndex": 1,
+        "entryId": "patient:/responseTypes/body/regions/5/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/body/regions/5/label",
+          "type": "source_discrepancy",
+          "explanation": "Minor specificity difference: English uses 'Lower back' while Danish uses 'Lænd' (lumbar region). Followed canonical English with plain patient-facing German 'Unterer Rücken'."
+        },
+        "source": {
+          "en": "Lower back",
+          "da": "Lænd"
+        },
+        "decision": "accept",
+        "reason": "The target retains the lower-back region without limiting it to a diagnosis or specific vertebra.",
+        "displayedText": "Unterer Rücken",
+        "residualUncertainty": null
+      },
+      {
+        "file": "de_gemini_00-shared-01.json",
+        "issueIndex": 2,
+        "entryId": "ui:system",
+        "originalIssue": {
+          "entryId": "ui:system",
+          "type": "source_discrepancy",
+          "explanation": "Minor wording difference: English uses 'System' while Danish uses 'Følg system' ('Follow system'). Followed canonical English with standard German UI label 'System'."
+        },
+        "source": {
+          "en": "System",
+          "da": "Følg system"
+        },
+        "decision": "accept",
+        "reason": "This remains the standard system appearance setting, corresponding to following the device appearance.",
+        "displayedText": "System",
+        "residualUncertainty": null
+      },
+      {
+        "file": "de_gemini_00-shared-02.json",
+        "issueIndex": 0,
+        "entryId": "ui:merge",
+        "originalIssue": {
+          "entryId": "ui:merge",
+          "type": "source_discrepancy",
+          "explanation": "Minor source difference: English uses 'Merge answers' while Danish uses 'Tilføj svar' ('Add answers'). Followed canonical English ('Antworten zusammenführen'), which also aligns with 'merged' in ui:importWarning."
+        },
+        "source": {
+          "en": "Merge answers",
+          "da": "Tilføj svar"
+        },
+        "decision": "accept",
+        "reason": "The target explicitly means combine/merge answers, following canonical EN rather than simply adding one answer.",
+        "displayedText": "Antworten zusammenführen",
+        "residualUncertainty": null
+      },
+      {
+        "file": "de_gemini_00-shared-02.json",
+        "issueIndex": 1,
+        "entryId": "ui:importWarning",
+        "originalIssue": {
+          "entryId": "ui:importWarning",
+          "type": "source_discrepancy",
+          "explanation": "Source terminology difference: English refers to 'event IDs' while Danish refers to 'svar-id'er' ('answer IDs', matching ui:conflict). Followed canonical English ('Ereignis-IDs')."
+        },
+        "source": {
+          "en": "Verify that these answers concern the same patient. Replace clears current answers. Conflicting event IDs cannot be merged.",
+          "da": "Kontrollér, at svarene vedrører samme patient. Erstatning rydder nuværende svar. Modstridende svar-id'er kan ikke flettes."
+        },
+        "decision": "accept",
+        "reason": "Same-patient verification, replacement clearing current answers and conflicting event-ID rejection are retained; event IDs follows canonical EN.",
+        "displayedText": "Prüfen Sie, ob diese Antworten dieselbe Patientin oder denselben Patienten betreffen. Ersetzen löscht die aktuellen Antworten. Widersprüchliche Ereignis-IDs können nicht zusammengeführt werden.",
+        "residualUncertainty": null
+      },
+      {
+        "file": "de_gemini_00-shared-02.json",
+        "issueIndex": 2,
+        "entryId": "ui:date",
+        "originalIssue": {
+          "entryId": "ui:date",
+          "type": "source_discrepancy",
+          "explanation": "Danish localized the year token to 'ÅÅÅÅ-MM-DD', whereas English uses 'YYYY-MM-DD'. Preserved canonical 'YYYY-MM-DD' verbatim per format-token rules."
+        },
+        "source": {
+          "en": "Date (YYYY-MM-DD)",
+          "da": "Dato (ÅÅÅÅ-MM-DD)"
+        },
+        "decision": "accept",
+        "reason": "Preserve YYYY-MM-DD literally; a localized year token would misdescribe accepted input.",
+        "displayedText": "Datum (YYYY-MM-DD)",
+        "residualUncertainty": null
+      },
+      {
+        "file": "de_gemini_00-shared-02.json",
+        "issueIndex": 3,
+        "entryId": "ui:datetime",
+        "originalIssue": {
+          "entryId": "ui:datetime",
+          "type": "source_discrepancy",
+          "explanation": "Danish localized the year token to 'ÅÅÅÅ-MM-DDTHH:mm', whereas English uses 'YYYY-MM-DDTHH:mm'. Preserved canonical 'YYYY-MM-DDTHH:mm' verbatim per format-token rules."
+        },
+        "source": {
+          "en": "Local date/time (YYYY-MM-DDTHH:mm)",
+          "da": "Lokal dato/tid (ÅÅÅÅ-MM-DDTHH:mm)"
+        },
+        "decision": "accept",
+        "reason": "Preserve YYYY-MM-DDTHH:mm literally, including T and minute casing; local date/time remains explicit.",
+        "displayedText": "Lokales Datum/Uhrzeit (YYYY-MM-DDTHH:mm)",
+        "residualUncertainty": null
+      },
+      {
+        "file": "de_gemini_00-shared-02.json",
+        "issueIndex": 4,
+        "entryId": "navigation:toxic",
+        "originalIssue": {
+          "entryId": "navigation:toxic",
+          "type": "source_discrepancy",
+          "explanation": "Scope difference between sources: English 'Substances' is broad (covering toxins, drugs, alcohol, chemicals), while Danish 'Rusmidler' specifically denotes intoxicants/recreational drugs and alcohol. Followed canonical English ('Substanzen')."
+        },
+        "source": {
+          "en": "Substances",
+          "da": "Rusmidler"
+        },
+        "decision": "accept",
+        "reason": "The target preserves broad Substances, including toxic chemicals; it does not restrict the category to intoxicants or addictive drugs.",
+        "displayedText": "Substanzen",
+        "residualUncertainty": null
+      },
+      {
+        "file": "de_gemini_00-shared-02.json",
+        "issueIndex": 5,
+        "entryId": "navigation:psych",
+        "originalIssue": {
+          "entryId": "navigation:psych",
+          "type": "source_discrepancy",
+          "explanation": "Minor framing difference: English uses 'Mental health' while Danish uses 'Psykisk tilstand' ('Mental state'). Followed canonical English ('Psychische Gesundheit')."
+        },
+        "source": {
+          "en": "Mental health",
+          "da": "Psykisk tilstand"
+        },
+        "decision": "accept",
+        "reason": "The target means mental health, following EN; it does not infer a current psychiatric state.",
+        "displayedText": "Psychische Gesundheit",
+        "residualUncertainty": null
+      },
+      {
+        "file": "de_gemini_00-shared-02.json",
+        "issueIndex": 6,
+        "entryId": "group:ABCDE.D",
+        "originalIssue": {
+          "entryId": "group:ABCDE.D",
+          "type": "source_discrepancy",
+          "explanation": "English uses standard ABCDE mnemonic 'Disability' while Danish uses 'Bevidsthed' ('Consciousness'). Literal German 'Behinderung' would be clinically misleading in ABCDE; translated using standard German ABCDE clinical heading 'Neurologischer Status'."
+        },
+        "source": {
+          "en": "D  Disability",
+          "da": "D  Bevidsthed"
+        },
+        "decision": "accept",
+        "reason": "Neurological status conveys ABCDE Disability in context; a literal permanent-disability term would misrepresent the grouping. No finding is asserted.",
+        "displayedText": "D  Neurologischer Status",
+        "residualUncertainty": null
+      },
+      {
+        "file": "de_gemini_00-shared-03.json",
+        "issueIndex": 0,
+        "entryId": "group:SAMPLER.L",
+        "originalIssue": {
+          "entryId": "group:SAMPLER.L",
+          "type": "disambiguation",
+          "explanation": "Translated 'Last intake' as 'Letzte orale Aufnahme' because bare German 'Aufnahme' is ambiguous with hospital admission ('Krankenhausaufnahme')."
+        },
+        "source": {
+          "en": "L  Last intake",
+          "da": "L  Sidste indtag"
+        },
+        "decision": "accept",
+        "reason": "This catalog L section groups last food/fluid intake; German oral-intake wording avoids confusion with hospital admission.",
+        "displayedText": "L  Letzte orale Aufnahme",
+        "residualUncertainty": null
+      },
+      {
+        "file": "de_gemini_00-shared-03.json",
+        "issueIndex": 1,
+        "entryId": "group:OTHER.exam_response",
+        "originalIssue": {
+          "entryId": "group:OTHER.exam_response",
+          "type": "disambiguation",
+          "explanation": "English 'Examination response' is slightly ambiguous between physiological response and patient answers; following the section context ('Literal question/answer log section heading; not an inferred finding') and Danish co-reference ('Svar ved undersøgelse'), translated as 'Antworten bei der Untersuchung'."
+        },
+        "source": {
+          "en": "Examination response",
+          "da": "Svar ved undersøgelse"
+        },
+        "decision": "accept",
+        "reason": "The target means recorded answers during examination, consistent with DA and the literal-log context rather than an inferred physiological finding.",
+        "displayedText": "Antworten bei der Untersuchung",
+        "residualUncertainty": null
+      },
+      {
+        "file": "de_gemini_01-clinical.json",
+        "issueIndex": 0,
+        "entryId": "intro_003",
+        "originalIssue": {
+          "entryId": "intro_003",
+          "type": "grammatical_gender",
+          "explanation": "German distinguishes grammatical gender for 'doctor' ('Ärztin' vs. 'Arzt'). Used 'Ich bin Ärztin/Arzt.' so the phrase remains accurate regardless of the clinician's gender."
+        },
+        "source": {
+          "en": "I am a doctor.",
+          "da": "Jeg er læge."
+        },
+        "decision": "accept",
+        "reason": "Paired doctor role nouns avoid inventing clinician gender while preserving the profession.",
+        "displayedText": "Ich bin Ärztin/Arzt.",
+        "residualUncertainty": null
+      },
+      {
+        "file": "de_gemini_01-clinical.json",
+        "issueIndex": 1,
+        "entryId": "intro_004",
+        "originalIssue": {
+          "entryId": "intro_004",
+          "type": "grammatical_gender",
+          "explanation": "German traditional titles for 'nurse' are gendered. Used the official gender-neutral term 'Pflegefachkraft' ('Ich bin Pflegefachkraft.')."
+        },
+        "source": {
+          "en": "I am a nurse.",
+          "da": "Jeg er sygeplejerske."
+        },
+        "decision": "accept",
+        "reason": "The nurse role remains accurate; paired Bosnian/Czech forms or German gender-neutral Pflegefachkraft avoid assuming clinician gender.",
+        "displayedText": "Ich bin Pflegefachkraft.",
+        "residualUncertainty": null
+      },
+      {
+        "file": "de_gemini_01-clinical.json",
+        "issueIndex": 2,
+        "entryId": "general_001",
+        "originalIssue": {
+          "entryId": "general_001",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English uses 'unwell' while Danish uses 'syg' ('sick/ill'). Followed canonical English ('Fühlen Sie sich unwohl?')."
+        },
+        "source": {
+          "en": "Do you feel unwell?",
+          "da": "Føler du dig syg?"
+        },
+        "decision": "accept",
+        "reason": "The target asks whether the patient feels unwell; it neither diagnoses illness nor reverses Yes/No polarity.",
+        "displayedText": "Fühlen Sie sich unwohl?",
+        "residualUncertainty": null
+      },
+      {
+        "file": "de_gemini_01-clinical.json",
+        "issueIndex": 3,
+        "entryId": "pain_023",
+        "originalIssue": {
+          "entryId": "pain_023",
+          "type": "source_discrepancy",
+          "explanation": "Source difference: English asks 'sharp or stabbing' while Danish asks only 'stikkende' ('stabbing'). Followed canonical English ('scharf oder stechend')."
+        },
+        "source": {
+          "en": "Does the pain feel sharp or stabbing?",
+          "da": "Føles smerten stikkende?"
+        },
+        "decision": "accept",
+        "reason": "Both sharp and stabbing are retained, with or, following broader canonical EN rather than dropping sharp to follow DA.",
+        "displayedText": "Fühlen sich die Schmerzen scharf oder stechend an?",
+        "residualUncertainty": null
+      },
+      {
+        "file": "de_gemini_02-clinical.json",
+        "issueIndex": 0,
+        "entryId": "head_019",
+        "originalIssue": {
+          "entryId": "head_019",
+          "type": "source_ambiguity",
+          "explanation": "English 'neck' is broader than Danish 'nakken' (specifically the back of the neck/nape). Translated as 'Nacken' in German to match the Danish co-reference and clinical context (category 'head', nuchal rigidity)."
+        },
+        "source": {
+          "en": "Does your neck feel stiff?",
+          "da": "Har du stivhed i nakken?"
+        },
+        "decision": "revise",
+        "reason": "Canonical English neck covers anterior/lateral and posterior neck; Nacken alone restricts this to the nape from the Danish co-reference.",
+        "displayedText": "Fühlt sich Ihr Hals- oder Nackenbereich steif an?",
+        "residualUncertainty": "EN general neck and DA posterior neck differ; German reviewed wording follows broader EN. Source harmonization remains pending."
+      },
+      {
+        "file": "de_gemini_02-clinical.json",
+        "issueIndex": 1,
+        "entryId": "heart_010",
+        "originalIssue": {
+          "entryId": "heart_010",
+          "type": "source_disagreement",
+          "explanation": "English asks 'Have you been diagnosed with heart failure?' whereas Danish asks 'Har du kendt hjertesvigt?' ('Do you have known heart failure?'). Translated following canonical English."
+        },
+        "source": {
+          "en": "Have you been diagnosed with heart failure?",
+          "da": "Har du kendt hjertesvigt?"
+        },
+        "decision": "accept",
+        "reason": "The target explicitly asks about an existing diagnosed condition, following canonical EN; it does not diagnose from symptoms or replace that with an inferred disease claim.",
+        "displayedText": "Wurde bei Ihnen eine Herzschwäche diagnostiziert?",
+        "residualUncertainty": null
+      },
+      {
+        "file": "de_gemini_02-clinical.json",
+        "issueIndex": 2,
+        "entryId": "heart_011",
+        "originalIssue": {
+          "entryId": "heart_011",
+          "type": "source_disagreement",
+          "explanation": "English asks 'Have you been diagnosed with a heart rhythm disorder?' whereas Danish asks 'Har du en kendt hjerterytmeforstyrrelse?' ('Do you have a known heart rhythm disorder?'). Translated following canonical English."
+        },
+        "source": {
+          "en": "Have you been diagnosed with a heart rhythm disorder?",
+          "da": "Har du en kendt hjerterytmeforstyrrelse?"
+        },
+        "decision": "accept",
+        "reason": "The target explicitly asks about an existing diagnosed condition, following canonical EN; it does not diagnose from symptoms or replace that with an inferred disease claim.",
+        "displayedText": "Wurde bei Ihnen eine Herzrhythmusstörung diagnostiziert?",
+        "residualUncertainty": null
+      },
+      {
+        "file": "de_gemini_02-clinical.json",
+        "issueIndex": 3,
+        "entryId": "heart_012",
+        "originalIssue": {
+          "entryId": "heart_012",
+          "type": "source_disagreement",
+          "explanation": "English asks 'Have you been diagnosed with high blood pressure?' whereas Danish asks 'Har du kendt forhøjet blodtryk?' ('Do you have known high blood pressure?'). Translated following canonical English."
+        },
+        "source": {
+          "en": "Have you been diagnosed with high blood pressure?",
+          "da": "Har du kendt forhøjet blodtryk?"
+        },
+        "decision": "accept",
+        "reason": "The target explicitly asks about an existing diagnosed condition, following canonical EN; it does not diagnose from symptoms or replace that with an inferred disease claim.",
+        "displayedText": "Wurde bei Ihnen Bluthochdruck diagnostiziert?",
+        "residualUncertainty": null
+      },
+      {
+        "file": "de_gemini_02-clinical.json",
+        "issueIndex": 4,
+        "entryId": "heart_015",
+        "originalIssue": {
+          "entryId": "heart_015",
+          "type": "source_disagreement",
+          "explanation": "Danish adds 'dig' ('to you'), which is not present in canonical English ('Has your implanted defibrillator delivered a shock?'). Translated following canonical English."
+        },
+        "source": {
+          "en": "Has your implanted defibrillator delivered a shock?",
+          "da": "Har din indopererede hjertestarter givet dig et stød?"
+        },
+        "decision": "accept",
+        "reason": "The implanted-defibrillator shock question adds neither a shock count nor presumed success.",
+        "displayedText": "Hat Ihr implantierter Defibrillator einen Schock abgegeben?",
+        "residualUncertainty": null
+      },
+      {
+        "file": "de_gemini_02-clinical.json",
+        "issueIndex": 5,
+        "entryId": "lungs_013",
+        "originalIssue": {
+          "entryId": "lungs_013",
+          "type": "source_disagreement",
+          "explanation": "English asks 'Have you been diagnosed with asthma?' whereas Danish asks 'Har du kendt astma?' ('Do you have known asthma?'). Translated following canonical English."
+        },
+        "source": {
+          "en": "Have you been diagnosed with asthma?",
+          "da": "Har du kendt astma?"
+        },
+        "decision": "accept",
+        "reason": "The target explicitly asks about an existing diagnosed condition, following canonical EN; it does not diagnose from symptoms or replace that with an inferred disease claim.",
+        "displayedText": "Wurde bei Ihnen Asthma diagnostiziert?",
+        "residualUncertainty": null
+      },
+      {
+        "file": "de_gemini_02-clinical.json",
+        "issueIndex": 6,
+        "entryId": "lungs_014",
+        "originalIssue": {
+          "entryId": "lungs_014",
+          "type": "source_disagreement",
+          "explanation": "English asks 'Have you been diagnosed with chronic obstructive pulmonary disease (COPD)?' whereas Danish asks 'Har du kendt KOL?' ('Do you have known COPD?'). Translated following canonical English."
+        },
+        "source": {
+          "en": "Have you been diagnosed with chronic obstructive pulmonary disease (COPD)?",
+          "da": "Har du kendt KOL?"
+        },
+        "decision": "accept",
+        "reason": "The full COPD name and normal target-language abbreviation follow EN; the question remains about an existing diagnosis.",
+        "displayedText": "Wurde bei Ihnen eine chronisch obstruktive Lungenerkrankung (COPD) diagnostiziert?",
+        "residualUncertainty": null
+      },
+      {
+        "file": "de_gemini_02-clinical.json",
+        "issueIndex": 7,
+        "entryId": "neuro_024",
+        "originalIssue": {
+          "entryId": "neuro_024",
+          "type": "source_disagreement",
+          "explanation": "English asks 'Have you been diagnosed with epilepsy?' whereas Danish asks 'Har du kendt epilepsi?' ('Do you have known epilepsy?'). Translated following canonical English."
+        },
+        "source": {
+          "en": "Have you been diagnosed with epilepsy?",
+          "da": "Har du kendt epilepsi?"
+        },
+        "decision": "accept",
+        "reason": "The target explicitly asks about an existing diagnosed condition, following canonical EN; it does not diagnose from symptoms or replace that with an inferred disease claim.",
+        "displayedText": "Wurde bei Ihnen Epilepsie diagnostiziert?",
+        "residualUncertainty": null
+      },
+      {
+        "file": "de_gemini_02-clinical.json",
+        "issueIndex": 8,
+        "entryId": "abdomen_004",
+        "originalIssue": {
+          "entryId": "abdomen_004",
+          "type": "source_disagreement",
+          "explanation": "English asks causally ('Does having a bowel movement reduce the abdominal pain?') whereas Danish asks temporally ('Bliver mavesmerten mindre efter afføring?' / 'after a bowel movement'). Translated following canonical English."
+        },
+        "source": {
+          "en": "Does having a bowel movement reduce the abdominal pain?",
+          "da": "Bliver mavesmerten mindre efter afføring?"
+        },
+        "decision": "accept",
+        "reason": "The question retains pain reduction caused by bowel movement, not just chronological occurrence afterward.",
+        "displayedText": "Werden die Bauchschmerzen durch Stuhlgang geringer?",
+        "residualUncertainty": null
+      },
+      {
+        "file": "de_gemini_02-clinical.json",
+        "issueIndex": 9,
+        "entryId": "abdomen_011",
+        "originalIssue": {
+          "entryId": "abdomen_011",
+          "type": "source_disagreement",
+          "explanation": "English uses present perfect ('Have you had diarrhoea?') whereas Danish uses present tense ('Har du diarré?'). Translated following canonical English."
+        },
+        "source": {
+          "en": "Have you had diarrhoea?",
+          "da": "Har du diarré?"
+        },
+        "decision": "accept",
+        "reason": "Have-had temporal scope is preserved instead of restricting the question to diarrhoea at this instant.",
+        "displayedText": "Hatten Sie Durchfall?",
+        "residualUncertainty": null
+      },
+      {
+        "file": "de_gemini_03-clinical.json",
+        "issueIndex": 0,
+        "entryId": "abdomen_023",
+        "originalIssue": {
+          "entryId": "abdomen_023",
+          "type": "terminology_ambiguity",
+          "explanation": "Plain German 'Bruch' alone is ambiguous with a bone fracture ('Knochenbruch'). Translated as 'Eingeweidebruch' to unambiguously convey abdominal/visceral hernia without adding parenthetical medical terms."
+        },
+        "source": {
+          "en": "Do you have a known hernia?",
+          "da": "Har du et kendt brok?"
+        },
+        "decision": "accept",
+        "reason": "Eingeweidebruch disambiguates abdominal hernia from a bone fracture in this abdominal category.",
+        "displayedText": "Haben Sie einen bekannten Eingeweidebruch?",
+        "residualUncertainty": null
+      },
+      {
+        "file": "de_gemini_03-clinical.json",
+        "issueIndex": 1,
+        "entryId": "urinary_003",
+        "originalIssue": {
+          "entryId": "urinary_003",
+          "type": "source_disagreement",
+          "explanation": "English asks 'Have you seen blood in your urine?' whereas Danish asks 'Har du blod i urinen?' ('Do you have blood in your urine?'). Translated following canonical English."
+        },
+        "source": {
+          "en": "Have you seen blood in your urine?",
+          "da": "Har du blod i urinen?"
+        },
+        "decision": "accept",
+        "reason": "The target asks whether blood has been seen in urine, not whether current haematuria is objectively present.",
+        "displayedText": "Haben Sie Blut in Ihrem Urin gesehen?",
+        "residualUncertainty": null
+      },
+      {
+        "file": "de_gemini_03-clinical.json",
+        "issueIndex": 2,
+        "entryId": "pregnancy_005",
+        "originalIssue": {
+          "entryId": "pregnancy_005",
+          "type": "source_disagreement",
+          "explanation": "English asks 'When is your expected due date?' whereas Danish asks 'Hvornår forventer du at føde?' ('When do you expect to give birth?'). Translated following canonical English."
+        },
+        "source": {
+          "en": "When is your expected due date?",
+          "da": "Hvornår forventer du at føde?"
+        },
+        "decision": "accept",
+        "reason": "The target asks for the expected due date, without calculating gestation or predicting delivery.",
+        "displayedText": "Wann ist Ihr voraussichtlicher Geburtstermin?",
+        "residualUncertainty": null
+      },
+      {
+        "file": "de_gemini_03-clinical.json",
+        "issueIndex": 3,
+        "entryId": "back_001",
+        "originalIssue": {
+          "entryId": "back_001",
+          "type": "source_ambiguity",
+          "explanation": "English 'neck' is broader than Danish 'nakken' (specifically the back of the neck/nape). Translated as 'Nackenschmerzen' to match the Danish co-reference and category 'back'."
+        },
+        "source": {
+          "en": "Do you have neck pain?",
+          "da": "Har du ondt i nakken?"
+        },
+        "decision": "revise",
+        "reason": "Preserve the full anatomical scope of canonical English neck instead of restricting pain to the posterior neck.",
+        "displayedText": "Haben Sie Schmerzen im Hals- oder Nackenbereich?",
+        "residualUncertainty": "EN general neck and DA posterior neck differ; German reviewed wording follows broader EN. Source harmonization remains pending."
+      },
+      {
+        "file": "de_gemini_03-clinical.json",
+        "issueIndex": 4,
+        "entryId": "back_007",
+        "originalIssue": {
+          "entryId": "back_007",
+          "type": "source_disagreement",
+          "explanation": "English asks about 'control of your bladder' whereas Danish asks about 'kontrollen over din vandladning' ('control of your urination'). Translated following canonical English."
+        },
+        "source": {
+          "en": "Have you recently lost control of your bladder?",
+          "da": "Har du for nylig mistet kontrollen over din vandladning?"
+        },
+        "decision": "accept",
+        "reason": "Recent loss of bladder/urination control is retained; this is not merely difficulty passing urine.",
+        "displayedText": "Haben Sie vor Kurzem die Kontrolle über Ihre Blase verloren?",
+        "residualUncertainty": null
+      },
+      {
+        "file": "de_gemini_03-clinical.json",
+        "issueIndex": 5,
+        "entryId": "back_009",
+        "originalIssue": {
+          "entryId": "back_009",
+          "type": "source_disagreement",
+          "explanation": "English specifies 'spinal surgery' whereas Danish says 'rygoperation' ('back surgery'). Translated following canonical English ('Operation an der Wirbelsäule')."
+        },
+        "source": {
+          "en": "Have you previously had spinal surgery?",
+          "da": "Har du tidligere haft en rygoperation?"
+        },
+        "decision": "accept",
+        "reason": "Spinal surgery is retained, rather than all superficial back operations.",
+        "displayedText": "Hatten Sie schon früher eine Operation an der Wirbelsäule?",
+        "residualUncertainty": null
+      },
+      {
+        "file": "de_gemini_03-clinical.json",
+        "issueIndex": 6,
+        "entryId": "skin_003",
+        "originalIssue": {
+          "entryId": "skin_003",
+          "type": "source_disagreement",
+          "explanation": "English uses singular 'swelling' whereas Danish uses plural 'hævelser'. Translated following canonical English."
+        },
+        "source": {
+          "en": "Have you developed swelling in your skin?",
+          "da": "Har du fået hævelser i huden?"
+        },
+        "decision": "accept",
+        "reason": "Skin swelling remains an onset question without an added cause, site or count.",
+        "displayedText": "Haben Sie eine Schwellung der Haut bekommen?",
+        "residualUncertainty": null
+      },
+      {
+        "file": "de_gemini_03-clinical.json",
+        "issueIndex": 7,
+        "entryId": "allergy_004",
+        "originalIssue": {
+          "entryId": "allergy_004",
+          "type": "source_disagreement",
+          "explanation": "English uses 'aspirin' whereas Danish uses the generic active ingredient 'acetylsalicylsyre'. In German, 'Aspirin' is a specific brand name rather than the generic drug name ('Acetylsalicylsäure'). Translated literally following canonical English ('Aspirin') and flagged for clinical review."
+        },
+        "source": {
+          "en": "Are you allergic to aspirin?",
+          "da": "Har du allergi over for acetylsalicylsyre?"
+        },
+        "decision": "accept",
+        "reason": "Aspirin is retained from canonical EN and is recognizable in the target language; it remains the same active-drug concept as DA acetylsalicylic acid, with regional brand recognition requiring qualified review.",
+        "displayedText": "Sind Sie gegen Aspirin allergisch?",
+        "residualUncertainty": null
+      },
+      {
+        "file": "de_gemini_04-clinical.json",
+        "issueIndex": 0,
+        "entryId": "medication_004",
+        "originalIssue": {
+          "entryId": "medication_004",
+          "type": "source_disagreement",
+          "explanation": "English asks about medication 'to reduce blood clotting', whereas Danish uses the colloquial term 'blodfortyndende medicin' ('blood-thinning medicine'). Translated following canonical English."
+        },
+        "source": {
+          "en": "Do you take medication to reduce blood clotting?",
+          "da": "Tager du blodfortyndende medicin?"
+        },
+        "decision": "accept",
+        "reason": "Medication reducing blood clotting remains the concept; no particular drug, dose or recommendation is added.",
+        "displayedText": "Nehmen Sie Medikamente, die die Blutgerinnung hemmen?",
+        "residualUncertainty": null
+      },
+      {
+        "file": "de_gemini_04-clinical.json",
+        "issueIndex": 1,
+        "entryId": "medication_011",
+        "originalIssue": {
+          "entryId": "medication_011",
+          "type": "source_disagreement",
+          "explanation": "English specifies two states ('sleepy or sedated') whereas Danish uses a single term ('sløvende'). Translated following canonical English."
+        },
+        "source": {
+          "en": "Do you take medication that makes you sleepy or sedated?",
+          "da": "Tager du medicin, der virker sløvende?"
+        },
+        "decision": "accept",
+        "reason": "Drowsiness and sedating effect remain represented as medication history; the wording does not infer current sedation.",
+        "displayedText": "Nehmen Sie Medikamente, die Sie schläfrig oder benommen machen?",
+        "residualUncertainty": null
+      },
+      {
+        "file": "de_gemini_04-clinical.json",
+        "issueIndex": 2,
+        "entryId": "medication_014",
+        "originalIssue": {
+          "entryId": "medication_014",
+          "type": "source_disagreement",
+          "explanation": "English uses 'missed' (neutral as to whether intentional or accidental), whereas Danish uses 'glemt at tage' ('forgotten to take'). Translated neutrally following canonical English ('ausgelassen')."
+        },
+        "source": {
+          "en": "Have you missed any of your usual medication?",
+          "da": "Har du glemt at tage noget af din sædvanlige medicin?"
+        },
+        "decision": "accept",
+        "reason": "Neutral missed-medication wording includes intentional and accidental omission, not just forgetting.",
+        "displayedText": "Haben Sie etwas von Ihren üblichen Medikamenten ausgelassen?",
+        "residualUncertainty": null
+      },
+      {
+        "file": "de_gemini_04-clinical.json",
+        "issueIndex": 3,
+        "entryId": "medication_016",
+        "originalIssue": {
+          "entryId": "medication_016",
+          "type": "source_disagreement",
+          "explanation": "English asks 'Has the dose of any of your medication recently changed?' whereas Danish asks 'Er din medicindosis blevet ændret for nylig?' ('Has your medication dose recently changed?'). Translated following canonical English."
+        },
+        "source": {
+          "en": "Has the dose of any of your medication recently changed?",
+          "da": "Er din medicindosis blevet ændret for nylig?"
+        },
+        "decision": "accept",
+        "reason": "A recent dose change in any medicine remains the question; no particular medicine is inferred.",
+        "displayedText": "Wurde die Dosis eines Ihrer Medikamente vor Kurzem geändert?",
+        "residualUncertainty": null
+      },
+      {
+        "file": "de_gemini_04-clinical.json",
+        "issueIndex": 4,
+        "entryId": "history_005",
+        "originalIssue": {
+          "entryId": "history_005",
+          "type": "source_disagreement",
+          "explanation": "English asks 'Have you been diagnosed with kidney disease?' whereas Danish asks 'Har du kendt nyresygdom?' ('Do you have known kidney disease?'). Translated following canonical English."
+        },
+        "source": {
+          "en": "Have you been diagnosed with kidney disease?",
+          "da": "Har du kendt nyresygdom?"
+        },
+        "decision": "accept",
+        "reason": "The target explicitly asks about an existing diagnosed condition, following canonical EN; it does not diagnose from symptoms or replace that with an inferred disease claim.",
+        "displayedText": "Wurde bei Ihnen eine Nierenerkrankung diagnostiziert?",
+        "residualUncertainty": null
+      },
+      {
+        "file": "de_gemini_04-clinical.json",
+        "issueIndex": 5,
+        "entryId": "history_008",
+        "originalIssue": {
+          "entryId": "history_008",
+          "type": "source_disagreement",
+          "explanation": "English asks 'Have you been diagnosed with liver disease?' whereas Danish asks 'Har du kendt leversygdom?' ('Do you have known liver disease?'). Translated following canonical English."
+        },
+        "source": {
+          "en": "Have you been diagnosed with liver disease?",
+          "da": "Har du kendt leversygdom?"
+        },
+        "decision": "accept",
+        "reason": "The target explicitly asks about an existing diagnosed condition, following canonical EN; it does not diagnose from symptoms or replace that with an inferred disease claim.",
+        "displayedText": "Wurde bei Ihnen eine Lebererkrankung diagnostiziert?",
+        "residualUncertainty": null
+      },
+      {
+        "file": "de_gemini_04-clinical.json",
+        "issueIndex": 6,
+        "entryId": "history_009",
+        "originalIssue": {
+          "entryId": "history_009",
+          "type": "source_disagreement",
+          "explanation": "English asks 'Have you been diagnosed with a bleeding disorder?' whereas Danish asks 'Har du en kendt blødningssygdom?' ('Do you have a known bleeding disorder?'). Translated following canonical English."
+        },
+        "source": {
+          "en": "Have you been diagnosed with a bleeding disorder?",
+          "da": "Har du en kendt blødningssygdom?"
+        },
+        "decision": "accept",
+        "reason": "The target asks about a diagnosed bleeding disorder, without asserting current bleeding or naming a specific condition.",
+        "displayedText": "Wurde bei Ihnen eine Blutungsstörung diagnostiziert?",
+        "residualUncertainty": null
+      },
+      {
+        "file": "de_gemini_04-clinical.json",
+        "issueIndex": 7,
+        "entryId": "history_016",
+        "originalIssue": {
+          "entryId": "history_016",
+          "type": "source_disagreement",
+          "explanation": "English asks 'Have you been diagnosed with a mental health condition?' whereas Danish asks 'Har du en kendt psykisk lidelse?' ('Do you have a known mental illness?'). Translated following canonical English."
+        },
+        "source": {
+          "en": "Have you been diagnosed with a mental health condition?",
+          "da": "Har du en kendt psykisk lidelse?"
+        },
+        "decision": "accept",
+        "reason": "The target explicitly asks about an existing diagnosed condition, following canonical EN; it does not diagnose from symptoms or replace that with an inferred disease claim.",
+        "displayedText": "Wurde bei Ihnen eine psychische Erkrankung diagnostiziert?",
+        "residualUncertainty": null
+      },
+      {
+        "file": "de_gemini_04-clinical.json",
+        "issueIndex": 8,
+        "entryId": "history_017",
+        "originalIssue": {
+          "entryId": "history_017",
+          "type": "source_disagreement",
+          "explanation": "English asks 'Have you been diagnosed with a neurological condition?' whereas Danish asks 'Har du en kendt neurologisk sygdom?' ('Do you have a known neurological disease?'). Translated following canonical English."
+        },
+        "source": {
+          "en": "Have you been diagnosed with a neurological condition?",
+          "da": "Har du en kendt neurologisk sygdom?"
+        },
+        "decision": "accept",
+        "reason": "The target explicitly asks about an existing diagnosed condition, following canonical EN; it does not diagnose from symptoms or replace that with an inferred disease claim.",
+        "displayedText": "Wurde bei Ihnen eine neurologische Erkrankung diagnostiziert?",
+        "residualUncertainty": null
+      },
+      {
+        "file": "de_gemini_04-clinical.json",
+        "issueIndex": 9,
+        "entryId": "trauma_006",
+        "originalIssue": {
+          "entryId": "trauma_006",
+          "type": "source_ambiguity",
+          "explanation": "English 'neck' is broader than Danish 'nakken' (specifically the back of the neck/nape). Translated as 'Nacken' to match the Danish co-reference."
+        },
+        "source": {
+          "en": "Did you hit your neck?",
+          "da": "Slog du nakken?"
+        },
+        "decision": "revise",
+        "reason": "Preserve general neck impact. Nacken alone excludes anterior/lateral neck impact permitted by canonical English.",
+        "displayedText": "Haben Sie sich den Hals oder Nacken gestoßen?",
+        "residualUncertainty": "EN general neck and DA posterior neck differ; German reviewed wording follows broader EN. Source harmonization remains pending."
+      },
+      {
+        "file": "de_gemini_05-clinical.json",
+        "issueIndex": 0,
+        "entryId": "trauma_010",
+        "originalIssue": {
+          "entryId": "trauma_010",
+          "type": "source_disagreement",
+          "explanation": "English specifies 'when the crash occurred' whereas Danish uses the broader 'da ulykken skete' ('when the accident happened'). Translated as 'Unfall' to cover both single-vehicle and multi-vehicle crashes naturally in plain German."
+        },
+        "source": {
+          "en": "Were you inside a vehicle when the crash occurred?",
+          "da": "Sad du i et køretøj, da ulykken skete?"
+        },
+        "decision": "accept",
+        "reason": "Being inside a vehicle at the crash remains explicit. German Unfall naturally covers single-vehicle crashes as well as collisions.",
+        "displayedText": "Waren Sie in einem Fahrzeug, als der Unfall passiert ist?",
+        "residualUncertainty": null
+      },
+      {
+        "file": "de_gemini_05-clinical.json",
+        "issueIndex": 1,
+        "entryId": "toxic_005",
+        "originalIssue": {
+          "entryId": "toxic_005",
+          "type": "source_disagreement",
+          "explanation": "English specifies 'recreational drugs' whereas Danish uses the broader 'rusmidler' ('intoxicants'). Translated as 'Rauschmittel' (neutral clinical German term)."
+        },
+        "source": {
+          "en": "Have you used recreational drugs today?",
+          "da": "Har du brugt rusmidler i dag?"
+        },
+        "decision": "accept",
+        "reason": "Today recreational psychoactive-drug use is retained; no dose, route or diagnosis is added. Alcohol remains a separate source question.",
+        "displayedText": "Haben Sie heute Rauschmittel konsumiert?",
+        "residualUncertainty": null
+      },
+      {
+        "file": "de_gemini_05-clinical.json",
+        "issueIndex": 2,
+        "entryId": "toxic_007",
+        "originalIssue": {
+          "entryId": "toxic_007",
+          "type": "source_disagreement",
+          "explanation": "English specifies 'swallowed' whereas Danish uses the broader 'indtaget' ('ingested/taken'). Translated following canonical English ('geschluckt')."
+        },
+        "source": {
+          "en": "Have you swallowed a substance that may be poisonous?",
+          "da": "Har du indtaget et stof, der kan være giftigt?"
+        },
+        "decision": "accept",
+        "reason": "Swallowing remains explicit instead of expanding to inhalation, injection or any exposure route.",
+        "displayedText": "Haben Sie eine Substanz geschluckt, die giftig sein könnte?",
+        "residualUncertainty": null
+      },
+      {
+        "file": "de_gemini_05-clinical.json",
+        "issueIndex": 3,
+        "entryId": "psych_016",
+        "originalIssue": {
+          "entryId": "psych_016",
+          "type": "source_disagreement",
+          "explanation": "English asks 'Are you currently receiving care from a mental health professional?' whereas Danish asks 'Er du i kontakt med en psykiatrisk behandler?' ('Are you in contact with a psychiatric practitioner?'). Translated following canonical English."
+        },
+        "source": {
+          "en": "Are you currently receiving care from a mental health professional?",
+          "da": "Er du i kontakt med en psykiatrisk behandler?"
+        },
+        "decision": "accept",
+        "reason": "Current care from a mental-health professional follows EN, without turning professional contact into a psychiatric diagnosis.",
+        "displayedText": "Werden Sie derzeit von einer Fachkraft für psychische Gesundheit betreut?",
+        "residualUncertainty": null
+      },
+      {
+        "file": "de_gemini_05-clinical.json",
+        "issueIndex": 4,
+        "entryId": "pediatric_014",
+        "originalIssue": {
+          "entryId": "pediatric_014",
+          "type": "source_disagreement",
+          "explanation": "English uses singular 'a seizure' whereas Danish uses plural 'kramper'. Translated following canonical English singular ('einen Krampfanfall')."
+        },
+        "source": {
+          "en": "Has the child had a seizure?",
+          "da": "Har barnet haft kramper?"
+        },
+        "decision": "accept",
+        "reason": "The selected wording denotes a convulsive episode instead of ordinary isolated cramps. EN seizure versus DA convulsions remains an internal source-scope issue.",
+        "displayedText": "Hatte das Kind einen Krampfanfall?",
+        "residualUncertainty": "EN seizure includes non-convulsive events; DA uses convulsive terms. Definite target wording is chosen consistently with DA/context, but source-scope harmonization and qualified review remain necessary."
+      },
+      {
+        "file": "de_gemini_05-clinical.json",
+        "issueIndex": 5,
+        "entryId": "pediatric_025",
+        "originalIssue": {
+          "entryId": "pediatric_025",
+          "type": "source_disagreement",
+          "explanation": "English asks 'Does the child take medication regularly?' whereas Danish asks 'Får barnet fast medicin?' ('Does the child receive medication regularly?'). Translated following canonical English ('Nimmt')."
+        },
+        "source": {
+          "en": "Does the child take medication regularly?",
+          "da": "Får barnet fast medicin?"
+        },
+        "decision": "accept",
+        "reason": "Regular medication use by the child is retained, without assuming an administrator or dose.",
+        "displayedText": "Nimmt das Kind regelmäßig Medikamente?",
+        "residualUncertainty": null
+      },
+      {
+        "file": "de_gemini_06-clinical.json",
+        "issueIndex": 0,
+        "entryId": "treatment_014_food",
+        "originalIssue": {
+          "entryId": "treatment_014_food",
+          "type": "source_disagreement",
+          "explanation": "English specifies 'until we have agreed that you may' whereas Danish uses the shorter 'indtil vi har aftalt det' ('until we have agreed on it'). Translated following canonical English."
+        },
+        "source": {
+          "en": "Wait before eating until we have agreed that you may.",
+          "da": "Vent med at spise, indtil vi har aftalt det."
+        },
+        "decision": "accept",
+        "reason": "Waiting before eating until agreement that it is permitted remains the instruction; consent, understanding or compliance is not recorded.",
+        "displayedText": "Warten Sie mit dem Essen, bis wir vereinbart haben, dass Sie essen dürfen.",
+        "residualUncertainty": null
+      },
+      {
+        "file": "de_gemini_06-clinical.json",
+        "issueIndex": 1,
+        "entryId": "treatment_014_drink",
+        "originalIssue": {
+          "entryId": "treatment_014_drink",
+          "type": "source_disagreement",
+          "explanation": "English specifies 'until we have agreed that you may' whereas Danish uses the shorter 'indtil vi har aftalt det' ('until we have agreed on it'). Translated following canonical English."
+        },
+        "source": {
+          "en": "Wait before drinking until we have agreed that you may.",
+          "da": "Vent med at drikke, indtil vi har aftalt det."
+        },
+        "decision": "accept",
+        "reason": "Waiting before drinking until agreement that it is permitted remains the instruction; consent, understanding or compliance is not recorded.",
+        "displayedText": "Warten Sie mit dem Trinken, bis wir vereinbart haben, dass Sie trinken dürfen.",
+        "residualUncertainty": null
+      },
+      {
+        "file": "de_gemini_06-clinical.json",
+        "issueIndex": 2,
+        "entryId": "treatment_019",
+        "originalIssue": {
+          "entryId": "treatment_019",
+          "type": "source_disagreement",
+          "explanation": "English asks 'Have you developed new symptoms after the treatment?' whereas Danish asks in present tense 'Har du nye symptomer efter behandlingen?' ('Do you have new symptoms after the treatment?'). Translated following canonical English."
+        },
+        "source": {
+          "en": "Have you developed new symptoms after the treatment?",
+          "da": "Har du nye symptomer efter behandlingen?"
+        },
+        "decision": "accept",
+        "reason": "New symptoms developing after treatment is retained, without asserting a side effect or that symptoms remain present now.",
+        "displayedText": "Haben Sie nach der Behandlung neue Symptome bekommen?",
+        "residualUncertainty": null
+      },
+      {
+        "file": "de_gemini_06-clinical.json",
+        "issueIndex": 3,
+        "entryId": "transport_016",
+        "originalIssue": {
+          "entryId": "transport_016",
+          "type": "source_disagreement",
+          "explanation": "English asks 'what happens next' whereas Danish asks 'hvad der sker nu' ('what happens now'). Translated following canonical English ('was als Nächstes passiert')."
+        },
+        "source": {
+          "en": "Would you like us to explain what happens next?",
+          "da": "Vil du gerne have, at vi forklarer, hvad der sker nu?"
+        },
+        "decision": "accept",
+        "reason": "The target offers explanation of what happens next, preserving future sequence instead of substituting what happens now.",
+        "displayedText": "Möchten Sie, dass wir Ihnen erklären, was als Nächstes passiert?",
+        "residualUncertainty": null
+      }
+    ],
+    "residualUncertainty": [
+      "No qualified native-speaker review, independent back-translation or clinical validation was performed. Full reading does not establish error-free translations.",
+      "Generator/model metadata is preserved as supplied, not independently verified.",
+      "EN/DA seizure-versus-convulsion terminology and general-neck-versus-nape differences require source harmonization; chosen display text contains no uncertainty annotations.",
+      "Anatomical/regional terminology, gender-inclusive forms and patient comprehension still require qualified review.",
+      "Hashes identify the original candidate upload snapshot. No source/version/release metadata was rewritten."
+    ],
+    "displayDecisionDate": "2026-11-30",
+    "displayDecision": "Use reviewed wording without inline uncertainty markers; internal limitations retained."
+  },
+  "additionalCopy": {
+    "provider": "OpenAI",
+    "humanReviewed": false,
+    "clinicalValidation": false,
+    "date": "2026-11-28",
+    "keys": [
+      "aboutPurpose",
+      "aboutTranslations",
+      "noResults",
+      "introLanguage",
+      "introExplanation"
+    ]
+  },
+  "previousDraft": {
+    "version": "1.0.0-draft",
+    "locale": "de",
+    "status": "ai_generated",
+    "scope": "development_only_not_for_patient_use",
+    "date": "2026-11-26",
+    "vendor": "OpenAI",
+    "model": "GPT-6 (Codex; exact serving model revision unavailable)",
+    "promptVersion": "openmedtalk-de-development-v1",
+    "sourceVersion": "0.2.0-draft",
+    "sourceHash": "19438fbaedc1b64005046613c87317e5e1afbabb19777ea02242fcf99b81ca2e",
+    "sourceLocales": [
+      "en",
+      "da"
+    ],
+    "patientItemCount": 579,
+    "independentSecondTranslation": false,
+    "backTranslation": false,
+    "humanReviewed": false,
+    "clinicalValidation": false,
+    "method": "Single AI-authored German draft from repository English source and Danish co-reference; formal Sie. Self-check only, not independent review. Includes patient questions/instructions, response labels, UI, navigation, groups.",
+    "remainingReview": [
+      "Independent linguistic and clinical review of every question and answer bundle",
+      "Patient comprehension and device layout testing",
+      "Source ambiguities remain subject to source review; no clinical release approval"
+    ]
+  }
 }

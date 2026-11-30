@@ -39,6 +39,16 @@ export function validateCatalog(data: Catalog): void {
       throw Error('Invalid log mapping');
     if (new Set(item.summaryTargets).size !== item.summaryTargets.length)
       throw Error('Duplicate mapping');
+    if (
+      item.allowedUnits &&
+      (!item.allowedUnits.length ||
+        new Set(item.allowedUnits).size !== item.allowedUnits.length ||
+        item.allowedUnits.some(
+          (unit) =>
+            !data.responseTypes[item.responseType]?.units?.some((option) => option.id === unit),
+        ))
+    )
+      throw Error('Invalid item units');
   }
   if (data.commonNonanswers.map((o) => o.id).join(',') !== 'unknown,not_understood')
     throw Error('Invalid nonanswers');

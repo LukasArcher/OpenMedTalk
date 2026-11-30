@@ -1,0 +1,789 @@
+{
+  "version": "1.0.0-draft",
+  "locale": "lv",
+  "status": "ai_generated",
+  "sourceHash": "b78a5847631a11e09b4651ea5300d7541b89a65fce37a964e22419c6756b3467",
+  "translatedSourceHash": "19438fbaedc1b64005046613c87317e5e1afbabb19777ea02242fcf99b81ca2e",
+  "humanReviewed": false,
+  "clinicalValidation": false,
+  "batches": [
+    {
+      "batchId": "00-shared-01",
+      "candidateSha256": "65c5c50a38a7b34730cffc2959f686ebd46ac6c0180c355cefbb26bbf188d6de",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Latvian (Latviešu), Latin script (ltr), clear polite patient-facing register (formal \"Jūs\" address where applicable; concise standard UI infinitives/labels)",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "patient:/responseTypes/body/regions/2/label",
+          "type": "source_specificity_difference",
+          "explanation": "English uses the general term \"Neck\", whereas Danish specifies both front and back (\"Hals/nakke\"). Translated as \"Kakls\", which covers the neck generally in Latvian."
+        },
+        {
+          "entryId": "ui:system",
+          "type": "source_phrasing_difference",
+          "explanation": "English uses the noun label \"System\", whereas Danish uses the phrase \"Følg system\" (\"Follow system\"). Translated concisely as \"Sistēmas\" to align with canonical English and match \"Gaišs\" / \"Tumšs\" in the appearance selector."
+        }
+      ]
+    },
+    {
+      "batchId": "00-shared-02",
+      "candidateSha256": "37f46fd50b038247d0f6acb2c055094378b92759ee269373752523400c98b9b1",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Latvian (Latviešu), Latin script (ltr), clear polite patient-facing register (formal \"Jūs\" address where applicable; concise standard UI infinitives/labels)",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "ui:merge",
+          "type": "source_phrasing_difference",
+          "explanation": "English uses \"Merge answers\", whereas Danish uses \"Tilføj svar\" (\"Add answers\"). Translated according to canonical English as \"Apvienot atbildes\"."
+        },
+        {
+          "entryId": "ui:importWarning",
+          "type": "source_specificity_difference",
+          "explanation": "English specifies \"Conflicting event IDs\", whereas Danish specifies \"Modstridende svar-id'er\" (\"Conflicting answer IDs\"). Translated according to canonical English as \"notikumu ID\"."
+        },
+        {
+          "entryId": "ui:transferError",
+          "type": "source_phrasing_difference",
+          "explanation": "English ends with \"a different transfer\", whereas Danish uses \"et andet forløb\" (\"a different session\"). Translated according to canonical English as \"citu pārsūtījumu\"."
+        },
+        {
+          "entryId": "navigation:urinary",
+          "type": "source_specificity_difference",
+          "explanation": "English uses \"Urinary symptoms\", whereas Danish uses \"Urinveje\" (\"Urinary tract\"). Translated according to canonical English as \"Urīnceļu simptomi\"."
+        },
+        {
+          "entryId": "navigation:toxic",
+          "type": "source_specificity_difference",
+          "explanation": "English uses the broader term \"Substances\", whereas Danish specifies \"Rusmidler\" (\"Intoxicants\"). Translated according to canonical English as \"Vielas\"."
+        },
+        {
+          "entryId": "group:ABCDE.D",
+          "type": "source_specificity_difference",
+          "explanation": "English uses \"D  Disability\", whereas Danish uses \"D  Bevidsthed\" (\"Consciousness\"). Translated according to canonical English ABCDE terminology as \"D  Neiroloģiskais stāvoklis\"."
+        }
+      ]
+    },
+    {
+      "batchId": "00-shared-03",
+      "candidateSha256": "15cbcea2574ea0d2d371188f418ed593f92e517c7f4feabd871c43f9a1e5a052",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Latvian (Latviešu), Latin script (ltr), clear polite patient-facing register (formal \"Jūs\" address where applicable; concise standard UI infinitives/labels)",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "group:OPQRST.S",
+          "type": "source_phrasing_difference",
+          "explanation": "English uses \"S  Severity\", whereas Danish uses \"S  Intensitet\" (\"Intensity\"). Translated according to canonical English as \"S  Smagums\"."
+        },
+        {
+          "entryId": "group:OTHER.care_preferences",
+          "type": "source_specificity_difference",
+          "explanation": "English uses \"Care preferences\", whereas Danish uses \"Ønsker til behandling\" (\"Treatment preferences\"). Translated according to canonical English as \"Vēlmes attiecībā uz aprūpi\"."
+        },
+        {
+          "entryId": "group:OTHER.exam_response",
+          "type": "ambiguity",
+          "explanation": "English \"Examination response\" is slightly ambiguous between physical response and question/answer response; Danish \"Svar ved undersøgelse\" (\"Answers during examination\") and the log-heading context indicate question/answer responses. Translated as \"Atbildes izmeklēšanas laikā\"."
+        }
+      ]
+    },
+    {
+      "batchId": "01-clinical",
+      "candidateSha256": "d5ff3179dea9c29bd64c330d87fb668680279e7f6162767594a888562d434780",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Latvian (Latviešu), Latin script (ltr), clear polite patient-facing register (formal \"Jūs\" address where applicable; concise standard UI infinitives/labels)",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "intro_003",
+          "type": "grammatical_gender_default",
+          "explanation": "Latvian profession nouns are grammatically gendered (\"ārsts\" masc. / \"ārste\" fem.); used the standard generic masculine form \"ārsts\" since the speaker's gender is unspecified."
+        },
+        {
+          "entryId": "intro_004",
+          "type": "grammatical_gender_default",
+          "explanation": "Latvian profession nouns are grammatically gendered (\"medmāsa\" fem. / \"medbrālis\" masc.); used the standard conventional form \"medmāsa\" since the speaker's gender is unspecified."
+        },
+        {
+          "entryId": "general_001",
+          "type": "source_specificity_difference",
+          "explanation": "English uses \"feel unwell\", whereas Danish uses \"Føler du dig syg?\" (\"feel sick/ill\"). Translated according to canonical English as \"Vai Jūs jūtaties slikti?\"."
+        },
+        {
+          "entryId": "pain_023",
+          "type": "source_specificity_difference",
+          "explanation": "English specifies \"sharp or stabbing\", whereas Danish uses only \"stikkende\" (\"stabbing\"). Translated according to canonical English as \"asas vai durošas\"."
+        }
+      ]
+    },
+    {
+      "batchId": "02-clinical",
+      "candidateSha256": "ebdcb6c4f80f062fb56af8518615061342890ed7988b79623ed4cf38d1c9129d",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Latvian (Latviešu), Latin script (ltr), clear polite patient-facing register (formal \"Jūs\" address where applicable; concise standard UI infinitives/labels)",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "heart_009",
+          "type": "source_phrasing_difference",
+          "explanation": "English uses \"heart attack\", whereas Danish uses \"en blodprop i hjertet\" (\"a blood clot in the heart\"). Translated according to canonical English as \"sirdslēkme\"."
+        },
+        {
+          "entryId": "heart_010",
+          "type": "source_phrasing_difference",
+          "explanation": "English asks \"Have you been diagnosed with...\", whereas Danish asks \"Har du kendt...\" (\"Do you have known...\"). Translated according to canonical English (\"diagnosticēta\"); same EN/DA pattern occurs in heart_011, heart_012, lungs_013, lungs_014, and neuro_024."
+        }
+      ]
+    },
+    {
+      "batchId": "03-clinical",
+      "candidateSha256": "6c790682504ee6b5b8e3c08615f330b0d2caf979619be519a6157391bbd7d43b",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Latvian (Latviešu), Latin script (ltr), clear polite patient-facing register (formal \"Jūs\" address where applicable; concise standard UI infinitives/labels)",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "pregnancy_005",
+          "type": "source_phrasing_difference",
+          "explanation": "English asks \"When is your expected due date?\", whereas Danish asks \"Hvornår forventer du at føde?\" (\"When do you expect to give birth?\"). Translated according to canonical English as \"Kad ir Jūsu paredzamais dzemdību datums?\"."
+        },
+        {
+          "entryId": "back_001",
+          "type": "source_specificity_difference",
+          "explanation": "English uses \"neck pain\", whereas Danish uses \"ondt i nakken\" (\"back of the neck\"). Translated according to canonical English as \"Vai Jums ir sāpes kaklā?\"."
+        },
+        {
+          "entryId": "allergy_004",
+          "type": "source_terminology_difference",
+          "explanation": "English uses the common/brand name \"aspirin\", whereas Danish uses the generic substance name \"acetylsalicylsyre\". Preserved canonical English name as \"aspirīnu\"."
+        }
+      ]
+    },
+    {
+      "batchId": "04-clinical",
+      "candidateSha256": "f4e05b9c2077e280152639228d2a153b98be5cb2346043032dd732217cf788f6",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Latvian (Latviešu), Latin script (ltr), clear polite patient-facing register (formal \"Jūs\" address where applicable; concise standard UI infinitives/labels)",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "medication_004",
+          "type": "source_phrasing_difference",
+          "explanation": "English specifies \"to reduce blood clotting\", whereas Danish uses \"blodfortyndende\" (\"blood-thinning\"). Translated according to canonical English as \"asins recēšanas mazināšanai\"."
+        },
+        {
+          "entryId": "history_005",
+          "type": "source_phrasing_difference",
+          "explanation": "English asks \"Have you been diagnosed with...\", whereas Danish asks \"Har du kendt...\" (\"Do you have known...\"). Translated according to canonical English (\"diagnosticēta\"); same pattern in history_008, history_009, history_016, and history_017."
+        },
+        {
+          "entryId": "trauma_006",
+          "type": "source_specificity_difference",
+          "explanation": "English uses \"neck\", whereas Danish uses \"nakken\" (\"back of the neck\"). Translated according to canonical English as \"kaklu\"."
+        }
+      ]
+    },
+    {
+      "batchId": "05-clinical",
+      "candidateSha256": "7843518ca647f259b27c9437651550a750c292d4804fd92ac82551bb7ea67143",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Latvian (Latviešu), Latin script (ltr), clear polite patient-facing register (formal \"Jūs\" address where applicable; concise standard UI infinitives/labels)",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "toxic_005",
+          "type": "source_specificity_difference",
+          "explanation": "English uses \"recreational drugs\", whereas Danish uses \"rusmidler\" (\"intoxicants\"). Translated as \"apreibinošas vielas\", which is clear and non-judgmental in Latvian."
+        },
+        {
+          "entryId": "toxic_007",
+          "type": "source_specificity_difference",
+          "explanation": "English specifies \"swallowed\", whereas Danish uses the broader verb \"indtaget\" (\"consumed/ingested\"). Translated according to canonical English as \"norijāt\"."
+        },
+        {
+          "entryId": "pediatric_014",
+          "type": "source_number_difference",
+          "explanation": "English uses singular \"a seizure\", whereas Danish uses plural \"kramper\". Translated according to canonical English as \"krampju lēkme\"."
+        }
+      ]
+    },
+    {
+      "batchId": "06-clinical",
+      "candidateSha256": "8fbc3fc1f8a4bb6193473ccbfdd121ae567b577e87a973a96d098d22ec6e9a38",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Latvian (Latviešu), Latin script (ltr), clear polite patient-facing register (formal \"Jūs\" address where applicable; concise standard UI infinitives/labels)",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "transport_016",
+          "type": "source_phrasing_difference",
+          "explanation": "English asks \"what happens next\", whereas Danish asks \"hvad der sker nu\" (\"what happens now\"). Translated according to canonical English as \"kas notiks tālāk\"."
+        }
+      ]
+    }
+  ],
+  "aiReview": {
+    "reviewer": {
+      "provider": "OpenAI",
+      "humanReviewed": false,
+      "clinicalValidation": false
+    },
+    "scope": "Complete AI semantic entry and issue review; source/candidate provenance preserved. Independent human/clinical validation incomplete.",
+    "corrections": [
+      {
+        "locale": "lv",
+        "entryId": "neuro_020",
+        "before": "Vai Jums šodien ir bijusi krampju lēkme?",
+        "after": "Vai Jums šodien ir bijusi epileptiska lēkme?",
+        "reasons": [
+          "Final AI semantic review; see review-lv.json for rationale."
+        ]
+      },
+      {
+        "locale": "lv",
+        "entryId": "back_001",
+        "before": "Vai Jums ir sāpes kaklā?",
+        "after": "Vai Jums ir sāpes kakla apvidū?",
+        "reasons": [
+          "Final AI semantic review; see review-lv.json for rationale."
+        ]
+      },
+      {
+        "locale": "lv",
+        "entryId": "medication_011",
+        "before": "Vai Jūs lietojat medikamentus, kas Jums rada miegainību vai nomāktību?",
+        "after": "Vai Jūs lietojat medikamentus, kas izraisa miegainību vai sedāciju?",
+        "reasons": [
+          "Final AI semantic review; see review-lv.json for rationale."
+        ]
+      },
+      {
+        "locale": "lv",
+        "entryId": "pediatric_014",
+        "before": "Vai bērnam ir bijusi krampju lēkme?",
+        "after": "Vai bērnam ir bijusi epileptiska lēkme?",
+        "reasons": [
+          "Final AI semantic review; see review-lv.json for rationale."
+        ]
+      },
+      {
+        "locale": "lv",
+        "entryId": "exam_026",
+        "before": "Pakustiniet pirkstus, ja varat.",
+        "after": "Pakustiniet roku pirkstus, ja varat.",
+        "reasons": [
+          "Final AI semantic review; see review-lv.json for rationale."
+        ]
+      }
+    ],
+    "issueDecisions": [
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 0,
+        "entryId": "patient:/responseTypes/body/regions/2/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/body/regions/2/label",
+          "type": "source_specificity_difference",
+          "explanation": "English uses the general term \"Neck\", whereas Danish specifies both front and back (\"Hals/nakke\"). Translated as \"Kakls\", which covers the neck generally in Latvian."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "Kakls",
+        "literalDisplay": "Kakls",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 1,
+        "entryId": "ui:system",
+        "originalIssue": {
+          "entryId": "ui:system",
+          "type": "source_phrasing_difference",
+          "explanation": "English uses the noun label \"System\", whereas Danish uses the phrase \"Følg system\" (\"Follow system\"). Translated concisely as \"Sistēmas\" to align with canonical English and match \"Gaišs\" / \"Tumšs\" in the appearance selector."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "Sistēmas",
+        "literalDisplay": "Sistēmas",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 0,
+        "entryId": "ui:merge",
+        "originalIssue": {
+          "entryId": "ui:merge",
+          "type": "source_phrasing_difference",
+          "explanation": "English uses \"Merge answers\", whereas Danish uses \"Tilføj svar\" (\"Add answers\"). Translated according to canonical English as \"Apvienot atbildes\"."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "Apvienot atbildes",
+        "literalDisplay": "Apvienot atbildes",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 1,
+        "entryId": "ui:importWarning",
+        "originalIssue": {
+          "entryId": "ui:importWarning",
+          "type": "source_specificity_difference",
+          "explanation": "English specifies \"Conflicting event IDs\", whereas Danish specifies \"Modstridende svar-id'er\" (\"Conflicting answer IDs\"). Translated according to canonical English as \"notikumu ID\"."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "Pārbaudiet, vai šīs atbildes attiecas uz to pašu pacientu. Aizstāšana notīra pašreizējās atbildes. Pretrunīgus notikumu ID nevar apvienot.",
+        "literalDisplay": "Pārbaudiet, vai šīs atbildes attiecas uz to pašu pacientu. Aizstāšana notīra pašreizējās atbildes. Pretrunīgus notikumu ID nevar apvienot.",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 2,
+        "entryId": "ui:transferError",
+        "originalIssue": {
+          "entryId": "ui:transferError",
+          "type": "source_phrasing_difference",
+          "explanation": "English ends with \"a different transfer\", whereas Danish uses \"et andet forløb\" (\"a different session\"). Translated according to canonical English as \"citu pārsūtījumu\"."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "Pārsūtīšana noraidīta. Pārbaudiet versiju, daļas un vērtības; atiestatiet, lai skenētu citu pārsūtījumu.",
+        "literalDisplay": "Pārsūtīšana noraidīta. Pārbaudiet versiju, daļas un vērtības; atiestatiet, lai skenētu citu pārsūtījumu.",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 3,
+        "entryId": "navigation:urinary",
+        "originalIssue": {
+          "entryId": "navigation:urinary",
+          "type": "source_specificity_difference",
+          "explanation": "English uses \"Urinary symptoms\", whereas Danish uses \"Urinveje\" (\"Urinary tract\"). Translated according to canonical English as \"Urīnceļu simptomi\"."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "Urīnceļu simptomi",
+        "literalDisplay": "Urīnceļu simptomi",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 4,
+        "entryId": "navigation:toxic",
+        "originalIssue": {
+          "entryId": "navigation:toxic",
+          "type": "source_specificity_difference",
+          "explanation": "English uses the broader term \"Substances\", whereas Danish specifies \"Rusmidler\" (\"Intoxicants\"). Translated according to canonical English as \"Vielas\"."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "Vielas",
+        "literalDisplay": "Vielas",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 5,
+        "entryId": "group:ABCDE.D",
+        "originalIssue": {
+          "entryId": "group:ABCDE.D",
+          "type": "source_specificity_difference",
+          "explanation": "English uses \"D  Disability\", whereas Danish uses \"D  Bevidsthed\" (\"Consciousness\"). Translated according to canonical English ABCDE terminology as \"D  Neiroloģiskais stāvoklis\"."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "D  Neiroloģiskais stāvoklis",
+        "literalDisplay": "D  Neiroloģiskais stāvoklis",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 0,
+        "entryId": "group:OPQRST.S",
+        "originalIssue": {
+          "entryId": "group:OPQRST.S",
+          "type": "source_phrasing_difference",
+          "explanation": "English uses \"S  Severity\", whereas Danish uses \"S  Intensitet\" (\"Intensity\"). Translated according to canonical English as \"S  Smagums\"."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "S  Smagums",
+        "literalDisplay": "S  Smagums",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 1,
+        "entryId": "group:OTHER.care_preferences",
+        "originalIssue": {
+          "entryId": "group:OTHER.care_preferences",
+          "type": "source_specificity_difference",
+          "explanation": "English uses \"Care preferences\", whereas Danish uses \"Ønsker til behandling\" (\"Treatment preferences\"). Translated according to canonical English as \"Vēlmes attiecībā uz aprūpi\"."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "Vēlmes attiecībā uz aprūpi",
+        "literalDisplay": "Vēlmes attiecībā uz aprūpi",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 2,
+        "entryId": "group:OTHER.exam_response",
+        "originalIssue": {
+          "entryId": "group:OTHER.exam_response",
+          "type": "ambiguity",
+          "explanation": "English \"Examination response\" is slightly ambiguous between physical response and question/answer response; Danish \"Svar ved undersøgelse\" (\"Answers during examination\") and the log-heading context indicate question/answer responses. Translated as \"Atbildes izmeklēšanas laikā\"."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: the reported grammatical or linguistic adaptation is acceptable for this context; no uncertainty is added to the patient text.",
+        "reason": "Retain the concrete wording: the reported grammatical or linguistic adaptation is acceptable for this context; no uncertainty is added to the patient text.",
+        "finalDisplayedText": "Atbildes izmeklēšanas laikā",
+        "literalDisplay": "Atbildes izmeklēšanas laikā",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 0,
+        "entryId": "intro_003",
+        "originalIssue": {
+          "entryId": "intro_003",
+          "type": "grammatical_gender_default",
+          "explanation": "Latvian profession nouns are grammatically gendered (\"ārsts\" masc. / \"ārste\" fem.); used the standard generic masculine form \"ārsts\" since the speaker's gender is unspecified."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: the reported grammatical or linguistic adaptation is acceptable for this context; no uncertainty is added to the patient text.",
+        "reason": "Retain the concrete wording: the reported grammatical or linguistic adaptation is acceptable for this context; no uncertainty is added to the patient text.",
+        "finalDisplayedText": "Es esmu ārsts.",
+        "literalDisplay": "Es esmu ārsts.",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 1,
+        "entryId": "intro_004",
+        "originalIssue": {
+          "entryId": "intro_004",
+          "type": "grammatical_gender_default",
+          "explanation": "Latvian profession nouns are grammatically gendered (\"medmāsa\" fem. / \"medbrālis\" masc.); used the standard conventional form \"medmāsa\" since the speaker's gender is unspecified."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: the reported grammatical or linguistic adaptation is acceptable for this context; no uncertainty is added to the patient text.",
+        "reason": "Retain the concrete wording: the reported grammatical or linguistic adaptation is acceptable for this context; no uncertainty is added to the patient text.",
+        "finalDisplayedText": "Es esmu medmāsa.",
+        "literalDisplay": "Es esmu medmāsa.",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 2,
+        "entryId": "general_001",
+        "originalIssue": {
+          "entryId": "general_001",
+          "type": "source_specificity_difference",
+          "explanation": "English uses \"feel unwell\", whereas Danish uses \"Føler du dig syg?\" (\"feel sick/ill\"). Translated according to canonical English as \"Vai Jūs jūtaties slikti?\"."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "Vai Jūs jūtaties slikti?",
+        "literalDisplay": "Vai Jūs jūtaties slikti?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 3,
+        "entryId": "pain_023",
+        "originalIssue": {
+          "entryId": "pain_023",
+          "type": "source_specificity_difference",
+          "explanation": "English specifies \"sharp or stabbing\", whereas Danish uses only \"stikkende\" (\"stabbing\"). Translated according to canonical English as \"asas vai durošas\"."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "Vai sāpes šķiet asas vai durošas?",
+        "literalDisplay": "Vai sāpes šķiet asas vai durošas?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 0,
+        "entryId": "heart_009",
+        "originalIssue": {
+          "entryId": "heart_009",
+          "type": "source_phrasing_difference",
+          "explanation": "English uses \"heart attack\", whereas Danish uses \"en blodprop i hjertet\" (\"a blood clot in the heart\"). Translated according to canonical English as \"sirdslēkme\"."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "Vai Jums iepriekš ir bijusi sirdslēkme?",
+        "literalDisplay": "Vai Jums iepriekš ir bijusi sirdslēkme?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 1,
+        "entryId": "heart_010",
+        "originalIssue": {
+          "entryId": "heart_010",
+          "type": "source_phrasing_difference",
+          "explanation": "English asks \"Have you been diagnosed with...\", whereas Danish asks \"Har du kendt...\" (\"Do you have known...\"). Translated according to canonical English (\"diagnosticēta\"); same EN/DA pattern occurs in heart_011, heart_012, lungs_013, lungs_014, and neuro_024."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "Vai Jums ir diagnosticēta sirds mazspēja?",
+        "literalDisplay": "Vai Jums ir diagnosticēta sirds mazspēja?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 0,
+        "entryId": "pregnancy_005",
+        "originalIssue": {
+          "entryId": "pregnancy_005",
+          "type": "source_phrasing_difference",
+          "explanation": "English asks \"When is your expected due date?\", whereas Danish asks \"Hvornår forventer du at føde?\" (\"When do you expect to give birth?\"). Translated according to canonical English as \"Kad ir Jūsu paredzamais dzemdību datums?\"."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "Kad ir Jūsu paredzamais dzemdību datums?",
+        "literalDisplay": "Kad ir Jūsu paredzamais dzemdību datums?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 1,
+        "entryId": "back_001",
+        "originalIssue": {
+          "entryId": "back_001",
+          "type": "source_specificity_difference",
+          "explanation": "English uses \"neck pain\", whereas Danish uses \"ondt i nakken\" (\"back of the neck\"). Translated according to canonical English as \"Vai Jums ir sāpes kaklā?\"."
+        },
+        "decision": "correct",
+        "rationale": "Identify the anatomical neck area rather than the everyday sore-throat reading of sāpes kaklā.",
+        "reason": "Identify the anatomical neck area rather than the everyday sore-throat reading of sāpes kaklā.",
+        "finalDisplayedText": "Vai Jums ir sāpes kakla apvidū?",
+        "literalDisplay": "Vai Jums ir sāpes kakla apvidū?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 2,
+        "entryId": "allergy_004",
+        "originalIssue": {
+          "entryId": "allergy_004",
+          "type": "source_terminology_difference",
+          "explanation": "English uses the common/brand name \"aspirin\", whereas Danish uses the generic substance name \"acetylsalicylsyre\". Preserved canonical English name as \"aspirīnu\"."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "Vai Jums ir alerģija pret aspirīnu?",
+        "literalDisplay": "Vai Jums ir alerģija pret aspirīnu?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 0,
+        "entryId": "medication_004",
+        "originalIssue": {
+          "entryId": "medication_004",
+          "type": "source_phrasing_difference",
+          "explanation": "English specifies \"to reduce blood clotting\", whereas Danish uses \"blodfortyndende\" (\"blood-thinning\"). Translated according to canonical English as \"asins recēšanas mazināšanai\"."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "Vai Jūs lietojat medikamentus asins recēšanas mazināšanai?",
+        "literalDisplay": "Vai Jūs lietojat medikamentus asins recēšanas mazināšanai?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 1,
+        "entryId": "history_005",
+        "originalIssue": {
+          "entryId": "history_005",
+          "type": "source_phrasing_difference",
+          "explanation": "English asks \"Have you been diagnosed with...\", whereas Danish asks \"Har du kendt...\" (\"Do you have known...\"). Translated according to canonical English (\"diagnosticēta\"); same pattern in history_008, history_009, history_016, and history_017."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "Vai Jums ir diagnosticēta nieru slimība?",
+        "literalDisplay": "Vai Jums ir diagnosticēta nieru slimība?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 2,
+        "entryId": "trauma_006",
+        "originalIssue": {
+          "entryId": "trauma_006",
+          "type": "source_specificity_difference",
+          "explanation": "English uses \"neck\", whereas Danish uses \"nakken\" (\"back of the neck\"). Translated according to canonical English as \"kaklu\"."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "Vai Jūs sasitāt kaklu?",
+        "literalDisplay": "Vai Jūs sasitāt kaklu?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 0,
+        "entryId": "toxic_005",
+        "originalIssue": {
+          "entryId": "toxic_005",
+          "type": "source_specificity_difference",
+          "explanation": "English uses \"recreational drugs\", whereas Danish uses \"rusmidler\" (\"intoxicants\"). Translated as \"apreibinošas vielas\", which is clear and non-judgmental in Latvian."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "Vai Jūs šodien lietojāt apreibinošas vielas?",
+        "literalDisplay": "Vai Jūs šodien lietojāt apreibinošas vielas?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 1,
+        "entryId": "toxic_007",
+        "originalIssue": {
+          "entryId": "toxic_007",
+          "type": "source_specificity_difference",
+          "explanation": "English specifies \"swallowed\", whereas Danish uses the broader verb \"indtaget\" (\"consumed/ingested\"). Translated according to canonical English as \"norijāt\"."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "Vai Jūs norijāt vielu, kas varētu būt indīga?",
+        "literalDisplay": "Vai Jūs norijāt vielu, kas varētu būt indīga?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 2,
+        "entryId": "pediatric_014",
+        "originalIssue": {
+          "entryId": "pediatric_014",
+          "type": "source_number_difference",
+          "explanation": "English uses singular \"a seizure\", whereas Danish uses plural \"kramper\". Translated according to canonical English as \"krampju lēkme\"."
+        },
+        "decision": "correct",
+        "rationale": "Use the broad seizure term rather than restricting canonical EN to convulsions.",
+        "reason": "Use the broad seizure term rather than restricting canonical EN to convulsions.",
+        "finalDisplayedText": "Vai bērnam ir bijusi epileptiska lēkme?",
+        "literalDisplay": "Vai bērnam ir bijusi epileptiska lēkme?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 0,
+        "entryId": "transport_016",
+        "originalIssue": {
+          "entryId": "transport_016",
+          "type": "source_phrasing_difference",
+          "explanation": "English asks \"what happens next\", whereas Danish asks \"hvad der sker nu\" (\"what happens now\"). Translated according to canonical English as \"kas notiks tālāk\"."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "Vai Jūs vēlaties, lai mēs paskaidrojam, kas notiks tālāk?",
+        "literalDisplay": "Vai Jūs vēlaties, lai mēs paskaidrojam, kas notiks tālāk?",
+        "residualNote": "Independent native-language review remains required."
+      }
+    ],
+    "residualUncertainty": [
+      "AI-only review; independent native-language and clinical validation remain incomplete. Seizure terms identify the event and do not assert an epilepsy diagnosis."
+    ],
+    "displayDecisionDate": "2026-11-30",
+    "displayDecision": "Use reviewed wording without inline uncertainty markers; internal limitations retained."
+  },
+  "additionalCopy": {
+    "provider": "OpenAI",
+    "humanReviewed": false,
+    "clinicalValidation": false,
+    "date": "2026-11-28",
+    "keys": [
+      "aboutPurpose",
+      "aboutTranslations",
+      "noResults",
+      "introLanguage",
+      "introExplanation",
+      "introLanguageName"
+    ]
+  }
+}

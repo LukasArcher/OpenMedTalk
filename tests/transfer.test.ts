@@ -34,9 +34,24 @@ it('rejects corrupted, oversized, incomplete, incompatible and mixed transfers',
   expect(() =>
     encodeTransfer({
       ...session,
-      events: [{ ...session.events[0]!, patientLocale: 'ar' as 'en' }],
+      events: [{ ...session.events[0]!, patientLocale: 'kl' as 'en' }],
     }),
   ).toThrow();
+});
+it('round-trips an integrated Arabic patient event without changing its locale or answer', () => {
+  const arabic = {
+    ...session,
+    events: [
+      createEvent(
+        'synthetic-arabic',
+        'thorax_001',
+        'ar',
+        { kind: 'choice', code: 'no' },
+        '2026-01-01T10:00:00.000Z',
+      ),
+    ],
+  };
+  expect(decodeTransfer(encodeTransfer(arabic))).toEqual(arabic);
 });
 it('rejects a different translation snapshot even with a valid transfer checksum', () => {
   const frames = encodeTransfer(session).map((frame) => JSON.parse(frame) as { data: string });

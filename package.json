@@ -13,6 +13,7 @@
     "validate:release": "tsx scripts/validate-release.ts",
     "data:ui": "tsx scripts/sync-ui.ts && tsx scripts/hash-patient-bundle.ts",
     "data:patient-hash": "tsx scripts/hash-patient-bundle.ts",
+    "data:import-candidates": "tsx scripts/import-translation-candidates.ts",
     "data:source-drafts": "tsx scripts/sync-patient-drafts.ts"
   },
   "devDependencies": {

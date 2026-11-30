@@ -185,6 +185,8 @@ export default function Transfer() {
             onChangeText={setManual}
             multiline
             maxLength={1400}
+            style={{ writingDirection: 'ltr', textAlign: 'left' }}
+            autoCorrect={false}
             autoCapitalize="none"
           />
           <Button

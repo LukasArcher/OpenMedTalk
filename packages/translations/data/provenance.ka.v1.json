@@ -1,0 +1,527 @@
+{
+  "version": "1.0.0-draft",
+  "locale": "ka",
+  "status": "ai_generated",
+  "sourceHash": "b78a5847631a11e09b4651ea5300d7541b89a65fce37a964e22419c6756b3467",
+  "translatedSourceHash": "19438fbaedc1b64005046613c87317e5e1afbabb19777ea02242fcf99b81ca2e",
+  "humanReviewed": false,
+  "clinicalValidation": false,
+  "batches": [
+    {
+      "batchId": "00-shared-01",
+      "candidateSha256": "0da66407a991f651aca77456e91140e68654e57b32b48ec85efc8d0afea85c0e",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Georgian (ქართული), Mkhedruli script, polite/formal register (თქვენ), using plain patient-facing anatomical terms and standard neutral Georgian UI labels.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "ui:system",
+          "type": "source_discrepancy",
+          "explanation": "Minor source phrasing difference: English uses 'System' whereas Danish uses 'Følg system' ('Follow system'). Translated canonically from English as 'სისტემური' (standard Georgian UI label for system theme)."
+        }
+      ]
+    },
+    {
+      "batchId": "00-shared-02",
+      "candidateSha256": "48cec1d77d65fdfc7050fd654f601a1523c6d0b0029f4230773ebd6823ea3ff4",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Georgian (ქართული), Mkhedruli script, polite/formal register (თქვენ), using plain patient-facing anatomical terms and standard neutral Georgian UI labels.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "ui:merge",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: English is 'Merge answers' while Danish is 'Tilføj svar' ('Add answers'). Translated canonically from English as 'პასუხების გაერთიანება' to stay consistent with 'merged' in ui:importWarning."
+        },
+        {
+          "entryId": "ui:importWarning",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: English states 'Conflicting event IDs' whereas Danish states 'Modstridende svar-id'er' ('Conflicting answer IDs'). Translated canonically from English ('მოვლენის ID-ები')."
+        },
+        {
+          "entryId": "ui:transferError",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: English says 'scan a different transfer' whereas Danish says 'scanne et andet forløb' ('scan a different session'). Translated canonically from English ('სხვა გადაცემის სკანირებისთვის')."
+        },
+        {
+          "entryId": "navigation:toxic",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English uses the neutral term 'Substances' whereas Danish uses 'Rusmidler' ('Intoxicants/drugs'). Translated canonically from English as 'ნივთიერებები'."
+        },
+        {
+          "entryId": "group:ABCDE.D",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy and clinical terminology note: English uses 'D  Disability' (ABCDE neurological assessment) while Danish uses 'D  Bevidsthed' ('Consciousness'). Translated as 'D  ნევროლოგიური სტატუსი' to avoid literal 'disability' ('შეზღუდული შესაძლებლობა') which would be clinically misleading in Georgian."
+        }
+      ]
+    },
+    {
+      "batchId": "00-shared-03",
+      "candidateSha256": "73507ef64cd626ce0b5761a994575ebfe2fdecd22a8bb167e07c576424009cd1",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Georgian (ქართული), Mkhedruli script, polite/formal register (თქვენ), using plain patient-facing anatomical terms and standard neutral Georgian UI labels.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "group:OPQRST.S",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: English uses 'Severity' while Danish uses 'Intensitet' ('Intensity'). Translated canonically from English as 'S  სიმძიმე'."
+        },
+        {
+          "entryId": "group:OTHER.care_preferences",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English uses 'Care preferences' whereas Danish uses 'Ønsker til behandling' ('Wishes for treatment'). Translated canonically from English as 'მოვლის სურვილები'."
+        }
+      ]
+    },
+    {
+      "batchId": "01-clinical",
+      "candidateSha256": "fe05ab6fd31b9175c09dd95d5be6169db24458c26b40853f5ed48488a1e1a423",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Georgian (ქართული), Mkhedruli script, polite/formal register (თქვენ), using plain patient-facing anatomical terms and standard neutral Georgian UI labels.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "general_001",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English uses 'Do you feel unwell?' while Danish uses 'Føler du dig syg?' ('Do you feel sick?'). Translated canonically from English as 'თავს ცუდად გრძნობთ?'."
+        },
+        {
+          "entryId": "pain_023",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English asks 'Does the pain feel sharp or stabbing?' (two descriptors) while Danish asks only 'Føles smerten stikkende?' ('stabbing'). Translated canonically from English to preserve both descriptors ('მჭრელი ან მჩხვლეტია')."
+        }
+      ]
+    },
+    {
+      "batchId": "02-clinical",
+      "candidateSha256": "6400ad1d8ba1f0b220f0a7b0f005fcfa23894b4cc068533b26501b99c014985e",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Georgian (ქართული), Mkhedruli script, polite/formal register (თქვენ), using plain patient-facing anatomical terms and standard neutral Georgian UI labels.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "lungs_014",
+          "type": "source_discrepancy",
+          "explanation": "Minor source form difference: English spells out 'chronic obstructive pulmonary disease (COPD)' while Danish uses only the acronym 'KOL'. Translated canonically from English as 'ფილტვების ქრონიკული ობსტრუქციული დაავადების (ფქოდ)'."
+        }
+      ]
+    },
+    {
+      "batchId": "03-clinical",
+      "candidateSha256": "7464fc3e99fa64f9b906c3767a7bd43e26bc361f3021b39cb2003ec9f16f149c",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Georgian (ქართული), Mkhedruli script, polite/formal register (თქვენ), using plain patient-facing anatomical terms and standard neutral Georgian UI labels.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "urinary_003",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English asks 'Have you seen blood in your urine?' while Danish asks 'Har du blod i urinen?' ('Do you have blood in your urine?'). Translated canonically from English ('შარდში სისხლი შეგიმჩნევიათ?')."
+        },
+        {
+          "entryId": "allergy_004",
+          "type": "source_discrepancy",
+          "explanation": "Minor source lexical difference: English uses the common/brand-derived name 'aspirin' while Danish uses the generic name 'acetylsalicylsyre'. Translated canonically from English as 'ასპირინზე', which is universally recognized in Georgian."
+        }
+      ]
+    },
+    {
+      "batchId": "04-clinical",
+      "candidateSha256": "4947176a170c3a74cb45111c6925e60bca6f55d422f1da12aa61de389fd37df6",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Georgian (ქართული), Mkhedruli script, polite/formal register (თქვენ), using plain patient-facing anatomical terms and standard neutral Georgian UI labels.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "medication_014",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English uses 'missed' while Danish uses 'glemt' ('forgotten'). Translated canonically from English as 'გამოტოვეთ' ('missed'), without assuming why a dose was skipped."
+        },
+        {
+          "entryId": "intake_008",
+          "type": "source_ambiguity",
+          "explanation": "Source ambiguity: 'fasting' in English/Danish can refer either to medical/pre-procedural abstaining from food/drink or to religious fasting (which in Georgia often means abstaining only from animal products while still eating). Translated neutrally as 'საკვების მიღებისგან თავს იკავებდით?' ('Were you abstaining from food?')."
+        }
+      ]
+    },
+    {
+      "batchId": "05-clinical",
+      "candidateSha256": "3ec6c397ad3f9df564558889b76aba2dada31c16b5fc81a396b843306148ce60",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Georgian (ქართული), Mkhedruli script, polite/formal register (თქვენ), using plain patient-facing anatomical terms and standard neutral Georgian UI labels.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "toxic_005",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English uses 'recreational drugs' whereas Danish uses 'rusmidler' ('intoxicants', which can include alcohol/other substances). Translated canonically from English as 'ნარკოტიკული საშუალებები'."
+        }
+      ]
+    },
+    {
+      "batchId": "06-clinical",
+      "candidateSha256": "a50d4d49066bbc7ce6da36debc6f44cbb743b11daa394a3a534a333526f2603c",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Georgian (ქართული), Mkhedruli script, polite/formal register (თქვენ), using plain patient-facing anatomical terms and standard neutral Georgian UI labels.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": []
+    }
+  ],
+  "aiReview": {
+    "reviewer": {
+      "provider": "OpenAI",
+      "humanReviewed": false,
+      "clinicalValidation": false
+    },
+    "scope": "Complete AI semantic entry and issue review; source/candidate provenance preserved. Independent human/clinical validation incomplete.",
+    "corrections": [
+      {
+        "locale": "ka",
+        "entryId": "lungs_002",
+        "before": "სუნთქვის უკმარისობა უეცრად დაიწყო?",
+        "after": "ქოშინი უეცრად დაიწყო?",
+        "reasons": [
+          "Final AI semantic review; see review-ka.json for rationale."
+        ]
+      },
+      {
+        "locale": "ka",
+        "entryId": "lungs_003",
+        "before": "როდის დაიწყო სუნთქვის უკმარისობა?",
+        "after": "როდის დაიწყო ქოშინი?",
+        "reasons": [
+          "Final AI semantic review; see review-ka.json for rationale."
+        ]
+      },
+      {
+        "locale": "ka",
+        "entryId": "lungs_004",
+        "before": "მოსვენებულ მდგომარეობაშიც გაქვთ სუნთქვის უკმარისობა?",
+        "after": "მოსვენებულ მდგომარეობაშიც გაქვთ ქოშინი?",
+        "reasons": [
+          "Final AI semantic review; see review-ka.json for rationale."
+        ]
+      },
+      {
+        "locale": "ka",
+        "entryId": "lungs_005",
+        "before": "ფიზიკური აქტივობისას სუნთქვის უკმარისობა გემატებათ?",
+        "after": "ფიზიკური აქტივობისას ქოშინი გემატებათ?",
+        "reasons": [
+          "Final AI semantic review; see review-ka.json for rationale."
+        ]
+      },
+      {
+        "locale": "ka",
+        "entryId": "lungs_012",
+        "before": "ჩვეულებრივზე მეტად გაქვთ სუნთქვის უკმარისობა?",
+        "after": "ჩვეულებრივზე მეტად გაქვთ ქოშინი?",
+        "reasons": [
+          "Final AI semantic review; see review-ka.json for rationale."
+        ]
+      },
+      {
+        "locale": "ka",
+        "entryId": "trauma_017",
+        "before": "ცეცხლსასროლი იარაღით დაიჭერით?",
+        "after": "ცეცხლსასროლი იარაღით დაგჭრეს?",
+        "reasons": [
+          "Final AI semantic review; see review-ka.json for rationale."
+        ]
+      },
+      {
+        "locale": "ka",
+        "entryId": "psych_005_voices",
+        "before": "გესმით ხმები, რომლებიც სხვებს არ ესმით?",
+        "after": "გესმით ადამიანების ხმები, რომლებიც სხვებს არ ესმით?",
+        "reasons": [
+          "Final AI semantic review; see review-ka.json for rationale."
+        ]
+      }
+    ],
+    "issueDecisions": [
+      {
+        "entryId": "ui:system",
+        "batchId": "00-shared-01",
+        "originalIssue": {
+          "entryId": "ui:system",
+          "type": "source_discrepancy",
+          "explanation": "Minor source phrasing difference: English uses 'System' whereas Danish uses 'Følg system' ('Follow system'). Translated canonically from English as 'სისტემური' (standard Georgian UI label for system theme)."
+        },
+        "finalDisplayedText": "სისტემური",
+        "decision": "retain",
+        "rationale": "Reviewed source nuance and selected wording against canonical English. The displayed Georgian preserves the intended scope; the Danish wording difference does not require changing this entry.",
+        "residualUncertainty": "AI-only assessment; independent native linguistic/clinical validation remains incomplete."
+      },
+      {
+        "entryId": "ui:merge",
+        "batchId": "00-shared-02",
+        "originalIssue": {
+          "entryId": "ui:merge",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: English is 'Merge answers' while Danish is 'Tilføj svar' ('Add answers'). Translated canonically from English as 'პასუხების გაერთიანება' to stay consistent with 'merged' in ui:importWarning."
+        },
+        "finalDisplayedText": "პასუხების გაერთიანება",
+        "decision": "retain",
+        "rationale": "Reviewed source nuance and selected wording against canonical English. The displayed Georgian preserves the intended scope; the Danish wording difference does not require changing this entry.",
+        "residualUncertainty": "AI-only assessment; independent native linguistic/clinical validation remains incomplete."
+      },
+      {
+        "entryId": "ui:importWarning",
+        "batchId": "00-shared-02",
+        "originalIssue": {
+          "entryId": "ui:importWarning",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: English states 'Conflicting event IDs' whereas Danish states 'Modstridende svar-id'er' ('Conflicting answer IDs'). Translated canonically from English ('მოვლენის ID-ები')."
+        },
+        "finalDisplayedText": "შეამოწმეთ, რომ ეს პასუხები იმავე პაციენტს ეხება. ჩანაცვლება ასუფთავებს მიმდინარე პასუხებს. კონფლიქტური მოვლენის ID-ების გაერთიანება შეუძლებელია.",
+        "decision": "retain",
+        "rationale": "Reviewed source nuance and selected wording against canonical English. The displayed Georgian preserves the intended scope; the Danish wording difference does not require changing this entry.",
+        "residualUncertainty": "AI-only assessment; independent native linguistic/clinical validation remains incomplete."
+      },
+      {
+        "entryId": "ui:transferError",
+        "batchId": "00-shared-02",
+        "originalIssue": {
+          "entryId": "ui:transferError",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: English says 'scan a different transfer' whereas Danish says 'scanne et andet forløb' ('scan a different session'). Translated canonically from English ('სხვა გადაცემის სკანირებისთვის')."
+        },
+        "finalDisplayedText": "გადაცემა უარყოფილია. შეამოწმეთ ვერსია, ნაწილები და მნიშვნელობები; გაანულეთ სხვა გადაცემის სკანირებისთვის.",
+        "decision": "retain",
+        "rationale": "Reviewed source nuance and selected wording against canonical English. The displayed Georgian preserves the intended scope; the Danish wording difference does not require changing this entry.",
+        "residualUncertainty": "AI-only assessment; independent native linguistic/clinical validation remains incomplete."
+      },
+      {
+        "entryId": "navigation:toxic",
+        "batchId": "00-shared-02",
+        "originalIssue": {
+          "entryId": "navigation:toxic",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English uses the neutral term 'Substances' whereas Danish uses 'Rusmidler' ('Intoxicants/drugs'). Translated canonically from English as 'ნივთიერებები'."
+        },
+        "finalDisplayedText": "ნივთიერებები",
+        "decision": "retain",
+        "rationale": "Reviewed source nuance and selected wording against canonical English. The displayed Georgian preserves the intended scope; the Danish wording difference does not require changing this entry.",
+        "residualUncertainty": "AI-only assessment; independent native linguistic/clinical validation remains incomplete."
+      },
+      {
+        "entryId": "group:ABCDE.D",
+        "batchId": "00-shared-02",
+        "originalIssue": {
+          "entryId": "group:ABCDE.D",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy and clinical terminology note: English uses 'D  Disability' (ABCDE neurological assessment) while Danish uses 'D  Bevidsthed' ('Consciousness'). Translated as 'D  ნევროლოგიური სტატუსი' to avoid literal 'disability' ('შეზღუდული შესაძლებლობა') which would be clinically misleading in Georgian."
+        },
+        "finalDisplayedText": "D  ნევროლოგიური სტატუსი",
+        "decision": "retain",
+        "rationale": "Reviewed source nuance and selected wording against canonical English. The displayed Georgian preserves the intended scope; the Danish wording difference does not require changing this entry.",
+        "residualUncertainty": "AI-only assessment; independent native linguistic/clinical validation remains incomplete."
+      },
+      {
+        "entryId": "group:OPQRST.S",
+        "batchId": "00-shared-03",
+        "originalIssue": {
+          "entryId": "group:OPQRST.S",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: English uses 'Severity' while Danish uses 'Intensitet' ('Intensity'). Translated canonically from English as 'S  სიმძიმე'."
+        },
+        "finalDisplayedText": "S  სიმძიმე",
+        "decision": "retain",
+        "rationale": "Reviewed source nuance and selected wording against canonical English. The displayed Georgian preserves the intended scope; the Danish wording difference does not require changing this entry.",
+        "residualUncertainty": "AI-only assessment; independent native linguistic/clinical validation remains incomplete."
+      },
+      {
+        "entryId": "group:OTHER.care_preferences",
+        "batchId": "00-shared-03",
+        "originalIssue": {
+          "entryId": "group:OTHER.care_preferences",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English uses 'Care preferences' whereas Danish uses 'Ønsker til behandling' ('Wishes for treatment'). Translated canonically from English as 'მოვლის სურვილები'."
+        },
+        "finalDisplayedText": "მოვლის სურვილები",
+        "decision": "retain",
+        "rationale": "Reviewed source nuance and selected wording against canonical English. The displayed Georgian preserves the intended scope; the Danish wording difference does not require changing this entry.",
+        "residualUncertainty": "AI-only assessment; independent native linguistic/clinical validation remains incomplete."
+      },
+      {
+        "entryId": "general_001",
+        "batchId": "01-clinical",
+        "originalIssue": {
+          "entryId": "general_001",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English uses 'Do you feel unwell?' while Danish uses 'Føler du dig syg?' ('Do you feel sick?'). Translated canonically from English as 'თავს ცუდად გრძნობთ?'."
+        },
+        "finalDisplayedText": "თავს ცუდად გრძნობთ?",
+        "decision": "retain",
+        "rationale": "Reviewed source nuance and selected wording against canonical English. The displayed Georgian preserves the intended scope; the Danish wording difference does not require changing this entry.",
+        "residualUncertainty": "AI-only assessment; independent native linguistic/clinical validation remains incomplete."
+      },
+      {
+        "entryId": "pain_023",
+        "batchId": "01-clinical",
+        "originalIssue": {
+          "entryId": "pain_023",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English asks 'Does the pain feel sharp or stabbing?' (two descriptors) while Danish asks only 'Føles smerten stikkende?' ('stabbing'). Translated canonically from English to preserve both descriptors ('მჭრელი ან მჩხვლეტია')."
+        },
+        "finalDisplayedText": "ტკივილი მჭრელი ან მჩხვლეტია?",
+        "decision": "retain",
+        "rationale": "Reviewed source nuance and selected wording against canonical English. The displayed Georgian preserves the intended scope; the Danish wording difference does not require changing this entry.",
+        "residualUncertainty": "AI-only assessment; independent native linguistic/clinical validation remains incomplete."
+      },
+      {
+        "entryId": "lungs_014",
+        "batchId": "02-clinical",
+        "originalIssue": {
+          "entryId": "lungs_014",
+          "type": "source_discrepancy",
+          "explanation": "Minor source form difference: English spells out 'chronic obstructive pulmonary disease (COPD)' while Danish uses only the acronym 'KOL'. Translated canonically from English as 'ფილტვების ქრონიკული ობსტრუქციული დაავადების (ფქოდ)'."
+        },
+        "finalDisplayedText": "ფილტვების ქრონიკული ობსტრუქციული დაავადების (ფქოდ) დიაგნოზი გაქვთ დასმული?",
+        "decision": "retain",
+        "rationale": "Reviewed source nuance and selected wording against canonical English. The displayed Georgian preserves the intended scope; the Danish wording difference does not require changing this entry.",
+        "residualUncertainty": "AI-only assessment; independent native linguistic/clinical validation remains incomplete."
+      },
+      {
+        "entryId": "urinary_003",
+        "batchId": "03-clinical",
+        "originalIssue": {
+          "entryId": "urinary_003",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English asks 'Have you seen blood in your urine?' while Danish asks 'Har du blod i urinen?' ('Do you have blood in your urine?'). Translated canonically from English ('შარდში სისხლი შეგიმჩნევიათ?')."
+        },
+        "finalDisplayedText": "შარდში სისხლი შეგიმჩნევიათ?",
+        "decision": "retain",
+        "rationale": "Reviewed source nuance and selected wording against canonical English. The displayed Georgian preserves the intended scope; the Danish wording difference does not require changing this entry.",
+        "residualUncertainty": "AI-only assessment; independent native linguistic/clinical validation remains incomplete."
+      },
+      {
+        "entryId": "allergy_004",
+        "batchId": "03-clinical",
+        "originalIssue": {
+          "entryId": "allergy_004",
+          "type": "source_discrepancy",
+          "explanation": "Minor source lexical difference: English uses the common/brand-derived name 'aspirin' while Danish uses the generic name 'acetylsalicylsyre'. Translated canonically from English as 'ასპირინზე', which is universally recognized in Georgian."
+        },
+        "finalDisplayedText": "ასპირინზე ალერგია გაქვთ?",
+        "decision": "retain",
+        "rationale": "Reviewed source nuance and selected wording against canonical English. The displayed Georgian preserves the intended scope; the Danish wording difference does not require changing this entry.",
+        "residualUncertainty": "AI-only assessment; independent native linguistic/clinical validation remains incomplete."
+      },
+      {
+        "entryId": "medication_014",
+        "batchId": "04-clinical",
+        "originalIssue": {
+          "entryId": "medication_014",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English uses 'missed' while Danish uses 'glemt' ('forgotten'). Translated canonically from English as 'გამოტოვეთ' ('missed'), without assuming why a dose was skipped."
+        },
+        "finalDisplayedText": "გამოტოვეთ რომელიმე თქვენი ჩვეული მედიკამენტი?",
+        "decision": "retain",
+        "rationale": "Reviewed source nuance and selected wording against canonical English. The displayed Georgian preserves the intended scope; the Danish wording difference does not require changing this entry.",
+        "residualUncertainty": "AI-only assessment; independent native linguistic/clinical validation remains incomplete."
+      },
+      {
+        "entryId": "intake_008",
+        "batchId": "04-clinical",
+        "originalIssue": {
+          "entryId": "intake_008",
+          "type": "source_ambiguity",
+          "explanation": "Source ambiguity: 'fasting' in English/Danish can refer either to medical/pre-procedural abstaining from food/drink or to religious fasting (which in Georgia often means abstaining only from animal products while still eating). Translated neutrally as 'საკვების მიღებისგან თავს იკავებდით?' ('Were you abstaining from food?')."
+        },
+        "finalDisplayedText": "საკვების მიღებისგან თავს იკავებდით?",
+        "decision": "retain",
+        "rationale": "Reviewed source nuance and selected wording against canonical English. The displayed Georgian preserves the intended scope; the Danish wording difference does not require changing this entry.",
+        "residualUncertainty": "AI-only assessment; independent native linguistic/clinical validation remains incomplete."
+      },
+      {
+        "entryId": "toxic_005",
+        "batchId": "05-clinical",
+        "originalIssue": {
+          "entryId": "toxic_005",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English uses 'recreational drugs' whereas Danish uses 'rusmidler' ('intoxicants', which can include alcohol/other substances). Translated canonically from English as 'ნარკოტიკული საშუალებები'."
+        },
+        "finalDisplayedText": "დღეს ნარკოტიკული საშუალებები მიგიღიათ?",
+        "decision": "retain",
+        "rationale": "Reviewed source nuance and selected wording against canonical English. The displayed Georgian preserves the intended scope; the Danish wording difference does not require changing this entry.",
+        "residualUncertainty": "AI-only assessment; independent native linguistic/clinical validation remains incomplete."
+      }
+    ],
+    "residualUncertainty": [
+      "AI-only wording review; independent native linguistic and clinical review remains incomplete. ABCDE D uses neurological status as the contextual meaning of Disability; ABCDE E remains professional terminology."
+    ],
+    "displayDecisionDate": "2026-11-30",
+    "displayDecision": "Use reviewed wording without inline uncertainty markers; internal limitations retained."
+  },
+  "additionalCopy": {
+    "provider": "OpenAI",
+    "humanReviewed": false,
+    "clinicalValidation": false,
+    "date": "2026-11-28",
+    "keys": [
+      "aboutPurpose",
+      "aboutTranslations",
+      "noResults",
+      "introLanguage",
+      "introExplanation",
+      "introLanguageName"
+    ]
+  }
+}

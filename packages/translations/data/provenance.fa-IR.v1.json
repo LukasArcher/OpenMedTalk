@@ -1,0 +1,469 @@
+{
+  "version": "1.0.0-draft",
+  "locale": "fa-IR",
+  "status": "ai_generated",
+  "sourceHash": "b78a5847631a11e09b4651ea5300d7541b89a65fce37a964e22419c6756b3467",
+  "translatedSourceHash": "19438fbaedc1b64005046613c87317e5e1afbabb19777ea02242fcf99b81ca2e",
+  "humanReviewed": false,
+  "clinicalValidation": false,
+  "batches": [
+    {
+      "batchId": "00-shared-01",
+      "candidateSha256": "64b2a484e5c6eba4fa791c64e7777b0279953ecd551f33dece586d2a7a0af347",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Iranian Persian (fa-IR, Perso-Arabic script), formal/polite patient-facing register (شما).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "ui:regions",
+          "type": "context_ambiguity",
+          "explanation": "Translated as geographic regions (\"مناطق\") based on surrounding language-selection UI keys. If this UI string is used for anatomical/body regions instead, \"نواحی\" would be more natural in Persian."
+        }
+      ]
+    },
+    {
+      "batchId": "00-shared-02",
+      "candidateSha256": "dcfe35f613e14cd7438ab6ff8cc0047927502b958e10663ba031be1c9fcfbd98",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Iranian Persian (fa-IR, Perso-Arabic script), formal/polite patient-facing register (شما).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "ui:importWarning",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: English uses 'event IDs' whereas Danish uses 'svar-id'er' (answer IDs). Translated following canonical English ('شناسه‌های رویداد')."
+        },
+        {
+          "entryId": "navigation:toxic",
+          "type": "source_discrepancy",
+          "explanation": "Source specificity difference: English uses broad 'Substances' whereas Danish uses 'Rusmidler' (intoxicants). Translated neutrally following canonical English as 'مواد مصرفی'."
+        },
+        {
+          "entryId": "group:ABCDE.D",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English uses 'D  Disability' whereas Danish uses 'D  Bevidsthed' (Consciousness). Translated following canonical English ABCDE terminology as 'D  ناتوانی عصبی'."
+        }
+      ]
+    },
+    {
+      "batchId": "00-shared-03",
+      "candidateSha256": "024f3ab582aac8364913fb426c9e21c5f338e01e16c1b35a3a492c80365477ba",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Iranian Persian (fa-IR, Perso-Arabic script), formal/polite patient-facing register (شما).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": []
+    },
+    {
+      "batchId": "01-clinical",
+      "candidateSha256": "d7549fbcea37e1552841ec94d57fb2487afb049564257df2191d966c07975287",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Iranian Persian (fa-IR, Perso-Arabic script), formal/polite patient-facing register (شما).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "pain_023",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English specifies 'sharp or stabbing', whereas Danish only says 'stikkende' (stabbing). Translated following canonical English ('تیز یا خنجری')."
+        }
+      ]
+    },
+    {
+      "batchId": "02-clinical",
+      "candidateSha256": "d8ae8395ddd9e060f8b28f194f2f1bd636987274defc4a7cf65431829ecb5ccc",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Iranian Persian (fa-IR, Perso-Arabic script), formal/polite patient-facing register (شما).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "abdomen_011",
+          "type": "source_discrepancy",
+          "explanation": "Minor tense difference: English uses present perfect ('Have you had diarrhoea?') whereas Danish uses present ('Har du diarré?'). Translated following canonical English ('آیا اسهال داشته‌اید؟')."
+        }
+      ]
+    },
+    {
+      "batchId": "03-clinical",
+      "candidateSha256": "e438a340406591a7a52ac3bc0568f0fadf1d1e7b0257ec2267d0f7150417fcfc",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Iranian Persian (fa-IR, Perso-Arabic script), formal/polite patient-facing register (شما).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "urinary_003",
+          "type": "source_discrepancy",
+          "explanation": "Minor wording difference: English asks 'Have you seen blood in your urine?' (present perfect, visual observation) whereas Danish asks 'Har du blod i urinen?' (Do you have blood in your urine?). Translated following canonical English ('آیا در ادرار خود خون دیده‌اید؟')."
+        }
+      ]
+    },
+    {
+      "batchId": "04-clinical",
+      "candidateSha256": "e091c3ff6cdd86d90f055d5ad6fc7e26d2651e9c8ba91ac40c4b7b1a7365a96f",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Iranian Persian (fa-IR, Perso-Arabic script), formal/polite patient-facing register (شما).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "medication_014",
+          "type": "source_discrepancy",
+          "explanation": "Minor specificity difference: English uses 'missed' whereas Danish uses 'glemt' (forgotten). Translated neutrally following canonical English ('از قلم افتاده است') with positive polarity."
+        },
+        {
+          "entryId": "intake_008",
+          "type": "lexical_scope",
+          "explanation": "Persian distinguishes religious fasting ('روزه') from medical/general fasting ('ناشتا'). Included both ('روزه یا ناشتا') to preserve the full clinical scope of English 'fasting'."
+        }
+      ]
+    },
+    {
+      "batchId": "05-clinical",
+      "candidateSha256": "e26af649406f86101cb5fec195b362de8094e332f464488526c16327c0c5feda",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Iranian Persian (fa-IR, Perso-Arabic script), formal/polite patient-facing register (شما).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "toxic_005",
+          "type": "source_discrepancy",
+          "explanation": "Source specificity difference: English asks about 'recreational drugs' whereas Danish uses broader 'rusmidler' (intoxicants). Translated following canonical English ('مواد مخدر تفریحی')."
+        },
+        {
+          "entryId": "psych_005_voices",
+          "type": "lexical_distinction",
+          "explanation": "Persian uses 'صدا' for both 'sound' and 'voice'. Translated 'voices' as 'صدای حرف زدن' (speaking voices) to keep it clinically distinct from psych_005_sounds ('صداهایی')."
+        }
+      ]
+    },
+    {
+      "batchId": "06-clinical",
+      "candidateSha256": "08f177200880194e65807d3db80ad1997844abf718d133e98081a5bda343fe53",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Iranian Persian (fa-IR, Perso-Arabic script), formal/polite patient-facing register (شما).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": []
+    }
+  ],
+  "aiReview": {
+    "reviewer": {
+      "provider": "OpenAI",
+      "humanReviewed": false,
+      "clinicalValidation": false
+    },
+    "scope": "Complete AI semantic entry and issue review; source/candidate provenance preserved. Independent human/clinical validation incomplete.",
+    "corrections": [
+      {
+        "locale": "fa-IR",
+        "entryId": "thorax_005",
+        "before": "آیا درد به یکی از بازوهایتان منتشر می‌شود؟",
+        "after": "آیا درد به یکی از دست‌هایتان منتشر می‌شود؟",
+        "reasons": [
+          "Final AI semantic review; see review-fa-IR.json for rationale."
+        ]
+      },
+      {
+        "locale": "fa-IR",
+        "entryId": "neuro_006",
+        "before": "آیا در حرکت دادن یکی از بازوهایتان مشکل دارید؟",
+        "after": "آیا در حرکت دادن یکی از دست‌هایتان مشکل دارید؟",
+        "reasons": [
+          "Final AI semantic review; see review-fa-IR.json for rationale."
+        ]
+      },
+      {
+        "locale": "fa-IR",
+        "entryId": "neuro_008",
+        "before": "آیا یکی از بازوهایتان از معمول ضعیف‌تر احساس می‌شود؟",
+        "after": "آیا یکی از دست‌هایتان از معمول ضعیف‌تر احساس می‌شود؟",
+        "reasons": [
+          "Final AI semantic review; see review-fa-IR.json for rationale."
+        ]
+      },
+      {
+        "locale": "fa-IR",
+        "entryId": "urinary_002",
+        "before": "آیا بیش از معمول نیاز به ادرار کردن دارید؟",
+        "after": "آیا نیاز دارید دفعات بیشتری نسبت به معمول ادرار کنید؟",
+        "reasons": [
+          "Final AI semantic review; see review-fa-IR.json for rationale."
+        ]
+      },
+      {
+        "locale": "fa-IR",
+        "entryId": "limbs_001",
+        "before": "آیا در یکی از بازوهایتان درد دارید؟",
+        "after": "آیا در یکی از دست‌هایتان درد دارید؟",
+        "reasons": [
+          "Final AI semantic review; see review-fa-IR.json for rationale."
+        ]
+      },
+      {
+        "locale": "fa-IR",
+        "entryId": "trauma_016",
+        "before": "آیا با جسم تیز به شما ضربه زده شده است؟",
+        "after": "آیا جسم تیزی در بدنتان فرو رفته است؟",
+        "reasons": [
+          "Final AI semantic review; see review-fa-IR.json for rationale."
+        ]
+      },
+      {
+        "locale": "fa-IR",
+        "entryId": "exam_022",
+        "before": "هر دو بازویتان را بالا بیاورید.",
+        "after": "هر دو دستتان را بالا بیاورید.",
+        "reasons": [
+          "Final AI semantic review; see review-fa-IR.json for rationale."
+        ]
+      }
+    ],
+    "issueDecisions": [
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 0,
+        "entryId": "ui:regions",
+        "originalIssue": {
+          "entryId": "ui:regions",
+          "type": "context_ambiguity",
+          "explanation": "Translated as geographic regions (\"مناطق\") based on surrounding language-selection UI keys. If this UI string is used for anatomical/body regions instead, \"نواحی\" would be more natural in Persian."
+        },
+        "decision": "retain",
+        "reason": "Retain the geographic region label in the language-selection context; body regions have a separate key.",
+        "rationale": "Retain the geographic region label in the language-selection context; body regions have a separate key.",
+        "literalDisplay": "مناطق",
+        "finalDisplayedText": "مناطق",
+        "residualUncertainty": "Regional lay comprehension and clinical terminology remain unvalidated; native linguistic and clinical review is still required."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 0,
+        "entryId": "ui:importWarning",
+        "originalIssue": {
+          "entryId": "ui:importWarning",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: English uses 'event IDs' whereas Danish uses 'svar-id'er' (answer IDs). Translated following canonical English ('شناسه‌های رویداد')."
+        },
+        "decision": "retain",
+        "reason": "Retain the concrete wording because it follows canonical English in this entry; the Danish co-reference does not override that meaning.",
+        "rationale": "Retain the concrete wording because it follows canonical English in this entry; the Danish co-reference does not override that meaning.",
+        "literalDisplay": "بررسی کنید که این پاسخ‌ها مربوط به همان بیمار باشند. جایگزینی، پاسخ‌های فعلی را پاک می‌کند. شناسه‌های رویداد متعارض قابل ادغام نیستند.",
+        "finalDisplayedText": "بررسی کنید که این پاسخ‌ها مربوط به همان بیمار باشند. جایگزینی، پاسخ‌های فعلی را پاک می‌کند. شناسه‌های رویداد متعارض قابل ادغام نیستند.",
+        "residualUncertainty": null
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 1,
+        "entryId": "navigation:toxic",
+        "originalIssue": {
+          "entryId": "navigation:toxic",
+          "type": "source_discrepancy",
+          "explanation": "Source specificity difference: English uses broad 'Substances' whereas Danish uses 'Rusmidler' (intoxicants). Translated neutrally following canonical English as 'مواد مصرفی'."
+        },
+        "decision": "retain",
+        "reason": "Retain the concrete wording because it follows canonical English in this entry; the Danish co-reference does not override that meaning.",
+        "rationale": "Retain the concrete wording because it follows canonical English in this entry; the Danish co-reference does not override that meaning.",
+        "literalDisplay": "مواد مصرفی",
+        "finalDisplayedText": "مواد مصرفی",
+        "residualUncertainty": null
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 2,
+        "entryId": "group:ABCDE.D",
+        "originalIssue": {
+          "entryId": "group:ABCDE.D",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English uses 'D  Disability' whereas Danish uses 'D  Bevidsthed' (Consciousness). Translated following canonical English ABCDE terminology as 'D  ناتوانی عصبی'."
+        },
+        "decision": "retain",
+        "reason": "Retain the concrete wording because it follows canonical English in this entry; the Danish co-reference does not override that meaning.",
+        "rationale": "Retain the concrete wording because it follows canonical English in this entry; the Danish co-reference does not override that meaning.",
+        "literalDisplay": "D  ناتوانی عصبی",
+        "finalDisplayedText": "D  ناتوانی عصبی",
+        "residualUncertainty": null
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 0,
+        "entryId": "pain_023",
+        "originalIssue": {
+          "entryId": "pain_023",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English specifies 'sharp or stabbing', whereas Danish only says 'stikkende' (stabbing). Translated following canonical English ('تیز یا خنجری')."
+        },
+        "decision": "retain",
+        "reason": "Retain the concrete wording because it follows canonical English in this entry; the Danish co-reference does not override that meaning.",
+        "rationale": "Retain the concrete wording because it follows canonical English in this entry; the Danish co-reference does not override that meaning.",
+        "literalDisplay": "آیا درد تیز یا خنجری احساس می‌شود؟",
+        "finalDisplayedText": "آیا درد تیز یا خنجری احساس می‌شود؟",
+        "residualUncertainty": null
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 0,
+        "entryId": "abdomen_011",
+        "originalIssue": {
+          "entryId": "abdomen_011",
+          "type": "source_discrepancy",
+          "explanation": "Minor tense difference: English uses present perfect ('Have you had diarrhoea?') whereas Danish uses present ('Har du diarré?'). Translated following canonical English ('آیا اسهال داشته‌اید؟')."
+        },
+        "decision": "retain",
+        "reason": "Retain the concrete wording because it follows canonical English in this entry; the Danish co-reference does not override that meaning.",
+        "rationale": "Retain the concrete wording because it follows canonical English in this entry; the Danish co-reference does not override that meaning.",
+        "literalDisplay": "آیا اسهال داشته‌اید؟",
+        "finalDisplayedText": "آیا اسهال داشته‌اید؟",
+        "residualUncertainty": null
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 0,
+        "entryId": "urinary_003",
+        "originalIssue": {
+          "entryId": "urinary_003",
+          "type": "source_discrepancy",
+          "explanation": "Minor wording difference: English asks 'Have you seen blood in your urine?' (present perfect, visual observation) whereas Danish asks 'Har du blod i urinen?' (Do you have blood in your urine?). Translated following canonical English ('آیا در ادرار خود خون دیده‌اید؟')."
+        },
+        "decision": "retain",
+        "reason": "Retain the concrete wording because it follows canonical English in this entry; the Danish co-reference does not override that meaning.",
+        "rationale": "Retain the concrete wording because it follows canonical English in this entry; the Danish co-reference does not override that meaning.",
+        "literalDisplay": "آیا در ادرار خود خون دیده‌اید؟",
+        "finalDisplayedText": "آیا در ادرار خود خون دیده‌اید؟",
+        "residualUncertainty": null
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 0,
+        "entryId": "medication_014",
+        "originalIssue": {
+          "entryId": "medication_014",
+          "type": "source_discrepancy",
+          "explanation": "Minor specificity difference: English uses 'missed' whereas Danish uses 'glemt' (forgotten). Translated neutrally following canonical English ('از قلم افتاده است') with positive polarity."
+        },
+        "decision": "retain",
+        "reason": "Retain the concrete wording because it follows canonical English in this entry; the Danish co-reference does not override that meaning.",
+        "rationale": "Retain the concrete wording because it follows canonical English in this entry; the Danish co-reference does not override that meaning.",
+        "literalDisplay": "آیا مصرف برخی از داروهای همیشگی شما از قلم افتاده است؟",
+        "finalDisplayedText": "آیا مصرف برخی از داروهای همیشگی شما از قلم افتاده است؟",
+        "residualUncertainty": null
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 1,
+        "entryId": "intake_008",
+        "originalIssue": {
+          "entryId": "intake_008",
+          "type": "lexical_scope",
+          "explanation": "Persian distinguishes religious fasting ('روزه') from medical/general fasting ('ناشتا'). Included both ('روزه یا ناشتا') to preserve the full clinical scope of English 'fasting'."
+        },
+        "decision": "retain",
+        "reason": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "rationale": "Retain this concrete draft translation after comparing its meaning, question scope and register with the source. The flagged regional terminology does not establish a safer replacement in this AI review.",
+        "literalDisplay": "آیا روزه یا ناشتا بوده‌اید؟",
+        "finalDisplayedText": "آیا روزه یا ناشتا بوده‌اید؟",
+        "residualUncertainty": null
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 0,
+        "entryId": "toxic_005",
+        "originalIssue": {
+          "entryId": "toxic_005",
+          "type": "source_discrepancy",
+          "explanation": "Source specificity difference: English asks about 'recreational drugs' whereas Danish uses broader 'rusmidler' (intoxicants). Translated following canonical English ('مواد مخدر تفریحی')."
+        },
+        "decision": "retain",
+        "reason": "Retain the concrete wording because it follows canonical English in this entry; the Danish co-reference does not override that meaning.",
+        "rationale": "Retain the concrete wording because it follows canonical English in this entry; the Danish co-reference does not override that meaning.",
+        "literalDisplay": "آیا امروز مواد مخدر تفریحی مصرف کرده‌اید؟",
+        "finalDisplayedText": "آیا امروز مواد مخدر تفریحی مصرف کرده‌اید؟",
+        "residualUncertainty": null
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 1,
+        "entryId": "psych_005_voices",
+        "originalIssue": {
+          "entryId": "psych_005_voices",
+          "type": "lexical_distinction",
+          "explanation": "Persian uses 'صدا' for both 'sound' and 'voice'. Translated 'voices' as 'صدای حرف زدن' (speaking voices) to keep it clinically distinct from psych_005_sounds ('صداهایی')."
+        },
+        "decision": "retain",
+        "reason": "Retain the wording distinction between general sounds and speaking voices without adding an interpretation.",
+        "rationale": "Retain the wording distinction between general sounds and speaking voices without adding an interpretation.",
+        "literalDisplay": "آیا صدای حرف زدن می‌شنوید که دیگران نمی‌شنوند؟",
+        "finalDisplayedText": "آیا صدای حرف زدن می‌شنوید که دیگران نمی‌شنوند؟",
+        "residualUncertainty": null
+      }
+    ],
+    "residualUncertainty": [
+      "AI wording review only; all generator provenance and draft/release statuses are preserved. Patient comprehension and clinical safety require independent human review."
+    ],
+    "displayDecisionDate": "2026-11-30",
+    "displayDecision": "Use reviewed wording without inline uncertainty markers; internal limitations retained."
+  },
+  "additionalCopy": {
+    "provider": "OpenAI",
+    "humanReviewed": false,
+    "clinicalValidation": false,
+    "date": "2026-11-28",
+    "keys": [
+      "aboutPurpose",
+      "aboutTranslations",
+      "noResults",
+      "introLanguage",
+      "introExplanation",
+      "introLanguageName"
+    ]
+  }
+}

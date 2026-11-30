@@ -1,0 +1,942 @@
+{
+  "version": "1.0.0-draft",
+  "locale": "fr",
+  "status": "ai_generated",
+  "sourceHash": "b78a5847631a11e09b4651ea5300d7541b89a65fce37a964e22419c6756b3467",
+  "translatedSourceHash": "19438fbaedc1b64005046613c87317e5e1afbabb19777ea02242fcf99b81ca2e",
+  "humanReviewed": false,
+  "clinicalValidation": false,
+  "batches": [
+    {
+      "batchId": "00-shared-01",
+      "candidateSha256": "2211dd44e6802580b8ff6de4414149888731639b30dd242c6c3160cf3a7807f1",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard French (Français, script: Latn, direction: ltr), clear and polite patient-facing register (vousvoiement for second-person address, first-person singular 'Je...' for patient self-report non-answer controls, standard infinitives for UI action buttons).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "patient:/responseTypes/body/regions/2/label",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy/scope nuance: English 'Neck' is general, whereas Danish 'Hals/nakke' explicitly specifies both the front/side of the neck and the nape/back of the neck. Translated as 'Cou' following canonical English."
+        },
+        {
+          "entryId": "ui:system",
+          "type": "source_discrepancy",
+          "explanation": "Minor phrasing difference between English noun 'System' and Danish imperative 'Følg system' ('Follow system'). Translated as 'Système' following canonical English."
+        },
+        {
+          "entryId": "ui:recent",
+          "type": "grammatical_ambiguity",
+          "explanation": "English 'Recent' and Danish 'Seneste' are uninflected for gender/number; translated as masculine plural 'Récents' assuming a list of recent items/languages, consistent with 'Favoris'."
+        }
+      ]
+    },
+    {
+      "batchId": "00-shared-02",
+      "candidateSha256": "eaa3d14d355e7244c96bb35f692ad60b5a49205a6bf867967317adf8272d63df",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard French (Français, script: Latn, direction: ltr), clear and polite patient-facing register (vousvoiement for second-person address, first-person singular 'Je...' for patient self-report non-answer controls, standard infinitives for UI action buttons).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "ui:merge",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English 'Merge answers' vs Danish 'Tilføj svar' ('Add answers'). Translated as 'Fusionner les réponses' following canonical English."
+        },
+        {
+          "entryId": "ui:importWarning",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English refers to 'event IDs' whereas Danish refers to 'svar-id'er' ('answer IDs'). Translated as 'identifiants d'événement' following canonical English."
+        },
+        {
+          "entryId": "ui:Americas",
+          "type": "source_discrepancy",
+          "explanation": "Minor source difference: English uses plural 'Americas' whereas Danish uses singular 'Amerika'. Translated as 'Amériques' following canonical English."
+        },
+        {
+          "entryId": "navigation:general",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English 'General symptoms' vs Danish 'Alment' ('General'). Translated as 'Symptômes généraux' following canonical English."
+        },
+        {
+          "entryId": "navigation:urinary",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English 'Urinary symptoms' vs Danish 'Urinveje' ('Urinary tract'). Translated as 'Symptômes urinaires' following canonical English."
+        },
+        {
+          "entryId": "navigation:toxic",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English 'Substances' is broader than Danish 'Rusmidler' ('Intoxicants'). Translated as 'Substances' following canonical English."
+        },
+        {
+          "entryId": "group:ABCDE.D",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English uses ABCDE term 'D  Disability' whereas Danish uses 'D  Bevidsthed' ('Consciousness'). Translated as 'D  Déficit neurologique' to reflect the clinical ABCDE 'Disability' category without inventing a finding."
+        }
+      ]
+    },
+    {
+      "batchId": "00-shared-03",
+      "candidateSha256": "a741eb4a392165ea7ae0a865dde0d43dbdb4514854463b9ad4ac54a7538dc69c",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard French (Français, script: Latn, direction: ltr), clear and polite patient-facing register (vousvoiement for second-person address, first-person singular 'Je...' for patient self-report non-answer controls, standard infinitives for UI action buttons).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "group:OPQRST.S",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: English uses 'Severity' whereas Danish uses 'Intensitet' ('Intensity'). Translated as 'S  Sévérité' following canonical English."
+        },
+        {
+          "entryId": "group:OTHER.safety",
+          "type": "source_discrepancy",
+          "explanation": "Minor semantic nuance: English 'Safety' emphasizes physical/clinical safety, whereas Danish 'Tryghed' emphasizes emotional security/reassurance. Translated as 'Sécurité' following canonical English and matching navigation:safety."
+        }
+      ]
+    },
+    {
+      "batchId": "01-clinical",
+      "candidateSha256": "92519008480ad08cb22b1ef1f87e794a81a472ce9dc4e996501accdb0f41a04d",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard French (Français, script: Latn, direction: ltr), clear and polite patient-facing register (vousvoiement for second-person address, first-person singular 'Je...' for patient self-report non-answer controls, standard infinitives for UI action buttons).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "intro_004",
+          "type": "grammatical_ambiguity",
+          "explanation": "English 'nurse' and Danish 'sygeplejerske' are gender-neutral, whereas French nouns are gendered; rendered as 'infirmier(ère)' to avoid assuming clinician gender."
+        },
+        {
+          "entryId": "general_001",
+          "type": "source_discrepancy",
+          "explanation": "Source nuance: English 'Do you feel unwell?' is broader than Danish 'Føler du dig syg?' ('Do you feel sick/ill?'). Translated as 'Vous sentez-vous mal ?' following canonical English."
+        },
+        {
+          "entryId": "pain_023",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English 'sharp or stabbing' includes two descriptors, whereas Danish 'stikkende' ('stabbing/pricking') has one. Translated as 'vive ou en coup de poignard' following canonical English."
+        },
+        {
+          "entryId": "head_006",
+          "type": "source_discrepancy",
+          "explanation": "Minor number difference: English uses singular 'sound' while Danish uses plural 'lyde'. Translated idiomatically as 'Le bruit vous gêne-t-il ?'."
+        }
+      ]
+    },
+    {
+      "batchId": "02-clinical",
+      "candidateSha256": "fd083ad866ea2205df2f43bf7a3d18c41695362cf4c6d72a5390d0626693d9b2",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard French (Français, script: Latn, direction: ltr), clear and polite patient-facing register (vousvoiement for second-person address, first-person singular 'Je...' for patient self-report non-answer controls, standard infinitives for UI action buttons).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "head_019",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English uses general 'neck', whereas Danish 'nakken' specifies the back of the neck (nape). Translated as 'cou' following canonical English."
+        },
+        {
+          "entryId": "heart_010",
+          "type": "source_discrepancy",
+          "explanation": "Source phrasing difference: English asks 'Have you been diagnosed with...' whereas Danish asks 'Har du kendt...' ('Do you have known...'). Translated following canonical English."
+        },
+        {
+          "entryId": "heart_011",
+          "type": "source_discrepancy",
+          "explanation": "Source phrasing difference: English asks 'Have you been diagnosed with...' whereas Danish asks 'Har du en kendt...' ('Do you have a known...'). Translated following canonical English."
+        },
+        {
+          "entryId": "heart_012",
+          "type": "source_discrepancy",
+          "explanation": "Source phrasing difference: English asks 'Have you been diagnosed with...' whereas Danish asks 'Har du kendt...' ('Do you have known...'). Translated following canonical English."
+        },
+        {
+          "entryId": "lungs_013",
+          "type": "source_discrepancy",
+          "explanation": "Source phrasing difference: English asks 'Have you been diagnosed with...' whereas Danish asks 'Har du kendt...' ('Do you have known...'). Translated following canonical English."
+        },
+        {
+          "entryId": "lungs_014",
+          "type": "source_discrepancy",
+          "explanation": "Source phrasing difference: English asks 'Have you been diagnosed with chronic obstructive pulmonary disease (COPD)?' whereas Danish asks 'Har du kendt KOL?'. Translated following canonical English."
+        },
+        {
+          "entryId": "neuro_001",
+          "type": "lexical_ambiguity",
+          "explanation": "Linguistic nuance: English 'dizzy' and Danish 'svimmel' cover both lightheadedness and vertigo; French 'Avez-vous des vertiges ?' is standard in clinical practice but slightly narrower toward spinning/balance sensations."
+        },
+        {
+          "entryId": "neuro_024",
+          "type": "source_discrepancy",
+          "explanation": "Source phrasing difference: English asks 'Have you been diagnosed with...' whereas Danish asks 'Har du kendt...' ('Do you have known...'). Translated following canonical English."
+        }
+      ]
+    },
+    {
+      "batchId": "03-clinical",
+      "candidateSha256": "dabb872c4178061d60b6bd54079b25db79fc56d0ebd5022e5cccbc9def633f7d",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard French (Français, script: Latn, direction: ltr), clear and polite patient-facing register (vousvoiement for second-person address, first-person singular 'Je...' for patient self-report non-answer controls, standard infinitives for UI action buttons).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "back_001",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English uses general 'neck', whereas Danish 'nakken' specifies the back of the neck (nape). Translated as 'cou' following canonical English."
+        },
+        {
+          "entryId": "back_007",
+          "type": "source_discrepancy",
+          "explanation": "Minor source phrasing difference: English refers to 'your bladder' whereas Danish refers to 'din vandladning' ('your urination'). Translated as 'vessie' following canonical English."
+        },
+        {
+          "entryId": "allergy_004",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English uses common/brand name 'aspirin', whereas Danish uses generic INN 'acetylsalicylsyre'. Translated as 'aspirine' following canonical English."
+        }
+      ]
+    },
+    {
+      "batchId": "04-clinical",
+      "candidateSha256": "57753959b0d5f7fb56cc45ed64e92c8b53ea216abb3409d9a7e089872431c798",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard French (Français, script: Latn, direction: ltr), clear and polite patient-facing register (vousvoiement for second-person address, first-person singular 'Je...' for patient self-report non-answer controls, standard infinitives for UI action buttons).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "medication_014",
+          "type": "source_discrepancy",
+          "explanation": "Source nuance: English 'missed' is broader than Danish 'glemt' ('forgotten'). Translated as 'manqué la prise' following canonical English."
+        },
+        {
+          "entryId": "history_005",
+          "type": "source_discrepancy",
+          "explanation": "Source phrasing difference: English asks 'Have you been diagnosed with...' whereas Danish asks 'Har du kendt...' ('Do you have known...'). Translated following canonical English."
+        },
+        {
+          "entryId": "history_008",
+          "type": "source_discrepancy",
+          "explanation": "Source phrasing difference: English asks 'Have you been diagnosed with...' whereas Danish asks 'Har du kendt...' ('Do you have known...'). Translated following canonical English."
+        },
+        {
+          "entryId": "history_009",
+          "type": "source_discrepancy",
+          "explanation": "Source phrasing difference: English asks 'Have you been diagnosed with...' whereas Danish asks 'Har du en kendt...' ('Do you have a known...'). Translated following canonical English."
+        },
+        {
+          "entryId": "history_016",
+          "type": "source_discrepancy",
+          "explanation": "Source phrasing difference: English asks 'Have you been diagnosed with...' whereas Danish asks 'Har du en kendt...' ('Do you have a known...'). Translated following canonical English."
+        },
+        {
+          "entryId": "history_017",
+          "type": "source_discrepancy",
+          "explanation": "Source phrasing difference: English asks 'Have you been diagnosed with...' whereas Danish asks 'Har du en kendt...' ('Do you have a known...'). Translated following canonical English."
+        },
+        {
+          "entryId": "intake_002_lunch",
+          "type": "regional_ambiguity",
+          "explanation": "Regional French lexical note: 'déjeuner' means lunch in Metropolitan/Standard French, whereas in Belgian, Swiss, and Canadian French 'déjeuner' can refer to breakfast and 'dîner' to lunch. Using Standard Metropolitan French ('déjeuner' = lunch, 'dîner' = dinner)."
+        },
+        {
+          "entryId": "intake_002_dinner",
+          "type": "regional_ambiguity",
+          "explanation": "Regional French lexical note: 'dîner' means dinner in Metropolitan/Standard French, whereas in Belgian, Swiss, and Canadian French it can refer to lunch. Using Standard Metropolitan French ('dîner' = dinner)."
+        },
+        {
+          "entryId": "trauma_006",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English uses general 'neck', whereas Danish 'nakken' specifies the back of the neck (nape). Translated as 'cou' following canonical English."
+        }
+      ]
+    },
+    {
+      "batchId": "05-clinical",
+      "candidateSha256": "64197769a86cac497f862f57fea9cbcbb8bc24fbae12466b7ddc5806f9c616f1",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard French (Français, script: Latn, direction: ltr), clear and polite patient-facing register (vousvoiement for second-person address, first-person singular 'Je...' for patient self-report non-answer controls, standard infinitives for UI action buttons).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "toxic_005",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English 'recreational drugs' is narrower than Danish 'rusmidler' ('intoxicants', which can include alcohol). Translated as 'drogues récréatives' following canonical English."
+        },
+        {
+          "entryId": "psych_016",
+          "type": "source_discrepancy",
+          "explanation": "Minor source difference: English 'mental health professional' is broader than Danish 'psykiatrisk behandler' ('psychiatric practitioner'). Translated as 'professionnel de la santé mentale' following canonical English."
+        },
+        {
+          "entryId": "pediatric_014",
+          "type": "source_discrepancy",
+          "explanation": "Minor number difference: English uses singular 'a seizure' while Danish uses plural 'kramper' ('convulsions/seizures'). Translated as 'une crise convulsive' following canonical English."
+        }
+      ]
+    },
+    {
+      "batchId": "06-clinical",
+      "candidateSha256": "567c4cf553297afd6a50633fe6c0d939a27a3a53b7ce17cf6eec82b07c22c10d",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard French (Français, script: Latn, direction: ltr), clear and polite patient-facing register (vousvoiement for second-person address, first-person singular 'Je...' for patient self-report non-answer controls, standard infinitives for UI action buttons).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "transport_016",
+          "type": "source_discrepancy",
+          "explanation": "Minor temporal difference: English 'what happens next' vs Danish 'hvad der sker nu' ('what happens now'). Translated as 'ce qui va se passer ensuite' following canonical English."
+        }
+      ]
+    }
+  ],
+  "aiReview": {
+    "reviewer": {
+      "provider": "OpenAI",
+      "humanReviewed": false,
+      "clinicalValidation": false
+    },
+    "scope": "Complete AI semantic entry and issue review; source/candidate provenance preserved. Independent human/clinical validation incomplete.",
+    "corrections": [
+      {
+        "locale": "fr",
+        "entryId": "neuro_001",
+        "before": "Avez-vous des vertiges ?",
+        "after": "Avez-vous des étourdissements ?",
+        "reasons": [
+          "Final AI semantic review; see review-fr.json for rationale."
+        ]
+      },
+      {
+        "locale": "fr",
+        "entryId": "neuro_019",
+        "before": "Les symptômes ont-ils disparu ?",
+        "after": "Les symptômes ont-ils de nouveau disparu ?",
+        "reasons": [
+          "Final AI semantic review; see review-fr.json for rationale."
+        ]
+      },
+      {
+        "locale": "fr",
+        "entryId": "intake_002_lunch",
+        "before": "Avez-vous pris un déjeuner aujourd'hui ?",
+        "after": "Avez-vous pris le repas de midi aujourd'hui ?",
+        "reasons": [
+          "Final AI semantic review; see review-fr.json for rationale."
+        ]
+      },
+      {
+        "locale": "fr",
+        "entryId": "intake_002_dinner",
+        "before": "Avez-vous pris un dîner aujourd'hui ?",
+        "after": "Avez-vous pris le repas du soir aujourd'hui ?",
+        "reasons": [
+          "Final AI semantic review; see review-fr.json for rationale."
+        ]
+      },
+      {
+        "locale": "fr",
+        "entryId": "trauma_010",
+        "before": "Étiez-vous à l'intérieur d'un véhicule lorsque l'accident s'est produit ?",
+        "after": "Étiez-vous à l'intérieur d'un véhicule lorsque la collision s'est produite ?",
+        "reasons": [
+          "Final AI semantic review; see review-fr.json for rationale."
+        ]
+      }
+    ],
+    "issueDecisions": [
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 0,
+        "entryId": "patient:/responseTypes/body/regions/2/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/body/regions/2/label",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy/scope nuance: English 'Neck' is general, whereas Danish 'Hals/nakke' explicitly specifies both the front/side of the neck and the nape/back of the neck. Translated as 'Cou' following canonical English."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "Cou"
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 1,
+        "entryId": "ui:system",
+        "originalIssue": {
+          "entryId": "ui:system",
+          "type": "source_discrepancy",
+          "explanation": "Minor phrasing difference between English noun 'System' and Danish imperative 'Følg system' ('Follow system'). Translated as 'Système' following canonical English."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "Système"
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 2,
+        "entryId": "ui:recent",
+        "originalIssue": {
+          "entryId": "ui:recent",
+          "type": "grammatical_ambiguity",
+          "explanation": "English 'Recent' and Danish 'Seneste' are uninflected for gender/number; translated as masculine plural 'Récents' assuming a list of recent items/languages, consistent with 'Favoris'."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete wording: it preserves the source concept in the chosen register without adding a clinical finding. Regional comprehension and grammatical conventions remain unvalidated.",
+        "literalDisplay": "Récents"
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 0,
+        "entryId": "ui:merge",
+        "originalIssue": {
+          "entryId": "ui:merge",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English 'Merge answers' vs Danish 'Tilføj svar' ('Add answers'). Translated as 'Fusionner les réponses' following canonical English."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "Fusionner les réponses"
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 1,
+        "entryId": "ui:importWarning",
+        "originalIssue": {
+          "entryId": "ui:importWarning",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English refers to 'event IDs' whereas Danish refers to 'svar-id'er' ('answer IDs'). Translated as 'identifiants d'événement' following canonical English."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "Vérifiez que ces réponses concernent le même patient. Remplacer efface les réponses actuelles. Les identifiants d'événement en conflit ne peuvent pas être fusionnés."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 2,
+        "entryId": "ui:Americas",
+        "originalIssue": {
+          "entryId": "ui:Americas",
+          "type": "source_discrepancy",
+          "explanation": "Minor source difference: English uses plural 'Americas' whereas Danish uses singular 'Amerika'. Translated as 'Amériques' following canonical English."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "Amériques"
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 3,
+        "entryId": "navigation:general",
+        "originalIssue": {
+          "entryId": "navigation:general",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English 'General symptoms' vs Danish 'Alment' ('General'). Translated as 'Symptômes généraux' following canonical English."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "Symptômes généraux"
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 4,
+        "entryId": "navigation:urinary",
+        "originalIssue": {
+          "entryId": "navigation:urinary",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English 'Urinary symptoms' vs Danish 'Urinveje' ('Urinary tract'). Translated as 'Symptômes urinaires' following canonical English."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "Symptômes urinaires"
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 5,
+        "entryId": "navigation:toxic",
+        "originalIssue": {
+          "entryId": "navigation:toxic",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English 'Substances' is broader than Danish 'Rusmidler' ('Intoxicants'). Translated as 'Substances' following canonical English."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "Substances"
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 6,
+        "entryId": "group:ABCDE.D",
+        "originalIssue": {
+          "entryId": "group:ABCDE.D",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English uses ABCDE term 'D  Disability' whereas Danish uses 'D  Bevidsthed' ('Consciousness'). Translated as 'D  Déficit neurologique' to reflect the clinical ABCDE 'Disability' category without inventing a finding."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "D  Déficit neurologique"
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 0,
+        "entryId": "group:OPQRST.S",
+        "originalIssue": {
+          "entryId": "group:OPQRST.S",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: English uses 'Severity' whereas Danish uses 'Intensitet' ('Intensity'). Translated as 'S  Sévérité' following canonical English."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "S  Sévérité"
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 1,
+        "entryId": "group:OTHER.safety",
+        "originalIssue": {
+          "entryId": "group:OTHER.safety",
+          "type": "source_discrepancy",
+          "explanation": "Minor semantic nuance: English 'Safety' emphasizes physical/clinical safety, whereas Danish 'Tryghed' emphasizes emotional security/reassurance. Translated as 'Sécurité' following canonical English and matching navigation:safety."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "Sécurité"
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 0,
+        "entryId": "intro_004",
+        "originalIssue": {
+          "entryId": "intro_004",
+          "type": "grammatical_ambiguity",
+          "explanation": "English 'nurse' and Danish 'sygeplejerske' are gender-neutral, whereas French nouns are gendered; rendered as 'infirmier(ère)' to avoid assuming clinician gender."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete wording: it preserves the source concept in the chosen register without adding a clinical finding. Regional comprehension and grammatical conventions remain unvalidated.",
+        "literalDisplay": "Je suis infirmier(ère)."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 1,
+        "entryId": "general_001",
+        "originalIssue": {
+          "entryId": "general_001",
+          "type": "source_discrepancy",
+          "explanation": "Source nuance: English 'Do you feel unwell?' is broader than Danish 'Føler du dig syg?' ('Do you feel sick/ill?'). Translated as 'Vous sentez-vous mal ?' following canonical English."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "Vous sentez-vous mal ?"
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 2,
+        "entryId": "pain_023",
+        "originalIssue": {
+          "entryId": "pain_023",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English 'sharp or stabbing' includes two descriptors, whereas Danish 'stikkende' ('stabbing/pricking') has one. Translated as 'vive ou en coup de poignard' following canonical English."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "La douleur est-elle vive ou en coup de poignard ?"
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 3,
+        "entryId": "head_006",
+        "originalIssue": {
+          "entryId": "head_006",
+          "type": "source_discrepancy",
+          "explanation": "Minor number difference: English uses singular 'sound' while Danish uses plural 'lyde'. Translated idiomatically as 'Le bruit vous gêne-t-il ?'."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "Le bruit vous gêne-t-il ?"
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 0,
+        "entryId": "head_019",
+        "originalIssue": {
+          "entryId": "head_019",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English uses general 'neck', whereas Danish 'nakken' specifies the back of the neck (nape). Translated as 'cou' following canonical English."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "Votre cou vous semble-t-il raide ?"
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 1,
+        "entryId": "heart_010",
+        "originalIssue": {
+          "entryId": "heart_010",
+          "type": "source_discrepancy",
+          "explanation": "Source phrasing difference: English asks 'Have you been diagnosed with...' whereas Danish asks 'Har du kendt...' ('Do you have known...'). Translated following canonical English."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "Vous a-t-on diagnostiqué une insuffisance cardiaque ?"
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 2,
+        "entryId": "heart_011",
+        "originalIssue": {
+          "entryId": "heart_011",
+          "type": "source_discrepancy",
+          "explanation": "Source phrasing difference: English asks 'Have you been diagnosed with...' whereas Danish asks 'Har du en kendt...' ('Do you have a known...'). Translated following canonical English."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "Vous a-t-on diagnostiqué un trouble du rythme cardiaque ?"
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 3,
+        "entryId": "heart_012",
+        "originalIssue": {
+          "entryId": "heart_012",
+          "type": "source_discrepancy",
+          "explanation": "Source phrasing difference: English asks 'Have you been diagnosed with...' whereas Danish asks 'Har du kendt...' ('Do you have known...'). Translated following canonical English."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "Vous a-t-on diagnostiqué une tension artérielle élevée ?"
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 4,
+        "entryId": "lungs_013",
+        "originalIssue": {
+          "entryId": "lungs_013",
+          "type": "source_discrepancy",
+          "explanation": "Source phrasing difference: English asks 'Have you been diagnosed with...' whereas Danish asks 'Har du kendt...' ('Do you have known...'). Translated following canonical English."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "Vous a-t-on diagnostiqué de l'asthme ?"
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 5,
+        "entryId": "lungs_014",
+        "originalIssue": {
+          "entryId": "lungs_014",
+          "type": "source_discrepancy",
+          "explanation": "Source phrasing difference: English asks 'Have you been diagnosed with chronic obstructive pulmonary disease (COPD)?' whereas Danish asks 'Har du kendt KOL?'. Translated following canonical English."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "Vous a-t-on diagnostiqué une bronchopneumopathie chronique obstructive (BPCO) ?"
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 6,
+        "entryId": "neuro_001",
+        "originalIssue": {
+          "entryId": "neuro_001",
+          "type": "lexical_ambiguity",
+          "explanation": "Linguistic nuance: English 'dizzy' and Danish 'svimmel' cover both lightheadedness and vertigo; French 'Avez-vous des vertiges ?' is standard in clinical practice but slightly narrower toward spinning/balance sensations."
+        },
+        "decision": "revise",
+        "reason": "Use broad dizziness wording rather than narrowing to vertigo; spinning is asked separately.",
+        "literalDisplay": "Avez-vous des étourdissements ?"
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 7,
+        "entryId": "neuro_024",
+        "originalIssue": {
+          "entryId": "neuro_024",
+          "type": "source_discrepancy",
+          "explanation": "Source phrasing difference: English asks 'Have you been diagnosed with...' whereas Danish asks 'Har du kendt...' ('Do you have known...'). Translated following canonical English."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "Vous a-t-on diagnostiqué une épilepsie ?"
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 0,
+        "entryId": "back_001",
+        "originalIssue": {
+          "entryId": "back_001",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English uses general 'neck', whereas Danish 'nakken' specifies the back of the neck (nape). Translated as 'cou' following canonical English."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "Avez-vous mal au cou ?"
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 1,
+        "entryId": "back_007",
+        "originalIssue": {
+          "entryId": "back_007",
+          "type": "source_discrepancy",
+          "explanation": "Minor source phrasing difference: English refers to 'your bladder' whereas Danish refers to 'din vandladning' ('your urination'). Translated as 'vessie' following canonical English."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "Avez-vous récemment perdu le contrôle de votre vessie ?"
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 2,
+        "entryId": "allergy_004",
+        "originalIssue": {
+          "entryId": "allergy_004",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English uses common/brand name 'aspirin', whereas Danish uses generic INN 'acetylsalicylsyre'. Translated as 'aspirine' following canonical English."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "Êtes-vous allergique à l'aspirine ?"
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 0,
+        "entryId": "medication_014",
+        "originalIssue": {
+          "entryId": "medication_014",
+          "type": "source_discrepancy",
+          "explanation": "Source nuance: English 'missed' is broader than Danish 'glemt' ('forgotten'). Translated as 'manqué la prise' following canonical English."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "Avez-vous manqué la prise de certains de vos médicaments habituels ?"
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 1,
+        "entryId": "history_005",
+        "originalIssue": {
+          "entryId": "history_005",
+          "type": "source_discrepancy",
+          "explanation": "Source phrasing difference: English asks 'Have you been diagnosed with...' whereas Danish asks 'Har du kendt...' ('Do you have known...'). Translated following canonical English."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "Vous a-t-on diagnostiqué une maladie rénale ?"
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 2,
+        "entryId": "history_008",
+        "originalIssue": {
+          "entryId": "history_008",
+          "type": "source_discrepancy",
+          "explanation": "Source phrasing difference: English asks 'Have you been diagnosed with...' whereas Danish asks 'Har du kendt...' ('Do you have known...'). Translated following canonical English."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "Vous a-t-on diagnostiqué une maladie du foie ?"
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 3,
+        "entryId": "history_009",
+        "originalIssue": {
+          "entryId": "history_009",
+          "type": "source_discrepancy",
+          "explanation": "Source phrasing difference: English asks 'Have you been diagnosed with...' whereas Danish asks 'Har du en kendt...' ('Do you have a known...'). Translated following canonical English."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "Vous a-t-on diagnostiqué un trouble hémorragique ?"
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 4,
+        "entryId": "history_016",
+        "originalIssue": {
+          "entryId": "history_016",
+          "type": "source_discrepancy",
+          "explanation": "Source phrasing difference: English asks 'Have you been diagnosed with...' whereas Danish asks 'Har du en kendt...' ('Do you have a known...'). Translated following canonical English."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "Vous a-t-on diagnostiqué un trouble de santé mentale ?"
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 5,
+        "entryId": "history_017",
+        "originalIssue": {
+          "entryId": "history_017",
+          "type": "source_discrepancy",
+          "explanation": "Source phrasing difference: English asks 'Have you been diagnosed with...' whereas Danish asks 'Har du en kendt...' ('Do you have a known...'). Translated following canonical English."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "Vous a-t-on diagnostiqué une maladie neurologique ?"
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 6,
+        "entryId": "intake_002_lunch",
+        "originalIssue": {
+          "entryId": "intake_002_lunch",
+          "type": "regional_ambiguity",
+          "explanation": "Regional French lexical note: 'déjeuner' means lunch in Metropolitan/Standard French, whereas in Belgian, Swiss, and Canadian French 'déjeuner' can refer to breakfast and 'dîner' to lunch. Using Standard Metropolitan French ('déjeuner' = lunch, 'dîner' = dinner)."
+        },
+        "decision": "revise",
+        "reason": "Specify the midday meal to avoid regional déjeuner ambiguity.",
+        "literalDisplay": "Avez-vous pris le repas de midi aujourd'hui ?"
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 7,
+        "entryId": "intake_002_dinner",
+        "originalIssue": {
+          "entryId": "intake_002_dinner",
+          "type": "regional_ambiguity",
+          "explanation": "Regional French lexical note: 'dîner' means dinner in Metropolitan/Standard French, whereas in Belgian, Swiss, and Canadian French it can refer to lunch. Using Standard Metropolitan French ('dîner' = dinner)."
+        },
+        "decision": "revise",
+        "reason": "Specify the evening meal to avoid regional dîner ambiguity.",
+        "literalDisplay": "Avez-vous pris le repas du soir aujourd'hui ?"
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 8,
+        "entryId": "trauma_006",
+        "originalIssue": {
+          "entryId": "trauma_006",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English uses general 'neck', whereas Danish 'nakken' specifies the back of the neck (nape). Translated as 'cou' following canonical English."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "Vous êtes-vous cogné(e) le cou ?"
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 0,
+        "entryId": "toxic_005",
+        "originalIssue": {
+          "entryId": "toxic_005",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English 'recreational drugs' is narrower than Danish 'rusmidler' ('intoxicants', which can include alcohol). Translated as 'drogues récréatives' following canonical English."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "Avez-vous consommé des drogues récréatives aujourd'hui ?"
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 1,
+        "entryId": "psych_016",
+        "originalIssue": {
+          "entryId": "psych_016",
+          "type": "source_discrepancy",
+          "explanation": "Minor source difference: English 'mental health professional' is broader than Danish 'psykiatrisk behandler' ('psychiatric practitioner'). Translated as 'professionnel de la santé mentale' following canonical English."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "Êtes-vous actuellement suivi(e) par un professionnel de la santé mentale ?"
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 2,
+        "entryId": "pediatric_014",
+        "originalIssue": {
+          "entryId": "pediatric_014",
+          "type": "source_discrepancy",
+          "explanation": "Minor number difference: English uses singular 'a seizure' while Danish uses plural 'kramper' ('convulsions/seizures'). Translated as 'une crise convulsive' following canonical English."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "L'enfant a-t-il eu une crise convulsive ?"
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 0,
+        "entryId": "transport_016",
+        "originalIssue": {
+          "entryId": "transport_016",
+          "type": "source_discrepancy",
+          "explanation": "Minor temporal difference: English 'what happens next' vs Danish 'hvad der sker nu' ('what happens now'). Translated as 'ce qui va se passer ensuite' following canonical English."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "Souhaitez-vous que nous vous expliquions ce qui va se passer ensuite ?"
+      }
+    ],
+    "residualUncertainty": [
+      "AI-only semantic and linguistic review; patient comprehension, regional usage, grammatical gender conventions and clinical terminology remain unvalidated by human reviewers."
+    ],
+    "displayDecisionDate": "2026-11-30",
+    "displayDecision": "Use reviewed wording without inline uncertainty markers; internal limitations retained."
+  },
+  "additionalCopy": {
+    "provider": "OpenAI",
+    "humanReviewed": false,
+    "clinicalValidation": false,
+    "date": "2026-11-28",
+    "keys": [
+      "aboutPurpose",
+      "aboutTranslations",
+      "noResults",
+      "introLanguage",
+      "introExplanation",
+      "introLanguageName"
+    ]
+  }
+}

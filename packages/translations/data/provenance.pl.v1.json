@@ -1,0 +1,2162 @@
+{
+  "version": "1.0.0-draft",
+  "locale": "pl",
+  "status": "ai_generated",
+  "sourceHash": "b78a5847631a11e09b4651ea5300d7541b89a65fce37a964e22419c6756b3467",
+  "translatedSourceHash": "19438fbaedc1b64005046613c87317e5e1afbabb19777ea02242fcf99b81ca2e",
+  "humanReviewed": false,
+  "clinicalValidation": false,
+  "batches": [
+    {
+      "batchId": "00-shared-01",
+      "candidateSha256": "3c41d04d5c3c9c5a303c6cd03e30beee0ab9794bfe71b8607824657b698856eb",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Polish (Polski), polite/formal patient-facing register (Pan/Pani forms for direct address where applicable; concise, neutral standard Polish labels for UI controls and response options).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "patient:/responseTypes/body/regions/2/label",
+          "type": "source_discrepancy",
+          "explanation": "English uses 'Neck' while Danish distinguishes front and back with 'Hals/nakke'. Translated canonically from English as 'Szyja', which covers the whole neck in Polish (whereas 'kark' specifically refers to the nape/back of the neck)."
+        },
+        {
+          "entryId": "patient:/responseTypes/body/regions/5/label",
+          "type": "source_discrepancy",
+          "explanation": "English uses 'Lower back' while Danish uses 'Lænd' (lumbar region). Translated canonically from English as plain patient-facing 'Dolna część pleców'."
+        },
+        {
+          "entryId": "patient:/responseTypes/body/regions/12/label",
+          "type": "ambiguity",
+          "explanation": "'Prawe ramię' is the standard anatomical Polish term for 'Right upper arm' (paired with 'Prawy bark' for shoulder and 'Prawe przedramię' for forearm), though in colloquial Polish 'ramię' is sometimes used informally for shoulder or whole arm if seen without the body diagram."
+        },
+        {
+          "entryId": "patient:/responseTypes/body/regions/24/label",
+          "type": "ambiguity",
+          "explanation": "'Lewe ramię' is the standard anatomical Polish term for 'Left upper arm' (paired with 'Lewy bark' for shoulder and 'Lewe przedramię' for forearm), though in colloquial Polish 'ramię' is sometimes used informally for shoulder or whole arm if seen without the body diagram."
+        }
+      ]
+    },
+    {
+      "batchId": "00-shared-02",
+      "candidateSha256": "b6a8daf8a0d31a8c17219012f6bebd914d6dad2f5bf4ef8f738620f26d0f1971",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Polish (Polski), polite/formal patient-facing register (Pan/Pani forms for direct address where applicable; concise, neutral standard Polish labels for UI controls and response options).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "ui:importWarning",
+          "type": "source_discrepancy",
+          "explanation": "English refers to 'event IDs' while Danish refers to 'svar-id'er' (answer IDs). Translated canonically from English as 'identyfikatorów zdarzeń'."
+        },
+        {
+          "entryId": "ui:date",
+          "type": "source_discrepancy",
+          "explanation": "Danish localizes the date token to 'ÅÅÅÅ-MM-DD', whereas English uses 'YYYY-MM-DD'. Preserved the exact format token 'YYYY-MM-DD' per specification."
+        },
+        {
+          "entryId": "ui:datetime",
+          "type": "source_discrepancy",
+          "explanation": "Danish localizes the date/time token to 'ÅÅÅÅ-MM-DDTHH:mm', whereas English uses 'YYYY-MM-DDTHH:mm'. Preserved the exact format token 'YYYY-MM-DDTHH:mm' per specification."
+        },
+        {
+          "entryId": "navigation:toxic",
+          "type": "source_discrepancy",
+          "explanation": "English uses the broader term 'Substances' while Danish uses 'Rusmidler' (intoxicants/recreational drugs). Translated canonically from English as 'Substancje'."
+        },
+        {
+          "entryId": "group:ABCDE.D",
+          "type": "source_discrepancy",
+          "explanation": "English uses 'D  Disability' (clinical ABCDE neurological status) while Danish uses 'D  Bevidsthed' ('Consciousness'). Translated using standard neutral Polish ABCDE heading 'D  Stan neurologiczny' to avoid the literal non-clinical sense ('niepełnosprawność') and to avoid implying a clinical finding."
+        }
+      ]
+    },
+    {
+      "batchId": "00-shared-03",
+      "candidateSha256": "2b950d0068d18f6d5fd0f625c8cfc39013be22c169568c19019c1aeb1942dac9",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Polish (Polski), polite/formal patient-facing register (Pan/Pani forms for direct address where applicable; concise, neutral standard Polish labels for UI controls and response options).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "group:OTHER.care_preferences",
+          "type": "source_discrepancy",
+          "explanation": "English uses 'Care preferences' while Danish uses 'Ønsker til behandling' ('Treatment wishes'). Translated canonically from English as 'Preferencje dotyczące opieki'."
+        },
+        {
+          "entryId": "group:OTHER.exam_response",
+          "type": "ambiguity",
+          "explanation": "English 'Examination response' could refer to answers or physiological response; Danish co-reference 'Svar ved undersøgelse' and context ('Literal question/answer log section heading') indicate Q&A answers during examination, so rendered as 'Odpowiedzi podczas badania'."
+        }
+      ]
+    },
+    {
+      "batchId": "01-clinical",
+      "candidateSha256": "dfeb48eec94244f9ff82e55e25e7b3d6a889acde12f5bd44daae94e8db1943bb",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Polish (Polski), polite/formal patient-facing register (Pan/Pani forms for direct address where applicable; concise, neutral standard Polish labels for UI controls and response options).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "intro_004",
+          "type": "gender_agreement",
+          "explanation": "Polish has no single gender-neutral noun for 'nurse' ('pielęgniarka' is feminine, 'pielęgniarz' is masculine), so both forms are given as 'Jestem pielęgniarką/pielęgniarzem.'."
+        },
+        {
+          "entryId": "general_001",
+          "type": "source_discrepancy",
+          "explanation": "English asks 'Do you feel unwell?' whereas Danish asks 'Føler du dig syg?' ('Do you feel sick/ill?'). Translated canonically from English as 'Czy źle się Pan/Pani czuje?'."
+        },
+        {
+          "entryId": "pain_023",
+          "type": "source_discrepancy",
+          "explanation": "English asks 'sharp or stabbing' while Danish asks only 'stikkende' ('stabbing'). Translated canonically from English as 'Czy ból jest ostry lub kłujący?'."
+        }
+      ]
+    },
+    {
+      "batchId": "02-clinical",
+      "candidateSha256": "9ce1f6aa929dd19a4c2cd855943d179b67e244d37368383d4d1aa0887effc189",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Polish (Polski), polite/formal patient-facing register (Pan/Pani forms for direct address where applicable; concise, neutral standard Polish labels for UI controls and response options).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "head_019",
+          "type": "source_discrepancy",
+          "explanation": "English uses 'neck' while Danish uses 'nakken' (back of the neck/nape). Rendered as 'Czy odczuwa Pan/Pani sztywność karku?', the standard Polish clinical and patient-facing phrasing for stiff neck."
+        },
+        {
+          "entryId": "abdomen_011",
+          "type": "source_discrepancy",
+          "explanation": "English uses present perfect ('Have you had diarrhoea?') whereas Danish uses present tense ('Har du diarré?'). Translated canonically from English as past tense ('Czy miał/miała Pan/Pani biegunkę?')."
+        }
+      ]
+    },
+    {
+      "batchId": "03-clinical",
+      "candidateSha256": "92c7bb3f9d858cd07d2e605bc5f67bdd91ceb06df4f746d53a67daaa56cedb6c",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Polish (Polski), polite/formal patient-facing register (Pan/Pani forms for direct address where applicable; concise, neutral standard Polish labels for UI controls and response options).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "urinary_003",
+          "type": "source_discrepancy",
+          "explanation": "English asks 'Have you seen blood in your urine?' (past tense, observed) while Danish asks 'Har du blod i urinen?' ('Do you have blood in your urine?', present tense). Translated canonically from English as 'Czy widział/widziała Pan/Pani krew w moczu?'."
+        },
+        {
+          "entryId": "urinary_012",
+          "type": "gender_agreement",
+          "explanation": "Standard Polish formal address uses 'Pan' for testicular/scrotal items (urinary_012, urinary_013) and 'Pani' for vaginal/menstrual/pregnancy items (urinary_015, urinary_016, pregnancy_001–pregnancy_025) for natural Polish grammar, while gender-unspecified items use 'Pan/Pani'. Reviewers may consider gender-inclusive alternatives if needed for local clinical policy."
+        },
+        {
+          "entryId": "back_001",
+          "type": "source_discrepancy",
+          "explanation": "English uses 'neck' while Danish uses 'nakken' (back of the neck/nape). Translated canonically from English as 'szyja'."
+        },
+        {
+          "entryId": "allergy_004",
+          "type": "source_discrepancy",
+          "explanation": "English uses 'aspirin' whereas Danish uses the generic chemical name 'acetylsalicylsyre'. Translated canonically from English as 'aspirynę' (widely understood by Polish patients); reviewers may consider whether to prefer the generic Polish name 'kwas acetylosalicylowy'."
+        }
+      ]
+    },
+    {
+      "batchId": "04-clinical",
+      "candidateSha256": "d6d769de0280031872abe1f372fb773db09a14e43b56425276608ecb2b5536d7",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Polish (Polski), polite/formal patient-facing register (Pan/Pani forms for direct address where applicable; concise, neutral standard Polish labels for UI controls and response options).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "medication_014",
+          "type": "source_discrepancy",
+          "explanation": "English 'missed' covers any missed dose regardless of reason, whereas Danish 'glemt' specifically means 'forgotten'. Translated canonically from English as 'pominął/pominęła'."
+        },
+        {
+          "entryId": "intake_002_lunch",
+          "type": "cultural_adaptation",
+          "explanation": "Mapped English 'lunch' / Danish 'middagsmad' to standard Polish 'obiad' (midday meal) and English 'dinner' / Danish 'aftensmad' (intake_002_dinner) to 'kolacja' (evening meal), preserving all independent meal questions and the 6-hour question separately."
+        },
+        {
+          "entryId": "trauma_006",
+          "type": "source_discrepancy",
+          "explanation": "English uses 'neck' while Danish uses 'nakken' (back of the neck/nape). Translated canonically from English as 'szyję'."
+        }
+      ]
+    },
+    {
+      "batchId": "05-clinical",
+      "candidateSha256": "5930a054cfa3130028d196ca88853abc95d20d8f52051cffc0d76b139f4bb656",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Polish (Polski), polite/formal patient-facing register (Pan/Pani forms for direct address where applicable; concise, neutral standard Polish labels for UI controls and response options).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "trauma_010",
+          "type": "source_discrepancy",
+          "explanation": "English uses 'crash' while Danish uses 'ulykken' ('accident'). Rendered as 'gdy doszło do wypadku' so that both collisions and single-vehicle crashes are covered naturally in Polish."
+        },
+        {
+          "entryId": "trauma_014",
+          "type": "source_discrepancy",
+          "explanation": "English uses the broader 'trapped' while Danish uses 'fastklemt' ('pinned/wedged'). Translated canonically from English as 'uwięziony/uwięziona'."
+        },
+        {
+          "entryId": "pediatric_012",
+          "type": "source_discrepancy",
+          "explanation": "English 'you' is number-neutral while Danish uses plural 'I' for caregivers. Translated with singular polite 'Pan/Pani' (also in pediatric_013) to stay consistent with the formal individual-addressee register."
+        }
+      ]
+    },
+    {
+      "batchId": "06-clinical",
+      "candidateSha256": "8b3ca57f611a029828786c8b03b079e7c056ada84853a7fdbd62509efd3f58b0",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Polish (Polski), polite/formal patient-facing register (Pan/Pani forms for direct address where applicable; concise, neutral standard Polish labels for UI controls and response options).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "exam_001",
+          "type": "gender_agreement",
+          "explanation": "Polish 1st-person singular conditional ('I would like to...') is gendered, so 'Chciałbym/Chciałabym' is used across exam_001–exam_010 and treatment_001, treatment_003–treatment_011 (and 'przerwał/przerwała' in exam_030) to remain speaker-gender neutral while preserving polite non-blunt statement form."
+        },
+        {
+          "entryId": "treatment_019",
+          "type": "source_discrepancy",
+          "explanation": "English asks 'Have you developed new symptoms after the treatment?' (present perfect) whereas Danish asks 'Har du nye symptomer efter behandlingen?' (present tense). Translated canonically from English as 'Czy po leczeniu pojawiły się u Pana/Pani nowe objawy?'."
+        },
+        {
+          "entryId": "transport_016",
+          "type": "source_discrepancy",
+          "explanation": "English asks 'what happens next' while Danish asks 'hvad der sker nu' ('what happens now'). Translated canonically from English as 'co wydarzy się dalej'."
+        }
+      ]
+    }
+  ],
+  "aiReview": {
+    "reviewer": {
+      "provider": "OpenAI",
+      "humanReviewed": false,
+      "clinicalValidation": false
+    },
+    "scope": "Complete AI semantic entry and issue review; source/candidate provenance preserved. Independent human/clinical validation incomplete.",
+    "corrections": [
+      {
+        "locale": "pl",
+        "entryId": "general_004",
+        "before": "Czy miał/miała Pan/Pani gorączkę?",
+        "after": "Czy miał Pan/miała Pani gorączkę?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "general_005",
+        "before": "Czy mierzył/mierzyła Pan/Pani temperaturę?",
+        "after": "Czy mierzył Pan/mierzyła Pani temperaturę?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "general_006",
+        "before": "Jaką temperaturę zmierzył/zmierzyła Pan/Pani w stopniach Celsjusza?",
+        "after": "Jaką temperaturę zmierzył Pan/zmierzyła Pani w stopniach Celsjusza?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "general_007",
+        "before": "Czy miał/miała Pan/Pani dreszcze?",
+        "after": "Czy miał Pan/miała Pani dreszcze?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "general_008",
+        "before": "Czy pocił/pociła się Pan/Pani bardziej niż zwykle?",
+        "after": "Czy pocił się Pan/pociła się Pani bardziej niż zwykle?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "general_009",
+        "before": "Czy miał/miała Pan/Pani nocne poty?",
+        "after": "Czy miał Pan/miała Pani nocne poty?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "general_010",
+        "before": "Czy stracił/straciła Pan/Pani apetyt?",
+        "after": "Czy stracił Pan/straciła Pani apetyt?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "general_011",
+        "before": "Czy schudł/schudła Pan/Pani, nie starając się o to?",
+        "after": "Czy schudł Pan/schudła Pani, nie starając się o to?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "general_012",
+        "before": "Czy ostatnio szybko przybrał/przybrała Pan/Pani na wadze?",
+        "after": "Czy ostatnio szybko przybrał Pan/przybrała Pani na wadze?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "general_014",
+        "before": "Czy chorował/chorowała Pan/Pani w dniach przed tym?",
+        "after": "Czy chorował Pan/chorowała Pani w dniach przed tym?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "general_016",
+        "before": "Czy miał/miała Pan/Pani wcześniej podobne objawy?",
+        "after": "Czy miał Pan/miała Pani wcześniej podobne objawy?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "general_019",
+        "before": "Czy był/była Pan/Pani wcześniej badany/badana z powodu tych objawów?",
+        "after": "Czy był Pan/była Pani wcześniej badany/badana z powodu tych objawów?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "airway_002",
+        "before": "Czy zakrztusił/zakrztusiła się Pan/Pani czymś?",
+        "after": "Czy zakrztusił się Pan/zakrztusiła się Pani czymś?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "airway_014",
+        "before": "Czy miał/miała Pan/Pani wcześniej podobny obrzęk?",
+        "after": "Czy miał Pan/miała Pani wcześniej podobny obrzęk?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "head_004",
+        "before": "Czy ten ból głowy różni się od bólów głowy, które miał/miała Pan/Pani wcześniej?",
+        "after": "Czy ten ból głowy różni się od bólów głowy, które miał Pan/miała Pani wcześniej?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "head_011",
+        "before": "Czy nagle stracił/straciła Pan/Pani słuch?",
+        "after": "Czy nagle stracił Pan/straciła Pani słuch?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "head_017",
+        "before": "Czy nagle stracił/straciła Pan/Pani część wzroku?",
+        "after": "Czy nagle stracił Pan/straciła Pani część wzroku?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "head_019",
+        "before": "Czy odczuwa Pan/Pani sztywność karku?",
+        "after": "Czy odczuwa Pan/Pani sztywność szyi?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "thorax_006",
+        "before": "Czy ból rozchodzi się do żuchwy?",
+        "after": "Czy ból rozchodzi się do szczęki lub żuchwy?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "thorax_009",
+        "before": "Czy doznał/doznała Pan/Pani uderzenia w klatkę piersiową?",
+        "after": "Czy doznał Pan/doznała Pani uderzenia w klatkę piersiową?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "thorax_011",
+        "before": "Czy miał/miała Pan/Pani niedawno operację klatki piersiowej?",
+        "after": "Czy miał Pan/miała Pani niedawno operację klatki piersiowej?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "heart_005",
+        "before": "Czy miał/miała Pan/Pani wcześniej kołatanie serca?",
+        "after": "Czy miał Pan/miała Pani wcześniej kołatanie serca?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "heart_006",
+        "before": "Czy miał/miała Pan/Pani zimne poty?",
+        "after": "Czy miał Pan/miała Pani zimne poty?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "heart_007",
+        "before": "Czy czuł/czuła Pan/Pani, że zaraz zemdleje?",
+        "after": "Czy czuł Pan/czuła Pani, że zaraz zemdleje?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "heart_008",
+        "before": "Czy stracił/straciła Pan/Pani przytomność?",
+        "after": "Czy stracił Pan/straciła Pani przytomność?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "heart_009",
+        "before": "Czy miał/miała Pan/Pani wcześniej zawał serca?",
+        "after": "Czy miał Pan/miała Pani wcześniej zawał serca?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "heart_016",
+        "before": "Czy miał/miała Pan/Pani wcześniej zabieg poszerzenia naczynia krwionośnego w sercu?",
+        "after": "Czy miał Pan/miała Pani wcześniej zabieg poszerzenia naczynia krwionośnego w sercu?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "heart_017",
+        "before": "Czy miał/miała Pan/Pani wcześniej operację bajpasów serca?",
+        "after": "Czy miał Pan/miała Pani wcześniej operację bajpasów serca?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "lungs_007",
+        "before": "Czy obudził/obudziła się Pan/Pani w nocy, ponieważ brakowało Panu/Pani powietrza?",
+        "after": "Czy obudził się Pan/obudziła się Pani w nocy, ponieważ brakowało Panu/Pani powietrza?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "lungs_010",
+        "before": "Czy odkrztusił/odkrztusiła Pan/Pani krew?",
+        "after": "Czy odkrztusił Pan/odkrztusiła Pani krew?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "lungs_015",
+        "before": "Czy miał/miała Pan/Pani wcześniej zakrzep w płucach?",
+        "after": "Czy miał Pan/miała Pani wcześniej zakrzep w płucach?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "lungs_018",
+        "before": "Czy przyjął/przyjęła Pan/Pani dzisiaj swoje leki wziewne?",
+        "after": "Czy przyjął Pan/przyjęła Pani dzisiaj swoje leki wziewne?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "lungs_020",
+        "before": "Czy był/była Pan/Pani narażony/narażona na działanie dymu?",
+        "after": "Czy był Pan/była Pani narażony/narażona na działanie dymu?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "lungs_021_gas",
+        "before": "Czy był/była Pan/Pani narażony/narażona na działanie gazu?",
+        "after": "Czy był Pan/była Pani narażony/narażona na działanie gazu?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "lungs_021_fumes",
+        "before": "Czy był/była Pan/Pani narażony/narażona na działanie oparów chemicznych?",
+        "after": "Czy był Pan/była Pani narażony/narażona na działanie oparów chemicznych?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "neuro_017",
+        "before": "Kiedy ostatnio był/była Pan/Pani w swoim zwykłym stanie?",
+        "after": "Kiedy ostatnio był Pan/była Pani w swoim zwykłym stanie?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "neuro_020",
+        "before": "Czy miał/miała Pan/Pani dzisiaj napad drgawek?",
+        "after": "Czy miał Pan/miała Pani dzisiaj napad drgawek?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "neuro_025",
+        "before": "Czy miał/miała Pan/Pani wcześniej udar mózgu?",
+        "after": "Czy miał Pan/miała Pani wcześniej udar mózgu?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "abdomen_007",
+        "before": "Czy wymiotował/wymiotowała Pan/Pani?",
+        "after": "Czy wymiotował Pan/wymiotowała Pani?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "abdomen_008",
+        "before": "Ile razy wymiotował/wymiotowała Pan/Pani dzisiaj?",
+        "after": "Ile razy wymiotował Pan/wymiotowała Pani dzisiaj?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "abdomen_009",
+        "before": "Czy wymiotował/wymiotowała Pan/Pani krwią?",
+        "after": "Czy wymiotował Pan/wymiotowała Pani krwią?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "abdomen_011",
+        "before": "Czy miał/miała Pan/Pani biegunkę?",
+        "after": "Czy miał Pan/miała Pani biegunkę?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "abdomen_012",
+        "before": "Ile razy miał/miała Pan/Pani dzisiaj biegunkę?",
+        "after": "Ile razy miał Pan/miała Pani dzisiaj biegunkę?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "abdomen_014",
+        "before": "Kiedy ostatnio wypróżniał/wypróżniała się Pan/Pani?",
+        "after": "Kiedy ostatnio wypróżniał się Pan/wypróżniała się Pani?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "abdomen_015",
+        "before": "Czy widział/widziała Pan/Pani krew w stolcu?",
+        "after": "Czy widział Pan/widziała Pani krew w stolcu?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "abdomen_017",
+        "before": "Czy mógł/mogła Pan/Pani dzisiaj oddawać gazy?",
+        "after": "Czy mógł Pan/mogła Pani dzisiaj oddawać gazy?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "abdomen_018",
+        "before": "Czy był/była Pan/Pani w stanie utrzymać płyny w żołądku?",
+        "after": "Czy był Pan/była Pani w stanie utrzymać płyny w żołądku?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "abdomen_019",
+        "before": "Czy miał/miała Pan/Pani zgagę?",
+        "after": "Czy miał Pan/miała Pani zgagę?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "abdomen_020",
+        "before": "Czy miał/miała Pan/Pani wcześniej wrzód żołądka?",
+        "after": "Czy miał Pan/miała Pani wcześniej wrzód żołądka?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "abdomen_021",
+        "before": "Czy miał/miała Pan/Pani wcześniej kamienie żółciowe?",
+        "after": "Czy miał Pan/miała Pani wcześniej kamienie żółciowe?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "abdomen_022",
+        "before": "Czy miał/miała Pan/Pani wcześniej operację brzucha?",
+        "after": "Czy miał Pan/miała Pani wcześniej operację brzucha?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "urinary_003",
+        "before": "Czy widział/widziała Pan/Pani krew w moczu?",
+        "after": "Czy widział Pan/widziała Pani krew w moczu?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "urinary_006",
+        "before": "Kiedy ostatnio oddawał/oddawała Pan/Pani mocz?",
+        "after": "Kiedy ostatnio oddawał Pan/oddawała Pani mocz?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "urinary_009",
+        "before": "Czy miał/miała Pan/Pani wcześniej kamienie nerkowe?",
+        "after": "Czy miał Pan/miała Pani wcześniej kamienie nerkowe?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "back_007",
+        "before": "Czy ostatnio stracił/straciła Pan/Pani kontrolę nad pęcherzem?",
+        "after": "Czy ostatnio stracił Pan/straciła Pani kontrolę nad pęcherzem?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "back_008",
+        "before": "Czy ostatnio stracił/straciła Pan/Pani kontrolę nad wypróżnieniami?",
+        "after": "Czy ostatnio stracił Pan/straciła Pani kontrolę nad wypróżnieniami?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "back_009",
+        "before": "Czy miał/miała Pan/Pani wcześniej operację kręgosłupa?",
+        "after": "Czy miał Pan/miała Pani wcześniej operację kręgosłupa?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "back_010",
+        "before": "Czy miał/miała Pan/Pani wcześniej wypadnięcie dysku?",
+        "after": "Czy miał Pan/miała Pani wcześniej wypadnięcie dysku?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "limbs_012",
+        "before": "Czy doznał/doznała Pan/Pani urazu w tym miejscu?",
+        "after": "Czy doznał Pan/doznała Pani urazu w tym miejscu?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "limbs_013",
+        "before": "Czy miał/miała Pan/Pani wcześniej złamanie w tym miejscu?",
+        "after": "Czy miał Pan/miała Pani wcześniej złamanie w tym miejscu?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "skin_006",
+        "before": "Czy zauważył/zauważyła Pan/Pani, że skóra staje się bardziej czerwona?",
+        "after": "Czy zauważył Pan/zauważyła Pani, że skóra staje się bardziej czerwona?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "skin_012",
+        "before": "Czy miał/miała Pan/Pani kontakt z czymś, na co wie Pan/Pani, że ma alergię?",
+        "after": "Czy miał Pan/miała Pani kontakt z czymś, na co wie Pan/Pani, że ma alergię?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "skin_013",
+        "before": "Czy doznał/doznała Pan/Pani oparzenia?",
+        "after": "Czy doznał Pan/doznała Pani oparzenia?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "skin_014",
+        "before": "Czy był/była Pan/Pani narażony/narażona na skrajne gorąco?",
+        "after": "Czy był Pan/była Pani narażony/narażona na skrajne gorąco?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "skin_015",
+        "before": "Czy był/była Pan/Pani narażony/narażona na skrajne zimno?",
+        "after": "Czy był Pan/była Pani narażony/narażona na skrajne zimno?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "allergy_009",
+        "before": "Czy miał/miała Pan/Pani wcześniej ciężką reakcję alergiczną?",
+        "after": "Czy miał Pan/miała Pani wcześniej ciężką reakcję alergiczną?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "allergy_011",
+        "before": "Czy użył/użyła Pan/Pani dzisiaj automatycznego wstrzykiwacza z adrenaliną?",
+        "after": "Czy użył Pan/użyła Pani dzisiaj automatycznego wstrzykiwacza z adrenaliną?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "allergy_012",
+        "before": "Kiedy dzisiaj ostatnio użył/użyła Pan/Pani automatycznego wstrzykiwacza z adrenaliną?",
+        "after": "Kiedy dzisiaj ostatnio użył Pan/użyła Pani automatycznego wstrzykiwacza z adrenaliną?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "medication_013",
+        "before": "Czy przyjął/przyjęła Pan/Pani dzisiaj swoje zwykłe leki?",
+        "after": "Czy przyjął Pan/przyjęła Pani dzisiaj swoje zwykłe leki?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "medication_014",
+        "before": "Czy pominął/pominęła Pan/Pani któreś ze swoich zwykłych leków?",
+        "after": "Czy pominął Pan/pominęła Pani któreś ze swoich zwykłych leków?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "medication_015",
+        "before": "Czy ostatnio zaczął/zaczęła Pan/Pani przyjmować nowy lek?",
+        "after": "Czy ostatnio zaczął Pan/zaczęła Pani przyjmować nowy lek?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "medication_017",
+        "before": "Czy przyjął/przyjęła Pan/Pani więcej leków niż przepisano?",
+        "after": "Czy przyjął Pan/przyjęła Pani więcej leków niż przepisano?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "medication_018",
+        "before": "Czy przyjął/przyjęła Pan/Pani dzisiaj leki przeciwbólowe?",
+        "after": "Czy przyjął Pan/przyjęła Pani dzisiaj leki przeciwbólowe?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "medication_019",
+        "before": "Kiedy ostatnio przyjął/przyjęła Pan/Pani leki przeciwbólowe?",
+        "after": "Kiedy ostatnio przyjął Pan/przyjęła Pani leki przeciwbólowe?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "medication_020",
+        "before": "Czy przyjął/przyjęła Pan/Pani dzisiaj leki na ból w klatce piersiowej?",
+        "after": "Czy przyjął Pan/przyjęła Pani dzisiaj leki na ból w klatce piersiowej?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "medication_021",
+        "before": "Czy przyjął/przyjęła Pan/Pani dzisiaj nitroglicerynę?",
+        "after": "Czy przyjął Pan/przyjęła Pani dzisiaj nitroglicerynę?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "medication_023",
+        "before": "Czy wymiotował/wymiotowała Pan/Pani po przyjęciu swoich leków?",
+        "after": "Czy wymiotował Pan/wymiotowała Pani po przyjęciu swoich leków?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "history_007",
+        "before": "Czy opuścił/opuściła Pan/Pani zaplanowany zabieg dializy?",
+        "after": "Czy opuścił Pan/opuściła Pani zaplanowany zabieg dializy?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "history_013",
+        "before": "Czy miał/miała Pan/Pani wcześniej zakrzep w nodze?",
+        "after": "Czy miał Pan/miała Pani wcześniej zakrzep w nodze?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "history_014",
+        "before": "Czy był/była Pan/Pani niedawno przyjęty/przyjęta do szpitala?",
+        "after": "Czy był Pan/była Pani niedawno przyjęty/przyjęta do szpitala?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "history_015",
+        "before": "Czy miał/miała Pan/Pani niedawno operację?",
+        "after": "Czy miał Pan/miała Pani niedawno operację?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "intake_001",
+        "before": "Czy jadł/jadła Pan/Pani dzisiaj?",
+        "after": "Czy jadł Pan/jadła Pani dzisiaj?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "intake_002_breakfast",
+        "before": "Czy jadł/jadła Pan/Pani dzisiaj śniadanie?",
+        "after": "Czy jadł Pan/jadła Pani dzisiaj śniadanie?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "intake_002_lunch",
+        "before": "Czy jadł/jadła Pan/Pani dzisiaj obiad?",
+        "after": "Czy jadł Pan/jadła Pani dzisiaj obiad?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "intake_002_dinner",
+        "before": "Czy jadł/jadła Pan/Pani dzisiaj kolację?",
+        "after": "Czy jadł Pan/jadła Pani dzisiaj kolację?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "intake_002_six_hours",
+        "before": "Czy jadł/jadła Pan/Pani w ciągu ostatnich 6 godzin?",
+        "after": "Czy jadł Pan/jadła Pani w ciągu ostatnich 6 godzin?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "intake_003",
+        "before": "Czy pił/piła Pan/Pani dzisiaj jakieś płyny?",
+        "after": "Czy pił Pan/piła Pani dzisiaj jakieś płyny?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "intake_005",
+        "before": "Czy pił/piła Pan/Pani dzisiaj mniej niż zwykle?",
+        "after": "Czy pił Pan/piła Pani dzisiaj mniej niż zwykle?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "intake_006",
+        "before": "Czy jadł/jadła Pan/Pani dzisiaj mniej niż zwykle?",
+        "after": "Czy jadł Pan/jadła Pani dzisiaj mniej niż zwykle?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "intake_007",
+        "before": "Czy miał/miała Pan/Pani trudności z jedzeniem w ciągu ostatnich kilku dni?",
+        "after": "Czy miał Pan/miała Pani trudności z jedzeniem w ciągu ostatnich kilku dni?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "intake_008",
+        "before": "Czy pościł/pościła Pan/Pani?",
+        "after": "Czy pościł Pan/pościła Pani?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "intake_009",
+        "before": "Czy jadł/jadła Pan/Pani ostatnio coś nietypowego?",
+        "after": "Czy jadł Pan/jadła Pani ostatnio coś nietypowego?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "events_007",
+        "before": "Czy był/była Pan/Pani sam/sama, gdy zaczęły się objawy?",
+        "after": "Czy był Pan/była Pani sam/sama, gdy zaczęły się objawy?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "events_009",
+        "before": "Czy rozmawiał/rozmawiała Pan/Pani już dzisiaj o tym z osobą z personelu medycznego?",
+        "after": "Czy rozmawiał Pan/rozmawiała Pani już dzisiaj o tym z osobą z personelu medycznego?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "events_010",
+        "before": "Czy miał/miała Pan/Pani bliski kontakt z osobą, która była chora?",
+        "after": "Czy miał Pan/miała Pani bliski kontakt z osobą, która była chora?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "events_011",
+        "before": "Czy odbył/odbyła Pan/Pani ostatnio długą podróż?",
+        "after": "Czy odbył Pan/odbyła Pani ostatnio długą podróż?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "events_012_bed",
+        "before": "Czy musiał/musiała Pan/Pani ostatnio leżeć w łóżku przez kilka dni?",
+        "after": "Czy musiał Pan/musiała Pani ostatnio leżeć w łóżku przez kilka dni?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "events_012_seated",
+        "before": "Czy siedział/siedziała Pan/Pani ostatnio nieruchomo przez kilka dni?",
+        "after": "Czy siedział Pan/siedziała Pani ostatnio nieruchomo przez kilka dni?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "events_014",
+        "before": "Czy palił/paliła Pan/Pani tytoń w przeszłości?",
+        "after": "Czy palił Pan/paliła Pani tytoń w przeszłości?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "metabolic_001",
+        "before": "Czy mierzył/mierzyła Pan/Pani dzisiaj poziom glukozy we krwi?",
+        "after": "Czy mierzył Pan/mierzyła Pani dzisiaj poziom glukozy we krwi?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "metabolic_003",
+        "before": "Kiedy ostatnio mierzył/mierzyła Pan/Pani poziom glukozy we krwi?",
+        "after": "Kiedy ostatnio mierzył Pan/mierzyła Pani poziom glukozy we krwi?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "metabolic_006",
+        "before": "Czy miał/miała Pan/Pani podobne objawy, gdy poziom glukozy we krwi był niski?",
+        "after": "Czy miał Pan/miała Pani podobne objawy, gdy poziom glukozy we krwi był niski?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "metabolic_007",
+        "before": "Czy przyjął/przyjęła Pan/Pani dzisiaj insulinę?",
+        "after": "Czy przyjął Pan/przyjęła Pani dzisiaj insulinę?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "metabolic_008",
+        "before": "Kiedy ostatnio przyjął/przyjęła Pan/Pani insulinę?",
+        "after": "Kiedy ostatnio przyjął Pan/przyjęła Pani insulinę?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "metabolic_010",
+        "before": "Czy miał/miała Pan/Pani dzisiaj problemy ze swoją pompą insulinową?",
+        "after": "Czy miał Pan/miała Pani dzisiaj problemy ze swoją pompą insulinową?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "metabolic_012",
+        "before": "Czy mierzył/mierzyła Pan/Pani dzisiaj ketony?",
+        "after": "Czy mierzył Pan/mierzyła Pani dzisiaj ketony?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "metabolic_013",
+        "before": "Czy oddawał/oddawała Pan/Pani więcej moczu niż zwykle w ciągu ostatnich kilku dni?",
+        "after": "Czy oddawał Pan/oddawała Pani więcej moczu niż zwykle w ciągu ostatnich kilku dni?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "metabolic_014",
+        "before": "Czy spożył/spożyła Pan/Pani dzisiaj cukier, aby leczyć niski poziom glukozy we krwi?",
+        "after": "Czy spożył Pan/spożyła Pani dzisiaj cukier, aby leczyć niski poziom glukozy we krwi?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "trauma_001",
+        "before": "Czy upadł/upadła Pan/Pani?",
+        "after": "Czy upadł Pan/upadła Pani?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "trauma_002",
+        "before": "Czy spadł/spadła Pan/Pani z wysokości?",
+        "after": "Czy spadł Pan/spadła Pani z wysokości?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "trauma_004",
+        "before": "Czy uderzył/uderzyła się Pan/Pani w głowę?",
+        "after": "Czy uderzył się Pan/uderzyła się Pani w głowę?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "trauma_005",
+        "before": "Czy uderzył/uderzyła się Pan/Pani w plecy?",
+        "after": "Czy uderzył się Pan/uderzyła się Pani w plecy?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "trauma_006",
+        "before": "Czy uderzył/uderzyła się Pan/Pani w szyję?",
+        "after": "Czy uderzył się Pan/uderzyła się Pani w szyję?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "trauma_007",
+        "before": "Czy był/była Pan/Pani przytomny/przytomna przez całe zdarzenie?",
+        "after": "Czy był Pan/była Pani przytomny/przytomna przez całe zdarzenie?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "trauma_008",
+        "before": "Czy wymiotował/wymiotowała Pan/Pani od momentu urazu?",
+        "after": "Czy wymiotował Pan/wymiotowała Pani od momentu urazu?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "trauma_009",
+        "before": "Czy został/została Pan/Pani potrącony/potrącona przez pojazd?",
+        "after": "Czy został Pan/została Pani potrącony/potrącona przez pojazd?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "trauma_010",
+        "before": "Czy był/była Pan/Pani w pojeździe, gdy doszło do wypadku?",
+        "after": "Czy był Pan/była Pani w pojeździe, gdy doszło do wypadku?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "trauma_011",
+        "before": "Czy miał/miała Pan/Pani zapięte pasy bezpieczeństwa?",
+        "after": "Czy miał Pan/miała Pani zapięte pasy bezpieczeństwa?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "trauma_012",
+        "before": "Czy miał/miała Pan/Pani na sobie kask?",
+        "after": "Czy miał Pan/miała Pani na sobie kask?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "trauma_013",
+        "before": "Czy został/została Pan/Pani wyrzucony/wyrzucona z pojazdu?",
+        "after": "Czy został Pan/została Pani wyrzucony/wyrzucona z pojazdu?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "trauma_014",
+        "before": "Czy był/była Pan/Pani uwięziony/uwięziona?",
+        "after": "Czy był Pan/była Pani uwięziony/uwięziona?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "trauma_016",
+        "before": "Czy został/została Pan/Pani ugodzony/ugodzona ostrym przedmiotem?",
+        "after": "Czy został Pan/została Pani ugodzony/ugodzona ostrym przedmiotem?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "trauma_017",
+        "before": "Czy został/została Pan/Pani postrzelony/postrzelona?",
+        "after": "Czy został Pan/została Pani postrzelony/postrzelona?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "trauma_018",
+        "before": "Czy był/była Pan/Pani narażony/narażona na działanie prądu elektrycznego?",
+        "after": "Czy był Pan/była Pani narażony/narażona na działanie prądu elektrycznego?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "trauma_019_submersion",
+        "before": "Czy był/była Pan/Pani pod wodą podczas tego zdarzenia?",
+        "after": "Czy był Pan/była Pani pod wodą podczas tego zdarzenia?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "trauma_019_breathing",
+        "before": "Czy miał/miała Pan/Pani trudności z oddychaniem podczas tego zdarzenia?",
+        "after": "Czy miał Pan/miała Pani trudności z oddychaniem podczas tego zdarzenia?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "trauma_020",
+        "before": "Czy wdychał/wdychała Pan/Pani dym z pożaru?",
+        "after": "Czy wdychał Pan/wdychała Pani dym z pożaru?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "trauma_022",
+        "before": "Proszę wskazać, gdzie doznał/doznała Pan/Pani urazu.",
+        "after": "Proszę wskazać, gdzie doznał Pan/doznała Pani urazu.",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "trauma_023",
+        "before": "Czy mógł/mogła Pan/Pani chodzić bezpośrednio po urazie?",
+        "after": "Czy mógł Pan/mogła Pani chodzić bezpośrednio po urazie?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "trauma_024",
+        "before": "Czy doświadczył/doświadczyła Pan/Pani przemocy?",
+        "after": "Czy doświadczył Pan/doświadczyła Pani przemocy?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "toxic_001",
+        "before": "Czy spożywał/spożywała Pan/Pani dzisiaj alkohol?",
+        "after": "Czy spożywał Pan/spożywała Pani dzisiaj alkohol?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "toxic_002",
+        "before": "Kiedy ostatnio pił/piła Pan/Pani alkohol?",
+        "after": "Kiedy ostatnio pił Pan/piła Pani alkohol?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "toxic_004_stopped",
+        "before": "Czy ostatnio przerwał/przerwała Pan/Pani swoje zwykłe spożycie alkoholu?",
+        "after": "Czy ostatnio przerwał Pan/przerwała Pani swoje zwykłe spożycie alkoholu?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "toxic_004_reduced",
+        "before": "Czy ostatnio ograniczył/ograniczyła Pan/Pani swoje zwykłe spożycie alkoholu?",
+        "after": "Czy ostatnio ograniczył Pan/ograniczyła Pani swoje zwykłe spożycie alkoholu?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "toxic_005",
+        "before": "Czy używał/używała Pan/Pani dzisiaj środków odurzających?",
+        "after": "Czy używał Pan/używała Pani dzisiaj środków odurzających?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "toxic_006",
+        "before": "Czy przyjął/przyjęła Pan/Pani substancje, których składu Pan/Pani nie zna?",
+        "after": "Czy przyjął Pan/przyjęła Pani substancje, których składu Pan/Pani nie zna?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "toxic_007",
+        "before": "Czy połknął/połknęła Pan/Pani substancję, która może być trująca?",
+        "after": "Czy połknął Pan/połknęła Pani substancję, która może być trująca?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "toxic_008",
+        "before": "Czy wdychał/wdychała Pan/Pani substancję, która może być trująca?",
+        "after": "Czy wdychał Pan/wdychała Pani substancję, która może być trująca?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "toxic_011",
+        "before": "Czy wstrzyknął/wstrzyknęła Pan/Pani sobie substancję, która nie została Panu/Pani przepisana?",
+        "after": "Czy wstrzyknął Pan/wstrzyknęła Pani sobie substancję, która nie została Panu/Pani przepisana?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "toxic_014",
+        "before": "Kiedy przyjął/przyjęła Pan/Pani tę substancję?",
+        "after": "Kiedy przyjął Pan/przyjęła Pani tę substancję?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "toxic_016",
+        "before": "Czy celowo przyjął/przyjęła Pan/Pani tę substancję, aby zrobić sobie krzywdę?",
+        "after": "Czy celowo przyjął Pan/przyjęła Pani tę substancję, aby zrobić sobie krzywdę?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "psych_004",
+        "before": "Czy miał/miała Pan/Pani nagły napad silnego lęku?",
+        "after": "Czy miał Pan/miała Pani nagły napad silnego lęku?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "psych_007",
+        "before": "Czy spał/spała Pan/Pani znacznie mniej niż zwykle w ciągu ostatnich kilku dni?",
+        "after": "Czy spał Pan/spała Pani znacznie mniej niż zwykle w ciągu ostatnich kilku dni?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "psych_010",
+        "before": "Czy przygotował/przygotowała Pan/Pani konkretny plan odebrania sobie życia?",
+        "after": "Czy przygotował Pan/przygotowała Pani konkretny plan odebrania sobie życia?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "psych_012",
+        "before": "Czy zrobił/zrobiła Pan/Pani dzisiaj coś, aby wyrządzić sobie krzywdę?",
+        "after": "Czy zrobił Pan/zrobiła Pani dzisiaj coś, aby wyrządzić sobie krzywdę?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "psych_013",
+        "before": "Czy próbował/próbowała Pan/Pani wcześniej odebrać sobie życie?",
+        "after": "Czy próbował Pan/próbowała Pani wcześniej odebrać sobie życie?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "psych_017",
+        "before": "Czy był/była Pan/Pani wcześniej przyjęty/przyjęta na oddział psychiatryczny?",
+        "after": "Czy był Pan/była Pani wcześniej przyjęty/przyjęta na oddział psychiatryczny?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "pediatric_012",
+        "before": "Czy mierzył/mierzyła Pan/Pani temperaturę dziecka?",
+        "after": "Czy mierzył Pan/mierzyła Pani temperaturę dziecka?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "pediatric_013",
+        "before": "Jaką temperaturę zmierzył/zmierzyła Pan/Pani u dziecka w stopniach Celsjusza?",
+        "after": "Jaką temperaturę zmierzył Pan/zmierzyła Pani u dziecka w stopniach Celsjusza?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "witness_001",
+        "before": "Czy widział/widziała Pan/Pani, co się stało?",
+        "after": "Czy widział Pan/widziała Pani, co się stało?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "witness_002",
+        "before": "Czy znalazł/znalazła Pan/Pani tę osobę po zdarzeniu?",
+        "after": "Czy znalazł Pan/znalazła Pani tę osobę po zdarzeniu?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "witness_003",
+        "before": "Kiedy ostatnio widział/widziała Pan/Pani tę osobę w jej zwykłym stanie?",
+        "after": "Kiedy ostatnio widział Pan/widziała Pani tę osobę w jej zwykłym stanie?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "witness_005",
+        "before": "Czy widział/widziała Pan/Pani, jak ta osoba straciła przytomność?",
+        "after": "Czy widział Pan/widziała Pani, jak ta osoba straciła przytomność?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "witness_006",
+        "before": "Czy widział/widziała Pan/Pani niekontrolowane, szarpiące ruchy ciała tej osoby?",
+        "after": "Czy widział Pan/widziała Pani niekontrolowane, szarpiące ruchy ciała tej osoby?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "treatment_017",
+        "before": "Czy poczuł/poczuła się Pan/Pani lepiej od czasu leczenia?",
+        "after": "Czy poczuł się Pan/poczuła się Pani lepiej od czasu leczenia?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      },
+      {
+        "locale": "pl",
+        "entryId": "treatment_018",
+        "before": "Czy poczuł/poczuła się Pan/Pani gorzej od czasu leczenia?",
+        "after": "Czy poczuł się Pan/poczuła się Pani gorzej od czasu leczenia?",
+        "reasons": [
+          "Final AI semantic review; see review-pl.json for rationale."
+        ]
+      }
+    ],
+    "issueDecisions": [
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 0,
+        "entryId": "patient:/responseTypes/body/regions/2/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/body/regions/2/label",
+          "type": "source_discrepancy",
+          "explanation": "English uses 'Neck' while Danish distinguishes front and back with 'Hals/nakke'. Translated canonically from English as 'Szyja', which covers the whole neck in Polish (whereas 'kark' specifically refers to the nape/back of the neck)."
+        },
+        "decision": "accept",
+        "rationale": "Concrete Polish wording retains canonical English meaning, with the documented formal register or contextual anatomical/heading choice; source disagreement does not override English.",
+        "finalDisplayedText": "Szyja",
+        "residualNote": "Independent linguistic and clinical review remains incomplete."
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 1,
+        "entryId": "patient:/responseTypes/body/regions/5/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/body/regions/5/label",
+          "type": "source_discrepancy",
+          "explanation": "English uses 'Lower back' while Danish uses 'Lænd' (lumbar region). Translated canonically from English as plain patient-facing 'Dolna część pleców'."
+        },
+        "decision": "accept",
+        "rationale": "Concrete Polish wording retains canonical English meaning, with the documented formal register or contextual anatomical/heading choice; source disagreement does not override English.",
+        "finalDisplayedText": "Dolna część pleców",
+        "residualNote": "Independent linguistic and clinical review remains incomplete."
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 2,
+        "entryId": "patient:/responseTypes/body/regions/12/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/body/regions/12/label",
+          "type": "ambiguity",
+          "explanation": "'Prawe ramię' is the standard anatomical Polish term for 'Right upper arm' (paired with 'Prawy bark' for shoulder and 'Prawe przedramię' for forearm), though in colloquial Polish 'ramię' is sometimes used informally for shoulder or whole arm if seen without the body diagram."
+        },
+        "decision": "accept",
+        "rationale": "Concrete Polish wording retains canonical English meaning, with the documented formal register or contextual anatomical/heading choice; source disagreement does not override English.",
+        "finalDisplayedText": "Prawe ramię",
+        "residualNote": "Independent linguistic and clinical review remains incomplete."
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 3,
+        "entryId": "patient:/responseTypes/body/regions/24/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/body/regions/24/label",
+          "type": "ambiguity",
+          "explanation": "'Lewe ramię' is the standard anatomical Polish term for 'Left upper arm' (paired with 'Lewy bark' for shoulder and 'Lewe przedramię' for forearm), though in colloquial Polish 'ramię' is sometimes used informally for shoulder or whole arm if seen without the body diagram."
+        },
+        "decision": "accept",
+        "rationale": "Concrete Polish wording retains canonical English meaning, with the documented formal register or contextual anatomical/heading choice; source disagreement does not override English.",
+        "finalDisplayedText": "Lewe ramię",
+        "residualNote": "Independent linguistic and clinical review remains incomplete."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 0,
+        "entryId": "ui:importWarning",
+        "originalIssue": {
+          "entryId": "ui:importWarning",
+          "type": "source_discrepancy",
+          "explanation": "English refers to 'event IDs' while Danish refers to 'svar-id'er' (answer IDs). Translated canonically from English as 'identyfikatorów zdarzeń'."
+        },
+        "decision": "accept",
+        "rationale": "Concrete Polish wording retains canonical English meaning, with the documented formal register or contextual anatomical/heading choice; source disagreement does not override English.",
+        "finalDisplayedText": "Sprawdź, czy te odpowiedzi dotyczą tego samego pacjenta. Zastąpienie czyści bieżące odpowiedzi. Nie można scalić konfliktujących identyfikatorów zdarzeń.",
+        "residualNote": "Independent linguistic and clinical review remains incomplete."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 1,
+        "entryId": "ui:date",
+        "originalIssue": {
+          "entryId": "ui:date",
+          "type": "source_discrepancy",
+          "explanation": "Danish localizes the date token to 'ÅÅÅÅ-MM-DD', whereas English uses 'YYYY-MM-DD'. Preserved the exact format token 'YYYY-MM-DD' per specification."
+        },
+        "decision": "accept",
+        "rationale": "Concrete Polish wording retains canonical English meaning, with the documented formal register or contextual anatomical/heading choice; source disagreement does not override English.",
+        "finalDisplayedText": "Data (YYYY-MM-DD)",
+        "residualNote": "Independent linguistic and clinical review remains incomplete."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 2,
+        "entryId": "ui:datetime",
+        "originalIssue": {
+          "entryId": "ui:datetime",
+          "type": "source_discrepancy",
+          "explanation": "Danish localizes the date/time token to 'ÅÅÅÅ-MM-DDTHH:mm', whereas English uses 'YYYY-MM-DDTHH:mm'. Preserved the exact format token 'YYYY-MM-DDTHH:mm' per specification."
+        },
+        "decision": "accept",
+        "rationale": "Concrete Polish wording retains canonical English meaning, with the documented formal register or contextual anatomical/heading choice; source disagreement does not override English.",
+        "finalDisplayedText": "Lokalna data/godzina (YYYY-MM-DDTHH:mm)",
+        "residualNote": "Independent linguistic and clinical review remains incomplete."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 3,
+        "entryId": "navigation:toxic",
+        "originalIssue": {
+          "entryId": "navigation:toxic",
+          "type": "source_discrepancy",
+          "explanation": "English uses the broader term 'Substances' while Danish uses 'Rusmidler' (intoxicants/recreational drugs). Translated canonically from English as 'Substancje'."
+        },
+        "decision": "accept",
+        "rationale": "Concrete Polish wording retains canonical English meaning, with the documented formal register or contextual anatomical/heading choice; source disagreement does not override English.",
+        "finalDisplayedText": "Substancje",
+        "residualNote": "Independent linguistic and clinical review remains incomplete."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 4,
+        "entryId": "group:ABCDE.D",
+        "originalIssue": {
+          "entryId": "group:ABCDE.D",
+          "type": "source_discrepancy",
+          "explanation": "English uses 'D  Disability' (clinical ABCDE neurological status) while Danish uses 'D  Bevidsthed' ('Consciousness'). Translated using standard neutral Polish ABCDE heading 'D  Stan neurologiczny' to avoid the literal non-clinical sense ('niepełnosprawność') and to avoid implying a clinical finding."
+        },
+        "decision": "accept",
+        "rationale": "Concrete Polish wording retains canonical English meaning, with the documented formal register or contextual anatomical/heading choice; source disagreement does not override English.",
+        "finalDisplayedText": "D  Stan neurologiczny",
+        "residualNote": "Independent linguistic and clinical review remains incomplete."
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 0,
+        "entryId": "group:OTHER.care_preferences",
+        "originalIssue": {
+          "entryId": "group:OTHER.care_preferences",
+          "type": "source_discrepancy",
+          "explanation": "English uses 'Care preferences' while Danish uses 'Ønsker til behandling' ('Treatment wishes'). Translated canonically from English as 'Preferencje dotyczące opieki'."
+        },
+        "decision": "accept",
+        "rationale": "Concrete Polish wording retains canonical English meaning, with the documented formal register or contextual anatomical/heading choice; source disagreement does not override English.",
+        "finalDisplayedText": "Preferencje dotyczące opieki",
+        "residualNote": "Independent linguistic and clinical review remains incomplete."
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 1,
+        "entryId": "group:OTHER.exam_response",
+        "originalIssue": {
+          "entryId": "group:OTHER.exam_response",
+          "type": "ambiguity",
+          "explanation": "English 'Examination response' could refer to answers or physiological response; Danish co-reference 'Svar ved undersøgelse' and context ('Literal question/answer log section heading') indicate Q&A answers during examination, so rendered as 'Odpowiedzi podczas badania'."
+        },
+        "decision": "accept",
+        "rationale": "Concrete Polish wording retains canonical English meaning, with the documented formal register or contextual anatomical/heading choice; source disagreement does not override English.",
+        "finalDisplayedText": "Odpowiedzi podczas badania",
+        "residualNote": "Independent linguistic and clinical review remains incomplete."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 0,
+        "entryId": "intro_004",
+        "originalIssue": {
+          "entryId": "intro_004",
+          "type": "gender_agreement",
+          "explanation": "Polish has no single gender-neutral noun for 'nurse' ('pielęgniarka' is feminine, 'pielęgniarz' is masculine), so both forms are given as 'Jestem pielęgniarką/pielęgniarzem.'."
+        },
+        "decision": "accept",
+        "rationale": "Concrete Polish wording retains canonical English meaning, with the documented formal register or contextual anatomical/heading choice; source disagreement does not override English.",
+        "finalDisplayedText": "Jestem pielęgniarką/pielęgniarzem.",
+        "residualNote": "Independent linguistic and clinical review remains incomplete."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 1,
+        "entryId": "general_001",
+        "originalIssue": {
+          "entryId": "general_001",
+          "type": "source_discrepancy",
+          "explanation": "English asks 'Do you feel unwell?' whereas Danish asks 'Føler du dig syg?' ('Do you feel sick/ill?'). Translated canonically from English as 'Czy źle się Pan/Pani czuje?'."
+        },
+        "decision": "accept",
+        "rationale": "Concrete Polish wording retains canonical English meaning, with the documented formal register or contextual anatomical/heading choice; source disagreement does not override English.",
+        "finalDisplayedText": "Czy źle się Pan/Pani czuje?",
+        "residualNote": "Independent linguistic and clinical review remains incomplete."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 2,
+        "entryId": "pain_023",
+        "originalIssue": {
+          "entryId": "pain_023",
+          "type": "source_discrepancy",
+          "explanation": "English asks 'sharp or stabbing' while Danish asks only 'stikkende' ('stabbing'). Translated canonically from English as 'Czy ból jest ostry lub kłujący?'."
+        },
+        "decision": "accept",
+        "rationale": "Concrete Polish wording retains canonical English meaning, with the documented formal register or contextual anatomical/heading choice; source disagreement does not override English.",
+        "finalDisplayedText": "Czy ból jest ostry lub kłujący?",
+        "residualNote": "Independent linguistic and clinical review remains incomplete."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 0,
+        "entryId": "head_019",
+        "originalIssue": {
+          "entryId": "head_019",
+          "type": "source_discrepancy",
+          "explanation": "English uses 'neck' while Danish uses 'nakken' (back of the neck/nape). Rendered as 'Czy odczuwa Pan/Pani sztywność karku?', the standard Polish clinical and patient-facing phrasing for stiff neck."
+        },
+        "decision": "correct",
+        "rationale": "Preserve canonical neck scope rather than restricting to the nape in the Danish co-reference.",
+        "finalDisplayedText": "Czy odczuwa Pan/Pani sztywność szyi?",
+        "residualNote": "Independent linguistic and clinical review remains incomplete."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 1,
+        "entryId": "abdomen_011",
+        "originalIssue": {
+          "entryId": "abdomen_011",
+          "type": "source_discrepancy",
+          "explanation": "English uses present perfect ('Have you had diarrhoea?') whereas Danish uses present tense ('Har du diarré?'). Translated canonically from English as past tense ('Czy miał/miała Pan/Pani biegunkę?')."
+        },
+        "decision": "correct",
+        "rationale": "Concrete Polish wording retains canonical English meaning, with the documented formal register or contextual anatomical/heading choice; source disagreement does not override English.",
+        "finalDisplayedText": "Czy miał Pan/miała Pani biegunkę?",
+        "residualNote": "Independent linguistic and clinical review remains incomplete."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 0,
+        "entryId": "urinary_003",
+        "originalIssue": {
+          "entryId": "urinary_003",
+          "type": "source_discrepancy",
+          "explanation": "English asks 'Have you seen blood in your urine?' (past tense, observed) while Danish asks 'Har du blod i urinen?' ('Do you have blood in your urine?', present tense). Translated canonically from English as 'Czy widział/widziała Pan/Pani krew w moczu?'."
+        },
+        "decision": "correct",
+        "rationale": "Concrete Polish wording retains canonical English meaning, with the documented formal register or contextual anatomical/heading choice; source disagreement does not override English.",
+        "finalDisplayedText": "Czy widział Pan/widziała Pani krew w moczu?",
+        "residualNote": "Independent linguistic and clinical review remains incomplete."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 1,
+        "entryId": "urinary_012",
+        "originalIssue": {
+          "entryId": "urinary_012",
+          "type": "gender_agreement",
+          "explanation": "Standard Polish formal address uses 'Pan' for testicular/scrotal items (urinary_012, urinary_013) and 'Pani' for vaginal/menstrual/pregnancy items (urinary_015, urinary_016, pregnancy_001–pregnancy_025) for natural Polish grammar, while gender-unspecified items use 'Pan/Pani'. Reviewers may consider gender-inclusive alternatives if needed for local clinical policy."
+        },
+        "decision": "accept",
+        "rationale": "Concrete Polish wording retains canonical English meaning, with the documented formal register or contextual anatomical/heading choice; source disagreement does not override English.",
+        "finalDisplayedText": "Czy nagle pojawił się u Pana ból jądra?",
+        "residualNote": "Independent linguistic and clinical review remains incomplete."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 2,
+        "entryId": "back_001",
+        "originalIssue": {
+          "entryId": "back_001",
+          "type": "source_discrepancy",
+          "explanation": "English uses 'neck' while Danish uses 'nakken' (back of the neck/nape). Translated canonically from English as 'szyja'."
+        },
+        "decision": "accept",
+        "rationale": "Concrete Polish wording retains canonical English meaning, with the documented formal register or contextual anatomical/heading choice; source disagreement does not override English.",
+        "finalDisplayedText": "Czy boli Pana/Panią szyja?",
+        "residualNote": "Independent linguistic and clinical review remains incomplete."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 3,
+        "entryId": "allergy_004",
+        "originalIssue": {
+          "entryId": "allergy_004",
+          "type": "source_discrepancy",
+          "explanation": "English uses 'aspirin' whereas Danish uses the generic chemical name 'acetylsalicylsyre'. Translated canonically from English as 'aspirynę' (widely understood by Polish patients); reviewers may consider whether to prefer the generic Polish name 'kwas acetylosalicylowy'."
+        },
+        "decision": "accept",
+        "rationale": "Concrete Polish wording retains canonical English meaning, with the documented formal register or contextual anatomical/heading choice; source disagreement does not override English.",
+        "finalDisplayedText": "Czy ma Pan/Pani alergię na aspirynę?",
+        "residualNote": "Independent linguistic and clinical review remains incomplete."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 0,
+        "entryId": "medication_014",
+        "originalIssue": {
+          "entryId": "medication_014",
+          "type": "source_discrepancy",
+          "explanation": "English 'missed' covers any missed dose regardless of reason, whereas Danish 'glemt' specifically means 'forgotten'. Translated canonically from English as 'pominął/pominęła'."
+        },
+        "decision": "correct",
+        "rationale": "Concrete Polish wording retains canonical English meaning, with the documented formal register or contextual anatomical/heading choice; source disagreement does not override English.",
+        "finalDisplayedText": "Czy pominął Pan/pominęła Pani któreś ze swoich zwykłych leków?",
+        "residualNote": "Independent linguistic and clinical review remains incomplete."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 1,
+        "entryId": "intake_002_lunch",
+        "originalIssue": {
+          "entryId": "intake_002_lunch",
+          "type": "cultural_adaptation",
+          "explanation": "Mapped English 'lunch' / Danish 'middagsmad' to standard Polish 'obiad' (midday meal) and English 'dinner' / Danish 'aftensmad' (intake_002_dinner) to 'kolacja' (evening meal), preserving all independent meal questions and the 6-hour question separately."
+        },
+        "decision": "correct",
+        "rationale": "Concrete Polish wording retains canonical English meaning, with the documented formal register or contextual anatomical/heading choice; source disagreement does not override English.",
+        "finalDisplayedText": "Czy jadł Pan/jadła Pani dzisiaj obiad?",
+        "residualNote": "Independent linguistic and clinical review remains incomplete."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 2,
+        "entryId": "trauma_006",
+        "originalIssue": {
+          "entryId": "trauma_006",
+          "type": "source_discrepancy",
+          "explanation": "English uses 'neck' while Danish uses 'nakken' (back of the neck/nape). Translated canonically from English as 'szyję'."
+        },
+        "decision": "correct",
+        "rationale": "Concrete Polish wording retains canonical English meaning, with the documented formal register or contextual anatomical/heading choice; source disagreement does not override English.",
+        "finalDisplayedText": "Czy uderzył się Pan/uderzyła się Pani w szyję?",
+        "residualNote": "Independent linguistic and clinical review remains incomplete."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 0,
+        "entryId": "trauma_010",
+        "originalIssue": {
+          "entryId": "trauma_010",
+          "type": "source_discrepancy",
+          "explanation": "English uses 'crash' while Danish uses 'ulykken' ('accident'). Rendered as 'gdy doszło do wypadku' so that both collisions and single-vehicle crashes are covered naturally in Polish."
+        },
+        "decision": "correct",
+        "rationale": "Concrete Polish wording retains canonical English meaning, with the documented formal register or contextual anatomical/heading choice; source disagreement does not override English.",
+        "finalDisplayedText": "Czy był Pan/była Pani w pojeździe, gdy doszło do wypadku?",
+        "residualNote": "Independent linguistic and clinical review remains incomplete."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 1,
+        "entryId": "trauma_014",
+        "originalIssue": {
+          "entryId": "trauma_014",
+          "type": "source_discrepancy",
+          "explanation": "English uses the broader 'trapped' while Danish uses 'fastklemt' ('pinned/wedged'). Translated canonically from English as 'uwięziony/uwięziona'."
+        },
+        "decision": "correct",
+        "rationale": "Concrete Polish wording retains canonical English meaning, with the documented formal register or contextual anatomical/heading choice; source disagreement does not override English.",
+        "finalDisplayedText": "Czy był Pan/była Pani uwięziony/uwięziona?",
+        "residualNote": "Independent linguistic and clinical review remains incomplete."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 2,
+        "entryId": "pediatric_012",
+        "originalIssue": {
+          "entryId": "pediatric_012",
+          "type": "source_discrepancy",
+          "explanation": "English 'you' is number-neutral while Danish uses plural 'I' for caregivers. Translated with singular polite 'Pan/Pani' (also in pediatric_013) to stay consistent with the formal individual-addressee register."
+        },
+        "decision": "correct",
+        "rationale": "Concrete Polish wording retains canonical English meaning, with the documented formal register or contextual anatomical/heading choice; source disagreement does not override English.",
+        "finalDisplayedText": "Czy mierzył Pan/mierzyła Pani temperaturę dziecka?",
+        "residualNote": "Independent linguistic and clinical review remains incomplete."
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 0,
+        "entryId": "exam_001",
+        "originalIssue": {
+          "entryId": "exam_001",
+          "type": "gender_agreement",
+          "explanation": "Polish 1st-person singular conditional ('I would like to...') is gendered, so 'Chciałbym/Chciałabym' is used across exam_001–exam_010 and treatment_001, treatment_003–treatment_011 (and 'przerwał/przerwała' in exam_030) to remain speaker-gender neutral while preserving polite non-blunt statement form."
+        },
+        "decision": "accept",
+        "rationale": "Concrete Polish wording retains canonical English meaning, with the documented formal register or contextual anatomical/heading choice; source disagreement does not override English.",
+        "finalDisplayedText": "Chciałbym/Chciałabym zmierzyć Panu/Pani ciśnienie krwi.",
+        "residualNote": "Independent linguistic and clinical review remains incomplete."
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 1,
+        "entryId": "treatment_019",
+        "originalIssue": {
+          "entryId": "treatment_019",
+          "type": "source_discrepancy",
+          "explanation": "English asks 'Have you developed new symptoms after the treatment?' (present perfect) whereas Danish asks 'Har du nye symptomer efter behandlingen?' (present tense). Translated canonically from English as 'Czy po leczeniu pojawiły się u Pana/Pani nowe objawy?'."
+        },
+        "decision": "accept",
+        "rationale": "Concrete Polish wording retains canonical English meaning, with the documented formal register or contextual anatomical/heading choice; source disagreement does not override English.",
+        "finalDisplayedText": "Czy po leczeniu pojawiły się u Pana/Pani nowe objawy?",
+        "residualNote": "Independent linguistic and clinical review remains incomplete."
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 2,
+        "entryId": "transport_016",
+        "originalIssue": {
+          "entryId": "transport_016",
+          "type": "source_discrepancy",
+          "explanation": "English asks 'what happens next' while Danish asks 'hvad der sker nu' ('what happens now'). Translated canonically from English as 'co wydarzy się dalej'."
+        },
+        "decision": "accept",
+        "rationale": "Concrete Polish wording retains canonical English meaning, with the documented formal register or contextual anatomical/heading choice; source disagreement does not override English.",
+        "finalDisplayedText": "Czy chce Pan/Pani, abyśmy wyjaśnili, co wydarzy się dalej?",
+        "residualNote": "Independent linguistic and clinical review remains incomplete."
+      }
+    ],
+    "residualUncertainty": [
+      "Draft Polish terminology and comprehension require independent linguistic and clinical review. Formal Pan/Pani paired forms and anatomy-specific address remain deliberate draft choices. Seizure is rendered with the conventional napad drgawek; nonconvulsive scope needs clinical linguistic validation."
+    ],
+    "displayDecisionDate": "2026-11-30",
+    "displayDecision": "Use reviewed wording without inline uncertainty markers; internal limitations retained."
+  },
+  "additionalCopy": {
+    "provider": "OpenAI",
+    "humanReviewed": false,
+    "clinicalValidation": false,
+    "date": "2026-11-28",
+    "keys": [
+      "aboutPurpose",
+      "aboutTranslations",
+      "noResults",
+      "introLanguage",
+      "introExplanation",
+      "introLanguageName"
+    ]
+  },
+  "previousDraft": {
+    "version": "1.0.0-draft",
+    "locale": "pl",
+    "status": "ai_generated",
+    "scope": "development_only_not_for_patient_use",
+    "date": "2026-11-27",
+    "vendor": "OpenAI",
+    "model": "GPT-6 (Codex; exact serving model revision unavailable)",
+    "promptVersion": "openmedtalk-pl-development-v1",
+    "sourceVersion": "0.2.0-draft",
+    "sourceHash": "19438fbaedc1b64005046613c87317e5e1afbabb19777ea02242fcf99b81ca2e",
+    "sourceLocales": [
+      "en",
+      "da"
+    ],
+    "patientItemCount": 579,
+    "independentSecondTranslation": false,
+    "backTranslation": false,
+    "humanReviewed": false,
+    "clinicalValidation": false,
+    "method": "Single AI-authored Polish draft translated from repository English source; original Danish co-reference preserved. Formal Pan/Pani. Self-check only, not independent review. Includes all 579 patient items, response labels, UI, navigation, groups and generated language names.",
+    "remainingReview": [
+      "Independent linguistic and clinical review of every question and answer bundle",
+      "Patient comprehension and device layout testing",
+      "Source ambiguities remain subject to source review; no clinical release approval",
+      "Formal paired gender forms and long text require Polish patient comprehension and layout review",
+      "Meal equivalents breakfast/lunch/dinner use sniadanie/obiad/kolacja; verify cultural equivalence",
+      "Source neck wording and last-usual-self timing require contextual clinical and linguistic review"
+    ]
+  }
+}

@@ -1,0 +1,2341 @@
+{
+  "version": "1.0.0-draft",
+  "locale": "ti",
+  "status": "ai_generated",
+  "sourceHash": "b78a5847631a11e09b4651ea5300d7541b89a65fce37a964e22419c6756b3467",
+  "translatedSourceHash": "19438fbaedc1b64005046613c87317e5e1afbabb19777ea02242fcf99b81ca2e",
+  "humanReviewed": false,
+  "clinicalValidation": false,
+  "batches": [
+    {
+      "batchId": "00-shared-01",
+      "candidateSha256": "bc4c703239347d2dbcf4173563d454fe8a26655353e6ebe66aa66b67c22d682e",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Tigrinya (ትግርኛ, Ge'ez script), polite/respectful register: respectful 2nd-person plural imperatives for UI actions, neutral concise labels for anatomy/units/UI nouns, and 1st-person patient-perspective responses for common non-answers.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "patient:/responseTypes/body/regions/8/label",
+          "type": "untranslatable_or_low_confidence",
+          "explanation": "No verified, unambiguous standard patient-facing Tigrinya anatomical term for 'Pelvis' is known with sufficient clinical confidence to distinguish it safely from hip, waist, or lower abdomen; marked untranslatable pending native clinical terminology review."
+        },
+        {
+          "entryId": "patient:/responseTypes/body/regions/9/label",
+          "type": "untranslatable_or_low_confidence",
+          "explanation": "No verified, unambiguous standard patient-facing Tigrinya anatomical term for 'Groin' is known with sufficient clinical confidence without risking an inaccurate or awkward circumlocution; marked untranslatable pending native clinical terminology review."
+        },
+        {
+          "entryId": "patient:/responseTypes/body/regions/12/label",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'Right upper arm' as 'የማናይ ላዕለዋይ ቅልጽም'; in Tigrinya 'ቅልጽም' denotes the arm and its exact anatomical scope can vary regionally, so native clinical review is recommended."
+        },
+        {
+          "entryId": "patient:/responseTypes/body/regions/14/label",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'Right forearm' as 'የማናይ ታሕተዋይ ቅልጽም'; native clinical review is recommended to confirm the upper-arm versus forearm distinction in patient-facing Tigrinya."
+        },
+        {
+          "entryId": "patient:/responseTypes/body/regions/16/label",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'Right hip' as 'የማናይ ሽምጢ'; in Tigrinya 'ሽምጢ' covers waist/loin as well as hip, so native clinical review is recommended to confirm whether a more specific hip term is preferred."
+        },
+        {
+          "entryId": "patient:/responseTypes/body/regions/20/label",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'Right foot' as 'የማናይ እግሪ'; in Tigrinya 'እግሪ' covers both 'foot' and 'leg', though context with separate thigh, knee, and lower-leg regions disambiguates it here."
+        },
+        {
+          "entryId": "patient:/responseTypes/body/regions/22/label",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'Right flank' as 'የማናይ ጎድኒ' ('right side'), which is somewhat broader than strict anatomical 'flank'; native clinical review is recommended."
+        },
+        {
+          "entryId": "patient:/responseTypes/body/regions/24/label",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'Left upper arm' as 'ጸጋማይ ላዕለዋይ ቅልጽም'; same regional scope review note for 'ቅልጽም' as right upper arm."
+        },
+        {
+          "entryId": "patient:/responseTypes/body/regions/26/label",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'Left forearm' as 'ጸጋማይ ታሕተዋይ ቅልጽም'; native clinical review is recommended to confirm the upper-arm versus forearm distinction in patient-facing Tigrinya."
+        },
+        {
+          "entryId": "patient:/responseTypes/body/regions/28/label",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'Left hip' as 'ጸጋማይ ሽምጢ'; in Tigrinya 'ሽምጢ' covers waist/loin as well as hip, so native clinical review is recommended to confirm whether a more specific hip term is preferred."
+        },
+        {
+          "entryId": "patient:/responseTypes/body/regions/32/label",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'Left foot' as 'ጸጋማይ እግሪ'; in Tigrinya 'እግሪ' covers both 'foot' and 'leg', though context with separate thigh, knee, and lower-leg regions disambiguates it here."
+        },
+        {
+          "entryId": "patient:/responseTypes/body/regions/34/label",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'Left flank' as 'ጸጋማይ ጎድኒ' ('left side'), which is somewhat broader than strict anatomical 'flank'; native clinical review is recommended."
+        },
+        {
+          "entryId": "ui:system",
+          "type": "source_discrepancy",
+          "explanation": "English uses the concise noun 'System' whereas Danish uses the imperative 'Følg system' ('Follow system'); translated concisely following canonical English as 'ሲስተም'."
+        }
+      ]
+    },
+    {
+      "batchId": "00-shared-02",
+      "candidateSha256": "24ee7ae27e2157df3aa745924985072c5a59d7fc2ca959cf4e33496c658e731b",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Tigrinya (ትግርኛ, Ge'ez script), polite/respectful register: respectful 2nd-person plural imperatives for UI actions, neutral concise labels for anatomy/units/UI nouns, and 1st-person patient-perspective responses for common non-answers.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "ui:showQr",
+          "type": "source_discrepancy",
+          "explanation": "Minor source wording difference: English uses 'Show QR' while Danish uses 'Vis QR-kode' ('Show QR code'); translated concisely following canonical English as 'QR ኣርእዩ'."
+        },
+        {
+          "entryId": "ui:scanQr",
+          "type": "source_discrepancy",
+          "explanation": "Minor source wording difference: English uses 'Scan QR' while Danish uses 'Scan QR-kode' ('Scan QR code'); translated concisely following canonical English as 'QR ስካን ግበሩ'."
+        },
+        {
+          "entryId": "ui:copyWarning",
+          "type": "terminology_uncertainty",
+          "explanation": "Used the loanword 'ክሊፕቦርድ' for 'clipboard', as it is widely used in Tigrinya technical UI; native review recommended if a pure Tigrinya equivalent is preferred."
+        },
+        {
+          "entryId": "ui:merge",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English says 'Merge answers' while Danish says 'Tilføj svar' ('Add answers'); translated following canonical English as 'መልስታት ኣዋህዱ'."
+        },
+        {
+          "entryId": "ui:importWarning",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English says 'Conflicting event IDs' while Danish says 'Modstridende svar-id'er' ('Conflicting answer IDs'); translated following canonical English ('event IDs')."
+        },
+        {
+          "entryId": "ui:transferError",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: English says 'a different transfer' while Danish says 'et andet forløb' ('a different session'); translated following canonical English."
+        },
+        {
+          "entryId": "ui:privacy",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: Danish adds 'kun' ('only' in memory) whereas English says 'stay in memory'; translated faithfully to canonical English. Native clinical/legal review recommended for this safety disclosure."
+        },
+        {
+          "entryId": "navigation:general",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English says 'General symptoms' while Danish says 'Alment' ('General'); translated following canonical English as 'ሓፈሻዊ ምልክታት'."
+        },
+        {
+          "entryId": "navigation:neuro",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'Consciousness' as 'ንቕሓት'; in clinical Tigrinya 'ሃለዋት' is also used for state of consciousness, so native clinical review is recommended."
+        },
+        {
+          "entryId": "navigation:urinary",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English says 'Urinary symptoms' while Danish says 'Urinveje' ('Urinary tract'); translated following canonical English as 'ምልክታት ሽንቲ'."
+        },
+        {
+          "entryId": "navigation:limbs",
+          "type": "terminology_uncertainty",
+          "explanation": "Rendered 'Limbs and joints' descriptively as 'ኣእዳውን ኣእጋርን መገጣጠሚታትን' ('arms/hands, legs/feet, and joints') for patient clarity; native clinical review recommended for conciseness."
+        },
+        {
+          "entryId": "navigation:history",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English says 'Medical history' while Danish says 'Tidligere sygdomme' ('Previous illnesses'); translated following canonical English as 'ታሪኽ ሕክምና'."
+        },
+        {
+          "entryId": "navigation:toxic",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English uses the broad term 'Substances' while Danish uses 'Rusmidler' ('Intoxicants/drugs'); translated following canonical English as 'ንጥረ-ነገራት', which may feel technical/broad for patients and needs native clinical review."
+        },
+        {
+          "entryId": "navigation:psych",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English says 'Mental health' while Danish says 'Psykisk tilstand' ('Mental state'); translated following canonical English as 'ጥዕና ኣእምሮ'."
+        },
+        {
+          "entryId": "navigation:safety",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English says 'Safety' while Danish says 'Tryghed' ('Security/reassurance'); translated as 'ድሕንነት'."
+        },
+        {
+          "entryId": "group:ABCDE.D",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy and clinical false-friend risk: English uses the ABCDE mnemonic term 'D  Disability' while Danish uses 'D  Bevidsthed' ('Consciousness'). A literal Tigrinya translation of 'Disability' ('ስንክልና') would misleadingly denote chronic physical handicap; rendered as 'D  ንቕሓት' ('Consciousness') to align with ABCDE clinical meaning and Danish co-reference. Native clinical review required."
+        },
+        {
+          "entryId": "group:ABCDE.E",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'E  Exposure' as 'E  ምቅላዕ' (literally exposing/uncovering); native clinical review recommended to confirm standard Tigrinya ABCDE terminology."
+        }
+      ]
+    },
+    {
+      "batchId": "00-shared-03",
+      "candidateSha256": "d586b4f1e6ec1c1b91c6a90837b19761d2068f7019d8828f8e9aa92cc9a07dd8",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Tigrinya (ትግርኛ, Ge'ez script), polite/respectful register: respectful 2nd-person plural imperatives for UI actions, neutral concise labels for anatomy/units/UI nouns, and 1st-person patient-perspective responses for common non-answers.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "group:SAMPLER.P",
+          "type": "source_discrepancy",
+          "explanation": "EN 'Past medical history' is broader than DA 'Tidligere sygdomme' (previous illnesses). Drafted from canonical EN as 'ናይ ቅድሚ ሕጂ ሕክምናዊ ታሪኽ'."
+        },
+        {
+          "entryId": "group:SAMPLER.L",
+          "type": "ambiguity",
+          "explanation": "EN 'Last intake' and DA 'Sidste indtag' do not specify food, drink, or medication; the Tigrinya nominalization 'ምውሳድ' ('taking') is correspondingly broad and should be clinically reviewed."
+        },
+        {
+          "entryId": "group:SAMPLER.E",
+          "type": "source_discrepancy",
+          "explanation": "EN 'Events' ('ፍጻመታት') refers to events, whereas DA 'Hændelsesforløb' refers to a course or sequence of events."
+        },
+        {
+          "entryId": "group:OPQRST.P",
+          "type": "uncertain_medical_phrasing",
+          "explanation": "Standalone clinical 'Provocation' (what triggers or aggravates a symptom) lacks a single unambiguous clinical term in Tigrinya; 'መለዓዓሊ' ('trigger/provoker') is drafted and requires clinical review."
+        },
+        {
+          "entryId": "group:OPQRST.Q",
+          "type": "ambiguity",
+          "explanation": "Clinical 'Quality' refers to symptom character rather than general quality/cleanliness ('ጽሬት'). Drafted as 'ባህሪ' ('character/nature'); requires clinical review."
+        },
+        {
+          "entryId": "group:OPQRST.R",
+          "type": "source_discrepancy",
+          "explanation": "EN 'Region' ('ከባቢ') differs slightly from DA 'Placering' ('location'), and 'ምዝርጋሕ' literally means 'spreading' as a Tigrinya rendering for clinical 'radiation'."
+        },
+        {
+          "entryId": "group:OPQRST.S",
+          "type": "source_discrepancy",
+          "explanation": "EN 'Severity' ('ክብደት') differs slightly in nuance from DA 'Intensitet' ('intensity')."
+        },
+        {
+          "entryId": "group:OTHER.care_preferences",
+          "type": "source_discrepancy",
+          "explanation": "EN 'Care preferences' ('ምርጫታት ክንክን') is broader than DA 'Ønsker til behandling' ('wishes for treatment')."
+        },
+        {
+          "entryId": "group:OTHER.exam_response",
+          "type": "ambiguity",
+          "explanation": "Standalone EN 'Examination response' could be misread as an examination/test result; drafted as 'መልሲ ኣብ መርመራ' ('response in examination'), aligned with DA 'Svar ved undersøgelse'."
+        },
+        {
+          "entryId": "group:OTHER.safety",
+          "type": "source_discrepancy",
+          "explanation": "EN 'Safety' ('ድሕነት') focuses on safety/security, whereas DA 'Tryghed' also conveys emotional reassurance/comfort."
+        }
+      ]
+    },
+    {
+      "batchId": "01-clinical",
+      "candidateSha256": "c7e6096d803828d8611673d6a74f02bc6e9cd8bdb4320988b964b9f3c1f57472",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Tigrinya (ትግርኛ, Ge'ez script), polite/respectful register: respectful 2nd-person plural imperatives for UI actions, neutral concise labels for anatomy/units/UI nouns, and 1st-person patient-perspective responses for common non-answers.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "general_001",
+          "type": "source_discrepancy",
+          "explanation": "EN 'unwell' ('ጥዕና ዝሰኣንኩም') is slightly broader than DA 'syg' ('sick/ill'). Drafted from canonical EN."
+        },
+        {
+          "entryId": "general_008",
+          "type": "source_discrepancy",
+          "explanation": "EN 'more than usual' ('ካብቲ ልሙድ ንላዕሊ') differs slightly from DA 'usædvanligt meget' ('unusually much'). Drafted from canonical EN."
+        },
+        {
+          "entryId": "general_011",
+          "type": "source_discrepancy",
+          "explanation": "EN 'without trying' ('ብዘይ ጻዕሪ') differs slightly from DA 'uden at ville det' ('without wanting to'). Drafted from canonical EN."
+        },
+        {
+          "entryId": "pain_004",
+          "type": "source_discrepancy",
+          "explanation": "EN 'How severe' ('ክንደይ ይኸብድ') differs slightly in wording from DA 'Hvor stærk' ('how strong'). Same applies to pain_005."
+        },
+        {
+          "entryId": "pain_010",
+          "type": "source_discrepancy",
+          "explanation": "EN 'come in episodes' ('በብእዋኑ ዶ ይመጽእ') vs DA 'kommer i anfald' ('comes in attacks/bouts') differ slightly in clinical phrasing; 'በብእዋኑ' denotes recurring intervals/episodes."
+        },
+        {
+          "entryId": "pain_011",
+          "type": "source_discrepancy",
+          "explanation": "Consistent with pain_010, 'an episode' is rendered as 'ሓደ እዋን ቃንዛ' ('one episode of pain'), whereas DA uses 'et anfald'."
+        },
+        {
+          "entryId": "pain_023",
+          "type": "source_discrepancy",
+          "explanation": "EN 'sharp or stabbing' ('በሊሕ ወይ ዝወግእ') includes 'sharp', whereas DA 'stikkende' means only 'stabbing'. Drafted from canonical EN."
+        },
+        {
+          "entryId": "pain_025",
+          "type": "uncertain_medical_phrasing",
+          "explanation": "'ከም ዝነጥር' is idiomatic Tigrinya for throbbing/pulsating pain; clinical review recommended to confirm lay comprehension across dialects."
+        },
+        {
+          "entryId": "pain_026",
+          "type": "ambiguity",
+          "explanation": "'ቍርጸት' conveys cramping/griping pain, though in everyday Tigrinya it is often associated with abdominal cramps; clinical review recommended for generalized use."
+        },
+        {
+          "entryId": "airway_002",
+          "type": "idiomatic_phrasing",
+          "explanation": "EN 'Did something go down the wrong way?' and DA 'Har du fået noget galt i halsen?' are idiomatic expressions for aspiration/choking; drafted literally as 'ኣብ ጎሮሮኹም ብጌጋ መገዲ ዝኣተወ ነገር ኣሎ ዶ?' and recommended for patient comprehension review."
+        }
+      ]
+    },
+    {
+      "batchId": "02-clinical",
+      "candidateSha256": "03347029d8105b0c91754c0d53842ef7043898b6c058abd0330ed677c7b2a9f5",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Tigrinya (ትግርኛ, Ge'ez script), polite/respectful register: respectful 2nd-person plural imperatives for UI actions, neutral concise labels for anatomy/units/UI nouns, and 1st-person patient-perspective responses for common non-answers.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "heart_003",
+          "type": "uncertain_medical_phrasing",
+          "explanation": "'ህርመት ዝዘልል' is a close literal translation of 'skipping beats'; clinical review recommended to verify lay comprehension."
+        },
+        {
+          "entryId": "heart_005",
+          "type": "uncertain_medical_phrasing",
+          "explanation": "Tigrinya lacks a single clinical word for 'palpitations'; drafted as 'ሓያል ህርመት ልቢ' ('strong heart beating', aligned with DA 'hjertebanken')."
+        },
+        {
+          "entryId": "heart_009",
+          "type": "source_discrepancy",
+          "explanation": "EN 'heart attack' ('መጥቃዕቲ ልቢ') differs slightly in specificity from DA 'blodprop i hjertet' ('blood clot in the heart'). Drafted from canonical EN."
+        },
+        {
+          "entryId": "heart_010",
+          "type": "source_discrepancy",
+          "explanation": "EN 'Have you been diagnosed with...' differs from DA 'Har du kendt...' ('Do you have known...'). Same pattern applies to heart_011, heart_012, lungs_013, lungs_014, neuro_024. Also 'ፍሽለት ልቢ' ('heart failure') vs 'ድኻም ልቢ' varies in Tigrinya clinical usage."
+        },
+        {
+          "entryId": "heart_013",
+          "type": "loanword_or_terminology",
+          "explanation": "'ፔስሜከር' is a transliterated device loanword; monolingual Tigrinya patients may require spoken clarification."
+        },
+        {
+          "entryId": "heart_014",
+          "type": "uncertain_medical_phrasing",
+          "explanation": "No standardized Tigrinya term exists for 'implanted defibrillator'; drafted descriptively as 'ኣብ ውሽጢ ሰብነትኩም ዝተተኽለ መነቓቕሒ ልቢ' ('implanted heart-starter', aligned with DA 'indopereret hjertestarter'). Same applies to heart_015."
+        },
+        {
+          "entryId": "heart_017",
+          "type": "loanword_or_terminology",
+          "explanation": "'ባይፓስ' ('bypass') is a transliterated surgical term without a single native Tigrinya equivalent."
+        },
+        {
+          "entryId": "lungs_014",
+          "type": "uncertain_medical_phrasing",
+          "explanation": "No standardized Tigrinya clinical name exists for COPD; drafted descriptively as 'ሕዱር ዕጽዋ ሕማም ሳንቡእ (COPD)'."
+        },
+        {
+          "entryId": "neuro_020",
+          "type": "uncertain_medical_phrasing",
+          "explanation": "Tigrinya lacks a single non-stigmatizing lay term for medical 'seizure'; drafted as 'መጥቃዕቲ ምንቅጥቃጥ' ('convulsive/shaking attack') and recommended for clinical review."
+        },
+        {
+          "entryId": "neuro_024",
+          "type": "loanword_or_terminology",
+          "explanation": "'ኤፒለፕሲ' ('epilepsy') is a transliterated medical loanword chosen to avoid stigmatizing folk terms; lay comprehension should be verified."
+        },
+        {
+          "entryId": "neuro_025",
+          "type": "loanword_or_terminology",
+          "explanation": "'ስትሮክ' ('stroke') is a transliterated medical loanword widely used in Tigrinya clinical education; lay comprehension should be verified."
+        },
+        {
+          "entryId": "abdomen_018",
+          "type": "idiomatic_phrasing",
+          "explanation": "EN 'keep fluids down' / DA 'holde væske nede' is idiomatic; drafted explicitly as 'ፈሳሲ ከይተምለስኩም ክትሕዙ ክኢልኩም ዶ?' ('able to hold fluids without vomiting')."
+        },
+        {
+          "entryId": "abdomen_019",
+          "type": "uncertain_medical_phrasing",
+          "explanation": "EN 'heartburn' / DA 'halsbrand' is drafted as 'ቃጸሎ ጨጓራ' ('stomach/epigastric burning') to avoid confusion with cardiac chest pain."
+        }
+      ]
+    },
+    {
+      "batchId": "03-clinical",
+      "candidateSha256": "75fb89c6294cabd70eb8920888cd73e46e90b200f8fe890e3e661e886ace7dbe",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Tigrinya (ትግርኛ, Ge'ez script), polite/respectful register: respectful 2nd-person plural imperatives for UI actions, neutral concise labels for anatomy/units/UI nouns, and 1st-person patient-perspective responses for common non-answers.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "abdomen_023",
+          "type": "loanword_or_terminology",
+          "explanation": "'ሄርንያ' is a transliterated loanword without a universally known lay Tigrinya equivalent; spoken clarification may be needed."
+        },
+        {
+          "entryId": "urinary_008",
+          "type": "uncertain_medical_phrasing",
+          "explanation": "Tigrinya lacks a universally unambiguous single lay noun for 'groin' without dialectal overlap with armpit ('መሕጕላ'); drafted descriptively as 'መጋጠሚ ከብድኹምን እግርኹምን' ('the junction of your abdomen and leg') and recommended for clinical review."
+        },
+        {
+          "entryId": "urinary_010",
+          "type": "loanword_or_terminology",
+          "explanation": "'ካተተር' ('catheter') is included alongside 'ናይ ሽንቲ ቱቦ' ('urinary tube') for clarity."
+        },
+        {
+          "entryId": "urinary_012",
+          "type": "register_or_terminology",
+          "explanation": "'ፍረ ነብሲ' ('testicle') and 'ከረጺት ፍረ ነብሲ' ('scrotum', urinary_013) are polite clinical terms; regional acceptability should be verified by a native clinical reviewer."
+        },
+        {
+          "entryId": "urinary_015",
+          "type": "ambiguity",
+          "explanation": "'ርሕሚ' is commonly used in polite clinical Tigrinya for vagina/reproductive tract, though strictly it can also denote the uterus/womb; same applies to urinary_016."
+        },
+        {
+          "entryId": "pregnancy_011",
+          "type": "uncertain_medical_phrasing",
+          "explanation": "'ቃንዛ ሕርሲ' literally means 'labor pain' as the standard Tigrinya term for contractions (also used in pregnancy_012, pregnancy_013); clinical review recommended if distinguishing preterm or Braxton Hicks contractions."
+        },
+        {
+          "entryId": "back_010",
+          "type": "loanword_or_terminology",
+          "explanation": "'ምንሽርታት ዲስክ ዓንዲ ሕቖ' ('slipped spinal disc') uses the loanword 'ዲስክ' and may need spoken explanation for lay patients."
+        },
+        {
+          "entryId": "limbs_009",
+          "type": "uncertain_medical_phrasing",
+          "explanation": "Tigrinya 'ዳንጋ' covers the lower leg generally; 'ድሕሪት ዳንጋ' ('back of the lower leg') is drafted for 'calf'."
+        },
+        {
+          "entryId": "limbs_010_foot",
+          "type": "ambiguity",
+          "explanation": "In Tigrinya, 'እግሪ' encompasses both 'leg' and 'foot'; same applies to limbs_011_foot."
+        },
+        {
+          "entryId": "skin_005_purple",
+          "type": "ambiguity",
+          "explanation": "Color terminology for 'purple' varies in Tigrinya ('ሊላ' vs 'ፐርፕል'); 'ሊላ' is drafted and should be verified for lay comprehension."
+        },
+        {
+          "entryId": "allergy_004",
+          "type": "source_discrepancy",
+          "explanation": "EN uses 'aspirin' ('ኣስፒሪን') while DA uses 'acetylsalicylsyre'; drafted from canonical EN."
+        }
+      ]
+    },
+    {
+      "batchId": "04-clinical",
+      "candidateSha256": "5c42d56ffb334e54f9ac48b6a637d6cc609e72edf41a585d5b94019759ebc891",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Tigrinya (ትግርኛ, Ge'ez script), polite/respectful register: respectful 2nd-person plural imperatives for UI actions, neutral concise labels for anatomy/units/UI nouns, and 1st-person patient-perspective responses for common non-answers.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "allergy_010",
+          "type": "loanword_or_terminology",
+          "explanation": "'ኣድረናሊን' ('adrenaline') is a transliterated medication loanword; same applies to allergy_011 and allergy_012. Lay patients unfamiliar with the term may require spoken clarification."
+        },
+        {
+          "entryId": "medication_004",
+          "type": "source_discrepancy",
+          "explanation": "EN 'to reduce blood clotting' ('ምርጋእ ደም ዝንኪ') differs slightly in wording from DA 'blodfortyndende' ('blood-thinning'). Drafted from canonical EN."
+        },
+        {
+          "entryId": "medication_010",
+          "type": "loanword_or_terminology",
+          "explanation": "'ሕማም ቅዛነት (ዲፕረሽን)' combines formal Tigrinya 'ቅዛነት' with the loanword 'ዲፕረሽን' for clinical clarity; lay recognition should be verified."
+        },
+        {
+          "entryId": "medication_014",
+          "type": "source_discrepancy",
+          "explanation": "EN 'missed' ('ምውሳድ ዝሓለፈኩም') is broader than DA 'glemt' ('forgotten'). Drafted from canonical EN."
+        },
+        {
+          "entryId": "history_005",
+          "type": "source_discrepancy",
+          "explanation": "EN 'Have you been diagnosed with...' differs from DA 'Har du kendt...' ('Do you have known...'). Same applies to history_008, history_009, history_016, history_017."
+        },
+        {
+          "entryId": "history_006",
+          "type": "loanword_or_terminology",
+          "explanation": "'ዳያሊሲስ' ('dialysis') is included alongside 'ሕጽቦ ኩሊት' ('kidney washing') for clarity; same applies to history_007."
+        },
+        {
+          "entryId": "history_009",
+          "type": "uncertain_medical_phrasing",
+          "explanation": "Tigrinya lacks a single lay term for 'bleeding disorder'; drafted descriptively as 'ናይ ምፍሳስ ደም ሕማም' and recommended for clinical review."
+        },
+        {
+          "entryId": "metabolic_009",
+          "type": "loanword_or_terminology",
+          "explanation": "'ፓምፕ ኢንሱሊን' ('insulin pump'), 'ሰንሰር' ('sensor', metabolic_011), and 'ኬቶናት' ('ketones', metabolic_012) are transliterated technical/clinical loanwords without native Tigrinya equivalents; same applies to metabolic_010."
+        }
+      ]
+    },
+    {
+      "batchId": "05-clinical",
+      "candidateSha256": "345087f3211e8fc41ddc197fc1e4c0cc6f7c9f3ad8176117f3f8227f177ade5e",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Tigrinya (ትግርኛ, Ge'ez script), polite/respectful register: respectful 2nd-person plural imperatives for UI actions, neutral concise labels for anatomy/units/UI nouns, and 1st-person patient-perspective responses for common non-answers.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "trauma_010",
+          "type": "source_discrepancy",
+          "explanation": "EN 'crash' ('ግጭት') is more specific than DA 'ulykken' ('accident'). Drafted from canonical EN."
+        },
+        {
+          "entryId": "toxic_005",
+          "type": "uncertain_medical_phrasing",
+          "explanation": "'ዕጸ-ፋርስ' is the formal Tigrinya term for recreational/narcotic drugs; lay comprehension across Tigrinya varieties should be verified."
+        },
+        {
+          "entryId": "psych_005_voices",
+          "type": "ambiguity",
+          "explanation": "Tigrinya 'ድምጺ' covers both 'sound' and 'voice'; drafted as 'ዝዛረቡ ድምጽታት' ('speaking voices') to keep psych_005_voices distinct from psych_005_sounds."
+        },
+        {
+          "entryId": "pediatric_021_nappy",
+          "type": "loanword_or_terminology",
+          "explanation": "'ዳይፐር' ('diaper') is a loanword; some Tigrinya speakers may recognize the brand loanword 'ፓምፐርስ' or descriptive 'ዓለባ ሕጻን' more readily. Same applies to pediatric_022."
+        },
+        {
+          "entryId": "pediatric_023",
+          "type": "source_discrepancy",
+          "explanation": "EN 'medical conditions' vs DA 'sygdomme' ('illnesses'); drafted concisely as 'ሕማማት' ('illnesses/conditions')."
+        }
+      ]
+    },
+    {
+      "batchId": "06-clinical",
+      "candidateSha256": "6ab3663d0bd4bd393993cf7c05b2d64ae661a89ecb9fa8d7dc78f2162bf1a62d",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Tigrinya (ትግርኛ, Ge'ez script), polite/respectful register: respectful 2nd-person plural imperatives for UI actions, neutral concise labels for anatomy/units/UI nouns, and 1st-person patient-perspective responses for common non-answers.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "witness_010",
+          "type": "loanword_or_terminology",
+          "explanation": "'ናይ ልብን ሳንቡእን ህጹጽ ረድኤት (CPR)' combines descriptive Tigrinya with the English acronym 'CPR' for lay/witness recognition."
+        },
+        {
+          "entryId": "witness_011",
+          "type": "loanword_or_terminology",
+          "explanation": "'መነቓቕሒ ልቢ (ዲፊብሪሌተር)' combines descriptive Tigrinya ('heart-starter') with the loanword 'ዲፊብሪሌተር' for external defibrillator recognition."
+        },
+        {
+          "entryId": "witness_012",
+          "type": "uncertain_medical_phrasing",
+          "explanation": "'Usual level of functioning' is clinical phrasing; drafted as 'ልሙድ ናይ መዓልታዊ ንጥፈታቱ ደረጃ ዓቕሚ' ('usual level of daily activity capacity') and recommended for review."
+        },
+        {
+          "entryId": "exam_004",
+          "type": "uncertain_medical_phrasing",
+          "explanation": "'Oxygen saturation' is simplified to 'መጠን ኦክስጅን' ('oxygen level') for patient comprehension."
+        },
+        {
+          "entryId": "exam_008",
+          "type": "loanword_or_terminology",
+          "explanation": "'ኤለክትሮዳት' ('electrodes') is a transliterated loanword without a native Tigrinya equivalent."
+        },
+        {
+          "entryId": "exam_022",
+          "type": "ambiguity",
+          "explanation": "Used 'ኣእዳውኩም' ('hands/arms') rather than 'ኣቕላጽምኩም' ('arms') because raising 'ኣእዳው' is the idiomatic Tigrinya instruction for raising both arms."
+        },
+        {
+          "entryId": "treatment_001",
+          "type": "loanword_or_terminology",
+          "explanation": "'ካኑላ' ('cannula') is included in parentheses alongside 'ንእሽቶ ናይ ፕላስቲክ ቱቦ' ('small plastic tube')."
+        },
+        {
+          "entryId": "treatment_010",
+          "type": "loanword_or_terminology",
+          "explanation": "'ስፕሊንት' ('splint') is included in parentheses alongside 'መደገፊ' ('support')."
+        },
+        {
+          "entryId": "transport_016",
+          "type": "source_discrepancy",
+          "explanation": "EN 'what happens next' ('ቀጺሉ') differs slightly from DA 'hvad der sker nu' ('what happens now'). Drafted from canonical EN."
+        }
+      ]
+    }
+  ],
+  "aiReview": {
+    "reviewer": {
+      "provider": "OpenAI",
+      "humanReviewed": false,
+      "clinicalValidation": false
+    },
+    "scope": "Complete AI semantic entry and issue review; source/candidate provenance preserved. Independent human/clinical validation incomplete.",
+    "corrections": [
+      {
+        "locale": "ti",
+        "entryId": "patient:/responseTypes/body/regions/8/label",
+        "before": null,
+        "after": "ጎሎ",
+        "reasons": [
+          "Final AI semantic review; see review-ti.json for rationale."
+        ]
+      },
+      {
+        "locale": "ti",
+        "entryId": "patient:/responseTypes/body/regions/9/label",
+        "before": null,
+        "after": "መራኸቢ ታሕተዋይ ከብድን ሰለፍን",
+        "reasons": [
+          "Final AI semantic review; see review-ti.json for rationale."
+        ]
+      },
+      {
+        "locale": "ti",
+        "entryId": "patient:/responseTypes/body/regions/16/label",
+        "before": "የማናይ ሽምጢ",
+        "after": "የማነይቲ ምሕኩልቲ",
+        "reasons": [
+          "Final AI semantic review; see review-ti.json for rationale."
+        ]
+      },
+      {
+        "locale": "ti",
+        "entryId": "patient:/responseTypes/body/regions/22/label",
+        "before": "የማናይ ጎድኒ",
+        "after": "የማናይ ጎድኒ ኣብ ትሕቲ መሰንገለ",
+        "reasons": [
+          "Final AI semantic review; see review-ti.json for rationale."
+        ]
+      },
+      {
+        "locale": "ti",
+        "entryId": "patient:/responseTypes/body/regions/28/label",
+        "before": "ጸጋማይ ሽምጢ",
+        "after": "ጸጋመይቲ ምሕኩልቲ",
+        "reasons": [
+          "Final AI semantic review; see review-ti.json for rationale."
+        ]
+      },
+      {
+        "locale": "ti",
+        "entryId": "patient:/responseTypes/body/regions/34/label",
+        "before": "ጸጋማይ ጎድኒ",
+        "after": "ጸጋማይ ጎድኒ ኣብ ትሕቲ መሰንገለ",
+        "reasons": [
+          "Final AI semantic review; see review-ti.json for rationale."
+        ]
+      },
+      {
+        "locale": "ti",
+        "entryId": "ui:settings",
+        "before": "ቅጥዕታት",
+        "after": "ቅንብራት",
+        "reasons": [
+          "Final AI semantic review; see review-ti.json for rationale."
+        ]
+      },
+      {
+        "locale": "ti",
+        "entryId": "ui:about",
+        "before": "ብዛዕባ",
+        "after": "ብዛዕባ እዚ ኣፕ",
+        "reasons": [
+          "Final AI semantic review; see review-ti.json for rationale."
+        ]
+      },
+      {
+        "locale": "ti",
+        "entryId": "ui:cameraDenied",
+        "before": "ካሜራ ኣይርከብን ኣሎ። ኣብ ቅጥዕታት መሳርሒ ኣጠቓቕማ ካሜራ ፍቐዱ ወይ ሓደ ክፋል QR ኣእትዉ።",
+        "after": "ካሜራ ኣይርከብን ኣሎ። ኣብ ቅንብራት መሳርሒ ኣጠቓቕማ ካሜራ ፍቐዱ ወይ ሓደ ክፋል QR ኣእትዉ።",
+        "reasons": [
+          "Final AI semantic review; see review-ti.json for rationale."
+        ]
+      },
+      {
+        "locale": "ti",
+        "entryId": "ui:storageError",
+        "before": "ቅጥዕታት ክዕቀቡ ኣይከኣሉን። ኣብ ቅጥዕታት ዳግማይ ፈትኑ።",
+        "after": "ቅንብራት ክዕቀቡ ኣይከኣሉን። ኣብ ቅንብራት ዳግማይ ፈትኑ።",
+        "reasons": [
+          "Final AI semantic review; see review-ti.json for rationale."
+        ]
+      },
+      {
+        "locale": "ti",
+        "entryId": "group:ABCDE.D",
+        "before": "D  ንቕሓት",
+        "after": "D  ናይ ነርቭ እክል",
+        "reasons": [
+          "Final AI semantic review; see review-ti.json for rationale."
+        ]
+      },
+      {
+        "locale": "ti",
+        "entryId": "neuro_020",
+        "before": "ሎሚ መጥቃዕቲ ምንቅጥቃጥ ኣጋጢሙኩም ዶ?",
+        "after": "ሎሚ ምንፍርፋር ኣጋጢሙኩም ዶ?",
+        "reasons": [
+          "Final AI semantic review; see review-ti.json for rationale."
+        ]
+      },
+      {
+        "locale": "ti",
+        "entryId": "urinary_008",
+        "before": "እቲ ቃንዛ ናብ መጋጠሚ ከብድኹምን እግርኹምን ገጹ ይዝርጋሕ ዶ?",
+        "after": "እቲ ቃንዛ ናብ መራኸቢ ታሕተዋይ ከብድኹምን ሰለፍኩምን ገጹ ይዝርጋሕ ዶ?",
+        "reasons": [
+          "Final AI semantic review; see review-ti.json for rationale."
+        ]
+      },
+      {
+        "locale": "ti",
+        "entryId": "skin_011",
+        "before": "ብሓشرات ተወጊእኩም ዶ?",
+        "after": "ብሓሸራ ተወጊእኩም ዶ?",
+        "reasons": [
+          "Final AI semantic review; see review-ti.json for rationale."
+        ]
+      },
+      {
+        "locale": "ti",
+        "entryId": "allergy_008",
+        "before": "ንመውጋእቲ ሓشرات ኣለርጂ ኣለኩም ዶ?",
+        "after": "ንመውጋእቲ ሓሸራ ኣለርጂ ኣለኩም ዶ?",
+        "reasons": [
+          "Final AI semantic review; see review-ti.json for rationale."
+        ]
+      },
+      {
+        "locale": "ti",
+        "entryId": "pediatric_014",
+        "before": "እቲ ቆልዓ መጥቃዕቲ ምንቅጥቃጥ ኣጋጢምዎ ዶ?",
+        "after": "እቲ ቆልዓ ምንፍርፋር ኣጋጢምዎ ዶ?",
+        "reasons": [
+          "Final AI semantic review; see review-ti.json for rationale."
+        ]
+      }
+    ],
+    "issueDecisions": [
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 0,
+        "entryId": "patient:/responseTypes/body/regions/8/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/body/regions/8/label",
+          "type": "untranslatable_or_low_confidence",
+          "explanation": "No verified, unambiguous standard patient-facing Tigrinya anatomical term for 'Pelvis' is known with sufficient clinical confidence to distinguish it safely from hip, waist, or lower abdomen; marked untranslatable pending native clinical terminology review."
+        },
+        "decision": "correct",
+        "reason": "Fill the missing pelvis label with the anatomical term supported by the Ethiopian Ministry of Health glossary (Pelvis: ዓፅሚ ጎሎ); concise region label omits bone qualifier.",
+        "rationale": "Fill the missing pelvis label with the anatomical term supported by the Ethiopian Ministry of Health glossary (Pelvis: ዓፅሚ ጎሎ); concise region label omits bone qualifier.",
+        "literalDisplay": "ጎሎ",
+        "finalDisplayedText": "ጎሎ",
+        "residualNote": "The corrected wording remains an AI draft; native patient comprehension and clinical terminology have not been validated."
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 1,
+        "entryId": "patient:/responseTypes/body/regions/9/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/body/regions/9/label",
+          "type": "untranslatable_or_low_confidence",
+          "explanation": "No verified, unambiguous standard patient-facing Tigrinya anatomical term for 'Groin' is known with sufficient clinical confidence without risking an inaccurate or awkward circumlocution; marked untranslatable pending native clinical terminology review."
+        },
+        "decision": "correct",
+        "reason": "Fill the missing groin label descriptively as the junction of lower abdomen and thigh, avoiding the dictionary noun that overlaps hip/waist.",
+        "rationale": "Fill the missing groin label descriptively as the junction of lower abdomen and thigh, avoiding the dictionary noun that overlaps hip/waist.",
+        "literalDisplay": "መራኸቢ ታሕተዋይ ከብድን ሰለፍን",
+        "finalDisplayedText": "መራኸቢ ታሕተዋይ ከብድን ሰለፍን",
+        "residualNote": "The corrected wording remains an AI draft; native patient comprehension and clinical terminology have not been validated."
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 2,
+        "entryId": "patient:/responseTypes/body/regions/12/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/body/regions/12/label",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'Right upper arm' as 'የማናይ ላዕለዋይ ቅልጽም'; in Tigrinya 'ቅልጽም' denotes the arm and its exact anatomical scope can vary regionally, so native clinical review is recommended."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete draft for canonical English: Right upper arm The wording preserves the intended question/label in its displayed context.",
+        "rationale": "Retain this concrete draft for canonical English: Right upper arm The wording preserves the intended question/label in its displayed context.",
+        "literalDisplay": "የማናይ ላዕለዋይ ቅልጽም",
+        "finalDisplayedText": "የማናይ ላዕለዋይ ቅልጽም",
+        "residualNote": "Terminology/register and patient comprehension remain unvalidated; the original issue is retained for native linguistic/clinical review."
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 3,
+        "entryId": "patient:/responseTypes/body/regions/14/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/body/regions/14/label",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'Right forearm' as 'የማናይ ታሕተዋይ ቅልጽም'; native clinical review is recommended to confirm the upper-arm versus forearm distinction in patient-facing Tigrinya."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete draft for canonical English: Right forearm The wording preserves the intended question/label in its displayed context.",
+        "rationale": "Retain this concrete draft for canonical English: Right forearm The wording preserves the intended question/label in its displayed context.",
+        "literalDisplay": "የማናይ ታሕተዋይ ቅልጽም",
+        "finalDisplayedText": "የማናይ ታሕተዋይ ቅልጽም",
+        "residualNote": "Terminology/register and patient comprehension remain unvalidated; the original issue is retained for native linguistic/clinical review."
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 4,
+        "entryId": "patient:/responseTypes/body/regions/16/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/body/regions/16/label",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'Right hip' as 'የማናይ ሽምጢ'; in Tigrinya 'ሽምጢ' covers waist/loin as well as hip, so native clinical review is recommended to confirm whether a more specific hip term is preferred."
+        },
+        "decision": "correct",
+        "reason": "Distinguish hip from waist/loin using the hip noun in the Centre for Cultural Diversity in Ageing Tigrinya bilingual pain cards.",
+        "rationale": "Distinguish hip from waist/loin using the hip noun in the Centre for Cultural Diversity in Ageing Tigrinya bilingual pain cards.",
+        "literalDisplay": "የማነይቲ ምሕኩልቲ",
+        "finalDisplayedText": "የማነይቲ ምሕኩልቲ",
+        "residualNote": "The corrected wording remains an AI draft; native patient comprehension and clinical terminology have not been validated."
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 5,
+        "entryId": "patient:/responseTypes/body/regions/20/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/body/regions/20/label",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'Right foot' as 'የማናይ እግሪ'; in Tigrinya 'እግሪ' covers both 'foot' and 'leg', though context with separate thigh, knee, and lower-leg regions disambiguates it here."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete draft for canonical English: Right foot The wording preserves the intended question/label in its displayed context.",
+        "rationale": "Retain this concrete draft for canonical English: Right foot The wording preserves the intended question/label in its displayed context.",
+        "literalDisplay": "የማናይ እግሪ",
+        "finalDisplayedText": "የማናይ እግሪ",
+        "residualNote": "Terminology/register and patient comprehension remain unvalidated; the original issue is retained for native linguistic/clinical review."
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 6,
+        "entryId": "patient:/responseTypes/body/regions/22/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/body/regions/22/label",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'Right flank' as 'የማናይ ጎድኒ' ('right side'), which is somewhat broader than strict anatomical 'flank'; native clinical review is recommended."
+        },
+        "decision": "correct",
+        "reason": "Specify the side below the ribs for flank, rather than the unrestricted side of the body.",
+        "rationale": "Specify the side below the ribs for flank, rather than the unrestricted side of the body.",
+        "literalDisplay": "የማናይ ጎድኒ ኣብ ትሕቲ መሰንገለ",
+        "finalDisplayedText": "የማናይ ጎድኒ ኣብ ትሕቲ መሰንገለ",
+        "residualNote": "The corrected wording remains an AI draft; native patient comprehension and clinical terminology have not been validated."
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 7,
+        "entryId": "patient:/responseTypes/body/regions/24/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/body/regions/24/label",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'Left upper arm' as 'ጸጋማይ ላዕለዋይ ቅልጽም'; same regional scope review note for 'ቅልጽም' as right upper arm."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete draft for canonical English: Left upper arm The wording preserves the intended question/label in its displayed context.",
+        "rationale": "Retain this concrete draft for canonical English: Left upper arm The wording preserves the intended question/label in its displayed context.",
+        "literalDisplay": "ጸጋማይ ላዕለዋይ ቅልጽም",
+        "finalDisplayedText": "ጸጋማይ ላዕለዋይ ቅልጽም",
+        "residualNote": "Terminology/register and patient comprehension remain unvalidated; the original issue is retained for native linguistic/clinical review."
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 8,
+        "entryId": "patient:/responseTypes/body/regions/26/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/body/regions/26/label",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'Left forearm' as 'ጸጋማይ ታሕተዋይ ቅልጽም'; native clinical review is recommended to confirm the upper-arm versus forearm distinction in patient-facing Tigrinya."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete draft for canonical English: Left forearm The wording preserves the intended question/label in its displayed context.",
+        "rationale": "Retain this concrete draft for canonical English: Left forearm The wording preserves the intended question/label in its displayed context.",
+        "literalDisplay": "ጸጋማይ ታሕተዋይ ቅልጽም",
+        "finalDisplayedText": "ጸጋማይ ታሕተዋይ ቅልጽም",
+        "residualNote": "Terminology/register and patient comprehension remain unvalidated; the original issue is retained for native linguistic/clinical review."
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 9,
+        "entryId": "patient:/responseTypes/body/regions/28/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/body/regions/28/label",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'Left hip' as 'ጸጋማይ ሽምጢ'; in Tigrinya 'ሽምጢ' covers waist/loin as well as hip, so native clinical review is recommended to confirm whether a more specific hip term is preferred."
+        },
+        "decision": "correct",
+        "reason": "Distinguish hip from waist/loin using the hip noun in the Centre for Cultural Diversity in Ageing Tigrinya bilingual pain cards.",
+        "rationale": "Distinguish hip from waist/loin using the hip noun in the Centre for Cultural Diversity in Ageing Tigrinya bilingual pain cards.",
+        "literalDisplay": "ጸጋመይቲ ምሕኩልቲ",
+        "finalDisplayedText": "ጸጋመይቲ ምሕኩልቲ",
+        "residualNote": "The corrected wording remains an AI draft; native patient comprehension and clinical terminology have not been validated."
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 10,
+        "entryId": "patient:/responseTypes/body/regions/32/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/body/regions/32/label",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'Left foot' as 'ጸጋማይ እግሪ'; in Tigrinya 'እግሪ' covers both 'foot' and 'leg', though context with separate thigh, knee, and lower-leg regions disambiguates it here."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete draft for canonical English: Left foot The wording preserves the intended question/label in its displayed context.",
+        "rationale": "Retain this concrete draft for canonical English: Left foot The wording preserves the intended question/label in its displayed context.",
+        "literalDisplay": "ጸጋማይ እግሪ",
+        "finalDisplayedText": "ጸጋማይ እግሪ",
+        "residualNote": "Terminology/register and patient comprehension remain unvalidated; the original issue is retained for native linguistic/clinical review."
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 11,
+        "entryId": "patient:/responseTypes/body/regions/34/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/body/regions/34/label",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'Left flank' as 'ጸጋማይ ጎድኒ' ('left side'), which is somewhat broader than strict anatomical 'flank'; native clinical review is recommended."
+        },
+        "decision": "correct",
+        "reason": "Specify the side below the ribs for flank, rather than the unrestricted side of the body.",
+        "rationale": "Specify the side below the ribs for flank, rather than the unrestricted side of the body.",
+        "literalDisplay": "ጸጋማይ ጎድኒ ኣብ ትሕቲ መሰንገለ",
+        "finalDisplayedText": "ጸጋማይ ጎድኒ ኣብ ትሕቲ መሰንገለ",
+        "residualNote": "The corrected wording remains an AI draft; native patient comprehension and clinical terminology have not been validated."
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 12,
+        "entryId": "ui:system",
+        "originalIssue": {
+          "entryId": "ui:system",
+          "type": "source_discrepancy",
+          "explanation": "English uses the concise noun 'System' whereas Danish uses the imperative 'Følg system' ('Follow system'); translated concisely following canonical English as 'ሲስተም'."
+        },
+        "decision": "accept",
+        "reason": "Retain the displayed wording for canonical English: System Danish is a co-reference and does not override that scope.",
+        "rationale": "Retain the displayed wording for canonical English: System Danish is a co-reference and does not override that scope.",
+        "literalDisplay": "ሲስተም",
+        "finalDisplayedText": "ሲስተም",
+        "residualNote": "Source discrepancy is retained in the original issue metadata; no human review is claimed."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 0,
+        "entryId": "ui:showQr",
+        "originalIssue": {
+          "entryId": "ui:showQr",
+          "type": "source_discrepancy",
+          "explanation": "Minor source wording difference: English uses 'Show QR' while Danish uses 'Vis QR-kode' ('Show QR code'); translated concisely following canonical English as 'QR ኣርእዩ'."
+        },
+        "decision": "accept",
+        "reason": "Retain the displayed wording for canonical English: Show QR Danish is a co-reference and does not override that scope.",
+        "rationale": "Retain the displayed wording for canonical English: Show QR Danish is a co-reference and does not override that scope.",
+        "literalDisplay": "QR ኣርእዩ",
+        "finalDisplayedText": "QR ኣርእዩ",
+        "residualNote": "Source discrepancy is retained in the original issue metadata; no human review is claimed."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 1,
+        "entryId": "ui:scanQr",
+        "originalIssue": {
+          "entryId": "ui:scanQr",
+          "type": "source_discrepancy",
+          "explanation": "Minor source wording difference: English uses 'Scan QR' while Danish uses 'Scan QR-kode' ('Scan QR code'); translated concisely following canonical English as 'QR ስካን ግበሩ'."
+        },
+        "decision": "accept",
+        "reason": "Retain the displayed wording for canonical English: Scan QR Danish is a co-reference and does not override that scope.",
+        "rationale": "Retain the displayed wording for canonical English: Scan QR Danish is a co-reference and does not override that scope.",
+        "literalDisplay": "QR ስካን ግበሩ",
+        "finalDisplayedText": "QR ስካን ግበሩ",
+        "residualNote": "Source discrepancy is retained in the original issue metadata; no human review is claimed."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 2,
+        "entryId": "ui:copyWarning",
+        "originalIssue": {
+          "entryId": "ui:copyWarning",
+          "type": "terminology_uncertainty",
+          "explanation": "Used the loanword 'ክሊፕቦርድ' for 'clipboard', as it is widely used in Tigrinya technical UI; native review recommended if a pure Tigrinya equivalent is preferred."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete draft for canonical English: The clipboard and QR codes expose health information. Share only with the intended recipient. The wording preserves the intended question/label in its displayed context.",
+        "rationale": "Retain this concrete draft for canonical English: The clipboard and QR codes expose health information. Share only with the intended recipient. The wording preserves the intended question/label in its displayed context.",
+        "literalDisplay": "ክሊፕቦርድን QR ኮዳትን ናይ ጥዕና ሓበሬታ የቃልዑ እዮም። ምስቲ ዝምልከቶ ተቐባሊ ጥራይ ኣካፍሉ።",
+        "finalDisplayedText": "ክሊፕቦርድን QR ኮዳትን ናይ ጥዕና ሓበሬታ የቃልዑ እዮም። ምስቲ ዝምልከቶ ተቐባሊ ጥራይ ኣካፍሉ።",
+        "residualNote": "Terminology/register and patient comprehension remain unvalidated; the original issue is retained for native linguistic/clinical review."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 3,
+        "entryId": "ui:merge",
+        "originalIssue": {
+          "entryId": "ui:merge",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English says 'Merge answers' while Danish says 'Tilføj svar' ('Add answers'); translated following canonical English as 'መልስታት ኣዋህዱ'."
+        },
+        "decision": "accept",
+        "reason": "Retain the displayed wording for canonical English: Merge answers Danish is a co-reference and does not override that scope.",
+        "rationale": "Retain the displayed wording for canonical English: Merge answers Danish is a co-reference and does not override that scope.",
+        "literalDisplay": "መልስታት ኣዋህዱ",
+        "finalDisplayedText": "መልስታት ኣዋህዱ",
+        "residualNote": "Source discrepancy is retained in the original issue metadata; no human review is claimed."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 4,
+        "entryId": "ui:importWarning",
+        "originalIssue": {
+          "entryId": "ui:importWarning",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English says 'Conflicting event IDs' while Danish says 'Modstridende svar-id'er' ('Conflicting answer IDs'); translated following canonical English ('event IDs')."
+        },
+        "decision": "accept",
+        "reason": "Retain the displayed wording for canonical English: Verify that these answers concern the same patient. Replace clears current answers. Conflicting event IDs cannot be merged. Danish is a co-reference and does not override that scope.",
+        "rationale": "Retain the displayed wording for canonical English: Verify that these answers concern the same patient. Replace clears current answers. Conflicting event IDs cannot be merged. Danish is a co-reference and does not override that scope.",
+        "literalDisplay": "እዞም መልስታት ነቲ ሓደ ሕሙም ዝምልከቱ ምዃኖም ኣረጋግጹ። ምትካእ ነቶም ህሉዋት መልስታት የጽሪ እዩ። ዝጋጨዉ ናይ ፍጻመ መለለዪታት ክዋሃዱ ኣይክእሉን እዮም።",
+        "finalDisplayedText": "እዞም መልስታት ነቲ ሓደ ሕሙም ዝምልከቱ ምዃኖም ኣረጋግጹ። ምትካእ ነቶም ህሉዋት መልስታት የጽሪ እዩ። ዝጋጨዉ ናይ ፍጻመ መለለዪታት ክዋሃዱ ኣይክእሉን እዮም።",
+        "residualNote": "Source discrepancy is retained in the original issue metadata; no human review is claimed."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 5,
+        "entryId": "ui:transferError",
+        "originalIssue": {
+          "entryId": "ui:transferError",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: English says 'a different transfer' while Danish says 'et andet forløb' ('a different session'); translated following canonical English."
+        },
+        "decision": "accept",
+        "reason": "Retain the displayed wording for canonical English: Transfer rejected. Check version, chunks and values; reset to scan a different transfer. Danish is a co-reference and does not override that scope.",
+        "rationale": "Retain the displayed wording for canonical English: Transfer rejected. Check version, chunks and values; reset to scan a different transfer. Danish is a co-reference and does not override that scope.",
+        "literalDisplay": "ምምሕልላፍ ተነጺጉ። ሕታም፣ ክፋላትን ዋጋታትን ኣረጋግጹ፤ ካልእ ምምሕልላፍ ስካን ንምግባር ናብ ቀደሙ ምለሱ።",
+        "finalDisplayedText": "ምምሕልላፍ ተነጺጉ። ሕታም፣ ክፋላትን ዋጋታትን ኣረጋግጹ፤ ካልእ ምምሕልላፍ ስካን ንምግባር ናብ ቀደሙ ምለሱ።",
+        "residualNote": "Source discrepancy is retained in the original issue metadata; no human review is claimed."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 6,
+        "entryId": "ui:privacy",
+        "originalIssue": {
+          "entryId": "ui:privacy",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: Danish adds 'kun' ('only' in memory) whereas English says 'stay in memory'; translated faithfully to canonical English. Native clinical/legal review recommended for this safety disclosure."
+        },
+        "decision": "accept",
+        "reason": "Retain the displayed wording for canonical English: Answers stay in memory until the session ends or the app process closes. Clipboard and QR exports leave this protection. This draft is not clinically validated and does not replace an interpreter. Danish is a co-reference and does not override that scope.",
+        "rationale": "Retain the displayed wording for canonical English: Answers stay in memory until the session ends or the app process closes. Clipboard and QR exports leave this protection. This draft is not clinically validated and does not replace an interpreter. Danish is a co-reference and does not override that scope.",
+        "literalDisplay": "መልስታት ክሳብ እቲ ክፍለ-ግዜ ዝዛዘም ወይ መስርሕ እቲ ኣፕ ዝዕጾ ኣብ መዘከሪ ይጸንሑ። ናይ ክሊፕቦርድን QR ምውጻእን ካብዚ ዕቝባ ይወጹ እዮም። እዚ ረቂቕ ብሕክምናዊ መገዲ ዝተረጋገጸ ኣይኰነን፣ ንተርጓሚ እውን ኣይትክእን እዩ።",
+        "finalDisplayedText": "መልስታት ክሳብ እቲ ክፍለ-ግዜ ዝዛዘም ወይ መስርሕ እቲ ኣፕ ዝዕጾ ኣብ መዘከሪ ይጸንሑ። ናይ ክሊፕቦርድን QR ምውጻእን ካብዚ ዕቝባ ይወጹ እዮም። እዚ ረቂቕ ብሕክምናዊ መገዲ ዝተረጋገጸ ኣይኰነን፣ ንተርጓሚ እውን ኣይትክእን እዩ።",
+        "residualNote": "Source discrepancy is retained in the original issue metadata; no human review is claimed."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 7,
+        "entryId": "navigation:general",
+        "originalIssue": {
+          "entryId": "navigation:general",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English says 'General symptoms' while Danish says 'Alment' ('General'); translated following canonical English as 'ሓፈሻዊ ምልክታት'."
+        },
+        "decision": "accept",
+        "reason": "Retain the displayed wording for canonical English: General symptoms Danish is a co-reference and does not override that scope.",
+        "rationale": "Retain the displayed wording for canonical English: General symptoms Danish is a co-reference and does not override that scope.",
+        "literalDisplay": "ሓፈሻዊ ምልክታት",
+        "finalDisplayedText": "ሓፈሻዊ ምልክታት",
+        "residualNote": "Source discrepancy is retained in the original issue metadata; no human review is claimed."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 8,
+        "entryId": "navigation:neuro",
+        "originalIssue": {
+          "entryId": "navigation:neuro",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'Consciousness' as 'ንቕሓት'; in clinical Tigrinya 'ሃለዋት' is also used for state of consciousness, so native clinical review is recommended."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete draft for canonical English: Consciousness The wording preserves the intended question/label in its displayed context.",
+        "rationale": "Retain this concrete draft for canonical English: Consciousness The wording preserves the intended question/label in its displayed context.",
+        "literalDisplay": "ንቕሓት",
+        "finalDisplayedText": "ንቕሓት",
+        "residualNote": "Terminology/register and patient comprehension remain unvalidated; the original issue is retained for native linguistic/clinical review."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 9,
+        "entryId": "navigation:urinary",
+        "originalIssue": {
+          "entryId": "navigation:urinary",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English says 'Urinary symptoms' while Danish says 'Urinveje' ('Urinary tract'); translated following canonical English as 'ምልክታት ሽንቲ'."
+        },
+        "decision": "accept",
+        "reason": "Retain the displayed wording for canonical English: Urinary symptoms Danish is a co-reference and does not override that scope.",
+        "rationale": "Retain the displayed wording for canonical English: Urinary symptoms Danish is a co-reference and does not override that scope.",
+        "literalDisplay": "ምልክታት ሽንቲ",
+        "finalDisplayedText": "ምልክታት ሽንቲ",
+        "residualNote": "Source discrepancy is retained in the original issue metadata; no human review is claimed."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 10,
+        "entryId": "navigation:limbs",
+        "originalIssue": {
+          "entryId": "navigation:limbs",
+          "type": "terminology_uncertainty",
+          "explanation": "Rendered 'Limbs and joints' descriptively as 'ኣእዳውን ኣእጋርን መገጣጠሚታትን' ('arms/hands, legs/feet, and joints') for patient clarity; native clinical review recommended for conciseness."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete draft for canonical English: Limbs and joints The wording preserves the intended question/label in its displayed context.",
+        "rationale": "Retain this concrete draft for canonical English: Limbs and joints The wording preserves the intended question/label in its displayed context.",
+        "literalDisplay": "ኣእዳውን ኣእጋርን መገጣጠሚታትን",
+        "finalDisplayedText": "ኣእዳውን ኣእጋርን መገጣጠሚታትን",
+        "residualNote": "Terminology/register and patient comprehension remain unvalidated; the original issue is retained for native linguistic/clinical review."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 11,
+        "entryId": "navigation:history",
+        "originalIssue": {
+          "entryId": "navigation:history",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English says 'Medical history' while Danish says 'Tidligere sygdomme' ('Previous illnesses'); translated following canonical English as 'ታሪኽ ሕክምና'."
+        },
+        "decision": "accept",
+        "reason": "Retain the displayed wording for canonical English: Medical history Danish is a co-reference and does not override that scope.",
+        "rationale": "Retain the displayed wording for canonical English: Medical history Danish is a co-reference and does not override that scope.",
+        "literalDisplay": "ታሪኽ ሕክምና",
+        "finalDisplayedText": "ታሪኽ ሕክምና",
+        "residualNote": "Source discrepancy is retained in the original issue metadata; no human review is claimed."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 12,
+        "entryId": "navigation:toxic",
+        "originalIssue": {
+          "entryId": "navigation:toxic",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English uses the broad term 'Substances' while Danish uses 'Rusmidler' ('Intoxicants/drugs'); translated following canonical English as 'ንጥረ-ነገራት', which may feel technical/broad for patients and needs native clinical review."
+        },
+        "decision": "accept",
+        "reason": "Retain the displayed wording for canonical English: Substances Danish is a co-reference and does not override that scope.",
+        "rationale": "Retain the displayed wording for canonical English: Substances Danish is a co-reference and does not override that scope.",
+        "literalDisplay": "ንጥረ-ነገራት",
+        "finalDisplayedText": "ንጥረ-ነገራት",
+        "residualNote": "Source discrepancy is retained in the original issue metadata; no human review is claimed."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 13,
+        "entryId": "navigation:psych",
+        "originalIssue": {
+          "entryId": "navigation:psych",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English says 'Mental health' while Danish says 'Psykisk tilstand' ('Mental state'); translated following canonical English as 'ጥዕና ኣእምሮ'."
+        },
+        "decision": "accept",
+        "reason": "Retain the displayed wording for canonical English: Mental health Danish is a co-reference and does not override that scope.",
+        "rationale": "Retain the displayed wording for canonical English: Mental health Danish is a co-reference and does not override that scope.",
+        "literalDisplay": "ጥዕና ኣእምሮ",
+        "finalDisplayedText": "ጥዕና ኣእምሮ",
+        "residualNote": "Source discrepancy is retained in the original issue metadata; no human review is claimed."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 14,
+        "entryId": "navigation:safety",
+        "originalIssue": {
+          "entryId": "navigation:safety",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English says 'Safety' while Danish says 'Tryghed' ('Security/reassurance'); translated as 'ድሕንነት'."
+        },
+        "decision": "accept",
+        "reason": "Retain the displayed wording for canonical English: Safety Danish is a co-reference and does not override that scope.",
+        "rationale": "Retain the displayed wording for canonical English: Safety Danish is a co-reference and does not override that scope.",
+        "literalDisplay": "ድሕንነት",
+        "finalDisplayedText": "ድሕንነት",
+        "residualNote": "Source discrepancy is retained in the original issue metadata; no human review is claimed."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 15,
+        "entryId": "group:ABCDE.D",
+        "originalIssue": {
+          "entryId": "group:ABCDE.D",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy and clinical false-friend risk: English uses the ABCDE mnemonic term 'D  Disability' while Danish uses 'D  Bevidsthed' ('Consciousness'). A literal Tigrinya translation of 'Disability' ('ስንክልና') would misleadingly denote chronic physical handicap; rendered as 'D  ንቕሓት' ('Consciousness') to align with ABCDE clinical meaning and Danish co-reference. Native clinical review required."
+        },
+        "decision": "correct",
+        "reason": "Preserve the neurological impairment meaning of ABCDE Disability rather than narrowing the canonical English heading to consciousness.",
+        "rationale": "Preserve the neurological impairment meaning of ABCDE Disability rather than narrowing the canonical English heading to consciousness.",
+        "literalDisplay": "D  ናይ ነርቭ እክል",
+        "finalDisplayedText": "D  ናይ ነርቭ እክል",
+        "residualNote": "The corrected wording remains an AI draft; native patient comprehension and clinical terminology have not been validated."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 16,
+        "entryId": "group:ABCDE.E",
+        "originalIssue": {
+          "entryId": "group:ABCDE.E",
+          "type": "terminology_uncertainty",
+          "explanation": "Translated 'E  Exposure' as 'E  ምቅላዕ' (literally exposing/uncovering); native clinical review recommended to confirm standard Tigrinya ABCDE terminology."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete draft for canonical English: E  Exposure The wording preserves the intended question/label in its displayed context.",
+        "rationale": "Retain this concrete draft for canonical English: E  Exposure The wording preserves the intended question/label in its displayed context.",
+        "literalDisplay": "E  ምቅላዕ",
+        "finalDisplayedText": "E  ምቅላዕ",
+        "residualNote": "Terminology/register and patient comprehension remain unvalidated; the original issue is retained for native linguistic/clinical review."
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 0,
+        "entryId": "group:SAMPLER.P",
+        "originalIssue": {
+          "entryId": "group:SAMPLER.P",
+          "type": "source_discrepancy",
+          "explanation": "EN 'Past medical history' is broader than DA 'Tidligere sygdomme' (previous illnesses). Drafted from canonical EN as 'ናይ ቅድሚ ሕጂ ሕክምናዊ ታሪኽ'."
+        },
+        "decision": "accept",
+        "reason": "Retain the displayed wording for canonical English: P  Past medical history Danish is a co-reference and does not override that scope.",
+        "rationale": "Retain the displayed wording for canonical English: P  Past medical history Danish is a co-reference and does not override that scope.",
+        "literalDisplay": "P  ናይ ቅድሚ ሕጂ ሕክምናዊ ታሪኽ",
+        "finalDisplayedText": "P  ናይ ቅድሚ ሕጂ ሕክምናዊ ታሪኽ",
+        "residualNote": "Source discrepancy is retained in the original issue metadata; no human review is claimed."
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 1,
+        "entryId": "group:SAMPLER.L",
+        "originalIssue": {
+          "entryId": "group:SAMPLER.L",
+          "type": "ambiguity",
+          "explanation": "EN 'Last intake' and DA 'Sidste indtag' do not specify food, drink, or medication; the Tigrinya nominalization 'ምውሳድ' ('taking') is correspondingly broad and should be clinically reviewed."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete draft for canonical English: L  Last intake The wording preserves the intended question/label in its displayed context.",
+        "rationale": "Retain this concrete draft for canonical English: L  Last intake The wording preserves the intended question/label in its displayed context.",
+        "literalDisplay": "L  ናይ መወዳእታ ምውሳድ",
+        "finalDisplayedText": "L  ናይ መወዳእታ ምውሳድ",
+        "residualNote": "Terminology/register and patient comprehension remain unvalidated; the original issue is retained for native linguistic/clinical review."
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 2,
+        "entryId": "group:SAMPLER.E",
+        "originalIssue": {
+          "entryId": "group:SAMPLER.E",
+          "type": "source_discrepancy",
+          "explanation": "EN 'Events' ('ፍጻመታት') refers to events, whereas DA 'Hændelsesforløb' refers to a course or sequence of events."
+        },
+        "decision": "accept",
+        "reason": "Retain the displayed wording for canonical English: E  Events Danish is a co-reference and does not override that scope.",
+        "rationale": "Retain the displayed wording for canonical English: E  Events Danish is a co-reference and does not override that scope.",
+        "literalDisplay": "E  ፍጻመታት",
+        "finalDisplayedText": "E  ፍጻመታት",
+        "residualNote": "Source discrepancy is retained in the original issue metadata; no human review is claimed."
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 3,
+        "entryId": "group:OPQRST.P",
+        "originalIssue": {
+          "entryId": "group:OPQRST.P",
+          "type": "uncertain_medical_phrasing",
+          "explanation": "Standalone clinical 'Provocation' (what triggers or aggravates a symptom) lacks a single unambiguous clinical term in Tigrinya; 'መለዓዓሊ' ('trigger/provoker') is drafted and requires clinical review."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete draft for canonical English: P  Provocation The wording preserves the intended question/label in its displayed context.",
+        "rationale": "Retain this concrete draft for canonical English: P  Provocation The wording preserves the intended question/label in its displayed context.",
+        "literalDisplay": "P  መለዓዓሊ",
+        "finalDisplayedText": "P  መለዓዓሊ",
+        "residualNote": "Terminology/register and patient comprehension remain unvalidated; the original issue is retained for native linguistic/clinical review."
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 4,
+        "entryId": "group:OPQRST.Q",
+        "originalIssue": {
+          "entryId": "group:OPQRST.Q",
+          "type": "ambiguity",
+          "explanation": "Clinical 'Quality' refers to symptom character rather than general quality/cleanliness ('ጽሬት'). Drafted as 'ባህሪ' ('character/nature'); requires clinical review."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete draft for canonical English: Q  Quality The wording preserves the intended question/label in its displayed context.",
+        "rationale": "Retain this concrete draft for canonical English: Q  Quality The wording preserves the intended question/label in its displayed context.",
+        "literalDisplay": "Q  ባህሪ",
+        "finalDisplayedText": "Q  ባህሪ",
+        "residualNote": "Terminology/register and patient comprehension remain unvalidated; the original issue is retained for native linguistic/clinical review."
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 5,
+        "entryId": "group:OPQRST.R",
+        "originalIssue": {
+          "entryId": "group:OPQRST.R",
+          "type": "source_discrepancy",
+          "explanation": "EN 'Region' ('ከባቢ') differs slightly from DA 'Placering' ('location'), and 'ምዝርጋሕ' literally means 'spreading' as a Tigrinya rendering for clinical 'radiation'."
+        },
+        "decision": "accept",
+        "reason": "Retain the displayed wording for canonical English: R  Region / radiation Danish is a co-reference and does not override that scope.",
+        "rationale": "Retain the displayed wording for canonical English: R  Region / radiation Danish is a co-reference and does not override that scope.",
+        "literalDisplay": "R  ከባቢ / ምዝርጋሕ",
+        "finalDisplayedText": "R  ከባቢ / ምዝርጋሕ",
+        "residualNote": "Source discrepancy is retained in the original issue metadata; no human review is claimed."
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 6,
+        "entryId": "group:OPQRST.S",
+        "originalIssue": {
+          "entryId": "group:OPQRST.S",
+          "type": "source_discrepancy",
+          "explanation": "EN 'Severity' ('ክብደት') differs slightly in nuance from DA 'Intensitet' ('intensity')."
+        },
+        "decision": "accept",
+        "reason": "Retain the displayed wording for canonical English: S  Severity Danish is a co-reference and does not override that scope.",
+        "rationale": "Retain the displayed wording for canonical English: S  Severity Danish is a co-reference and does not override that scope.",
+        "literalDisplay": "S  ክብደት",
+        "finalDisplayedText": "S  ክብደት",
+        "residualNote": "Source discrepancy is retained in the original issue metadata; no human review is claimed."
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 7,
+        "entryId": "group:OTHER.care_preferences",
+        "originalIssue": {
+          "entryId": "group:OTHER.care_preferences",
+          "type": "source_discrepancy",
+          "explanation": "EN 'Care preferences' ('ምርጫታት ክንክን') is broader than DA 'Ønsker til behandling' ('wishes for treatment')."
+        },
+        "decision": "accept",
+        "reason": "Retain the displayed wording for canonical English: Care preferences Danish is a co-reference and does not override that scope.",
+        "rationale": "Retain the displayed wording for canonical English: Care preferences Danish is a co-reference and does not override that scope.",
+        "literalDisplay": "ምርጫታት ክንክን",
+        "finalDisplayedText": "ምርጫታት ክንክን",
+        "residualNote": "Source discrepancy is retained in the original issue metadata; no human review is claimed."
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 8,
+        "entryId": "group:OTHER.exam_response",
+        "originalIssue": {
+          "entryId": "group:OTHER.exam_response",
+          "type": "ambiguity",
+          "explanation": "Standalone EN 'Examination response' could be misread as an examination/test result; drafted as 'መልሲ ኣብ መርመራ' ('response in examination'), aligned with DA 'Svar ved undersøgelse'."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete draft for canonical English: Examination response The wording preserves the intended question/label in its displayed context.",
+        "rationale": "Retain this concrete draft for canonical English: Examination response The wording preserves the intended question/label in its displayed context.",
+        "literalDisplay": "መልሲ ኣብ መርመራ",
+        "finalDisplayedText": "መልሲ ኣብ መርመራ",
+        "residualNote": "Terminology/register and patient comprehension remain unvalidated; the original issue is retained for native linguistic/clinical review."
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 9,
+        "entryId": "group:OTHER.safety",
+        "originalIssue": {
+          "entryId": "group:OTHER.safety",
+          "type": "source_discrepancy",
+          "explanation": "EN 'Safety' ('ድሕነት') focuses on safety/security, whereas DA 'Tryghed' also conveys emotional reassurance/comfort."
+        },
+        "decision": "accept",
+        "reason": "Retain the displayed wording for canonical English: Safety Danish is a co-reference and does not override that scope.",
+        "rationale": "Retain the displayed wording for canonical English: Safety Danish is a co-reference and does not override that scope.",
+        "literalDisplay": "ድሕነት",
+        "finalDisplayedText": "ድሕነት",
+        "residualNote": "Source discrepancy is retained in the original issue metadata; no human review is claimed."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 0,
+        "entryId": "general_001",
+        "originalIssue": {
+          "entryId": "general_001",
+          "type": "source_discrepancy",
+          "explanation": "EN 'unwell' ('ጥዕና ዝሰኣንኩም') is slightly broader than DA 'syg' ('sick/ill'). Drafted from canonical EN."
+        },
+        "decision": "accept",
+        "reason": "Retain the displayed wording for canonical English: Do you feel unwell? Danish is a co-reference and does not override that scope.",
+        "rationale": "Retain the displayed wording for canonical English: Do you feel unwell? Danish is a co-reference and does not override that scope.",
+        "literalDisplay": "ጥዕና ዝሰኣንኩም ኮይኑ ይስምዓኩም ዶ?",
+        "finalDisplayedText": "ጥዕና ዝሰኣንኩም ኮይኑ ይስምዓኩም ዶ?",
+        "residualNote": "Source discrepancy is retained in the original issue metadata; no human review is claimed."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 1,
+        "entryId": "general_008",
+        "originalIssue": {
+          "entryId": "general_008",
+          "type": "source_discrepancy",
+          "explanation": "EN 'more than usual' ('ካብቲ ልሙድ ንላዕሊ') differs slightly from DA 'usædvanligt meget' ('unusually much'). Drafted from canonical EN."
+        },
+        "decision": "accept",
+        "reason": "Retain the displayed wording for canonical English: Have you been sweating more than usual? Danish is a co-reference and does not override that scope.",
+        "rationale": "Retain the displayed wording for canonical English: Have you been sweating more than usual? Danish is a co-reference and does not override that scope.",
+        "literalDisplay": "ካብቲ ልሙድ ንላዕሊ ትርህጹ ዶ ነይርኩም?",
+        "finalDisplayedText": "ካብቲ ልሙድ ንላዕሊ ትርህጹ ዶ ነይርኩም?",
+        "residualNote": "Source discrepancy is retained in the original issue metadata; no human review is claimed."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 2,
+        "entryId": "general_011",
+        "originalIssue": {
+          "entryId": "general_011",
+          "type": "source_discrepancy",
+          "explanation": "EN 'without trying' ('ብዘይ ጻዕሪ') differs slightly from DA 'uden at ville det' ('without wanting to'). Drafted from canonical EN."
+        },
+        "decision": "accept",
+        "reason": "Retain the displayed wording for canonical English: Have you lost weight without trying? Danish is a co-reference and does not override that scope.",
+        "rationale": "Retain the displayed wording for canonical English: Have you lost weight without trying? Danish is a co-reference and does not override that scope.",
+        "literalDisplay": "ብዘይ ጻዕሪ ክብደት ነኪኹም ዶ?",
+        "finalDisplayedText": "ብዘይ ጻዕሪ ክብደት ነኪኹም ዶ?",
+        "residualNote": "Source discrepancy is retained in the original issue metadata; no human review is claimed."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 3,
+        "entryId": "pain_004",
+        "originalIssue": {
+          "entryId": "pain_004",
+          "type": "source_discrepancy",
+          "explanation": "EN 'How severe' ('ክንደይ ይኸብድ') differs slightly in wording from DA 'Hvor stærk' ('how strong'). Same applies to pain_005."
+        },
+        "decision": "accept",
+        "reason": "Retain the displayed wording for canonical English: How severe is your pain right now, from 0 to 10? Danish is a co-reference and does not override that scope.",
+        "rationale": "Retain the displayed wording for canonical English: How severe is your pain right now, from 0 to 10? Danish is a co-reference and does not override that scope.",
+        "literalDisplay": "ካብ 0 ክሳብ 10፡ ሕጂ ቃንዛኹም ክንደይ ይኸብድ?",
+        "finalDisplayedText": "ካብ 0 ክሳብ 10፡ ሕጂ ቃንዛኹም ክንደይ ይኸብድ?",
+        "residualNote": "Source discrepancy is retained in the original issue metadata; no human review is claimed."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 4,
+        "entryId": "pain_010",
+        "originalIssue": {
+          "entryId": "pain_010",
+          "type": "source_discrepancy",
+          "explanation": "EN 'come in episodes' ('በብእዋኑ ዶ ይመጽእ') vs DA 'kommer i anfald' ('comes in attacks/bouts') differ slightly in clinical phrasing; 'በብእዋኑ' denotes recurring intervals/episodes."
+        },
+        "decision": "accept",
+        "reason": "Retain the displayed wording for canonical English: Does the pain come in episodes? Danish is a co-reference and does not override that scope.",
+        "rationale": "Retain the displayed wording for canonical English: Does the pain come in episodes? Danish is a co-reference and does not override that scope.",
+        "literalDisplay": "እቲ ቃንዛ በብእዋኑ ዶ ይመጽእ?",
+        "finalDisplayedText": "እቲ ቃንዛ በብእዋኑ ዶ ይመጽእ?",
+        "residualNote": "Source discrepancy is retained in the original issue metadata; no human review is claimed."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 5,
+        "entryId": "pain_011",
+        "originalIssue": {
+          "entryId": "pain_011",
+          "type": "source_discrepancy",
+          "explanation": "Consistent with pain_010, 'an episode' is rendered as 'ሓደ እዋን ቃንዛ' ('one episode of pain'), whereas DA uses 'et anfald'."
+        },
+        "decision": "accept",
+        "reason": "Retain the displayed wording for canonical English: How long does an episode usually last? Danish is a co-reference and does not override that scope.",
+        "rationale": "Retain the displayed wording for canonical English: How long does an episode usually last? Danish is a co-reference and does not override that scope.",
+        "literalDisplay": "ሓደ እዋን ቃንዛ መብዛሕትኡ ግዜ ክንደይ ይጸንሕ?",
+        "finalDisplayedText": "ሓደ እዋን ቃንዛ መብዛሕትኡ ግዜ ክንደይ ይጸንሕ?",
+        "residualNote": "Source discrepancy is retained in the original issue metadata; no human review is claimed."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 6,
+        "entryId": "pain_023",
+        "originalIssue": {
+          "entryId": "pain_023",
+          "type": "source_discrepancy",
+          "explanation": "EN 'sharp or stabbing' ('በሊሕ ወይ ዝወግእ') includes 'sharp', whereas DA 'stikkende' means only 'stabbing'. Drafted from canonical EN."
+        },
+        "decision": "accept",
+        "reason": "Retain the displayed wording for canonical English: Does the pain feel sharp or stabbing? Danish is a co-reference and does not override that scope.",
+        "rationale": "Retain the displayed wording for canonical English: Does the pain feel sharp or stabbing? Danish is a co-reference and does not override that scope.",
+        "literalDisplay": "እቲ ቃንዛ በሊሕ ወይ ዝወግእ ኮይኑ ዶ ይስምዓኩም?",
+        "finalDisplayedText": "እቲ ቃንዛ በሊሕ ወይ ዝወግእ ኮይኑ ዶ ይስምዓኩም?",
+        "residualNote": "Source discrepancy is retained in the original issue metadata; no human review is claimed."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 7,
+        "entryId": "pain_025",
+        "originalIssue": {
+          "entryId": "pain_025",
+          "type": "uncertain_medical_phrasing",
+          "explanation": "'ከም ዝነጥር' is idiomatic Tigrinya for throbbing/pulsating pain; clinical review recommended to confirm lay comprehension across dialects."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete draft for canonical English: Does the pain feel like throbbing? The wording preserves the intended question/label in its displayed context.",
+        "rationale": "Retain this concrete draft for canonical English: Does the pain feel like throbbing? The wording preserves the intended question/label in its displayed context.",
+        "literalDisplay": "እቲ ቃንዛ ከም ዝነጥር ኮይኑ ዶ ይስምዓኩም?",
+        "finalDisplayedText": "እቲ ቃንዛ ከም ዝነጥር ኮይኑ ዶ ይስምዓኩም?",
+        "residualNote": "Terminology/register and patient comprehension remain unvalidated; the original issue is retained for native linguistic/clinical review."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 8,
+        "entryId": "pain_026",
+        "originalIssue": {
+          "entryId": "pain_026",
+          "type": "ambiguity",
+          "explanation": "'ቍርጸት' conveys cramping/griping pain, though in everyday Tigrinya it is often associated with abdominal cramps; clinical review recommended for generalized use."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete draft for canonical English: Does the pain feel like cramping? The wording preserves the intended question/label in its displayed context.",
+        "rationale": "Retain this concrete draft for canonical English: Does the pain feel like cramping? The wording preserves the intended question/label in its displayed context.",
+        "literalDisplay": "እቲ ቃንዛ ከም ቍርጸት ኮይኑ ዶ ይስምዓኩም?",
+        "finalDisplayedText": "እቲ ቃንዛ ከም ቍርጸት ኮይኑ ዶ ይስምዓኩም?",
+        "residualNote": "Terminology/register and patient comprehension remain unvalidated; the original issue is retained for native linguistic/clinical review."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 9,
+        "entryId": "airway_002",
+        "originalIssue": {
+          "entryId": "airway_002",
+          "type": "idiomatic_phrasing",
+          "explanation": "EN 'Did something go down the wrong way?' and DA 'Har du fået noget galt i halsen?' are idiomatic expressions for aspiration/choking; drafted literally as 'ኣብ ጎሮሮኹም ብጌጋ መገዲ ዝኣተወ ነገር ኣሎ ዶ?' and recommended for patient comprehension review."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete draft for canonical English: Did something go down the wrong way? The wording preserves the intended question/label in its displayed context.",
+        "rationale": "Retain this concrete draft for canonical English: Did something go down the wrong way? The wording preserves the intended question/label in its displayed context.",
+        "literalDisplay": "ኣብ ጎሮሮኹም ብጌጋ መገዲ ዝኣተወ ነገር ኣሎ ዶ?",
+        "finalDisplayedText": "ኣብ ጎሮሮኹም ብጌጋ መገዲ ዝኣተወ ነገር ኣሎ ዶ?",
+        "residualNote": "Terminology/register and patient comprehension remain unvalidated; the original issue is retained for native linguistic/clinical review."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 0,
+        "entryId": "heart_003",
+        "originalIssue": {
+          "entryId": "heart_003",
+          "type": "uncertain_medical_phrasing",
+          "explanation": "'ህርመት ዝዘልል' is a close literal translation of 'skipping beats'; clinical review recommended to verify lay comprehension."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete draft for canonical English: Does it feel like your heart is skipping beats? The wording preserves the intended question/label in its displayed context.",
+        "rationale": "Retain this concrete draft for canonical English: Does it feel like your heart is skipping beats? The wording preserves the intended question/label in its displayed context.",
+        "literalDisplay": "ልብኹም ህርመት ዝዘልል ዘሎ ኮይኑ ይስምዓኩም ዶ?",
+        "finalDisplayedText": "ልብኹም ህርመት ዝዘልል ዘሎ ኮይኑ ይስምዓኩም ዶ?",
+        "residualNote": "Terminology/register and patient comprehension remain unvalidated; the original issue is retained for native linguistic/clinical review."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 1,
+        "entryId": "heart_005",
+        "originalIssue": {
+          "entryId": "heart_005",
+          "type": "uncertain_medical_phrasing",
+          "explanation": "Tigrinya lacks a single clinical word for 'palpitations'; drafted as 'ሓያል ህርመት ልቢ' ('strong heart beating', aligned with DA 'hjertebanken')."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete draft for canonical English: Have you had palpitations before? The wording preserves the intended question/label in its displayed context.",
+        "rationale": "Retain this concrete draft for canonical English: Have you had palpitations before? The wording preserves the intended question/label in its displayed context.",
+        "literalDisplay": "ቅድሚ ሕጂ ሓያል ህርመት ልቢ ነይሩኩም ዶ?",
+        "finalDisplayedText": "ቅድሚ ሕጂ ሓያል ህርመት ልቢ ነይሩኩም ዶ?",
+        "residualNote": "Terminology/register and patient comprehension remain unvalidated; the original issue is retained for native linguistic/clinical review."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 2,
+        "entryId": "heart_009",
+        "originalIssue": {
+          "entryId": "heart_009",
+          "type": "source_discrepancy",
+          "explanation": "EN 'heart attack' ('መጥቃዕቲ ልቢ') differs slightly in specificity from DA 'blodprop i hjertet' ('blood clot in the heart'). Drafted from canonical EN."
+        },
+        "decision": "accept",
+        "reason": "Retain the displayed wording for canonical English: Have you previously had a heart attack? Danish is a co-reference and does not override that scope.",
+        "rationale": "Retain the displayed wording for canonical English: Have you previously had a heart attack? Danish is a co-reference and does not override that scope.",
+        "literalDisplay": "ቅድሚ ሕጂ መጥቃዕቲ ልቢ ኣጋጢሙኩም ዶ?",
+        "finalDisplayedText": "ቅድሚ ሕጂ መጥቃዕቲ ልቢ ኣጋጢሙኩም ዶ?",
+        "residualNote": "Source discrepancy is retained in the original issue metadata; no human review is claimed."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 3,
+        "entryId": "heart_010",
+        "originalIssue": {
+          "entryId": "heart_010",
+          "type": "source_discrepancy",
+          "explanation": "EN 'Have you been diagnosed with...' differs from DA 'Har du kendt...' ('Do you have known...'). Same pattern applies to heart_011, heart_012, lungs_013, lungs_014, neuro_024. Also 'ፍሽለት ልቢ' ('heart failure') vs 'ድኻም ልቢ' varies in Tigrinya clinical usage."
+        },
+        "decision": "accept",
+        "reason": "Retain the displayed wording for canonical English: Have you been diagnosed with heart failure? Danish is a co-reference and does not override that scope.",
+        "rationale": "Retain the displayed wording for canonical English: Have you been diagnosed with heart failure? Danish is a co-reference and does not override that scope.",
+        "literalDisplay": "ፍሽለት ልቢ ከም ዘለኩም ተረጋጊጹኩም ዶ?",
+        "finalDisplayedText": "ፍሽለት ልቢ ከም ዘለኩም ተረጋጊጹኩም ዶ?",
+        "residualNote": "Source discrepancy is retained in the original issue metadata; no human review is claimed."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 4,
+        "entryId": "heart_013",
+        "originalIssue": {
+          "entryId": "heart_013",
+          "type": "loanword_or_terminology",
+          "explanation": "'ፔስሜከር' is a transliterated device loanword; monolingual Tigrinya patients may require spoken clarification."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete draft for canonical English: Do you have a pacemaker? The wording preserves the intended question/label in its displayed context.",
+        "rationale": "Retain this concrete draft for canonical English: Do you have a pacemaker? The wording preserves the intended question/label in its displayed context.",
+        "literalDisplay": "ፔስሜከር ኣለኩም ዶ?",
+        "finalDisplayedText": "ፔስሜከር ኣለኩም ዶ?",
+        "residualNote": "Terminology/register and patient comprehension remain unvalidated; the original issue is retained for native linguistic/clinical review."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 5,
+        "entryId": "heart_014",
+        "originalIssue": {
+          "entryId": "heart_014",
+          "type": "uncertain_medical_phrasing",
+          "explanation": "No standardized Tigrinya term exists for 'implanted defibrillator'; drafted descriptively as 'ኣብ ውሽጢ ሰብነትኩም ዝተተኽለ መነቓቕሒ ልቢ' ('implanted heart-starter', aligned with DA 'indopereret hjertestarter'). Same applies to heart_015."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete draft for canonical English: Do you have an implanted defibrillator? The wording preserves the intended question/label in its displayed context.",
+        "rationale": "Retain this concrete draft for canonical English: Do you have an implanted defibrillator? The wording preserves the intended question/label in its displayed context.",
+        "literalDisplay": "ኣብ ውሽጢ ሰብነትኩም ዝተተኽለ መነቓቕሒ ልቢ ኣለኩም ዶ?",
+        "finalDisplayedText": "ኣብ ውሽጢ ሰብነትኩም ዝተተኽለ መነቓቕሒ ልቢ ኣለኩም ዶ?",
+        "residualNote": "Terminology/register and patient comprehension remain unvalidated; the original issue is retained for native linguistic/clinical review."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 6,
+        "entryId": "heart_017",
+        "originalIssue": {
+          "entryId": "heart_017",
+          "type": "loanword_or_terminology",
+          "explanation": "'ባይፓስ' ('bypass') is a transliterated surgical term without a single native Tigrinya equivalent."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete draft for canonical English: Have you previously had heart bypass surgery? The wording preserves the intended question/label in its displayed context.",
+        "rationale": "Retain this concrete draft for canonical English: Have you previously had heart bypass surgery? The wording preserves the intended question/label in its displayed context.",
+        "literalDisplay": "ቅድሚ ሕጂ ናይ ልቢ ባይፓስ መጥባሕቲ ተገይሩልኩም ዶ?",
+        "finalDisplayedText": "ቅድሚ ሕጂ ናይ ልቢ ባይፓስ መጥባሕቲ ተገይሩልኩም ዶ?",
+        "residualNote": "Terminology/register and patient comprehension remain unvalidated; the original issue is retained for native linguistic/clinical review."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 7,
+        "entryId": "lungs_014",
+        "originalIssue": {
+          "entryId": "lungs_014",
+          "type": "uncertain_medical_phrasing",
+          "explanation": "No standardized Tigrinya clinical name exists for COPD; drafted descriptively as 'ሕዱር ዕጽዋ ሕማም ሳንቡእ (COPD)'."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete draft for canonical English: Have you been diagnosed with chronic obstructive pulmonary disease (COPD)? The wording preserves the intended question/label in its displayed context.",
+        "rationale": "Retain this concrete draft for canonical English: Have you been diagnosed with chronic obstructive pulmonary disease (COPD)? The wording preserves the intended question/label in its displayed context.",
+        "literalDisplay": "ሕዱር ዕጽዋ ሕማም ሳንቡእ (COPD) ከም ዘለኩም ተረጋጊጹኩም ዶ?",
+        "finalDisplayedText": "ሕዱር ዕጽዋ ሕማም ሳንቡእ (COPD) ከም ዘለኩም ተረጋጊጹኩም ዶ?",
+        "residualNote": "Terminology/register and patient comprehension remain unvalidated; the original issue is retained for native linguistic/clinical review."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 8,
+        "entryId": "neuro_020",
+        "originalIssue": {
+          "entryId": "neuro_020",
+          "type": "uncertain_medical_phrasing",
+          "explanation": "Tigrinya lacks a single non-stigmatizing lay term for medical 'seizure'; drafted as 'መጥቃዕቲ ምንቅጥቃጥ' ('convulsive/shaking attack') and recommended for clinical review."
+        },
+        "decision": "correct",
+        "reason": "Use the seizure noun ምንፍርፋር documented in the primary Perth Children’s Hospital Tigrinya resource and Northern Ireland Public Health Agency Tigrinya vaccine information, instead of generic shaking attack.",
+        "rationale": "Use the seizure noun ምንፍርፋር documented in the primary Perth Children’s Hospital Tigrinya resource and Northern Ireland Public Health Agency Tigrinya vaccine information, instead of generic shaking attack.",
+        "literalDisplay": "ሎሚ ምንፍርፋር ኣጋጢሙኩም ዶ?",
+        "finalDisplayedText": "ሎሚ ምንፍርፋር ኣጋጢሙኩም ዶ?",
+        "residualNote": "The primary sources support the seizure term, but comprehension across Tigrinya varieties and this full question remain unvalidated."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 9,
+        "entryId": "neuro_024",
+        "originalIssue": {
+          "entryId": "neuro_024",
+          "type": "loanword_or_terminology",
+          "explanation": "'ኤፒለፕሲ' ('epilepsy') is a transliterated medical loanword chosen to avoid stigmatizing folk terms; lay comprehension should be verified."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete draft for canonical English: Have you been diagnosed with epilepsy? The wording preserves the intended question/label in its displayed context.",
+        "rationale": "Retain this concrete draft for canonical English: Have you been diagnosed with epilepsy? The wording preserves the intended question/label in its displayed context.",
+        "literalDisplay": "ሕማም ኤፒለፕሲ ከም ዘለኩም ተረጋጊጹኩም ዶ?",
+        "finalDisplayedText": "ሕማም ኤፒለፕሲ ከም ዘለኩም ተረጋጊጹኩም ዶ?",
+        "residualNote": "Terminology/register and patient comprehension remain unvalidated; the original issue is retained for native linguistic/clinical review."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 10,
+        "entryId": "neuro_025",
+        "originalIssue": {
+          "entryId": "neuro_025",
+          "type": "loanword_or_terminology",
+          "explanation": "'ስትሮክ' ('stroke') is a transliterated medical loanword widely used in Tigrinya clinical education; lay comprehension should be verified."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete draft for canonical English: Have you previously had a stroke? The wording preserves the intended question/label in its displayed context.",
+        "rationale": "Retain this concrete draft for canonical English: Have you previously had a stroke? The wording preserves the intended question/label in its displayed context.",
+        "literalDisplay": "ቅድሚ ሕጂ ስትሮክ ኣጋጢሙኩም ዶ?",
+        "finalDisplayedText": "ቅድሚ ሕጂ ስትሮክ ኣጋጢሙኩም ዶ?",
+        "residualNote": "Terminology/register and patient comprehension remain unvalidated; the original issue is retained for native linguistic/clinical review."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 11,
+        "entryId": "abdomen_018",
+        "originalIssue": {
+          "entryId": "abdomen_018",
+          "type": "idiomatic_phrasing",
+          "explanation": "EN 'keep fluids down' / DA 'holde væske nede' is idiomatic; drafted explicitly as 'ፈሳሲ ከይተምለስኩም ክትሕዙ ክኢልኩም ዶ?' ('able to hold fluids without vomiting')."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete draft for canonical English: Have you been able to keep fluids down? The wording preserves the intended question/label in its displayed context.",
+        "rationale": "Retain this concrete draft for canonical English: Have you been able to keep fluids down? The wording preserves the intended question/label in its displayed context.",
+        "literalDisplay": "ፈሳሲ ከይተምለስኩም ክትሕዙ ክኢልኩም ዶ?",
+        "finalDisplayedText": "ፈሳሲ ከይተምለስኩም ክትሕዙ ክኢልኩም ዶ?",
+        "residualNote": "Terminology/register and patient comprehension remain unvalidated; the original issue is retained for native linguistic/clinical review."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 12,
+        "entryId": "abdomen_019",
+        "originalIssue": {
+          "entryId": "abdomen_019",
+          "type": "uncertain_medical_phrasing",
+          "explanation": "EN 'heartburn' / DA 'halsbrand' is drafted as 'ቃጸሎ ጨጓራ' ('stomach/epigastric burning') to avoid confusion with cardiac chest pain."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete draft for canonical English: Have you had heartburn? The wording preserves the intended question/label in its displayed context.",
+        "rationale": "Retain this concrete draft for canonical English: Have you had heartburn? The wording preserves the intended question/label in its displayed context.",
+        "literalDisplay": "ቃጸሎ ጨጓራ ነይሩኩም ዶ?",
+        "finalDisplayedText": "ቃጸሎ ጨጓራ ነይሩኩም ዶ?",
+        "residualNote": "Terminology/register and patient comprehension remain unvalidated; the original issue is retained for native linguistic/clinical review."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 0,
+        "entryId": "abdomen_023",
+        "originalIssue": {
+          "entryId": "abdomen_023",
+          "type": "loanword_or_terminology",
+          "explanation": "'ሄርንያ' is a transliterated loanword without a universally known lay Tigrinya equivalent; spoken clarification may be needed."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete draft for canonical English: Do you have a known hernia? The wording preserves the intended question/label in its displayed context.",
+        "rationale": "Retain this concrete draft for canonical English: Do you have a known hernia? The wording preserves the intended question/label in its displayed context.",
+        "literalDisplay": "ዝፍለጥ ሄርንያ ኣለኩም ዶ?",
+        "finalDisplayedText": "ዝፍለጥ ሄርንያ ኣለኩም ዶ?",
+        "residualNote": "Terminology/register and patient comprehension remain unvalidated; the original issue is retained for native linguistic/clinical review."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 1,
+        "entryId": "urinary_008",
+        "originalIssue": {
+          "entryId": "urinary_008",
+          "type": "uncertain_medical_phrasing",
+          "explanation": "Tigrinya lacks a universally unambiguous single lay noun for 'groin' without dialectal overlap with armpit ('መሕጕላ'); drafted descriptively as 'መጋጠሚ ከብድኹምን እግርኹምን' ('the junction of your abdomen and leg') and recommended for clinical review."
+        },
+        "decision": "correct",
+        "reason": "Use the same precise lower-abdomen/thigh junction as the new groin label, instead of the broader abdomen/leg junction.",
+        "rationale": "Use the same precise lower-abdomen/thigh junction as the new groin label, instead of the broader abdomen/leg junction.",
+        "literalDisplay": "እቲ ቃንዛ ናብ መራኸቢ ታሕተዋይ ከብድኹምን ሰለፍኩምን ገጹ ይዝርጋሕ ዶ?",
+        "finalDisplayedText": "እቲ ቃንዛ ናብ መራኸቢ ታሕተዋይ ከብድኹምን ሰለፍኩምን ገጹ ይዝርጋሕ ዶ?",
+        "residualNote": "The corrected wording remains an AI draft; native patient comprehension and clinical terminology have not been validated."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 2,
+        "entryId": "urinary_010",
+        "originalIssue": {
+          "entryId": "urinary_010",
+          "type": "loanword_or_terminology",
+          "explanation": "'ካተተር' ('catheter') is included alongside 'ናይ ሽንቲ ቱቦ' ('urinary tube') for clarity."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete draft for canonical English: Do you have a urinary catheter? The wording preserves the intended question/label in its displayed context.",
+        "rationale": "Retain this concrete draft for canonical English: Do you have a urinary catheter? The wording preserves the intended question/label in its displayed context.",
+        "literalDisplay": "ናይ ሽንቲ ቱቦ (ካተተር) ኣለኩም ዶ?",
+        "finalDisplayedText": "ናይ ሽንቲ ቱቦ (ካተተር) ኣለኩም ዶ?",
+        "residualNote": "Terminology/register and patient comprehension remain unvalidated; the original issue is retained for native linguistic/clinical review."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 3,
+        "entryId": "urinary_012",
+        "originalIssue": {
+          "entryId": "urinary_012",
+          "type": "register_or_terminology",
+          "explanation": "'ፍረ ነብሲ' ('testicle') and 'ከረጺት ፍረ ነብሲ' ('scrotum', urinary_013) are polite clinical terms; regional acceptability should be verified by a native clinical reviewer."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete draft for canonical English: Have you suddenly developed pain in a testicle? The wording preserves the intended question/label in its displayed context.",
+        "rationale": "Retain this concrete draft for canonical English: Have you suddenly developed pain in a testicle? The wording preserves the intended question/label in its displayed context.",
+        "literalDisplay": "ብሃንደበት ኣብ ሓንቲ ፍረ ነብስኹም ቃንዛ ጀሚሩኩም ዶ?",
+        "finalDisplayedText": "ብሃንደበት ኣብ ሓንቲ ፍረ ነብስኹም ቃንዛ ጀሚሩኩም ዶ?",
+        "residualNote": "Terminology/register and patient comprehension remain unvalidated; the original issue is retained for native linguistic/clinical review."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 4,
+        "entryId": "urinary_015",
+        "originalIssue": {
+          "entryId": "urinary_015",
+          "type": "ambiguity",
+          "explanation": "'ርሕሚ' is commonly used in polite clinical Tigrinya for vagina/reproductive tract, though strictly it can also denote the uterus/womb; same applies to urinary_016."
+        },
+        "decision": "accept",
+        "reason": "Retain ርሕሚ: the primary RFSU Tigrinya sexual-health glossary explicitly maps Vagina to ርሕሚ, supporting the intended anatomical reading here.",
+        "rationale": "Retain ርሕሚ: the primary RFSU Tigrinya sexual-health glossary explicitly maps Vagina to ርሕሚ, supporting the intended anatomical reading here.",
+        "literalDisplay": "ካብ ርሕምኹም ደም ይወጽእ ዶ ኣሎ?",
+        "finalDisplayedText": "ካብ ርሕምኹም ደም ይወጽእ ዶ ኣሎ?",
+        "residualNote": "Regional comprehension and broader everyday uses remain unvalidated; the RFSU usage does not validate this full question."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 5,
+        "entryId": "pregnancy_011",
+        "originalIssue": {
+          "entryId": "pregnancy_011",
+          "type": "uncertain_medical_phrasing",
+          "explanation": "'ቃንዛ ሕርሲ' literally means 'labor pain' as the standard Tigrinya term for contractions (also used in pregnancy_012, pregnancy_013); clinical review recommended if distinguishing preterm or Braxton Hicks contractions."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete draft for canonical English: Are you having contractions? The wording preserves the intended question/label in its displayed context.",
+        "rationale": "Retain this concrete draft for canonical English: Are you having contractions? The wording preserves the intended question/label in its displayed context.",
+        "literalDisplay": "ቃንዛ ሕርሲ ኣለኩም ዶ?",
+        "finalDisplayedText": "ቃንዛ ሕርሲ ኣለኩም ዶ?",
+        "residualNote": "Terminology/register and patient comprehension remain unvalidated; the original issue is retained for native linguistic/clinical review."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 6,
+        "entryId": "back_010",
+        "originalIssue": {
+          "entryId": "back_010",
+          "type": "loanword_or_terminology",
+          "explanation": "'ምንሽርታት ዲስክ ዓንዲ ሕቖ' ('slipped spinal disc') uses the loanword 'ዲስክ' and may need spoken explanation for lay patients."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete draft for canonical English: Have you previously had a slipped disc? The wording preserves the intended question/label in its displayed context.",
+        "rationale": "Retain this concrete draft for canonical English: Have you previously had a slipped disc? The wording preserves the intended question/label in its displayed context.",
+        "literalDisplay": "ቅድሚ ሕጂ ምንሽርታት ዲስክ ዓንዲ ሕቖ ኣጋጢሙኩም ዶ?",
+        "finalDisplayedText": "ቅድሚ ሕጂ ምንሽርታት ዲስክ ዓንዲ ሕቖ ኣጋጢሙኩም ዶ?",
+        "residualNote": "Terminology/register and patient comprehension remain unvalidated; the original issue is retained for native linguistic/clinical review."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 7,
+        "entryId": "limbs_009",
+        "originalIssue": {
+          "entryId": "limbs_009",
+          "type": "uncertain_medical_phrasing",
+          "explanation": "Tigrinya 'ዳንጋ' covers the lower leg generally; 'ድሕሪት ዳንጋ' ('back of the lower leg') is drafted for 'calf'."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete draft for canonical English: Do you have pain in your calf? The wording preserves the intended question/label in its displayed context.",
+        "rationale": "Retain this concrete draft for canonical English: Do you have pain in your calf? The wording preserves the intended question/label in its displayed context.",
+        "literalDisplay": "ኣብ ድሕሪት ዳንጋኹም ቃንዛ ኣለኩም ዶ?",
+        "finalDisplayedText": "ኣብ ድሕሪት ዳንጋኹም ቃንዛ ኣለኩም ዶ?",
+        "residualNote": "Terminology/register and patient comprehension remain unvalidated; the original issue is retained for native linguistic/clinical review."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 8,
+        "entryId": "limbs_010_foot",
+        "originalIssue": {
+          "entryId": "limbs_010_foot",
+          "type": "ambiguity",
+          "explanation": "In Tigrinya, 'እግሪ' encompasses both 'leg' and 'foot'; same applies to limbs_011_foot."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete draft for canonical English: Does the affected foot feel colder than usual? The wording preserves the intended question/label in its displayed context.",
+        "rationale": "Retain this concrete draft for canonical English: Does the affected foot feel colder than usual? The wording preserves the intended question/label in its displayed context.",
+        "literalDisplay": "እቲ ጸገም ዘለዎ እግርኹም ካብቲ ልሙድ ዝዝሓለ ኮይኑ ይስምዓኩም ዶ?",
+        "finalDisplayedText": "እቲ ጸገም ዘለዎ እግርኹም ካብቲ ልሙድ ዝዝሓለ ኮይኑ ይስምዓኩም ዶ?",
+        "residualNote": "Terminology/register and patient comprehension remain unvalidated; the original issue is retained for native linguistic/clinical review."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 9,
+        "entryId": "skin_005_purple",
+        "originalIssue": {
+          "entryId": "skin_005_purple",
+          "type": "ambiguity",
+          "explanation": "Color terminology for 'purple' varies in Tigrinya ('ሊላ' vs 'ፐርፕል'); 'ሊላ' is drafted and should be verified for lay comprehension."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete draft for canonical English: Have you developed new purple spots on your skin? The wording preserves the intended question/label in its displayed context.",
+        "rationale": "Retain this concrete draft for canonical English: Have you developed new purple spots on your skin? The wording preserves the intended question/label in its displayed context.",
+        "literalDisplay": "ኣብ ቆርበትኩም ሓደስቲ ሊላ ነጠብጣባት ወጺኡኩም ዶ?",
+        "finalDisplayedText": "ኣብ ቆርበትኩም ሓደስቲ ሊላ ነጠብጣባት ወጺኡኩም ዶ?",
+        "residualNote": "Terminology/register and patient comprehension remain unvalidated; the original issue is retained for native linguistic/clinical review."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 10,
+        "entryId": "allergy_004",
+        "originalIssue": {
+          "entryId": "allergy_004",
+          "type": "source_discrepancy",
+          "explanation": "EN uses 'aspirin' ('ኣስፒሪን') while DA uses 'acetylsalicylsyre'; drafted from canonical EN."
+        },
+        "decision": "accept",
+        "reason": "Retain the displayed wording for canonical English: Are you allergic to aspirin? Danish is a co-reference and does not override that scope.",
+        "rationale": "Retain the displayed wording for canonical English: Are you allergic to aspirin? Danish is a co-reference and does not override that scope.",
+        "literalDisplay": "ንኣስፒሪን ኣለርጂ ኣለኩም ዶ?",
+        "finalDisplayedText": "ንኣስፒሪን ኣለርጂ ኣለኩም ዶ?",
+        "residualNote": "Source discrepancy is retained in the original issue metadata; no human review is claimed."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 0,
+        "entryId": "allergy_010",
+        "originalIssue": {
+          "entryId": "allergy_010",
+          "type": "loanword_or_terminology",
+          "explanation": "'ኣድረናሊን' ('adrenaline') is a transliterated medication loanword; same applies to allergy_011 and allergy_012. Lay patients unfamiliar with the term may require spoken clarification."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete draft for canonical English: Do you have an adrenaline auto-injector for allergic reactions? The wording preserves the intended question/label in its displayed context.",
+        "rationale": "Retain this concrete draft for canonical English: Do you have an adrenaline auto-injector for allergic reactions? The wording preserves the intended question/label in its displayed context.",
+        "literalDisplay": "ንናይ ኣለርጂ ግብረ-መልስታት ዝኸውን ባዕሉ ዝወግእ ናይ ኣድረናሊን መርፍእ ኣለኩም ዶ?",
+        "finalDisplayedText": "ንናይ ኣለርጂ ግብረ-መልስታት ዝኸውን ባዕሉ ዝወግእ ናይ ኣድረናሊን መርፍእ ኣለኩም ዶ?",
+        "residualNote": "Terminology/register and patient comprehension remain unvalidated; the original issue is retained for native linguistic/clinical review."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 1,
+        "entryId": "medication_004",
+        "originalIssue": {
+          "entryId": "medication_004",
+          "type": "source_discrepancy",
+          "explanation": "EN 'to reduce blood clotting' ('ምርጋእ ደም ዝንኪ') differs slightly in wording from DA 'blodfortyndende' ('blood-thinning'). Drafted from canonical EN."
+        },
+        "decision": "accept",
+        "reason": "Retain the displayed wording for canonical English: Do you take medication to reduce blood clotting? Danish is a co-reference and does not override that scope.",
+        "rationale": "Retain the displayed wording for canonical English: Do you take medication to reduce blood clotting? Danish is a co-reference and does not override that scope.",
+        "literalDisplay": "ምርጋእ ደም ዝንኪ መድሓኒት ትወስዱ ዶ?",
+        "finalDisplayedText": "ምርጋእ ደም ዝንኪ መድሓኒት ትወስዱ ዶ?",
+        "residualNote": "Source discrepancy is retained in the original issue metadata; no human review is claimed."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 2,
+        "entryId": "medication_010",
+        "originalIssue": {
+          "entryId": "medication_010",
+          "type": "loanword_or_terminology",
+          "explanation": "'ሕማም ቅዛነት (ዲፕረሽን)' combines formal Tigrinya 'ቅዛነት' with the loanword 'ዲፕረሽን' for clinical clarity; lay recognition should be verified."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete draft for canonical English: Do you take medication for depression? The wording preserves the intended question/label in its displayed context.",
+        "rationale": "Retain this concrete draft for canonical English: Do you take medication for depression? The wording preserves the intended question/label in its displayed context.",
+        "literalDisplay": "ንሕማም ቅዛነት (ዲፕረሽን) ዝኸውን መድሓኒት ትወስዱ ዶ?",
+        "finalDisplayedText": "ንሕማም ቅዛነት (ዲፕረሽን) ዝኸውን መድሓኒት ትወስዱ ዶ?",
+        "residualNote": "Terminology/register and patient comprehension remain unvalidated; the original issue is retained for native linguistic/clinical review."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 3,
+        "entryId": "medication_014",
+        "originalIssue": {
+          "entryId": "medication_014",
+          "type": "source_discrepancy",
+          "explanation": "EN 'missed' ('ምውሳድ ዝሓለፈኩም') is broader than DA 'glemt' ('forgotten'). Drafted from canonical EN."
+        },
+        "decision": "accept",
+        "reason": "Retain the displayed wording for canonical English: Have you missed any of your usual medication? Danish is a co-reference and does not override that scope.",
+        "rationale": "Retain the displayed wording for canonical English: Have you missed any of your usual medication? Danish is a co-reference and does not override that scope.",
+        "literalDisplay": "ካብቲ ልሙድ መድሓኒትኩም ምውሳድ ዝሓለፈኩም ኣሎ ዶ?",
+        "finalDisplayedText": "ካብቲ ልሙድ መድሓኒትኩም ምውሳድ ዝሓለፈኩም ኣሎ ዶ?",
+        "residualNote": "Source discrepancy is retained in the original issue metadata; no human review is claimed."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 4,
+        "entryId": "history_005",
+        "originalIssue": {
+          "entryId": "history_005",
+          "type": "source_discrepancy",
+          "explanation": "EN 'Have you been diagnosed with...' differs from DA 'Har du kendt...' ('Do you have known...'). Same applies to history_008, history_009, history_016, history_017."
+        },
+        "decision": "accept",
+        "reason": "Retain the displayed wording for canonical English: Have you been diagnosed with kidney disease? Danish is a co-reference and does not override that scope.",
+        "rationale": "Retain the displayed wording for canonical English: Have you been diagnosed with kidney disease? Danish is a co-reference and does not override that scope.",
+        "literalDisplay": "ሕማም ኩሊት ከም ዘለኩም ተረጋጊጹኩም ዶ?",
+        "finalDisplayedText": "ሕማም ኩሊት ከም ዘለኩም ተረጋጊጹኩም ዶ?",
+        "residualNote": "Source discrepancy is retained in the original issue metadata; no human review is claimed."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 5,
+        "entryId": "history_006",
+        "originalIssue": {
+          "entryId": "history_006",
+          "type": "loanword_or_terminology",
+          "explanation": "'ዳያሊሲስ' ('dialysis') is included alongside 'ሕጽቦ ኩሊት' ('kidney washing') for clarity; same applies to history_007."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete draft for canonical English: Do you receive dialysis? The wording preserves the intended question/label in its displayed context.",
+        "rationale": "Retain this concrete draft for canonical English: Do you receive dialysis? The wording preserves the intended question/label in its displayed context.",
+        "literalDisplay": "ሕጽቦ ኩሊት (ዳያሊሲስ) ትገብሩ ዶ?",
+        "finalDisplayedText": "ሕጽቦ ኩሊት (ዳያሊሲስ) ትገብሩ ዶ?",
+        "residualNote": "Terminology/register and patient comprehension remain unvalidated; the original issue is retained for native linguistic/clinical review."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 6,
+        "entryId": "history_009",
+        "originalIssue": {
+          "entryId": "history_009",
+          "type": "uncertain_medical_phrasing",
+          "explanation": "Tigrinya lacks a single lay term for 'bleeding disorder'; drafted descriptively as 'ናይ ምፍሳስ ደም ሕማም' and recommended for clinical review."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete draft for canonical English: Have you been diagnosed with a bleeding disorder? The wording preserves the intended question/label in its displayed context.",
+        "rationale": "Retain this concrete draft for canonical English: Have you been diagnosed with a bleeding disorder? The wording preserves the intended question/label in its displayed context.",
+        "literalDisplay": "ናይ ምፍሳስ ደም ሕማም ከም ዘለኩም ተረጋጊጹኩም ዶ?",
+        "finalDisplayedText": "ናይ ምፍሳስ ደም ሕማም ከም ዘለኩም ተረጋጊጹኩም ዶ?",
+        "residualNote": "Terminology/register and patient comprehension remain unvalidated; the original issue is retained for native linguistic/clinical review."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 7,
+        "entryId": "metabolic_009",
+        "originalIssue": {
+          "entryId": "metabolic_009",
+          "type": "loanword_or_terminology",
+          "explanation": "'ፓምፕ ኢንሱሊን' ('insulin pump'), 'ሰንሰር' ('sensor', metabolic_011), and 'ኬቶናት' ('ketones', metabolic_012) are transliterated technical/clinical loanwords without native Tigrinya equivalents; same applies to metabolic_010."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete draft for canonical English: Do you use an insulin pump? The wording preserves the intended question/label in its displayed context.",
+        "rationale": "Retain this concrete draft for canonical English: Do you use an insulin pump? The wording preserves the intended question/label in its displayed context.",
+        "literalDisplay": "ፓምፕ ኢንሱሊን ትጥቀሙ ዶ?",
+        "finalDisplayedText": "ፓምፕ ኢንሱሊን ትጥቀሙ ዶ?",
+        "residualNote": "Terminology/register and patient comprehension remain unvalidated; the original issue is retained for native linguistic/clinical review."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 0,
+        "entryId": "trauma_010",
+        "originalIssue": {
+          "entryId": "trauma_010",
+          "type": "source_discrepancy",
+          "explanation": "EN 'crash' ('ግጭት') is more specific than DA 'ulykken' ('accident'). Drafted from canonical EN."
+        },
+        "decision": "accept",
+        "reason": "Retain the displayed wording for canonical English: Were you inside a vehicle when the crash occurred? Danish is a co-reference and does not override that scope.",
+        "rationale": "Retain the displayed wording for canonical English: Were you inside a vehicle when the crash occurred? Danish is a co-reference and does not override that scope.",
+        "literalDisplay": "እቲ ግጭት ከጋጥም ከሎ ኣብ ውሽጢ ተሽከርካሪ ዶ ነይርኩም?",
+        "finalDisplayedText": "እቲ ግጭት ከጋጥም ከሎ ኣብ ውሽጢ ተሽከርካሪ ዶ ነይርኩም?",
+        "residualNote": "Source discrepancy is retained in the original issue metadata; no human review is claimed."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 1,
+        "entryId": "toxic_005",
+        "originalIssue": {
+          "entryId": "toxic_005",
+          "type": "uncertain_medical_phrasing",
+          "explanation": "'ዕጸ-ፋርስ' is the formal Tigrinya term for recreational/narcotic drugs; lay comprehension across Tigrinya varieties should be verified."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete draft for canonical English: Have you used recreational drugs today? The wording preserves the intended question/label in its displayed context.",
+        "rationale": "Retain this concrete draft for canonical English: Have you used recreational drugs today? The wording preserves the intended question/label in its displayed context.",
+        "literalDisplay": "ሎሚ ዕጸ-ፋርስ ተጠቒምኩም ዶ?",
+        "finalDisplayedText": "ሎሚ ዕጸ-ፋርስ ተጠቒምኩም ዶ?",
+        "residualNote": "Terminology/register and patient comprehension remain unvalidated; the original issue is retained for native linguistic/clinical review."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 2,
+        "entryId": "psych_005_voices",
+        "originalIssue": {
+          "entryId": "psych_005_voices",
+          "type": "ambiguity",
+          "explanation": "Tigrinya 'ድምጺ' covers both 'sound' and 'voice'; drafted as 'ዝዛረቡ ድምጽታት' ('speaking voices') to keep psych_005_voices distinct from psych_005_sounds."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete draft for canonical English: Do you hear voices that other people do not hear? The wording preserves the intended question/label in its displayed context.",
+        "rationale": "Retain this concrete draft for canonical English: Do you hear voices that other people do not hear? The wording preserves the intended question/label in its displayed context.",
+        "literalDisplay": "ካልኦት ሰባት ዘይሰምዕዎ ዝዛረቡ ድምጽታት ትሰምዑ ዶ?",
+        "finalDisplayedText": "ካልኦት ሰባት ዘይሰምዕዎ ዝዛረቡ ድምጽታት ትሰምዑ ዶ?",
+        "residualNote": "Terminology/register and patient comprehension remain unvalidated; the original issue is retained for native linguistic/clinical review."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 3,
+        "entryId": "pediatric_021_nappy",
+        "originalIssue": {
+          "entryId": "pediatric_021_nappy",
+          "type": "loanword_or_terminology",
+          "explanation": "'ዳይፐር' ('diaper') is a loanword; some Tigrinya speakers may recognize the brand loanword 'ፓምፐርስ' or descriptive 'ዓለባ ሕጻን' more readily. Same applies to pediatric_022."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete draft for canonical English: When did the child last have a wet nappy? The wording preserves the intended question/label in its displayed context.",
+        "rationale": "Retain this concrete draft for canonical English: When did the child last have a wet nappy? The wording preserves the intended question/label in its displayed context.",
+        "literalDisplay": "እቲ ቆልዓ ንመወዳእታ ግዜ መዓስ ርሑስ ዳይፐር ነይርዎ?",
+        "finalDisplayedText": "እቲ ቆልዓ ንመወዳእታ ግዜ መዓስ ርሑስ ዳይፐር ነይርዎ?",
+        "residualNote": "Terminology/register and patient comprehension remain unvalidated; the original issue is retained for native linguistic/clinical review."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 4,
+        "entryId": "pediatric_023",
+        "originalIssue": {
+          "entryId": "pediatric_023",
+          "type": "source_discrepancy",
+          "explanation": "EN 'medical conditions' vs DA 'sygdomme' ('illnesses'); drafted concisely as 'ሕማማት' ('illnesses/conditions')."
+        },
+        "decision": "accept",
+        "reason": "Retain the displayed wording for canonical English: Does the child have any known medical conditions? Danish is a co-reference and does not override that scope.",
+        "rationale": "Retain the displayed wording for canonical English: Does the child have any known medical conditions? Danish is a co-reference and does not override that scope.",
+        "literalDisplay": "እቲ ቆልዓ ዝፍለጡ ሕማማት ኣለዉዎ ዶ?",
+        "finalDisplayedText": "እቲ ቆልዓ ዝፍለጡ ሕማማት ኣለዉዎ ዶ?",
+        "residualNote": "Source discrepancy is retained in the original issue metadata; no human review is claimed."
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 0,
+        "entryId": "witness_010",
+        "originalIssue": {
+          "entryId": "witness_010",
+          "type": "loanword_or_terminology",
+          "explanation": "'ናይ ልብን ሳንቡእን ህጹጽ ረድኤት (CPR)' combines descriptive Tigrinya with the English acronym 'CPR' for lay/witness recognition."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete draft for canonical English: Has anyone performed CPR on the person? The wording preserves the intended question/label in its displayed context.",
+        "rationale": "Retain this concrete draft for canonical English: Has anyone performed CPR on the person? The wording preserves the intended question/label in its displayed context.",
+        "literalDisplay": "ዝኾነ ሰብ ነቲ ሰብ ናይ ልብን ሳንቡእን ህጹጽ ረድኤት (CPR) ገይሩሉ ዶ?",
+        "finalDisplayedText": "ዝኾነ ሰብ ነቲ ሰብ ናይ ልብን ሳንቡእን ህጹጽ ረድኤት (CPR) ገይሩሉ ዶ?",
+        "residualNote": "Terminology/register and patient comprehension remain unvalidated; the original issue is retained for native linguistic/clinical review."
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 1,
+        "entryId": "witness_011",
+        "originalIssue": {
+          "entryId": "witness_011",
+          "type": "loanword_or_terminology",
+          "explanation": "'መነቓቕሒ ልቢ (ዲፊብሪሌተር)' combines descriptive Tigrinya ('heart-starter') with the loanword 'ዲፊብሪሌተር' for external defibrillator recognition."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete draft for canonical English: Has anyone used a defibrillator on the person? The wording preserves the intended question/label in its displayed context.",
+        "rationale": "Retain this concrete draft for canonical English: Has anyone used a defibrillator on the person? The wording preserves the intended question/label in its displayed context.",
+        "literalDisplay": "ዝኾነ ሰብ ኣብቲ ሰብ መነቓቕሒ ልቢ (ዲፊብሪሌተር) ተጠቒሙ ዶ?",
+        "finalDisplayedText": "ዝኾነ ሰብ ኣብቲ ሰብ መነቓቕሒ ልቢ (ዲፊብሪሌተር) ተጠቒሙ ዶ?",
+        "residualNote": "Terminology/register and patient comprehension remain unvalidated; the original issue is retained for native linguistic/clinical review."
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 2,
+        "entryId": "witness_012",
+        "originalIssue": {
+          "entryId": "witness_012",
+          "type": "uncertain_medical_phrasing",
+          "explanation": "'Usual level of functioning' is clinical phrasing; drafted as 'ልሙድ ናይ መዓልታዊ ንጥፈታቱ ደረጃ ዓቕሚ' ('usual level of daily activity capacity') and recommended for review."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete draft for canonical English: Do you know the person's usual level of functioning? The wording preserves the intended question/label in its displayed context.",
+        "rationale": "Retain this concrete draft for canonical English: Do you know the person's usual level of functioning? The wording preserves the intended question/label in its displayed context.",
+        "literalDisplay": "ናይቲ ሰብ ልሙድ ናይ መዓልታዊ ንጥፈታቱ ደረጃ ዓቕሚ ትፈልጡ ዶ?",
+        "finalDisplayedText": "ናይቲ ሰብ ልሙድ ናይ መዓልታዊ ንጥፈታቱ ደረጃ ዓቕሚ ትፈልጡ ዶ?",
+        "residualNote": "Terminology/register and patient comprehension remain unvalidated; the original issue is retained for native linguistic/clinical review."
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 3,
+        "entryId": "exam_004",
+        "originalIssue": {
+          "entryId": "exam_004",
+          "type": "uncertain_medical_phrasing",
+          "explanation": "'Oxygen saturation' is simplified to 'መጠን ኦክስጅን' ('oxygen level') for patient comprehension."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete draft for canonical English: I would like to measure the oxygen saturation in your blood. The wording preserves the intended question/label in its displayed context.",
+        "rationale": "Retain this concrete draft for canonical English: I would like to measure the oxygen saturation in your blood. The wording preserves the intended question/label in its displayed context.",
+        "literalDisplay": "ኣብ ደምኩም ዘሎ መጠን ኦክስጅን ክዕቅን እደሊ ኣለኹ።",
+        "finalDisplayedText": "ኣብ ደምኩም ዘሎ መጠን ኦክስጅን ክዕቅን እደሊ ኣለኹ።",
+        "residualNote": "Terminology/register and patient comprehension remain unvalidated; the original issue is retained for native linguistic/clinical review."
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 4,
+        "entryId": "exam_008",
+        "originalIssue": {
+          "entryId": "exam_008",
+          "type": "loanword_or_terminology",
+          "explanation": "'ኤለክትሮዳት' ('electrodes') is a transliterated loanword without a native Tigrinya equivalent."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete draft for canonical English: I would like to place electrodes on your chest to record your heart's electrical activity. The wording preserves the intended question/label in its displayed context.",
+        "rationale": "Retain this concrete draft for canonical English: I would like to place electrodes on your chest to record your heart's electrical activity. The wording preserves the intended question/label in its displayed context.",
+        "literalDisplay": "ኤለክትሪካዊ ንጥፈት ልብኹም ንምምዝጋብ ኣብ ኣፍልብኹም ኤለክትሮዳት ከቐምጥ እደሊ ኣለኹ።",
+        "finalDisplayedText": "ኤለክትሪካዊ ንጥፈት ልብኹም ንምምዝጋብ ኣብ ኣፍልብኹም ኤለክትሮዳት ከቐምጥ እደሊ ኣለኹ።",
+        "residualNote": "Terminology/register and patient comprehension remain unvalidated; the original issue is retained for native linguistic/clinical review."
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 5,
+        "entryId": "exam_022",
+        "originalIssue": {
+          "entryId": "exam_022",
+          "type": "ambiguity",
+          "explanation": "Used 'ኣእዳውኩም' ('hands/arms') rather than 'ኣቕላጽምኩም' ('arms') because raising 'ኣእዳው' is the idiomatic Tigrinya instruction for raising both arms."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete draft for canonical English: Raise both arms. The wording preserves the intended question/label in its displayed context.",
+        "rationale": "Retain this concrete draft for canonical English: Raise both arms. The wording preserves the intended question/label in its displayed context.",
+        "literalDisplay": "ክልቲኡ ኣእዳውኩም ኣልዕሉ።",
+        "finalDisplayedText": "ክልቲኡ ኣእዳውኩም ኣልዕሉ።",
+        "residualNote": "Terminology/register and patient comprehension remain unvalidated; the original issue is retained for native linguistic/clinical review."
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 6,
+        "entryId": "treatment_001",
+        "originalIssue": {
+          "entryId": "treatment_001",
+          "type": "loanword_or_terminology",
+          "explanation": "'ካኑላ' ('cannula') is included in parentheses alongside 'ንእሽቶ ናይ ፕላስቲክ ቱቦ' ('small plastic tube')."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete draft for canonical English: I would like to place a small plastic cannula into a vein. The wording preserves the intended question/label in its displayed context.",
+        "rationale": "Retain this concrete draft for canonical English: I would like to place a small plastic cannula into a vein. The wording preserves the intended question/label in its displayed context.",
+        "literalDisplay": "ኣብ ሰራውር ደምኩም ንእሽቶ ናይ ፕላስቲክ ቱቦ (ካኑላ) ከእቱ እደሊ ኣለኹ።",
+        "finalDisplayedText": "ኣብ ሰራውር ደምኩም ንእሽቶ ናይ ፕላስቲክ ቱቦ (ካኑላ) ከእቱ እደሊ ኣለኹ።",
+        "residualNote": "Terminology/register and patient comprehension remain unvalidated; the original issue is retained for native linguistic/clinical review."
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 7,
+        "entryId": "treatment_010",
+        "originalIssue": {
+          "entryId": "treatment_010",
+          "type": "loanword_or_terminology",
+          "explanation": "'ስፕሊንት' ('splint') is included in parentheses alongside 'መደገፊ' ('support')."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete draft for canonical English: I would like to support the injured part of your body with a splint. The wording preserves the intended question/label in its displayed context.",
+        "rationale": "Retain this concrete draft for canonical English: I would like to support the injured part of your body with a splint. The wording preserves the intended question/label in its displayed context.",
+        "literalDisplay": "ነቲ ዝተጎድአ ክፋል ሰብነትኩም ብመደገፊ (ስፕሊንት) ክድግፎ እደሊ ኣለኹ።",
+        "finalDisplayedText": "ነቲ ዝተጎድአ ክፋል ሰብነትኩም ብመደገፊ (ስፕሊንት) ክድግፎ እደሊ ኣለኹ።",
+        "residualNote": "Terminology/register and patient comprehension remain unvalidated; the original issue is retained for native linguistic/clinical review."
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 8,
+        "entryId": "transport_016",
+        "originalIssue": {
+          "entryId": "transport_016",
+          "type": "source_discrepancy",
+          "explanation": "EN 'what happens next' ('ቀጺሉ') differs slightly from DA 'hvad der sker nu' ('what happens now'). Drafted from canonical EN."
+        },
+        "decision": "accept",
+        "reason": "Retain the displayed wording for canonical English: Would you like us to explain what happens next? Danish is a co-reference and does not override that scope.",
+        "rationale": "Retain the displayed wording for canonical English: Would you like us to explain what happens next? Danish is a co-reference and does not override that scope.",
+        "literalDisplay": "ቀጺሉ እንታይ ከም ዝኸውን ክንገልጸልኩም ትደልዩ ዶ?",
+        "finalDisplayedText": "ቀጺሉ እንታይ ከም ዝኸውን ክንገልጸልኩም ትደልዩ ዶ?",
+        "residualNote": "Source discrepancy is retained in the original issue metadata; no human review is claimed."
+      }
+    ],
+    "residualUncertainty": [
+      "AI-only wording review does not establish fluency, native comprehension, human review or clinical validation.",
+      "Seizure terminology now follows primary translated health publications; native comprehension of neuro_020 and pediatric_014 and coverage of seizure subtypes remain unvalidated.",
+      "Foot/leg and some upper/lower limb terminology overlap in everyday usage; body-map context does not establish linguistic validation.",
+      "Clinical device/medicine loanwords, heartburn and anatomical labels require native clinical comprehension review.",
+      "Five new text additions are AI drafts; no human review or runtime import is claimed."
+    ],
+    "displayDecisionDate": "2026-11-30",
+    "displayDecision": "Use reviewed wording without inline uncertainty markers; internal limitations retained."
+  },
+  "additionalCopy": {
+    "provider": "OpenAI",
+    "humanReviewed": false,
+    "clinicalValidation": false,
+    "date": "2026-11-28",
+    "keys": [
+      "aboutPurpose",
+      "aboutTranslations",
+      "noResults",
+      "introLanguage",
+      "introExplanation",
+      "introLanguageName"
+    ]
+  }
+}

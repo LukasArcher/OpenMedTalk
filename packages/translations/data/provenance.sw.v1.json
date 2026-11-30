@@ -1,0 +1,1041 @@
+{
+  "version": "1.0.0-draft",
+  "locale": "sw",
+  "status": "ai_generated",
+  "sourceHash": "b78a5847631a11e09b4651ea5300d7541b89a65fce37a964e22419c6756b3467",
+  "translatedSourceHash": "19438fbaedc1b64005046613c87317e5e1afbabb19777ea02242fcf99b81ca2e",
+  "humanReviewed": false,
+  "clinicalValidation": false,
+  "batches": [
+    {
+      "batchId": "00-shared-01",
+      "candidateSha256": "d63a9e10382826cd0a6ac394bef778e754a9e78c0288d2d3b0e2da00c688d71f",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Swahili (Kiswahili), Latin script, polite and respectful patient-facing register (first-person singular 'Sijui'/'Sielewi' for patient response choices, concise standard UI labels)",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "patient:/responseTypes/body/regions/2/label",
+          "type": "source_discrepancy",
+          "explanation": "English source uses 'Neck' while Danish co-reference uses 'Hals/nakke' (throat/front neck and nape/back of neck). Translated as 'Shingo', which covers the neck generally in Swahili."
+        },
+        {
+          "entryId": "patient:/responseTypes/body/regions/8/label",
+          "type": "terminology_note",
+          "explanation": "Translated 'Pelvis' as 'Fupanyonga' (standard Swahili anatomical term) to keep it distinct from 'Nyonga' used for 'Right hip' and 'Left hip'; in lay Swahili, 'nyonga' is sometimes used broadly for the hip/pelvic area."
+        },
+        {
+          "entryId": "ui:system",
+          "type": "source_discrepancy",
+          "explanation": "English source is 'System' while Danish co-reference is 'Følg system' ('Follow system'). Translated canonical English literally as 'Mfumo'."
+        }
+      ]
+    },
+    {
+      "batchId": "00-shared-02",
+      "candidateSha256": "1e0d804165ff139c2aebc390bce53a256ba0064e7a839f3b817bf927b6defe04",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Swahili (Kiswahili), Latin script, polite and respectful patient-facing register (first-person singular 'Sijui'/'Sielewi' for patient response choices, concise standard UI labels)",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "ui:merge",
+          "type": "source_discrepancy",
+          "explanation": "English source is 'Merge answers' while Danish co-reference is 'Tilføj svar' ('Add answers'). Translated canonical English as 'Unganisha majibu'."
+        },
+        {
+          "entryId": "ui:importWarning",
+          "type": "source_discrepancy",
+          "explanation": "English source refers to 'Conflicting event IDs' while Danish co-reference refers to 'Modstridende svar-id'er' ('Conflicting answer IDs'). Translated canonical English as 'Vitambulisho vya matukio vinavyogongana'."
+        },
+        {
+          "entryId": "ui:transferError",
+          "type": "source_discrepancy",
+          "explanation": "English source ends with 'reset to scan a different transfer' while Danish co-reference uses 'et andet forløb' ('a different session'). Translated canonical English as 'uhamisho mwingine'."
+        },
+        {
+          "entryId": "navigation:general",
+          "type": "source_discrepancy",
+          "explanation": "English source is 'General symptoms' while Danish co-reference is 'Alment' ('General'). Translated canonical English as 'Dalili za jumla'."
+        },
+        {
+          "entryId": "navigation:urinary",
+          "type": "source_discrepancy",
+          "explanation": "English source is 'Urinary symptoms' while Danish co-reference is 'Urinveje' ('Urinary tract'). Translated canonical English as 'Dalili za mfumo wa mkojo'."
+        },
+        {
+          "entryId": "navigation:history",
+          "type": "source_discrepancy",
+          "explanation": "English source is 'Medical history' while Danish co-reference is 'Tidligere sygdomme' ('Previous illnesses'). Translated canonical English as 'Historia ya matibabu'."
+        },
+        {
+          "entryId": "navigation:toxic",
+          "type": "source_discrepancy",
+          "explanation": "English source is 'Substances' (under key 'navigation:toxic') while Danish co-reference is 'Rusmidler' ('Intoxicants'). Translated as 'Vilevi' aligning with substance/intoxicant navigation, noting that 'Substances' in English is broader."
+        },
+        {
+          "entryId": "group:ABCDE.D",
+          "type": "source_discrepancy",
+          "explanation": "English source is 'D  Disability' (emergency ABCDE neurological status) while Danish co-reference is 'D  Bevidsthed' ('Consciousness'). Translated as 'D  Ufahamu' rather than literal 'Ulemavu' (physical disability) to preserve clinical ABCDE meaning without misleading patients."
+        }
+      ]
+    },
+    {
+      "batchId": "00-shared-03",
+      "candidateSha256": "56cdba5822acebdfd8c4cf7c16a3b34396555929e6070a00106f18285bf97f56",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Swahili (Kiswahili), Latin script, polite and respectful patient-facing register (first-person singular 'Sijui'/'Sielewi' for patient response choices, concise standard UI labels)",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "group:SAMPLER.P",
+          "type": "source_discrepancy",
+          "explanation": "English source is 'P  Past medical history' while Danish co-reference is 'P  Tidligere sygdomme' ('Previous illnesses'). Translated canonical English as 'P  Historia ya matibabu ya awali'."
+        },
+        {
+          "entryId": "group:OPQRST.S",
+          "type": "source_discrepancy",
+          "explanation": "English source is 'S  Severity' while Danish co-reference is 'S  Intensitet' ('Intensity'). Translated as 'S  Ukali', which covers clinical severity/intensity in Swahili."
+        },
+        {
+          "entryId": "group:OTHER.care_preferences",
+          "type": "source_discrepancy",
+          "explanation": "English source is 'Care preferences' while Danish co-reference is 'Ønsker til behandling' ('Treatment wishes'). Translated canonical English as 'Mapendeleo ya huduma'."
+        }
+      ]
+    },
+    {
+      "batchId": "01-clinical",
+      "candidateSha256": "f02f160e714b59e232b33fa3b3a8aca9c8c8281137d4dcc8ddb47fb5c8050528",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Swahili (Kiswahili), Latin script, polite and respectful patient-facing register (first-person singular 'Sijui'/'Sielewi' for patient response choices, concise standard UI labels)",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "general_001",
+          "type": "source_discrepancy",
+          "explanation": "English source is 'Do you feel unwell?' while Danish co-reference is 'Føler du dig syg?' ('Do you feel sick?'). Translated as 'Je, unajisikia vibaya kiafya?' to convey feeling physically unwell unambiguously."
+        },
+        {
+          "entryId": "general_008",
+          "type": "source_discrepancy",
+          "explanation": "English source is 'Have you been sweating more than usual?' while Danish co-reference is 'Har du svedt usædvanligt meget?' ('unusually much'). Translated canonical English as 'zaidi kuliko kawaida'."
+        },
+        {
+          "entryId": "pain_023",
+          "type": "source_discrepancy",
+          "explanation": "English source is 'Does the pain feel sharp or stabbing?' while Danish co-reference is 'Føles smerten stikkende?' ('stabbing'). Translated canonical English including both 'makali au kama kuchomwa'."
+        }
+      ]
+    },
+    {
+      "batchId": "02-clinical",
+      "candidateSha256": "870eb056eab0f6cba05a3ce8dc3ce4aa24e8be2f7f84f2823d6d8e2335282d16",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Swahili (Kiswahili), Latin script, polite and respectful patient-facing register (first-person singular 'Sijui'/'Sielewi' for patient response choices, concise standard UI labels)",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "heart_009",
+          "type": "source_discrepancy",
+          "explanation": "English source is 'heart attack' while Danish co-reference is 'blodprop i hjertet' ('blood clot in the heart'). Translated canonical English as 'mshtuko wa moyo'."
+        },
+        {
+          "entryId": "heart_010",
+          "type": "source_discrepancy",
+          "explanation": "English source asks 'Have you been diagnosed with heart failure?' while Danish co-reference asks 'Har du kendt hjertesvigt?' ('Do you have known heart failure?'). Translated canonical English phrasing."
+        },
+        {
+          "entryId": "heart_011",
+          "type": "source_discrepancy",
+          "explanation": "English source asks 'Have you been diagnosed with a heart rhythm disorder?' while Danish co-reference asks 'Har du en kendt hjerterytmeforstyrrelse?'. Translated canonical English phrasing."
+        },
+        {
+          "entryId": "heart_012",
+          "type": "source_discrepancy",
+          "explanation": "English source asks 'Have you been diagnosed with high blood pressure?' while Danish co-reference asks 'Har du kendt forhøjet blodtryk?'. Translated canonical English phrasing."
+        },
+        {
+          "entryId": "lungs_013",
+          "type": "source_discrepancy",
+          "explanation": "English source asks 'Have you been diagnosed with asthma?' while Danish co-reference asks 'Har du kendt astma?'. Translated canonical English phrasing."
+        },
+        {
+          "entryId": "lungs_014",
+          "type": "source_discrepancy",
+          "explanation": "English source asks 'Have you been diagnosed with chronic obstructive pulmonary disease (COPD)?' while Danish co-reference asks 'Har du kendt KOL?'. Translated canonical English phrasing and retained '(COPD)'."
+        },
+        {
+          "entryId": "neuro_020",
+          "type": "terminology_note",
+          "explanation": "Translated 'seizure' as 'degedege' to keep it distinct from 'kifafa' (epilepsy in neuro_024), though in some Swahili regions 'degedege' is associated primarily with febrile convulsions in children."
+        },
+        {
+          "entryId": "neuro_024",
+          "type": "source_discrepancy",
+          "explanation": "English source asks 'Have you been diagnosed with epilepsy?' while Danish co-reference asks 'Har du kendt epilepsi?'. Translated canonical English phrasing."
+        }
+      ]
+    },
+    {
+      "batchId": "03-clinical",
+      "candidateSha256": "dadb10da2845a2eb1867c082f6affa5eeea8c02a38573f861888e590f86c7a81",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Swahili (Kiswahili), Latin script, polite and respectful patient-facing register (first-person singular 'Sijui'/'Sielewi' for patient response choices, concise standard UI labels)",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "urinary_003",
+          "type": "source_discrepancy",
+          "explanation": "English source asks 'Have you seen blood in your urine?' while Danish co-reference asks 'Har du blod i urinen?' ('Do you have blood in your urine?'). Translated canonical English phrasing."
+        },
+        {
+          "entryId": "back_007",
+          "type": "source_discrepancy",
+          "explanation": "English source refers to 'control of your bladder' while Danish co-reference refers to 'kontrol over din vandladning' ('control over your urination'). Translated canonical English phrasing."
+        },
+        {
+          "entryId": "allergy_004",
+          "type": "source_discrepancy",
+          "explanation": "English source uses 'aspirin' while Danish co-reference uses 'acetylsalicylsyre'. Translated canonical English using 'aspirin'."
+        }
+      ]
+    },
+    {
+      "batchId": "04-clinical",
+      "candidateSha256": "bea12df373ed6448b57616151899cc2cd6f8d4d736efb491779535e6386a0e60",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Swahili (Kiswahili), Latin script, polite and respectful patient-facing register (first-person singular 'Sijui'/'Sielewi' for patient response choices, concise standard UI labels)",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "medication_014",
+          "type": "source_discrepancy",
+          "explanation": "English source uses 'missed' while Danish co-reference uses 'glemt' ('forgotten'). Translated canonical English as 'umekosa'."
+        },
+        {
+          "entryId": "history_005",
+          "type": "source_discrepancy",
+          "explanation": "English source asks 'Have you been diagnosed with kidney disease?' while Danish co-reference asks 'Har du kendt nyresygdom?'. Translated canonical English phrasing."
+        },
+        {
+          "entryId": "history_008",
+          "type": "source_discrepancy",
+          "explanation": "English source asks 'Have you been diagnosed with liver disease?' while Danish co-reference asks 'Har du kendt leversygdom?'. Translated canonical English phrasing."
+        },
+        {
+          "entryId": "history_009",
+          "type": "source_discrepancy",
+          "explanation": "English source asks 'Have you been diagnosed with a bleeding disorder?' while Danish co-reference asks 'Har du en kendt blødningssygdom?'. Translated canonical English phrasing."
+        },
+        {
+          "entryId": "history_016",
+          "type": "source_discrepancy",
+          "explanation": "English source asks 'Have you been diagnosed with a mental health condition?' while Danish co-reference asks 'Har du en kendt psykisk lidelse?'. Translated canonical English phrasing."
+        },
+        {
+          "entryId": "history_017",
+          "type": "source_discrepancy",
+          "explanation": "English source asks 'Have you been diagnosed with a neurological condition?' while Danish co-reference asks 'Har du en kendt neurologisk sygdom?'. Translated canonical English phrasing."
+        },
+        {
+          "entryId": "metabolic_011",
+          "type": "source_discrepancy",
+          "explanation": "English source says 'glucose sensor' while Danish co-reference says 'sensor til at måle blodsukkeret' ('sensor to measure blood sugar'). Included '(glucose sensor)' alongside the Swahili phrasing for clarity."
+        }
+      ]
+    },
+    {
+      "batchId": "05-clinical",
+      "candidateSha256": "c788a69644357445dbdcd582939373dac0d5136a42b709ca5d4aed295a993bf8",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Swahili (Kiswahili), Latin script, polite and respectful patient-facing register (first-person singular 'Sijui'/'Sielewi' for patient response choices, concise standard UI labels)",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "toxic_007",
+          "type": "source_discrepancy",
+          "explanation": "English source specifies 'swallowed' while Danish co-reference uses 'indtaget' ('ingested/taken'). Translated canonical English as 'umemeza'."
+        },
+        {
+          "entryId": "pediatric_012",
+          "type": "source_discrepancy",
+          "explanation": "Danish co-reference uses plural 'I' ('Har I målt...') while English uses 'you'. Translated using polite second-person singular ('umepima'), standard in patient/caregiver-facing Swahili."
+        },
+        {
+          "entryId": "pediatric_013",
+          "type": "source_discrepancy",
+          "explanation": "Danish co-reference uses plural 'I' ('målte I') while English uses 'you'. Translated using polite second-person singular ('Ulipima')."
+        },
+        {
+          "entryId": "pediatric_014",
+          "type": "source_discrepancy",
+          "explanation": "English source asks 'Has the child had a seizure?' (singular) while Danish co-reference uses plural 'kramper'. Translated as 'degedege' in Swahili."
+        }
+      ]
+    },
+    {
+      "batchId": "06-clinical",
+      "candidateSha256": "125e0e28e704418868c625104f5a526884507e3f592596626f33af361415c95b",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Swahili (Kiswahili), Latin script, polite and respectful patient-facing register (first-person singular 'Sijui'/'Sielewi' for patient response choices, concise standard UI labels)",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "treatment_014_food",
+          "type": "source_discrepancy",
+          "explanation": "English source ends with 'until we have agreed that you may' while Danish co-reference uses 'indtil vi har aftalt det' ('until we have agreed on it'). Translated canonical English phrasing."
+        },
+        {
+          "entryId": "treatment_014_drink",
+          "type": "source_discrepancy",
+          "explanation": "English source ends with 'until we have agreed that you may' while Danish co-reference uses 'indtil vi har aftalt det' ('until we have agreed on it'). Translated canonical English phrasing."
+        },
+        {
+          "entryId": "transport_016",
+          "type": "source_discrepancy",
+          "explanation": "English source asks 'what happens next?' while Danish co-reference asks 'hvad der sker nu?' ('what happens now?'). Translated canonical English phrasing as 'kinachofuata'."
+        }
+      ]
+    }
+  ],
+  "aiReview": {
+    "reviewer": {
+      "provider": "OpenAI",
+      "humanReviewed": false,
+      "clinicalValidation": false
+    },
+    "scope": "Complete AI semantic entry and issue review; source/candidate provenance preserved. Independent human/clinical validation incomplete.",
+    "corrections": [
+      {
+        "locale": "sw",
+        "entryId": "patient:/responseTypes/body/regions/13/label",
+        "before": "Kisugudi cha kulia",
+        "after": "Kiwiko cha kulia",
+        "reasons": [
+          "Final AI semantic review; see review-sw.json for rationale."
+        ]
+      },
+      {
+        "locale": "sw",
+        "entryId": "patient:/responseTypes/body/regions/15/label",
+        "before": "Kiganja cha mkono wa kulia",
+        "after": "Mkono wa kulia kuanzia kifundo hadi vidoleni",
+        "reasons": [
+          "Final AI semantic review; see review-sw.json for rationale."
+        ]
+      },
+      {
+        "locale": "sw",
+        "entryId": "patient:/responseTypes/body/regions/20/label",
+        "before": "Unyayo wa kulia",
+        "after": "Mguu wa kulia kuanzia kifundo hadi vidoleni",
+        "reasons": [
+          "Final AI semantic review; see review-sw.json for rationale."
+        ]
+      },
+      {
+        "locale": "sw",
+        "entryId": "patient:/responseTypes/body/regions/25/label",
+        "before": "Kisugudi cha kushoto",
+        "after": "Kiwiko cha kushoto",
+        "reasons": [
+          "Final AI semantic review; see review-sw.json for rationale."
+        ]
+      },
+      {
+        "locale": "sw",
+        "entryId": "patient:/responseTypes/body/regions/27/label",
+        "before": "Kiganja cha mkono wa kushoto",
+        "after": "Mkono wa kushoto kuanzia kifundo hadi vidoleni",
+        "reasons": [
+          "Final AI semantic review; see review-sw.json for rationale."
+        ]
+      },
+      {
+        "locale": "sw",
+        "entryId": "patient:/responseTypes/body/regions/32/label",
+        "before": "Unyayo wa kushoto",
+        "after": "Mguu wa kushoto kuanzia kifundo hadi vidoleni",
+        "reasons": [
+          "Final AI semantic review; see review-sw.json for rationale."
+        ]
+      },
+      {
+        "locale": "sw",
+        "entryId": "navigation:toxic",
+        "before": "Vilevi",
+        "after": "Dutu",
+        "reasons": [
+          "Final AI semantic review; see review-sw.json for rationale."
+        ]
+      },
+      {
+        "locale": "sw",
+        "entryId": "abdomen_005",
+        "before": "Je, tumbo lako linahisiwa limejaa gesi?",
+        "after": "Je, unahisi tumbo lako limefura?",
+        "reasons": [
+          "Final AI semantic review; see review-sw.json for rationale."
+        ]
+      },
+      {
+        "locale": "sw",
+        "entryId": "limbs_010_hand",
+        "before": "Je, kiganja cha mkono kilichoathirika kinahisiwa kuwa baridi zaidi kuliko kawaida?",
+        "after": "Je, mkono ulioathirika, kuanzia kifundo hadi vidoleni, unahisiwa kuwa baridi zaidi kuliko kawaida?",
+        "reasons": [
+          "Final AI semantic review; see review-sw.json for rationale."
+        ]
+      },
+      {
+        "locale": "sw",
+        "entryId": "limbs_010_foot",
+        "before": "Je, unyayo ulioathirika unahisiwa kuwa baridi zaidi kuliko kawaida?",
+        "after": "Je, mguu ulioathirika, kuanzia kifundo hadi vidoleni, unahisiwa kuwa baridi zaidi kuliko kawaida?",
+        "reasons": [
+          "Final AI semantic review; see review-sw.json for rationale."
+        ]
+      },
+      {
+        "locale": "sw",
+        "entryId": "limbs_011_hand",
+        "before": "Je, hisia katika kiganja cha mkono kilichoathirika imebadilika?",
+        "after": "Je, hisia katika mkono ulioathirika, kuanzia kifundo hadi vidoleni, imebadilika?",
+        "reasons": [
+          "Final AI semantic review; see review-sw.json for rationale."
+        ]
+      },
+      {
+        "locale": "sw",
+        "entryId": "limbs_011_foot",
+        "before": "Je, hisia katika unyayo ulioathirika imebadilika?",
+        "after": "Je, hisia katika mguu ulioathirika, kuanzia kifundo hadi vidoleni, imebadilika?",
+        "reasons": [
+          "Final AI semantic review; see review-sw.json for rationale."
+        ]
+      }
+    ],
+    "issueDecisions": [
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 0,
+        "entryId": "patient:/responseTypes/body/regions/2/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/body/regions/2/label",
+          "type": "source_discrepancy",
+          "explanation": "English source uses 'Neck' while Danish co-reference uses 'Hals/nakke' (throat/front neck and nape/back of neck). Translated as 'Shingo', which covers the neck generally in Swahili."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "Shingo"
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 1,
+        "entryId": "patient:/responseTypes/body/regions/8/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/body/regions/8/label",
+          "type": "terminology_note",
+          "explanation": "Translated 'Pelvis' as 'Fupanyonga' (standard Swahili anatomical term) to keep it distinct from 'Nyonga' used for 'Right hip' and 'Left hip'; in lay Swahili, 'nyonga' is sometimes used broadly for the hip/pelvic area."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete Swahili term: it preserves the source concept and distinction in context; regional comprehension remains unvalidated.",
+        "literalDisplay": "Fupanyonga"
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 2,
+        "entryId": "ui:system",
+        "originalIssue": {
+          "entryId": "ui:system",
+          "type": "source_discrepancy",
+          "explanation": "English source is 'System' while Danish co-reference is 'Følg system' ('Follow system'). Translated canonical English literally as 'Mfumo'."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "Mfumo"
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 0,
+        "entryId": "ui:merge",
+        "originalIssue": {
+          "entryId": "ui:merge",
+          "type": "source_discrepancy",
+          "explanation": "English source is 'Merge answers' while Danish co-reference is 'Tilføj svar' ('Add answers'). Translated canonical English as 'Unganisha majibu'."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "Unganisha majibu"
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 1,
+        "entryId": "ui:importWarning",
+        "originalIssue": {
+          "entryId": "ui:importWarning",
+          "type": "source_discrepancy",
+          "explanation": "English source refers to 'Conflicting event IDs' while Danish co-reference refers to 'Modstridende svar-id'er' ('Conflicting answer IDs'). Translated canonical English as 'Vitambulisho vya matukio vinavyogongana'."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "Hakikisha kwamba majibu haya yanahusu mgonjwa yuleyule. Kubadilisha kunafuta majibu ya sasa. Vitambulisho vya matukio vinavyogongana haviwezi kuunganishwa."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 2,
+        "entryId": "ui:transferError",
+        "originalIssue": {
+          "entryId": "ui:transferError",
+          "type": "source_discrepancy",
+          "explanation": "English source ends with 'reset to scan a different transfer' while Danish co-reference uses 'et andet forløb' ('a different session'). Translated canonical English as 'uhamisho mwingine'."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "Uhamisho umekataliwa. Kagua toleo, vipande na thamani; weka upya ili kuchanganua uhamisho mwingine."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 3,
+        "entryId": "navigation:general",
+        "originalIssue": {
+          "entryId": "navigation:general",
+          "type": "source_discrepancy",
+          "explanation": "English source is 'General symptoms' while Danish co-reference is 'Alment' ('General'). Translated canonical English as 'Dalili za jumla'."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "Dalili za jumla"
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 4,
+        "entryId": "navigation:urinary",
+        "originalIssue": {
+          "entryId": "navigation:urinary",
+          "type": "source_discrepancy",
+          "explanation": "English source is 'Urinary symptoms' while Danish co-reference is 'Urinveje' ('Urinary tract'). Translated canonical English as 'Dalili za mfumo wa mkojo'."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "Dalili za mfumo wa mkojo"
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 5,
+        "entryId": "navigation:history",
+        "originalIssue": {
+          "entryId": "navigation:history",
+          "type": "source_discrepancy",
+          "explanation": "English source is 'Medical history' while Danish co-reference is 'Tidligere sygdomme' ('Previous illnesses'). Translated canonical English as 'Historia ya matibabu'."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "Historia ya matibabu"
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 6,
+        "entryId": "navigation:toxic",
+        "originalIssue": {
+          "entryId": "navigation:toxic",
+          "type": "source_discrepancy",
+          "explanation": "English source is 'Substances' (under key 'navigation:toxic') while Danish co-reference is 'Rusmidler' ('Intoxicants'). Translated as 'Vilevi' aligning with substance/intoxicant navigation, noting that 'Substances' in English is broader."
+        },
+        "decision": "revise",
+        "reason": "Preserve canonical broad substances, including chemical exposures; intoxicants alone is too narrow.",
+        "literalDisplay": "Dutu"
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 7,
+        "entryId": "group:ABCDE.D",
+        "originalIssue": {
+          "entryId": "group:ABCDE.D",
+          "type": "source_discrepancy",
+          "explanation": "English source is 'D  Disability' (emergency ABCDE neurological status) while Danish co-reference is 'D  Bevidsthed' ('Consciousness'). Translated as 'D  Ufahamu' rather than literal 'Ulemavu' (physical disability) to preserve clinical ABCDE meaning without misleading patients."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "D  Ufahamu"
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 0,
+        "entryId": "group:SAMPLER.P",
+        "originalIssue": {
+          "entryId": "group:SAMPLER.P",
+          "type": "source_discrepancy",
+          "explanation": "English source is 'P  Past medical history' while Danish co-reference is 'P  Tidligere sygdomme' ('Previous illnesses'). Translated canonical English as 'P  Historia ya matibabu ya awali'."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "P  Historia ya matibabu ya awali"
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 1,
+        "entryId": "group:OPQRST.S",
+        "originalIssue": {
+          "entryId": "group:OPQRST.S",
+          "type": "source_discrepancy",
+          "explanation": "English source is 'S  Severity' while Danish co-reference is 'S  Intensitet' ('Intensity'). Translated as 'S  Ukali', which covers clinical severity/intensity in Swahili."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "S  Ukali"
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 2,
+        "entryId": "group:OTHER.care_preferences",
+        "originalIssue": {
+          "entryId": "group:OTHER.care_preferences",
+          "type": "source_discrepancy",
+          "explanation": "English source is 'Care preferences' while Danish co-reference is 'Ønsker til behandling' ('Treatment wishes'). Translated canonical English as 'Mapendeleo ya huduma'."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "Mapendeleo ya huduma"
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 0,
+        "entryId": "general_001",
+        "originalIssue": {
+          "entryId": "general_001",
+          "type": "source_discrepancy",
+          "explanation": "English source is 'Do you feel unwell?' while Danish co-reference is 'Føler du dig syg?' ('Do you feel sick?'). Translated as 'Je, unajisikia vibaya kiafya?' to convey feeling physically unwell unambiguously."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "Je, unajisikia vibaya kiafya?"
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 1,
+        "entryId": "general_008",
+        "originalIssue": {
+          "entryId": "general_008",
+          "type": "source_discrepancy",
+          "explanation": "English source is 'Have you been sweating more than usual?' while Danish co-reference is 'Har du svedt usædvanligt meget?' ('unusually much'). Translated canonical English as 'zaidi kuliko kawaida'."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "Je, umekuwa ukitoka jasho zaidi kuliko kawaida?"
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 2,
+        "entryId": "pain_023",
+        "originalIssue": {
+          "entryId": "pain_023",
+          "type": "source_discrepancy",
+          "explanation": "English source is 'Does the pain feel sharp or stabbing?' while Danish co-reference is 'Føles smerten stikkende?' ('stabbing'). Translated canonical English including both 'makali au kama kuchomwa'."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "Je, maumivu yanahisiwa kuwa makali au kama kuchomwa?"
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 0,
+        "entryId": "heart_009",
+        "originalIssue": {
+          "entryId": "heart_009",
+          "type": "source_discrepancy",
+          "explanation": "English source is 'heart attack' while Danish co-reference is 'blodprop i hjertet' ('blood clot in the heart'). Translated canonical English as 'mshtuko wa moyo'."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "Je, umewahi kupata mshtuko wa moyo hapo awali?"
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 1,
+        "entryId": "heart_010",
+        "originalIssue": {
+          "entryId": "heart_010",
+          "type": "source_discrepancy",
+          "explanation": "English source asks 'Have you been diagnosed with heart failure?' while Danish co-reference asks 'Har du kendt hjertesvigt?' ('Do you have known heart failure?'). Translated canonical English phrasing."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "Je, umewahi kugundulika kuwa na tatizo la kushindwa kwa moyo?"
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 2,
+        "entryId": "heart_011",
+        "originalIssue": {
+          "entryId": "heart_011",
+          "type": "source_discrepancy",
+          "explanation": "English source asks 'Have you been diagnosed with a heart rhythm disorder?' while Danish co-reference asks 'Har du en kendt hjerterytmeforstyrrelse?'. Translated canonical English phrasing."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "Je, umewahi kugundulika kuwa na tatizo la mpangilio wa mapigo ya moyo?"
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 3,
+        "entryId": "heart_012",
+        "originalIssue": {
+          "entryId": "heart_012",
+          "type": "source_discrepancy",
+          "explanation": "English source asks 'Have you been diagnosed with high blood pressure?' while Danish co-reference asks 'Har du kendt forhøjet blodtryk?'. Translated canonical English phrasing."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "Je, umewahi kugundulika kuwa na shinikizo la juu la damu?"
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 4,
+        "entryId": "lungs_013",
+        "originalIssue": {
+          "entryId": "lungs_013",
+          "type": "source_discrepancy",
+          "explanation": "English source asks 'Have you been diagnosed with asthma?' while Danish co-reference asks 'Har du kendt astma?'. Translated canonical English phrasing."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "Je, umewahi kugundulika kuwa na pumu?"
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 5,
+        "entryId": "lungs_014",
+        "originalIssue": {
+          "entryId": "lungs_014",
+          "type": "source_discrepancy",
+          "explanation": "English source asks 'Have you been diagnosed with chronic obstructive pulmonary disease (COPD)?' while Danish co-reference asks 'Har du kendt KOL?'. Translated canonical English phrasing and retained '(COPD)'."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "Je, umewahi kugundulika kuwa na ugonjwa sugu wa kuzuia njia ya hewa kwenye mapafu (COPD)?"
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 6,
+        "entryId": "neuro_020",
+        "originalIssue": {
+          "entryId": "neuro_020",
+          "type": "terminology_note",
+          "explanation": "Translated 'seizure' as 'degedege' to keep it distinct from 'kifafa' (epilepsy in neuro_024), though in some Swahili regions 'degedege' is associated primarily with febrile convulsions in children."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete Swahili term: it preserves the source concept and distinction in context; regional comprehension remains unvalidated.",
+        "literalDisplay": "Je, umepata degedege leo?"
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 7,
+        "entryId": "neuro_024",
+        "originalIssue": {
+          "entryId": "neuro_024",
+          "type": "source_discrepancy",
+          "explanation": "English source asks 'Have you been diagnosed with epilepsy?' while Danish co-reference asks 'Har du kendt epilepsi?'. Translated canonical English phrasing."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "Je, umewahi kugundulika kuwa na kifafa?"
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 0,
+        "entryId": "urinary_003",
+        "originalIssue": {
+          "entryId": "urinary_003",
+          "type": "source_discrepancy",
+          "explanation": "English source asks 'Have you seen blood in your urine?' while Danish co-reference asks 'Har du blod i urinen?' ('Do you have blood in your urine?'). Translated canonical English phrasing."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "Je, umeona damu kwenye mkojo wako?"
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 1,
+        "entryId": "back_007",
+        "originalIssue": {
+          "entryId": "back_007",
+          "type": "source_discrepancy",
+          "explanation": "English source refers to 'control of your bladder' while Danish co-reference refers to 'kontrol over din vandladning' ('control over your urination'). Translated canonical English phrasing."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "Je, umepoteza udhibiti wa kibofu chako cha mkojo hivi karibuni?"
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 2,
+        "entryId": "allergy_004",
+        "originalIssue": {
+          "entryId": "allergy_004",
+          "type": "source_discrepancy",
+          "explanation": "English source uses 'aspirin' while Danish co-reference uses 'acetylsalicylsyre'. Translated canonical English using 'aspirin'."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "Je, una mzio wa aspirin?"
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 0,
+        "entryId": "medication_014",
+        "originalIssue": {
+          "entryId": "medication_014",
+          "type": "source_discrepancy",
+          "explanation": "English source uses 'missed' while Danish co-reference uses 'glemt' ('forgotten'). Translated canonical English as 'umekosa'."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "Je, umekosa kutumia baadhi ya dawa zako za kawaida?"
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 1,
+        "entryId": "history_005",
+        "originalIssue": {
+          "entryId": "history_005",
+          "type": "source_discrepancy",
+          "explanation": "English source asks 'Have you been diagnosed with kidney disease?' while Danish co-reference asks 'Har du kendt nyresygdom?'. Translated canonical English phrasing."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "Je, umewahi kugundulika kuwa na ugonjwa wa figo?"
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 2,
+        "entryId": "history_008",
+        "originalIssue": {
+          "entryId": "history_008",
+          "type": "source_discrepancy",
+          "explanation": "English source asks 'Have you been diagnosed with liver disease?' while Danish co-reference asks 'Har du kendt leversygdom?'. Translated canonical English phrasing."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "Je, umewahi kugundulika kuwa na ugonjwa wa ini?"
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 3,
+        "entryId": "history_009",
+        "originalIssue": {
+          "entryId": "history_009",
+          "type": "source_discrepancy",
+          "explanation": "English source asks 'Have you been diagnosed with a bleeding disorder?' while Danish co-reference asks 'Har du en kendt blødningssygdom?'. Translated canonical English phrasing."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "Je, umewahi kugundulika kuwa na tatizo la kutokwa na damu?"
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 4,
+        "entryId": "history_016",
+        "originalIssue": {
+          "entryId": "history_016",
+          "type": "source_discrepancy",
+          "explanation": "English source asks 'Have you been diagnosed with a mental health condition?' while Danish co-reference asks 'Har du en kendt psykisk lidelse?'. Translated canonical English phrasing."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "Je, umewahi kugundulika kuwa na tatizo la afya ya akili?"
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 5,
+        "entryId": "history_017",
+        "originalIssue": {
+          "entryId": "history_017",
+          "type": "source_discrepancy",
+          "explanation": "English source asks 'Have you been diagnosed with a neurological condition?' while Danish co-reference asks 'Har du en kendt neurologisk sygdom?'. Translated canonical English phrasing."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "Je, umewahi kugundulika kuwa na ugonjwa wa mfumo wa neva?"
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 6,
+        "entryId": "metabolic_011",
+        "originalIssue": {
+          "entryId": "metabolic_011",
+          "type": "source_discrepancy",
+          "explanation": "English source says 'glucose sensor' while Danish co-reference says 'sensor til at måle blodsukkeret' ('sensor to measure blood sugar'). Included '(glucose sensor)' alongside the Swahili phrasing for clarity."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "Je, unatumia kihisi cha kupima sukari kwenye damu (glucose sensor)?"
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 0,
+        "entryId": "toxic_007",
+        "originalIssue": {
+          "entryId": "toxic_007",
+          "type": "source_discrepancy",
+          "explanation": "English source specifies 'swallowed' while Danish co-reference uses 'indtaget' ('ingested/taken'). Translated canonical English as 'umemeza'."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "Je, umemeza kitu kinachoweza kuwa na sumu?"
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 1,
+        "entryId": "pediatric_012",
+        "originalIssue": {
+          "entryId": "pediatric_012",
+          "type": "source_discrepancy",
+          "explanation": "Danish co-reference uses plural 'I' ('Har I målt...') while English uses 'you'. Translated using polite second-person singular ('umepima'), standard in patient/caregiver-facing Swahili."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "Je, umepima joto la mwili la mtoto?"
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 2,
+        "entryId": "pediatric_013",
+        "originalIssue": {
+          "entryId": "pediatric_013",
+          "type": "source_discrepancy",
+          "explanation": "Danish co-reference uses plural 'I' ('målte I') while English uses 'you'. Translated using polite second-person singular ('Ulipima')."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "Ulipima kiwango gani cha joto la mtoto katika nyuzi za Selsiasi?"
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 3,
+        "entryId": "pediatric_014",
+        "originalIssue": {
+          "entryId": "pediatric_014",
+          "type": "source_discrepancy",
+          "explanation": "English source asks 'Has the child had a seizure?' (singular) while Danish co-reference uses plural 'kramper'. Translated as 'degedege' in Swahili."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "Je, mtoto amepata degedege?"
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 0,
+        "entryId": "treatment_014_food",
+        "originalIssue": {
+          "entryId": "treatment_014_food",
+          "type": "source_discrepancy",
+          "explanation": "English source ends with 'until we have agreed that you may' while Danish co-reference uses 'indtil vi har aftalt det' ('until we have agreed on it'). Translated canonical English phrasing."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "Tafadhali subiri kabla ya kula hadi tutakapokubaliana kuwa unaweza."
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 1,
+        "entryId": "treatment_014_drink",
+        "originalIssue": {
+          "entryId": "treatment_014_drink",
+          "type": "source_discrepancy",
+          "explanation": "English source ends with 'until we have agreed that you may' while Danish co-reference uses 'indtil vi har aftalt det' ('until we have agreed on it'). Translated canonical English phrasing."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "Tafadhali subiri kabla ya kunywa hadi tutakapokubaliana kuwa unaweza."
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 2,
+        "entryId": "transport_016",
+        "originalIssue": {
+          "entryId": "transport_016",
+          "type": "source_discrepancy",
+          "explanation": "English source asks 'what happens next?' while Danish co-reference asks 'hvad der sker nu?' ('what happens now?'). Translated canonical English phrasing as 'kinachofuata'."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "Je, ungependa tukueleze kinachofuata?"
+      }
+    ],
+    "residualUncertainty": [
+      "Regional Swahili anatomical terminology and patient comprehension remain unvalidated.",
+      "Degedege is retained as the seizure/convulsion draft term; regional febrile-convulsion associations remain a linguistic review concern."
+    ],
+    "displayDecisionDate": "2026-11-30",
+    "displayDecision": "Use reviewed wording without inline uncertainty markers; internal limitations retained."
+  },
+  "additionalCopy": {
+    "provider": "OpenAI",
+    "humanReviewed": false,
+    "clinicalValidation": false,
+    "date": "2026-11-28",
+    "keys": [
+      "aboutPurpose",
+      "aboutTranslations",
+      "noResults",
+      "introLanguage",
+      "introExplanation"
+    ]
+  }
+}

@@ -1,5 +1,4 @@
 import { useRef, useState } from 'react';
-import { Pressable, Text } from 'react-native';
 import { Redirect, router, useLocalSearchParams } from 'expo-router';
 import { catalog } from '../../../../packages/clinical/catalog';
 import type { Answer } from '../../../../packages/schema/types';
@@ -8,9 +7,10 @@ import { ui } from '../../../../packages/translations/ui';
 import { useApp } from '../state/app-state';
 import { Button, Notice, Page } from '../components/ui';
 import { ResponseInput } from '../components/response-input';
+import { PatientPrompt } from '../components/patient-prompt';
 export default function Patient() {
   const { id, edit } = useLocalSearchParams<{ id: string; edit?: string }>();
-  const { session, settings, patientLocale: activeLocale, colors, recordAnswer } = useApp();
+  const { session, settings, patientLocale: activeLocale, recordAnswer } = useApp();
   const [source, setSource] = useState(false),
     [limit, setLimit] = useState(false);
   const answered = useRef(false);
@@ -36,34 +36,13 @@ export default function Patient() {
   }
   return (
     <Page locale={patientLocale}>
-      <Notice text={t.draft} />
-      <Pressable
-        accessibilityRole="button"
-        testID="patient-question"
-        accessibilityLabel={question}
-        accessibilityHint={t.sourceToggle}
+      <PatientPrompt
+        text={question}
+        locale={source ? settings.uiLocale : patientLocale}
+        hint={t.sourceToggle}
         onPress={() => setSource(!source)}
-        style={{
-          minHeight: ['bool', 'info'].includes(item.responseType) ? 240 : 144,
-          padding: ['bool', 'info'].includes(item.responseType) ? 28 : 20,
-          borderRadius: 20,
-          backgroundColor: colors.brandSoft,
-          justifyContent: 'center',
-          marginBottom: 16,
-        }}
-      >
-        <Text
-          style={{
-            fontSize: 32,
-            lineHeight: 43,
-            fontWeight: '600',
-            textAlign: 'center',
-            color: colors.text,
-          }}
-        >
-          {question}
-        </Text>
-      </Pressable>
+        short={['bool', 'info'].includes(item.responseType)}
+      />
       {limit && <Notice text={t.limit} />}
       {item.responseType === 'info' ? (
         <Button label={t.close} onPress={() => router.back()} />
@@ -71,6 +50,7 @@ export default function Patient() {
         <ResponseInput
           key={`${id}:${edit ?? ''}`}
           type={item.responseType}
+          allowedUnits={item.allowedUnits}
           locale={patientLocale}
           onAnswer={answer}
         />

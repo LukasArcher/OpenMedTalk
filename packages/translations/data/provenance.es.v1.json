@@ -1,0 +1,771 @@
+{
+  "version": "1.0.0-draft",
+  "locale": "es",
+  "status": "ai_generated",
+  "sourceHash": "b78a5847631a11e09b4651ea5300d7541b89a65fce37a964e22419c6756b3467",
+  "translatedSourceHash": "19438fbaedc1b64005046613c87317e5e1afbabb19777ea02242fcf99b81ca2e",
+  "humanReviewed": false,
+  "clinicalValidation": false,
+  "batches": [
+    {
+      "batchId": "00-shared-01",
+      "candidateSha256": "c8662112e0dc2cd93042531b5113f503d28055be943f8c97f5fa871b223ff5f6",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Spanish (Español), Latin script (ltr), clear, respectful, polite patient-facing register (formal usted where applicable)",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "patient:/responseTypes/body/regions/2/label",
+          "type": "source_nuance",
+          "explanation": "Minor EN/DA phrasing difference: English is 'Neck' while Danish is 'Hals/nakke' (explicitly covering both front and back of the neck). Translated as 'Cuello', which covers the whole neck in Spanish."
+        },
+        {
+          "entryId": "ui:system",
+          "type": "source_nuance",
+          "explanation": "Minor EN/DA phrasing difference: English is 'System' while Danish is 'Følg system' ('Follow system'). Translated concisely as 'Sistema' following canonical English."
+        }
+      ]
+    },
+    {
+      "batchId": "00-shared-02",
+      "candidateSha256": "01bc4bec258187a98bf0d94d85ccc7bc79d911f6701e385954e15663b5e6cbdb",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Spanish (Español), Latin script (ltr), clear, respectful, polite patient-facing register (formal usted where applicable)",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "ui:merge",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy between English ('Merge answers') and Danish ('Tilføj svar' / 'Add answers'). Translated as 'Combinar respuestas' following canonical English."
+        },
+        {
+          "entryId": "ui:importWarning",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English refers to 'Conflicting event IDs', whereas Danish refers to 'Modstridende svar-id'er' (conflicting answer IDs). Translated as 'ID de evento' following canonical English."
+        },
+        {
+          "entryId": "navigation:urinary",
+          "type": "source_nuance",
+          "explanation": "Minor source nuance: English is 'Urinary symptoms' while Danish is 'Urinveje' (urinary tract). Translated as 'Síntomas urinarios' following canonical English."
+        },
+        {
+          "entryId": "navigation:toxic",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English 'Substances' is broader than Danish 'Rusmidler' (intoxicants/recreational drugs/alcohol). Translated as 'Sustancias' following canonical English."
+        },
+        {
+          "entryId": "group:ABCDE.D",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English uses the standard ABCDE term 'Disability', whereas Danish uses 'Bevidsthed' ('Consciousness'). Translated as 'D  Déficit neurológico', the standard Spanish ABCDE heading for D (Disability)."
+        }
+      ]
+    },
+    {
+      "batchId": "00-shared-03",
+      "candidateSha256": "edf694c95ad02d2d45df54bbdbe02d5d7f7e730b0e2877a54cd231513064f2d3",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Spanish (Español), Latin script (ltr), clear, respectful, polite patient-facing register (formal usted where applicable)",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "group:OPQRST.S",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: English uses 'Severity', whereas Danish uses 'Intensitet' ('Intensity'). Translated as 'S  Gravedad' following canonical English."
+        },
+        {
+          "entryId": "group:OTHER.care_preferences",
+          "type": "source_nuance",
+          "explanation": "Minor source nuance: English uses 'Care preferences', whereas Danish uses 'Ønsker til behandling' ('Treatment preferences/wishes'). Translated as 'Preferencias de atención' following canonical English."
+        }
+      ]
+    },
+    {
+      "batchId": "01-clinical",
+      "candidateSha256": "e19dfdc99c8921f3912136c27f62ba994fd58ae974b61de73cef4e1402fe0bfe",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Spanish (Español), Latin script (ltr), clear, respectful, polite patient-facing register (formal usted where applicable)",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "intro_003",
+          "type": "grammatical_gender_ambiguity",
+          "explanation": "Spanish requires grammatical gender on 'médico/a' while speaker gender is unspecified in the source; used 'Soy médico/a.'."
+        },
+        {
+          "entryId": "intro_004",
+          "type": "grammatical_gender_ambiguity",
+          "explanation": "Spanish requires grammatical gender on 'enfermero/a' while speaker gender is unspecified in the source; used 'Soy enfermero/a.'."
+        },
+        {
+          "entryId": "general_001",
+          "type": "source_nuance",
+          "explanation": "Minor source nuance: English uses 'unwell' while Danish uses 'syg' ('sick/ill'). Translated as '¿Se siente mal?' following canonical English."
+        },
+        {
+          "entryId": "pain_023",
+          "type": "source_nuance",
+          "explanation": "Minor source nuance: English specifies 'sharp or stabbing' whereas Danish uses only 'stikkende' ('stabbing'). Translated as 'agudo o punzante' following canonical English."
+        },
+        {
+          "entryId": "head_014",
+          "type": "source_nuance",
+          "explanation": "Source nuance: English 'eye pain' is unmarked for number while Danish 'smerter i øjet' is singular ('in the eye'). Translated as '¿Tiene dolor en el ojo?'."
+        }
+      ]
+    },
+    {
+      "batchId": "02-clinical",
+      "candidateSha256": "1e8b78dc191df277290700b67394f9eedf01d5e419f80e60e8e34ddcc2a7dc5d",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Spanish (Español), Latin script (ltr), clear, respectful, polite patient-facing register (formal usted where applicable)",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "heart_009",
+          "type": "source_nuance",
+          "explanation": "Minor source nuance: English uses 'heart attack' while Danish uses 'blodprop i hjertet' ('blood clot in the heart'). Translated as 'ataque al corazón' following canonical English in plain patient-facing Spanish."
+        },
+        {
+          "entryId": "abdomen_010",
+          "type": "regional_variation",
+          "explanation": "Regional lexical variation in Spanish for 'coffee grounds': 'posos de café' (common in Spain) vs 'borra de café' (common in parts of Latin America). Used 'posos de café'."
+        },
+        {
+          "entryId": "abdomen_018",
+          "type": "idiom_adaptation",
+          "explanation": "Idiomatic adaptation: literal 'retener líquidos' in Spanish means fluid retention/edema, so 'keep fluids down' was translated as 'mantener líquidos en el estómago' to preserve the intended clinical meaning unambiguously."
+        }
+      ]
+    },
+    {
+      "batchId": "03-clinical",
+      "candidateSha256": "1384d350aa79d3f5e75e407eccbe9b11dcaec4bf3ef4cfe4600db5df33539f42",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Spanish (Español), Latin script (ltr), clear, respectful, polite patient-facing register (formal usted where applicable)",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "pregnancy_005",
+          "type": "source_nuance",
+          "explanation": "Minor source nuance: English asks 'When is your expected due date?' while Danish asks 'Hvornår forventer du at føde?' ('When do you expect to give birth?'). Translated as '¿Cuál es su fecha probable de parto?' matching the date response type."
+        },
+        {
+          "entryId": "pregnancy_014",
+          "type": "regional_variation",
+          "explanation": "Regional Spanish variation for 'waters broken': 'romper aguas' (Spain) vs 'romper la fuente' (Latin America). Used pan-Hispanic '¿Se le ha roto la bolsa de aguas?'."
+        },
+        {
+          "entryId": "pregnancy_015",
+          "type": "regional_variation",
+          "explanation": "Regional Spanish variation for 'waters break': 'romper aguas' (Spain) vs 'romper la fuente' (Latin America). Used pan-Hispanic '¿Cuándo se le rompió la bolsa de aguas?'."
+        },
+        {
+          "entryId": "back_007",
+          "type": "source_nuance",
+          "explanation": "Minor source nuance: English uses 'control of your bladder' while Danish uses 'kontrollen over din vandladning' ('control of your urination'). Translated as 'control de la vejiga' following canonical English."
+        },
+        {
+          "entryId": "allergy_004",
+          "type": "source_nuance",
+          "explanation": "Source difference: English uses 'aspirin' while Danish uses the generic chemical name 'acetylsalicylsyre'. Translated as 'aspirina' following canonical English."
+        }
+      ]
+    },
+    {
+      "batchId": "04-clinical",
+      "candidateSha256": "2a9328a1157a4d8dfc1eac79c6270aa62474edfefb116f47766fa107490708ee",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Spanish (Español), Latin script (ltr), clear, respectful, polite patient-facing register (formal usted where applicable)",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "medication_014",
+          "type": "source_nuance",
+          "explanation": "Minor source nuance: English uses 'missed' while Danish uses 'glemt' ('forgotten'). Translated as '¿Ha omitido algo de su medicación habitual?' to cover both forgetting and skipping."
+        },
+        {
+          "entryId": "intake_002_lunch",
+          "type": "regional_variation",
+          "explanation": "Regional Spanish variation: 'almorzar' universally means 'to have lunch' in Latin America and standard Spanish, though in Spain 'almorzar' can also refer to a mid-morning snack (with 'comer' used for midday lunch). Used '¿Ha almorzado hoy?'."
+        }
+      ]
+    },
+    {
+      "batchId": "05-clinical",
+      "candidateSha256": "7fb7ada2ac5929d4e17864fdac8f5e44842fe7f3fc278a283eef879dc19c3959",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Spanish (Español), Latin script (ltr), clear, respectful, polite patient-facing register (formal usted where applicable)",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "trauma_010",
+          "type": "source_nuance",
+          "explanation": "Minor source nuance: English specifies 'crash' while Danish uses 'ulykken' ('the accident'). Translated as 'el choque' following canonical English."
+        },
+        {
+          "entryId": "toxic_005",
+          "type": "source_nuance",
+          "explanation": "Minor source nuance: English specifies 'recreational drugs' while Danish uses 'rusmidler' ('intoxicants/substances'). Translated as 'drogas recreativas' following canonical English."
+        },
+        {
+          "entryId": "pediatric_003",
+          "type": "grammatical_gender_ambiguity",
+          "explanation": "Note for pediatric_003–pediatric_030: Spanish generic masculine 'el niño' is used for 'the child' (matching English/Danish unmarked child reference) to keep emergency text concise; child gender is unspecified."
+        },
+        {
+          "entryId": "pediatric_014",
+          "type": "source_nuance",
+          "explanation": "Minor number discrepancy: English uses singular 'a seizure' while Danish uses plural 'kramper' ('convulsions/seizures'). Translated as singular 'una convulsión' following canonical English."
+        }
+      ]
+    },
+    {
+      "batchId": "06-clinical",
+      "candidateSha256": "dfb96d5063bbe2b051a07438dee0975b46c8babf5238da2f2e97b81685f3a64f",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Spanish (Español), Latin script (ltr), clear, respectful, polite patient-facing register (formal usted where applicable)",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "witness_010",
+          "type": "terminology_clarity",
+          "explanation": "English uses the acronym 'CPR' while Danish uses the full term 'hjertelungeredning'. Translated as 'reanimación cardiopulmonar (RCP)' so both laypeople familiar with the full phrase and those familiar with the acronym understand it."
+        },
+        {
+          "entryId": "transport_007",
+          "type": "regional_variation",
+          "explanation": "Regional Spanish variation for 'glasses': 'gafas' (Spain and parts of Latin America) vs 'lentes' / 'anteojos' (much of Latin America). Used 'gafas'."
+        },
+        {
+          "entryId": "transport_016",
+          "type": "source_nuance",
+          "explanation": "Minor source nuance: English uses 'what happens next' while Danish uses 'hvad der sker nu' ('what happens now'). Translated as 'qué sucede a continuación' following canonical English."
+        }
+      ]
+    }
+  ],
+  "aiReview": {
+    "reviewer": {
+      "provider": "OpenAI",
+      "humanReviewed": false,
+      "clinicalValidation": false
+    },
+    "scope": "Complete AI semantic entry and issue review; source/candidate provenance preserved. Independent human/clinical validation incomplete.",
+    "corrections": [
+      {
+        "locale": "es",
+        "entryId": "head_008",
+        "before": "¿Tiene dolor de muelas?",
+        "after": "¿Tiene dolor en los dientes?",
+        "reasons": [
+          "Final AI semantic review; see review-es.json for rationale."
+        ]
+      },
+      {
+        "locale": "es",
+        "entryId": "back_005",
+        "before": "¿Se extiende el dolor de espalda hacia una pierna?",
+        "after": "¿Se extiende el dolor de espalda hacia abajo por una pierna?",
+        "reasons": [
+          "Final AI semantic review; see review-es.json for rationale."
+        ]
+      },
+      {
+        "locale": "es",
+        "entryId": "intake_002_lunch",
+        "before": "¿Ha almorzado hoy?",
+        "after": "¿Ha comido la comida del mediodía hoy?",
+        "reasons": [
+          "Final AI semantic review; see review-es.json for rationale."
+        ]
+      },
+      {
+        "locale": "es",
+        "entryId": "trauma_017",
+        "before": "¿Le han disparado?",
+        "after": "¿Ha recibido un disparo?",
+        "reasons": [
+          "Final AI semantic review; see review-es.json for rationale."
+        ]
+      }
+    ],
+    "issueDecisions": [
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 0,
+        "entryId": "patient:/responseTypes/body/regions/2/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/body/regions/2/label",
+          "type": "source_nuance",
+          "explanation": "Minor EN/DA phrasing difference: English is 'Neck' while Danish is 'Hals/nakke' (explicitly covering both front and back of the neck). Translated as 'Cuello', which covers the whole neck in Spanish."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "Cuello"
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 1,
+        "entryId": "ui:system",
+        "originalIssue": {
+          "entryId": "ui:system",
+          "type": "source_nuance",
+          "explanation": "Minor EN/DA phrasing difference: English is 'System' while Danish is 'Følg system' ('Follow system'). Translated concisely as 'Sistema' following canonical English."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "Sistema"
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 0,
+        "entryId": "ui:merge",
+        "originalIssue": {
+          "entryId": "ui:merge",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy between English ('Merge answers') and Danish ('Tilføj svar' / 'Add answers'). Translated as 'Combinar respuestas' following canonical English."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "Combinar respuestas"
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 1,
+        "entryId": "ui:importWarning",
+        "originalIssue": {
+          "entryId": "ui:importWarning",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English refers to 'Conflicting event IDs', whereas Danish refers to 'Modstridende svar-id'er' (conflicting answer IDs). Translated as 'ID de evento' following canonical English."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "Verifique que estas respuestas correspondan al mismo paciente. Reemplazar borra las respuestas actuales. Los ID de evento en conflicto no se pueden combinar."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 2,
+        "entryId": "navigation:urinary",
+        "originalIssue": {
+          "entryId": "navigation:urinary",
+          "type": "source_nuance",
+          "explanation": "Minor source nuance: English is 'Urinary symptoms' while Danish is 'Urinveje' (urinary tract). Translated as 'Síntomas urinarios' following canonical English."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "Síntomas urinarios"
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 3,
+        "entryId": "navigation:toxic",
+        "originalIssue": {
+          "entryId": "navigation:toxic",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English 'Substances' is broader than Danish 'Rusmidler' (intoxicants/recreational drugs/alcohol). Translated as 'Sustancias' following canonical English."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "Sustancias"
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 4,
+        "entryId": "group:ABCDE.D",
+        "originalIssue": {
+          "entryId": "group:ABCDE.D",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English uses the standard ABCDE term 'Disability', whereas Danish uses 'Bevidsthed' ('Consciousness'). Translated as 'D  Déficit neurológico', the standard Spanish ABCDE heading for D (Disability)."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "D  Déficit neurológico"
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 0,
+        "entryId": "group:OPQRST.S",
+        "originalIssue": {
+          "entryId": "group:OPQRST.S",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: English uses 'Severity', whereas Danish uses 'Intensitet' ('Intensity'). Translated as 'S  Gravedad' following canonical English."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "S  Gravedad"
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 1,
+        "entryId": "group:OTHER.care_preferences",
+        "originalIssue": {
+          "entryId": "group:OTHER.care_preferences",
+          "type": "source_nuance",
+          "explanation": "Minor source nuance: English uses 'Care preferences', whereas Danish uses 'Ønsker til behandling' ('Treatment preferences/wishes'). Translated as 'Preferencias de atención' following canonical English."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "Preferencias de atención"
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 0,
+        "entryId": "intro_003",
+        "originalIssue": {
+          "entryId": "intro_003",
+          "type": "grammatical_gender_ambiguity",
+          "explanation": "Spanish requires grammatical gender on 'médico/a' while speaker gender is unspecified in the source; used 'Soy médico/a.'."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete wording: it preserves the source concept in the chosen register without adding a clinical finding. Regional comprehension and grammatical conventions remain unvalidated.",
+        "literalDisplay": "Soy médico/a."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 1,
+        "entryId": "intro_004",
+        "originalIssue": {
+          "entryId": "intro_004",
+          "type": "grammatical_gender_ambiguity",
+          "explanation": "Spanish requires grammatical gender on 'enfermero/a' while speaker gender is unspecified in the source; used 'Soy enfermero/a.'."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete wording: it preserves the source concept in the chosen register without adding a clinical finding. Regional comprehension and grammatical conventions remain unvalidated.",
+        "literalDisplay": "Soy enfermero/a."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 2,
+        "entryId": "general_001",
+        "originalIssue": {
+          "entryId": "general_001",
+          "type": "source_nuance",
+          "explanation": "Minor source nuance: English uses 'unwell' while Danish uses 'syg' ('sick/ill'). Translated as '¿Se siente mal?' following canonical English."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "¿Se siente mal?"
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 3,
+        "entryId": "pain_023",
+        "originalIssue": {
+          "entryId": "pain_023",
+          "type": "source_nuance",
+          "explanation": "Minor source nuance: English specifies 'sharp or stabbing' whereas Danish uses only 'stikkende' ('stabbing'). Translated as 'agudo o punzante' following canonical English."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "¿Se siente el dolor agudo o punzante?"
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 4,
+        "entryId": "head_014",
+        "originalIssue": {
+          "entryId": "head_014",
+          "type": "source_nuance",
+          "explanation": "Source nuance: English 'eye pain' is unmarked for number while Danish 'smerter i øjet' is singular ('in the eye'). Translated as '¿Tiene dolor en el ojo?'."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "¿Tiene dolor en el ojo?"
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 0,
+        "entryId": "heart_009",
+        "originalIssue": {
+          "entryId": "heart_009",
+          "type": "source_nuance",
+          "explanation": "Minor source nuance: English uses 'heart attack' while Danish uses 'blodprop i hjertet' ('blood clot in the heart'). Translated as 'ataque al corazón' following canonical English in plain patient-facing Spanish."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "¿Ha tenido antes un ataque al corazón?"
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 1,
+        "entryId": "abdomen_010",
+        "originalIssue": {
+          "entryId": "abdomen_010",
+          "type": "regional_variation",
+          "explanation": "Regional lexical variation in Spanish for 'coffee grounds': 'posos de café' (common in Spain) vs 'borra de café' (common in parts of Latin America). Used 'posos de café'."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete wording: it preserves the source concept in the chosen register without adding a clinical finding. Regional comprehension and grammatical conventions remain unvalidated.",
+        "literalDisplay": "¿Su vómito ha tenido aspecto de posos de café?"
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 2,
+        "entryId": "abdomen_018",
+        "originalIssue": {
+          "entryId": "abdomen_018",
+          "type": "idiom_adaptation",
+          "explanation": "Idiomatic adaptation: literal 'retener líquidos' in Spanish means fluid retention/edema, so 'keep fluids down' was translated as 'mantener líquidos en el estómago' to preserve the intended clinical meaning unambiguously."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete wording: it preserves the source concept in the chosen register without adding a clinical finding. Regional comprehension and grammatical conventions remain unvalidated.",
+        "literalDisplay": "¿Ha podido mantener líquidos en el estómago?"
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 0,
+        "entryId": "pregnancy_005",
+        "originalIssue": {
+          "entryId": "pregnancy_005",
+          "type": "source_nuance",
+          "explanation": "Minor source nuance: English asks 'When is your expected due date?' while Danish asks 'Hvornår forventer du at føde?' ('When do you expect to give birth?'). Translated as '¿Cuál es su fecha probable de parto?' matching the date response type."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "¿Cuál es su fecha probable de parto?"
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 1,
+        "entryId": "pregnancy_014",
+        "originalIssue": {
+          "entryId": "pregnancy_014",
+          "type": "regional_variation",
+          "explanation": "Regional Spanish variation for 'waters broken': 'romper aguas' (Spain) vs 'romper la fuente' (Latin America). Used pan-Hispanic '¿Se le ha roto la bolsa de aguas?'."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete wording: it preserves the source concept in the chosen register without adding a clinical finding. Regional comprehension and grammatical conventions remain unvalidated.",
+        "literalDisplay": "¿Se le ha roto la bolsa de aguas?"
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 2,
+        "entryId": "pregnancy_015",
+        "originalIssue": {
+          "entryId": "pregnancy_015",
+          "type": "regional_variation",
+          "explanation": "Regional Spanish variation for 'waters break': 'romper aguas' (Spain) vs 'romper la fuente' (Latin America). Used pan-Hispanic '¿Cuándo se le rompió la bolsa de aguas?'."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete wording: it preserves the source concept in the chosen register without adding a clinical finding. Regional comprehension and grammatical conventions remain unvalidated.",
+        "literalDisplay": "¿Cuándo se le rompió la bolsa de aguas?"
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 3,
+        "entryId": "back_007",
+        "originalIssue": {
+          "entryId": "back_007",
+          "type": "source_nuance",
+          "explanation": "Minor source nuance: English uses 'control of your bladder' while Danish uses 'kontrollen over din vandladning' ('control of your urination'). Translated as 'control de la vejiga' following canonical English."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "¿Ha perdido recientemente el control de la vejiga?"
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 4,
+        "entryId": "allergy_004",
+        "originalIssue": {
+          "entryId": "allergy_004",
+          "type": "source_nuance",
+          "explanation": "Source difference: English uses 'aspirin' while Danish uses the generic chemical name 'acetylsalicylsyre'. Translated as 'aspirina' following canonical English."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "¿Tiene alergia a la aspirina?"
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 0,
+        "entryId": "medication_014",
+        "originalIssue": {
+          "entryId": "medication_014",
+          "type": "source_nuance",
+          "explanation": "Minor source nuance: English uses 'missed' while Danish uses 'glemt' ('forgotten'). Translated as '¿Ha omitido algo de su medicación habitual?' to cover both forgetting and skipping."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "¿Ha omitido algo de su medicación habitual?"
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 1,
+        "entryId": "intake_002_lunch",
+        "originalIssue": {
+          "entryId": "intake_002_lunch",
+          "type": "regional_variation",
+          "explanation": "Regional Spanish variation: 'almorzar' universally means 'to have lunch' in Latin America and standard Spanish, though in Spain 'almorzar' can also refer to a mid-morning snack (with 'comer' used for midday lunch). Used '¿Ha almorzado hoy?'."
+        },
+        "decision": "revise",
+        "reason": "Identify the midday meal explicitly to avoid regional almuerzo ambiguity.",
+        "literalDisplay": "¿Ha comido la comida del mediodía hoy?"
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 0,
+        "entryId": "trauma_010",
+        "originalIssue": {
+          "entryId": "trauma_010",
+          "type": "source_nuance",
+          "explanation": "Minor source nuance: English specifies 'crash' while Danish uses 'ulykken' ('the accident'). Translated as 'el choque' following canonical English."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "¿Estaba dentro de un vehículo cuando ocurrió el choque?"
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 1,
+        "entryId": "toxic_005",
+        "originalIssue": {
+          "entryId": "toxic_005",
+          "type": "source_nuance",
+          "explanation": "Minor source nuance: English specifies 'recreational drugs' while Danish uses 'rusmidler' ('intoxicants/substances'). Translated as 'drogas recreativas' following canonical English."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "¿Ha consumido drogas recreativas hoy?"
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 2,
+        "entryId": "pediatric_003",
+        "originalIssue": {
+          "entryId": "pediatric_003",
+          "type": "grammatical_gender_ambiguity",
+          "explanation": "Note for pediatric_003–pediatric_030: Spanish generic masculine 'el niño' is used for 'the child' (matching English/Danish unmarked child reference) to keep emergency text concise; child gender is unspecified."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete wording: it preserves the source concept in the chosen register without adding a clinical finding. Regional comprehension and grammatical conventions remain unvalidated.",
+        "literalDisplay": "¿Qué edad tiene el niño?"
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 3,
+        "entryId": "pediatric_014",
+        "originalIssue": {
+          "entryId": "pediatric_014",
+          "type": "source_nuance",
+          "explanation": "Minor number discrepancy: English uses singular 'a seizure' while Danish uses plural 'kramper' ('convulsions/seizures'). Translated as singular 'una convulsión' following canonical English."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "¿Ha tenido el niño una convulsión?"
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 0,
+        "entryId": "witness_010",
+        "originalIssue": {
+          "entryId": "witness_010",
+          "type": "terminology_clarity",
+          "explanation": "English uses the acronym 'CPR' while Danish uses the full term 'hjertelungeredning'. Translated as 'reanimación cardiopulmonar (RCP)' so both laypeople familiar with the full phrase and those familiar with the acronym understand it."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete wording: it preserves the source concept in the chosen register without adding a clinical finding. Regional comprehension and grammatical conventions remain unvalidated.",
+        "literalDisplay": "¿Alguien le ha hecho reanimación cardiopulmonar (RCP) a la persona?"
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 1,
+        "entryId": "transport_007",
+        "originalIssue": {
+          "entryId": "transport_007",
+          "type": "regional_variation",
+          "explanation": "Regional Spanish variation for 'glasses': 'gafas' (Spain and parts of Latin America) vs 'lentes' / 'anteojos' (much of Latin America). Used 'gafas'."
+        },
+        "decision": "accept",
+        "reason": "Retain this concrete wording: it preserves the source concept in the chosen register without adding a clinical finding. Regional comprehension and grammatical conventions remain unvalidated.",
+        "literalDisplay": "¿Tiene sus gafas con usted?"
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 2,
+        "entryId": "transport_016",
+        "originalIssue": {
+          "entryId": "transport_016",
+          "type": "source_nuance",
+          "explanation": "Minor source nuance: English uses 'what happens next' while Danish uses 'hvad der sker nu' ('what happens now'). Translated as 'qué sucede a continuación' following canonical English."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish phrasing difference does not require a different displayed wording.",
+        "literalDisplay": "¿Le gustaría que le expliquemos qué sucede a continuación?"
+      }
+    ],
+    "residualUncertainty": [
+      "AI-only semantic and linguistic review; patient comprehension, regional usage, grammatical gender conventions and clinical terminology remain unvalidated by human reviewers."
+    ],
+    "displayDecisionDate": "2026-11-30",
+    "displayDecision": "Use reviewed wording without inline uncertainty markers; internal limitations retained."
+  },
+  "additionalCopy": {
+    "provider": "OpenAI",
+    "humanReviewed": false,
+    "clinicalValidation": false,
+    "date": "2026-11-28",
+    "keys": [
+      "aboutPurpose",
+      "aboutTranslations",
+      "noResults",
+      "introLanguage",
+      "introExplanation",
+      "introLanguageName"
+    ]
+  }
+}

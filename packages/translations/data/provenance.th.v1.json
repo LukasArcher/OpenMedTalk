@@ -1,0 +1,680 @@
+{
+  "version": "1.0.0-draft",
+  "locale": "th",
+  "status": "ai_generated",
+  "sourceHash": "b78a5847631a11e09b4651ea5300d7541b89a65fce37a964e22419c6756b3467",
+  "translatedSourceHash": "19438fbaedc1b64005046613c87317e5e1afbabb19777ea02242fcf99b81ca2e",
+  "humanReviewed": false,
+  "clinicalValidation": false,
+  "batches": [
+    {
+      "batchId": "00-shared-01",
+      "candidateSha256": "744acd5374f0461bb283b0801f52ee85e131e162aa7c8b1fdf8e006baf322126",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Thai (ไทย), polite, respectful, gender-neutral patient-facing clinical register avoiding gendered sentence-final particles (ครับ/ค่ะ), with concise functional UI labels and plain, patient-comprehensible anatomical terminology.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "patient:/responseTypes/body/regions/2/label",
+          "type": "source_discrepancy",
+          "explanation": "English source is 'Neck' whereas Danish co-reference is 'Hals/nakke' (anterior/posterior neck). Translated into Thai as 'คอ', which covers the whole neck region."
+        },
+        {
+          "entryId": "ui:categories",
+          "type": "key_source_mismatch",
+          "explanation": "Entry ID is 'ui:categories', while both English ('Questions') and Danish ('Spørgsmål') source strings mean 'Questions'. Translated literally from source text as 'คำถาม'."
+        },
+        {
+          "entryId": "ui:system",
+          "type": "source_discrepancy",
+          "explanation": "English canonical source is 'System', whereas Danish co-reference is 'Følg system' ('Follow system'). Translated literally from canonical English as 'ระบบ'."
+        }
+      ]
+    },
+    {
+      "batchId": "00-shared-02",
+      "candidateSha256": "afc8de0be403f6260ce1342b983430e49fb1cbc325d59e36c61b6cf0fcfc10e3",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Thai (ไทย), polite, respectful, gender-neutral patient-facing clinical register avoiding gendered sentence-final particles (ครับ/ค่ะ), with concise functional UI labels and plain, patient-comprehensible anatomical terminology.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "ui:merge",
+          "type": "source_discrepancy",
+          "explanation": "English canonical source is 'Merge answers', whereas Danish co-reference is 'Tilføj svar' ('Add answers'). Translated from canonical English as 'ผสานคำตอบ'."
+        },
+        {
+          "entryId": "ui:importWarning",
+          "type": "source_discrepancy",
+          "explanation": "English canonical source uses 'event IDs', whereas Danish co-reference uses 'svar-id'er' ('answer IDs'). Translated from canonical English as 'รหัสเหตุการณ์'."
+        },
+        {
+          "entryId": "ui:transferError",
+          "type": "source_discrepancy",
+          "explanation": "English canonical source says 'scan a different transfer', whereas Danish co-reference says 'scanne et andet forløb' ('scan a different session'). Translated from canonical English as 'สแกนการถ่ายโอนอื่น'."
+        },
+        {
+          "entryId": "navigation:toxic",
+          "type": "source_discrepancy",
+          "explanation": "English canonical source is 'Substances', whereas Danish co-reference is 'Rusmidler' ('Intoxicants'). Translated as 'สารเสพติด' to match clinical triage substance-use terminology, noting the broader English wording."
+        },
+        {
+          "entryId": "group:ABCDE.D",
+          "type": "source_discrepancy",
+          "explanation": "English canonical source is 'D  Disability' (neurological status in ABCDE), whereas Danish co-reference is 'D  Bevidsthed' ('Consciousness'). Translated from canonical English as 'D  ภาวะบกพร่องทางระบบประสาท'."
+        },
+        {
+          "entryId": "group:ABCDE.E",
+          "type": "terminology_nuance",
+          "explanation": "'Exposure' in ABCDE has no single exact Thai cognate covering both bodily exposure for inspection and environmental exposure; translated as 'E  การเปิดตรวจร่างกาย' (standard Thai ABCDE rendering for exposing the body for inspection)."
+        }
+      ]
+    },
+    {
+      "batchId": "00-shared-03",
+      "candidateSha256": "d74a88eb8149469fff7345b325ab809178ca5241957560f7df1c7b83b035fcc0",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Thai (ไทย), polite, respectful, gender-neutral patient-facing clinical register avoiding gendered sentence-final particles (ครับ/ค่ะ), with concise functional UI labels and plain, patient-comprehensible anatomical terminology.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "group:SAMPLER.P",
+          "type": "source_discrepancy",
+          "explanation": "English canonical source is 'P  Past medical history', whereas Danish co-reference is 'P  Tidligere sygdomme' ('Previous illnesses'). Translated from canonical English as 'P  ประวัติการเจ็บป่วยในอดีต'."
+        },
+        {
+          "entryId": "group:OTHER.demographics",
+          "type": "key_source_mismatch",
+          "explanation": "Entry ID is 'group:OTHER.demographics', while both English ('Child age') and Danish ('Barnets alder') source strings specify 'Child age'. Translated literally from source text as 'อายุของเด็ก'."
+        },
+        {
+          "entryId": "group:OTHER.exam_response",
+          "type": "source_discrepancy",
+          "explanation": "English says 'Examination response' while Danish says 'Svar ved undersøgelse' ('Answers during examination'). Given the Q&A log section heading context, translated as 'คำตอบระหว่างการตรวจ' to avoid implying an inferred clinical finding."
+        }
+      ]
+    },
+    {
+      "batchId": "01-clinical",
+      "candidateSha256": "d049987149e7d2794a51a671c68aedc9e5714c39d741451f399a5091761da4d2",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Thai (ไทย), polite, respectful, gender-neutral patient-facing clinical register avoiding gendered sentence-final particles (ครับ/ค่ะ), with concise functional UI labels and plain, patient-comprehensible anatomical terminology.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "intro_002",
+          "type": "source_discrepancy",
+          "explanation": "English canonical source says 'on the ambulance crew', whereas Danish co-reference says 'i ambulancen' ('in the ambulance'). Translated from canonical English as 'ฉันทำงานในทีมรถพยาบาล'."
+        },
+        {
+          "entryId": "general_001",
+          "type": "source_discrepancy",
+          "explanation": "English canonical source is 'Do you feel unwell?', whereas Danish co-reference is 'Føler du dig syg?' ('Do you feel sick?'). Translated from canonical English as 'คุณรู้สึกไม่สบายหรือไม่'."
+        },
+        {
+          "entryId": "pain_023",
+          "type": "source_discrepancy",
+          "explanation": "English canonical source says 'sharp or stabbing', whereas Danish co-reference says 'stikkende' ('stabbing/pricking'). Translated from canonical English as 'อาการปวดรู้สึกเหมือนถูกแทงหรือปวดแปลบหรือไม่'."
+        }
+      ]
+    },
+    {
+      "batchId": "02-clinical",
+      "candidateSha256": "013abf9ebacd76306f65417ca77a1e637f0ef835a60f377c792ec9e80a218c9d",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Thai (ไทย), polite, respectful, gender-neutral patient-facing clinical register avoiding gendered sentence-final particles (ครับ/ค่ะ), with concise functional UI labels and plain, patient-comprehensible anatomical terminology.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "head_019",
+          "type": "source_discrepancy",
+          "explanation": "English canonical source uses 'neck', whereas Danish co-reference uses 'nakken' (back of neck). Translated as 'คอของคุณรู้สึกแข็งตึงหรือไม่' covering neck stiffness."
+        },
+        {
+          "entryId": "heart_009",
+          "type": "source_discrepancy",
+          "explanation": "English canonical source uses 'heart attack', whereas Danish co-reference uses 'blodprop i hjertet' ('blood clot in the heart'). Translated from canonical English as 'คุณเคยมีภาวะหัวใจวายมาก่อนหรือไม่'."
+        },
+        {
+          "entryId": "heart_010",
+          "type": "source_discrepancy",
+          "explanation": "English asks 'Have you been diagnosed with...', whereas Danish asks 'Har du kendt...' ('Do you have known...'). Translated from canonical English phrasing ('คุณเคยได้รับการวินิจฉัยว่าเป็น...หรือไม่'); same pattern applies to heart_011, heart_012, lungs_013, lungs_014, and neuro_024."
+        }
+      ]
+    },
+    {
+      "batchId": "03-clinical",
+      "candidateSha256": "fc19c4330c1b7824129d7f07c081ad5f189e970444031163b88a2aed9ac42709",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Thai (ไทย), polite, respectful, gender-neutral patient-facing clinical register avoiding gendered sentence-final particles (ครับ/ค่ะ), with concise functional UI labels and plain, patient-comprehensible anatomical terminology.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "pregnancy_005",
+          "type": "source_discrepancy",
+          "explanation": "English canonical source says 'When is your expected due date?', whereas Danish co-reference says 'Hvornår forventer du at føde?' ('When do you expect to give birth?'). Translated from canonical English as 'กำหนดคลอดของคุณคือเมื่อใด'."
+        },
+        {
+          "entryId": "allergy_004",
+          "type": "source_discrepancy",
+          "explanation": "English canonical source uses 'aspirin', whereas Danish co-reference uses 'acetylsalicylsyre'. Translated from canonical English as 'คุณแพ้ยาแอสไพรินหรือไม่'."
+        }
+      ]
+    },
+    {
+      "batchId": "04-clinical",
+      "candidateSha256": "087698d0ff24b7b274176fcac4d5faae42474743beccc5b964f13289c4fcf18a",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Thai (ไทย), polite, respectful, gender-neutral patient-facing clinical register avoiding gendered sentence-final particles (ครับ/ค่ะ), with concise functional UI labels and plain, patient-comprehensible anatomical terminology.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "history_005",
+          "type": "source_discrepancy",
+          "explanation": "English asks 'Have you been diagnosed with...', whereas Danish asks 'Har du kendt...' ('Do you have known...'). Translated from canonical English phrasing ('คุณเคยได้รับการวินิจฉัยว่าเป็น...หรือไม่'); same pattern applies to history_008, history_009, history_016, and history_017."
+        },
+        {
+          "entryId": "trauma_006",
+          "type": "source_discrepancy",
+          "explanation": "English canonical source uses 'neck', whereas Danish co-reference uses 'nakken' (back of neck). Translated from canonical English as 'คอของคุณถูกกระแทกหรือไม่'."
+        }
+      ]
+    },
+    {
+      "batchId": "05-clinical",
+      "candidateSha256": "b91dac9ba7da21133e243a9a02dda706891caa7125be67453627b7c4a0ca06d5",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Thai (ไทย), polite, respectful, gender-neutral patient-facing clinical register avoiding gendered sentence-final particles (ครับ/ค่ะ), with concise functional UI labels and plain, patient-comprehensible anatomical terminology.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "trauma_010",
+          "type": "source_discrepancy",
+          "explanation": "English canonical source says 'when the crash occurred', whereas Danish co-reference says 'da ulykken skete' ('when the accident happened'). Translated from canonical English as 'ตอนที่เกิดการชน คุณอยู่ภายในยานพาหนะหรือไม่'."
+        },
+        {
+          "entryId": "toxic_005",
+          "type": "source_discrepancy",
+          "explanation": "English canonical source uses 'recreational drugs', whereas Danish co-reference uses 'rusmidler' ('intoxicants'). Translated as 'วันนี้คุณใช้สารเสพติดหรือไม่' using standard Thai clinical terminology."
+        }
+      ]
+    },
+    {
+      "batchId": "06-clinical",
+      "candidateSha256": "757ec02bf9c745ab714f2eb3a6f1f66c3b7d830c2786bee8b8258528cc825ac6",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Thai (ไทย), polite, respectful, gender-neutral patient-facing clinical register avoiding gendered sentence-final particles (ครับ/ค่ะ), with concise functional UI labels and plain, patient-comprehensible anatomical terminology.",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "transport_016",
+          "type": "source_discrepancy",
+          "explanation": "English canonical source says 'what happens next', whereas Danish co-reference says 'hvad der sker nu' ('what happens now'). Translated from canonical English as 'สิ่งที่จะเกิดขึ้นต่อไป'."
+        }
+      ]
+    }
+  ],
+  "aiReview": {
+    "reviewer": {
+      "provider": "OpenAI",
+      "humanReviewed": false,
+      "clinicalValidation": false
+    },
+    "scope": "Complete AI semantic entry and issue review; source/candidate provenance preserved. Independent human/clinical validation incomplete.",
+    "corrections": [
+      {
+        "locale": "th",
+        "entryId": "navigation:toxic",
+        "before": "สารเสพติด",
+        "after": "สารต่าง ๆ",
+        "reasons": [
+          "Final AI semantic review; see review-th.json for rationale."
+        ]
+      },
+      {
+        "locale": "th",
+        "entryId": "heart_009",
+        "before": "คุณเคยมีภาวะหัวใจวายมาก่อนหรือไม่",
+        "after": "คุณเคยมีภาวะกล้ามเนื้อหัวใจตายมาก่อนหรือไม่",
+        "reasons": [
+          "Final AI semantic review; see review-th.json for rationale."
+        ]
+      },
+      {
+        "locale": "th",
+        "entryId": "medication_014",
+        "before": "คุณลืมใช้ยาประจำของคุณหรือไม่",
+        "after": "คุณขาดการใช้ยาประจำของคุณไปบ้างหรือไม่",
+        "reasons": [
+          "Final AI semantic review; see review-th.json for rationale."
+        ]
+      }
+    ],
+    "issueDecisions": [
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 0,
+        "entryId": "patient:/responseTypes/body/regions/2/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/body/regions/2/label",
+          "type": "source_discrepancy",
+          "explanation": "English source is 'Neck' whereas Danish co-reference is 'Hals/nakke' (anterior/posterior neck). Translated into Thai as 'คอ', which covers the whole neck region."
+        },
+        "decision": "accept",
+        "rationale": "Canonical English meaning retained; the Danish nuance or key name does not change the displayed source concept.",
+        "finalDisplayedText": "คอ",
+        "residualNote": null
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 1,
+        "entryId": "ui:categories",
+        "originalIssue": {
+          "entryId": "ui:categories",
+          "type": "key_source_mismatch",
+          "explanation": "Entry ID is 'ui:categories', while both English ('Questions') and Danish ('Spørgsmål') source strings mean 'Questions'. Translated literally from source text as 'คำถาม'."
+        },
+        "decision": "accept",
+        "rationale": "Canonical English meaning retained; the Danish nuance or key name does not change the displayed source concept.",
+        "finalDisplayedText": "คำถาม",
+        "residualNote": null
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 2,
+        "entryId": "ui:system",
+        "originalIssue": {
+          "entryId": "ui:system",
+          "type": "source_discrepancy",
+          "explanation": "English canonical source is 'System', whereas Danish co-reference is 'Følg system' ('Follow system'). Translated literally from canonical English as 'ระบบ'."
+        },
+        "decision": "accept",
+        "rationale": "Canonical English meaning retained; the Danish nuance or key name does not change the displayed source concept.",
+        "finalDisplayedText": "ระบบ",
+        "residualNote": null
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 0,
+        "entryId": "ui:merge",
+        "originalIssue": {
+          "entryId": "ui:merge",
+          "type": "source_discrepancy",
+          "explanation": "English canonical source is 'Merge answers', whereas Danish co-reference is 'Tilføj svar' ('Add answers'). Translated from canonical English as 'ผสานคำตอบ'."
+        },
+        "decision": "accept",
+        "rationale": "Canonical English meaning retained; the Danish nuance or key name does not change the displayed source concept.",
+        "finalDisplayedText": "ผสานคำตอบ",
+        "residualNote": null
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 1,
+        "entryId": "ui:importWarning",
+        "originalIssue": {
+          "entryId": "ui:importWarning",
+          "type": "source_discrepancy",
+          "explanation": "English canonical source uses 'event IDs', whereas Danish co-reference uses 'svar-id'er' ('answer IDs'). Translated from canonical English as 'รหัสเหตุการณ์'."
+        },
+        "decision": "accept",
+        "rationale": "Canonical English meaning retained; the Danish nuance or key name does not change the displayed source concept.",
+        "finalDisplayedText": "โปรดตรวจสอบว่าคำตอบเหล่านี้เป็นของผู้ป่วยคนเดียวกัน การแทนที่จะล้างคำตอบปัจจุบัน ไม่สามารถผสานรหัสเหตุการณ์ที่ขัดแย้งกันได้",
+        "residualNote": null
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 2,
+        "entryId": "ui:transferError",
+        "originalIssue": {
+          "entryId": "ui:transferError",
+          "type": "source_discrepancy",
+          "explanation": "English canonical source says 'scan a different transfer', whereas Danish co-reference says 'scanne et andet forløb' ('scan a different session'). Translated from canonical English as 'สแกนการถ่ายโอนอื่น'."
+        },
+        "decision": "accept",
+        "rationale": "Canonical English meaning retained; the Danish nuance or key name does not change the displayed source concept.",
+        "finalDisplayedText": "การถ่ายโอนถูกปฏิเสธ โปรดตรวจสอบเวอร์ชัน ส่วนข้อมูล และค่าต่าง ๆ แล้วรีเซ็ตเพื่อสแกนการถ่ายโอนอื่น",
+        "residualNote": null
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 3,
+        "entryId": "navigation:toxic",
+        "originalIssue": {
+          "entryId": "navigation:toxic",
+          "type": "source_discrepancy",
+          "explanation": "English canonical source is 'Substances', whereas Danish co-reference is 'Rusmidler' ('Intoxicants'). Translated as 'สารเสพติด' to match clinical triage substance-use terminology, noting the broader English wording."
+        },
+        "decision": "correct",
+        "rationale": "Preserve broad canonical substances rather than only addictive drugs.",
+        "finalDisplayedText": "สารต่าง ๆ",
+        "residualNote": null
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 4,
+        "entryId": "group:ABCDE.D",
+        "originalIssue": {
+          "entryId": "group:ABCDE.D",
+          "type": "source_discrepancy",
+          "explanation": "English canonical source is 'D  Disability' (neurological status in ABCDE), whereas Danish co-reference is 'D  Bevidsthed' ('Consciousness'). Translated from canonical English as 'D  ภาวะบกพร่องทางระบบประสาท'."
+        },
+        "decision": "accept",
+        "rationale": "Canonical English meaning retained; the Danish nuance or key name does not change the displayed source concept.",
+        "finalDisplayedText": "D  ภาวะบกพร่องทางระบบประสาท",
+        "residualNote": null
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 5,
+        "entryId": "group:ABCDE.E",
+        "originalIssue": {
+          "entryId": "group:ABCDE.E",
+          "type": "terminology_nuance",
+          "explanation": "'Exposure' in ABCDE has no single exact Thai cognate covering both bodily exposure for inspection and environmental exposure; translated as 'E  การเปิดตรวจร่างกาย' (standard Thai ABCDE rendering for exposing the body for inspection)."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete term in context; it preserves the intended concept and remains an unvalidated AI wording choice.",
+        "finalDisplayedText": "E  การเปิดตรวจร่างกาย",
+        "residualNote": "Native-speaker and clinical review remain outstanding."
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 0,
+        "entryId": "group:SAMPLER.P",
+        "originalIssue": {
+          "entryId": "group:SAMPLER.P",
+          "type": "source_discrepancy",
+          "explanation": "English canonical source is 'P  Past medical history', whereas Danish co-reference is 'P  Tidligere sygdomme' ('Previous illnesses'). Translated from canonical English as 'P  ประวัติการเจ็บป่วยในอดีต'."
+        },
+        "decision": "accept",
+        "rationale": "Canonical English meaning retained; the Danish nuance or key name does not change the displayed source concept.",
+        "finalDisplayedText": "P  ประวัติการเจ็บป่วยในอดีต",
+        "residualNote": null
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 1,
+        "entryId": "group:OTHER.demographics",
+        "originalIssue": {
+          "entryId": "group:OTHER.demographics",
+          "type": "key_source_mismatch",
+          "explanation": "Entry ID is 'group:OTHER.demographics', while both English ('Child age') and Danish ('Barnets alder') source strings specify 'Child age'. Translated literally from source text as 'อายุของเด็ก'."
+        },
+        "decision": "accept",
+        "rationale": "Canonical English meaning retained; the Danish nuance or key name does not change the displayed source concept.",
+        "finalDisplayedText": "อายุของเด็ก",
+        "residualNote": null
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 2,
+        "entryId": "group:OTHER.exam_response",
+        "originalIssue": {
+          "entryId": "group:OTHER.exam_response",
+          "type": "source_discrepancy",
+          "explanation": "English says 'Examination response' while Danish says 'Svar ved undersøgelse' ('Answers during examination'). Given the Q&A log section heading context, translated as 'คำตอบระหว่างการตรวจ' to avoid implying an inferred clinical finding."
+        },
+        "decision": "accept",
+        "rationale": "Canonical English meaning retained; the Danish nuance or key name does not change the displayed source concept.",
+        "finalDisplayedText": "คำตอบระหว่างการตรวจ",
+        "residualNote": null
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 0,
+        "entryId": "intro_002",
+        "originalIssue": {
+          "entryId": "intro_002",
+          "type": "source_discrepancy",
+          "explanation": "English canonical source says 'on the ambulance crew', whereas Danish co-reference says 'i ambulancen' ('in the ambulance'). Translated from canonical English as 'ฉันทำงานในทีมรถพยาบาล'."
+        },
+        "decision": "accept",
+        "rationale": "Canonical English meaning retained; the Danish nuance or key name does not change the displayed source concept.",
+        "finalDisplayedText": "ฉันทำงานในทีมรถพยาบาล",
+        "residualNote": null
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 1,
+        "entryId": "general_001",
+        "originalIssue": {
+          "entryId": "general_001",
+          "type": "source_discrepancy",
+          "explanation": "English canonical source is 'Do you feel unwell?', whereas Danish co-reference is 'Føler du dig syg?' ('Do you feel sick?'). Translated from canonical English as 'คุณรู้สึกไม่สบายหรือไม่'."
+        },
+        "decision": "accept",
+        "rationale": "Canonical English meaning retained; the Danish nuance or key name does not change the displayed source concept.",
+        "finalDisplayedText": "คุณรู้สึกไม่สบายหรือไม่",
+        "residualNote": null
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 2,
+        "entryId": "pain_023",
+        "originalIssue": {
+          "entryId": "pain_023",
+          "type": "source_discrepancy",
+          "explanation": "English canonical source says 'sharp or stabbing', whereas Danish co-reference says 'stikkende' ('stabbing/pricking'). Translated from canonical English as 'อาการปวดรู้สึกเหมือนถูกแทงหรือปวดแปลบหรือไม่'."
+        },
+        "decision": "accept",
+        "rationale": "Canonical English meaning retained; the Danish nuance or key name does not change the displayed source concept.",
+        "finalDisplayedText": "อาการปวดรู้สึกเหมือนถูกแทงหรือปวดแปลบหรือไม่",
+        "residualNote": null
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 0,
+        "entryId": "head_019",
+        "originalIssue": {
+          "entryId": "head_019",
+          "type": "source_discrepancy",
+          "explanation": "English canonical source uses 'neck', whereas Danish co-reference uses 'nakken' (back of neck). Translated as 'คอของคุณรู้สึกแข็งตึงหรือไม่' covering neck stiffness."
+        },
+        "decision": "accept",
+        "rationale": "Canonical English meaning retained; the Danish nuance or key name does not change the displayed source concept.",
+        "finalDisplayedText": "คอของคุณรู้สึกแข็งตึงหรือไม่",
+        "residualNote": null
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 1,
+        "entryId": "heart_009",
+        "originalIssue": {
+          "entryId": "heart_009",
+          "type": "source_discrepancy",
+          "explanation": "English canonical source uses 'heart attack', whereas Danish co-reference uses 'blodprop i hjertet' ('blood clot in the heart'). Translated from canonical English as 'คุณเคยมีภาวะหัวใจวายมาก่อนหรือไม่'."
+        },
+        "decision": "correct",
+        "rationale": "Distinguish heart attack from the ambiguous heart-failure/cardiac-collapse wording หัวใจวาย.",
+        "finalDisplayedText": "คุณเคยมีภาวะกล้ามเนื้อหัวใจตายมาก่อนหรือไม่",
+        "residualNote": null
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 2,
+        "entryId": "heart_010",
+        "originalIssue": {
+          "entryId": "heart_010",
+          "type": "source_discrepancy",
+          "explanation": "English asks 'Have you been diagnosed with...', whereas Danish asks 'Har du kendt...' ('Do you have known...'). Translated from canonical English phrasing ('คุณเคยได้รับการวินิจฉัยว่าเป็น...หรือไม่'); same pattern applies to heart_011, heart_012, lungs_013, lungs_014, and neuro_024."
+        },
+        "decision": "accept",
+        "rationale": "Canonical English meaning retained; the Danish nuance or key name does not change the displayed source concept.",
+        "finalDisplayedText": "คุณเคยได้รับการวินิจฉัยว่าเป็นภาวะหัวใจล้มเหลวหรือไม่",
+        "residualNote": null
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 0,
+        "entryId": "pregnancy_005",
+        "originalIssue": {
+          "entryId": "pregnancy_005",
+          "type": "source_discrepancy",
+          "explanation": "English canonical source says 'When is your expected due date?', whereas Danish co-reference says 'Hvornår forventer du at føde?' ('When do you expect to give birth?'). Translated from canonical English as 'กำหนดคลอดของคุณคือเมื่อใด'."
+        },
+        "decision": "accept",
+        "rationale": "Canonical English meaning retained; the Danish nuance or key name does not change the displayed source concept.",
+        "finalDisplayedText": "กำหนดคลอดของคุณคือเมื่อใด",
+        "residualNote": null
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 1,
+        "entryId": "allergy_004",
+        "originalIssue": {
+          "entryId": "allergy_004",
+          "type": "source_discrepancy",
+          "explanation": "English canonical source uses 'aspirin', whereas Danish co-reference uses 'acetylsalicylsyre'. Translated from canonical English as 'คุณแพ้ยาแอสไพรินหรือไม่'."
+        },
+        "decision": "accept",
+        "rationale": "Canonical English meaning retained; the Danish nuance or key name does not change the displayed source concept.",
+        "finalDisplayedText": "คุณแพ้ยาแอสไพรินหรือไม่",
+        "residualNote": null
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 0,
+        "entryId": "history_005",
+        "originalIssue": {
+          "entryId": "history_005",
+          "type": "source_discrepancy",
+          "explanation": "English asks 'Have you been diagnosed with...', whereas Danish asks 'Har du kendt...' ('Do you have known...'). Translated from canonical English phrasing ('คุณเคยได้รับการวินิจฉัยว่าเป็น...หรือไม่'); same pattern applies to history_008, history_009, history_016, and history_017."
+        },
+        "decision": "accept",
+        "rationale": "Canonical English meaning retained; the Danish nuance or key name does not change the displayed source concept.",
+        "finalDisplayedText": "คุณเคยได้รับการวินิจฉัยว่าเป็นโรคไตหรือไม่",
+        "residualNote": null
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 1,
+        "entryId": "trauma_006",
+        "originalIssue": {
+          "entryId": "trauma_006",
+          "type": "source_discrepancy",
+          "explanation": "English canonical source uses 'neck', whereas Danish co-reference uses 'nakken' (back of neck). Translated from canonical English as 'คอของคุณถูกกระแทกหรือไม่'."
+        },
+        "decision": "accept",
+        "rationale": "Canonical English meaning retained; the Danish nuance or key name does not change the displayed source concept.",
+        "finalDisplayedText": "คอของคุณถูกกระแทกหรือไม่",
+        "residualNote": null
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 0,
+        "entryId": "trauma_010",
+        "originalIssue": {
+          "entryId": "trauma_010",
+          "type": "source_discrepancy",
+          "explanation": "English canonical source says 'when the crash occurred', whereas Danish co-reference says 'da ulykken skete' ('when the accident happened'). Translated from canonical English as 'ตอนที่เกิดการชน คุณอยู่ภายในยานพาหนะหรือไม่'."
+        },
+        "decision": "accept",
+        "rationale": "Canonical English meaning retained; the Danish nuance or key name does not change the displayed source concept.",
+        "finalDisplayedText": "ตอนที่เกิดการชน คุณอยู่ภายในยานพาหนะหรือไม่",
+        "residualNote": null
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 1,
+        "entryId": "toxic_005",
+        "originalIssue": {
+          "entryId": "toxic_005",
+          "type": "source_discrepancy",
+          "explanation": "English canonical source uses 'recreational drugs', whereas Danish co-reference uses 'rusmidler' ('intoxicants'). Translated as 'วันนี้คุณใช้สารเสพติดหรือไม่' using standard Thai clinical terminology."
+        },
+        "decision": "accept",
+        "rationale": "Canonical English meaning retained; the Danish nuance or key name does not change the displayed source concept.",
+        "finalDisplayedText": "วันนี้คุณใช้สารเสพติดหรือไม่",
+        "residualNote": null
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 0,
+        "entryId": "transport_016",
+        "originalIssue": {
+          "entryId": "transport_016",
+          "type": "source_discrepancy",
+          "explanation": "English canonical source says 'what happens next', whereas Danish co-reference says 'hvad der sker nu' ('what happens now'). Translated from canonical English as 'สิ่งที่จะเกิดขึ้นต่อไป'."
+        },
+        "decision": "accept",
+        "rationale": "Canonical English meaning retained; the Danish nuance or key name does not change the displayed source concept.",
+        "finalDisplayedText": "คุณต้องการให้เราอธิบายสิ่งที่จะเกิดขึ้นต่อไปหรือไม่",
+        "residualNote": null
+      }
+    ],
+    "residualUncertainty": [
+      "AI-only semantic review; native-speaker comprehension and clinical suitability remain unvalidated.",
+      "Generator status, source draft status and release gating remain unchanged."
+    ],
+    "displayDecisionDate": "2026-11-30",
+    "displayDecision": "Use reviewed wording without inline uncertainty markers; internal limitations retained."
+  },
+  "additionalCopy": {
+    "provider": "OpenAI",
+    "humanReviewed": false,
+    "clinicalValidation": false,
+    "date": "2026-11-28",
+    "keys": [
+      "aboutPurpose",
+      "aboutTranslations",
+      "noResults",
+      "introLanguage",
+      "introExplanation",
+      "introLanguageName"
+    ]
+  }
+}

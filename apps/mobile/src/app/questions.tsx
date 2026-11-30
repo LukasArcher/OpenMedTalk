@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import { Pressable, FlatList } from 'react-native';
 import Ionicons from '@expo/vector-icons/Ionicons';
 import { Redirect, router, useLocalSearchParams } from 'expo-router';
@@ -6,11 +6,12 @@ import { searchItems } from '../../../../packages/clinical/catalog';
 import navigation from '../../../../packages/translations/data/navigation.v1.json';
 import { patientText } from '../../../../packages/translations/patient';
 import { useApp } from '../state/app-state';
-import { Button, Field, Page, Row } from '../components/ui';
+import { Button, Field, Page, Row, Notice } from '../components/ui';
 export default function Questions() {
   const params = useLocalSearchParams<{ category?: string; favorites?: string }>();
   const { session, settings, updateSettings, t, colors, canUndo, undo } = useApp();
   const [query, setQuery] = useState('');
+  useEffect(() => setQuery(''), [params.favorites]);
   if (!session) return <Redirect href="/" />;
   const title =
     (params.category
@@ -22,10 +23,7 @@ export default function Questions() {
       (!params.favorites || settings.questionFavorites.includes(i.id)),
   );
   return (
-    <Page
-      scroll={false}
-      title={title}
-    >
+    <Page scroll={false} title={title}>
       <Field
         accessibilityLabel={t.search}
         placeholder={t.search}
@@ -35,6 +33,7 @@ export default function Questions() {
       {canUndo && <Button label={t.undo} onPress={undo} />}
       <FlatList
         data={items}
+        ListEmptyComponent={<Notice text={t.noResults} />}
         keyExtractor={(item) => item.id}
         keyboardShouldPersistTaps="handled"
         renderItem={({ item }) => {

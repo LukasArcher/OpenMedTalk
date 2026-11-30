@@ -1,0 +1,599 @@
+{
+  "version": "1.0.0-draft",
+  "locale": "ar",
+  "status": "ai_generated",
+  "sourceHash": "b78a5847631a11e09b4651ea5300d7541b89a65fce37a964e22419c6756b3467",
+  "translatedSourceHash": "19438fbaedc1b64005046613c87317e5e1afbabb19777ea02242fcf99b81ca2e",
+  "humanReviewed": false,
+  "clinicalValidation": false,
+  "batches": [
+    {
+      "batchId": "00-shared-01",
+      "candidateSha256": "0fe4ae21ba1f0df3eae656fada8c0438e94dfa8a55aefb05924911beedf44843",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Modern Standard Arabic, polite/formal patient-facing",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "patient:/responseTypes/body/regions/9/label",
+          "type": "terminology_comprehension_note",
+          "explanation": "Translated 'Groin' as 'الأُرْبِيَّة' (standard MSA anatomical term with diacritics to avoid visual confusion with 'الأوروبية' / European). Lay comprehension of 'الأُرْبِيَّة' can vary across Arabic dialects, so clinician/patient review is advised alongside the body-map visual."
+        },
+        {
+          "entryId": "patient:/responseTypes/body/regions/19/label",
+          "type": "terminology_comprehension_note",
+          "explanation": "Translated 'Right lower leg' as 'الساق اليمنى', which denotes the lower leg (knee to ankle) in standard MSA anatomy, distinct from thigh ('الفخذ') and foot ('القدم'); however, in informal speech some Arabic speakers use 'الساق' for the whole leg. Relies on body-map context to keep lower leg distinct from thigh."
+        },
+        {
+          "entryId": "patient:/responseTypes/body/regions/31/label",
+          "type": "terminology_comprehension_note",
+          "explanation": "Translated 'Left lower leg' as 'الساق اليسرى', which denotes the lower leg (knee to ankle) in standard MSA anatomy, distinct from thigh ('الفخذ') and foot ('القدم'); however, in informal speech some Arabic speakers use 'الساق' for the whole leg. Relies on body-map context to keep lower leg distinct from thigh."
+        }
+      ]
+    },
+    {
+      "batchId": "00-shared-02",
+      "candidateSha256": "87a76f66af76d63e618d28598caaf4222440a2e036dfd6bba5fa1780740c46d5",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Modern Standard Arabic, polite/formal patient-facing",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "ui:importWarning",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English refers to 'event IDs' while Danish refers to 'svar-id'er' ('answer IDs', which matches ui:conflict). Translated canonical English faithfully as 'معرّفات الأحداث'."
+        },
+        {
+          "entryId": "navigation:toxic",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy and ambiguity: English 'Substances' is broader than Danish 'Rusmidler' (intoxicants), while the key is 'navigation:toxic'. Translated canonical English faithfully as 'المواد' without expanding clinical content, though bare 'المواد' in Arabic can read broadly as 'materials/substances' without context."
+        },
+        {
+          "entryId": "group:ABCDE.D",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English uses the ABCDE heading 'Disability' whereas Danish uses 'Bevidsthed' ('Consciousness'). Translated canonical English in its standard ABCDE neurological sense as 'D  العجز العصبي' to prevent confusion with general physical disability."
+        }
+      ]
+    },
+    {
+      "batchId": "00-shared-03",
+      "candidateSha256": "422b41c19b9989fd6d7714745df3054e7dfa30a4aa41c95832bc90802fd70e03",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Modern Standard Arabic, polite/formal patient-facing",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": []
+    },
+    {
+      "batchId": "01-clinical",
+      "candidateSha256": "2e4ddba17d4c3e8865e7d44e5939664c0e348b2c72d9e4be5cf90c0e7003585f",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Modern Standard Arabic, polite/formal patient-facing",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "intro_003",
+          "type": "grammatical_gender_note",
+          "explanation": "Arabic marks grammatical gender on occupational nouns ('طبيب' masculine / 'طبيبة' feminine). Both forms are included ('أنا طبيب/طبيبة.') because the clinician's gender is not specified in the source."
+        },
+        {
+          "entryId": "intro_004",
+          "type": "grammatical_gender_note",
+          "explanation": "Arabic marks grammatical gender on occupational nouns ('ممرض' masculine / 'ممرضة' feminine). Both forms are included ('أنا ممرض/ممرضة.') because the clinician's gender is not specified in the source."
+        },
+        {
+          "entryId": "general_001",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English asks 'Do you feel unwell?' while Danish asks 'Føler du dig syg?' ('Do you feel sick?'). Translated canonical English faithfully as 'هل تشعر بتوعك؟'."
+        },
+        {
+          "entryId": "pain_023",
+          "type": "source_discrepancy",
+          "explanation": "Minor source difference: English specifies 'sharp or stabbing' whereas Danish specifies only 'stikkende' ('stabbing'). Translated canonical English faithfully as 'حاد أو طاعن'."
+        }
+      ]
+    },
+    {
+      "batchId": "02-clinical",
+      "candidateSha256": "35de2aeb575c16270f7f2867ea0232e710169464714be89f5ff19d4b0bc4a674",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Modern Standard Arabic, polite/formal patient-facing",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": []
+    },
+    {
+      "batchId": "03-clinical",
+      "candidateSha256": "f8f74e5db91c424ee082b3b0d52115029235e3becadcacb8d6b9e00094b61b3d",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Modern Standard Arabic, polite/formal patient-facing",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "urinary_008",
+          "type": "terminology_comprehension_note",
+          "explanation": "Translated 'groin' as 'الأُرْبِيَّة' for consistency with the body-map label. Lay comprehension of 'الأُرْبِيَّة' varies across Arabic dialects, particularly without a visual map."
+        },
+        {
+          "entryId": "limbs_009",
+          "type": "regional_terminology_note",
+          "explanation": "Translated 'calf' as 'بطة الساق', which is widely understood in modern Arabic across Levant, Egypt, and Gulf; some Maghrebi speakers may be more familiar with 'ربلة الساق'."
+        },
+        {
+          "entryId": "allergy_004",
+          "type": "source_discrepancy",
+          "explanation": "Minor source difference: English uses 'aspirin' whereas Danish uses 'acetylsalicylsyre'. Translated canonical English faithfully as 'الأسبرين'."
+        }
+      ]
+    },
+    {
+      "batchId": "04-clinical",
+      "candidateSha256": "301acafd900da440a9c0579a371c48cffeb8de9022275cc2b63f28960f1ae282",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Modern Standard Arabic, polite/formal patient-facing",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "medication_014",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English asks 'Have you missed any of your usual medication?' (broader than forgetting), while Danish asks 'Har du glemt...' ('Have you forgotten...'). Translated canonical English faithfully as 'هل فاتك تناول أي من أدويتك المعتادة؟'."
+        }
+      ]
+    },
+    {
+      "batchId": "05-clinical",
+      "candidateSha256": "d1de3edd682488fde8b2757937c86c3d195918ac273b1df209606479adcdb410",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Modern Standard Arabic, polite/formal patient-facing",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "trauma_010",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English specifies 'when the crash occurred' while Danish says 'da ulykken skete' ('when the accident occurred'). Translated canonical English faithfully as 'عندما وقع التصادم'."
+        },
+        {
+          "entryId": "psych_005_voices",
+          "type": "lexical_distinction_note",
+          "explanation": "Arabic uses the same noun ('أصوات') for both 'sounds' and 'voices'. Rendered as 'أصواتًا بشرية' ('human voices') to preserve the clinical distinction from psych_005_sounds ('أصواتًا')."
+        }
+      ]
+    },
+    {
+      "batchId": "06-clinical",
+      "candidateSha256": "5db356f18ce9e2e9679a5646af3a94cb3e3a066b6446e6f610e3170462b64293",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Modern Standard Arabic, polite/formal patient-facing",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "treatment_001",
+          "type": "terminology_comprehension_note",
+          "explanation": "Translated 'small plastic cannula' into plain patient-facing MSA as 'أنبوب بلاستيكي صغير' ('small plastic tube') rather than the more technical MSA term 'قنية' or loanword 'كانيولا', to maximize cross-dialect lay comprehension. Clinical review advised if the technical term is preferred."
+        },
+        {
+          "entryId": "transport_016",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English asks 'what happens next?' whereas Danish asks 'hvad der sker nu?' ('what happens now?'). Translated canonical English faithfully as 'ما سيحدث بعد ذلك'."
+        }
+      ]
+    }
+  ],
+  "aiReview": {
+    "reviewer": {
+      "provider": "OpenAI",
+      "humanReviewed": false,
+      "clinicalValidation": false
+    },
+    "scope": "Complete AI semantic entry and issue review; source/candidate provenance preserved. Independent human/clinical validation incomplete.",
+    "corrections": [
+      {
+        "locale": "ar",
+        "entryId": "patient:/responseTypes/body/regions/9/label",
+        "before": "الأُرْبِيَّة",
+        "after": "منطقة التقاء الفخذ بالبطن",
+        "reasons": [
+          "Final AI semantic review; see review-ar.json for rationale."
+        ]
+      },
+      {
+        "locale": "ar",
+        "entryId": "patient:/responseTypes/body/regions/19/label",
+        "before": "الساق اليمنى",
+        "after": "الجزء من الساق اليمنى بين الركبة والكاحل",
+        "reasons": [
+          "Final AI semantic review; see review-ar.json for rationale."
+        ]
+      },
+      {
+        "locale": "ar",
+        "entryId": "patient:/responseTypes/body/regions/31/label",
+        "before": "الساق اليسرى",
+        "after": "الجزء من الساق اليسرى بين الركبة والكاحل",
+        "reasons": [
+          "Final AI semantic review; see review-ar.json for rationale."
+        ]
+      },
+      {
+        "locale": "ar",
+        "entryId": "urinary_008",
+        "before": "هل ينتشر الألم نحو الأُرْبِيَّة؟",
+        "after": "هل ينتشر الألم نحو منطقة التقاء الفخذ بالبطن؟",
+        "reasons": [
+          "Final AI semantic review; see review-ar.json for rationale."
+        ]
+      },
+      {
+        "locale": "ar",
+        "entryId": "limbs_005",
+        "before": "هل يبدو أحد مفاصلك أدفأ من المعتاد؟",
+        "after": "هل تشعر بأن أحد مفاصلك أدفأ من المعتاد؟",
+        "reasons": [
+          "Final AI semantic review; see review-ar.json for rationale."
+        ]
+      },
+      {
+        "locale": "ar",
+        "entryId": "limbs_010_hand",
+        "before": "هل تبدو اليد المصابة أبرد من المعتاد؟",
+        "after": "هل تشعر بأن اليد المصابة أبرد من المعتاد؟",
+        "reasons": [
+          "Final AI semantic review; see review-ar.json for rationale."
+        ]
+      },
+      {
+        "locale": "ar",
+        "entryId": "limbs_010_foot",
+        "before": "هل تبدو القدم المصابة أبرد من المعتاد؟",
+        "after": "هل تشعر بأن القدم المصابة أبرد من المعتاد؟",
+        "reasons": [
+          "Final AI semantic review; see review-ar.json for rationale."
+        ]
+      },
+      {
+        "locale": "ar",
+        "entryId": "skin_007",
+        "before": "هل تبدو المنطقة دافئة؟",
+        "after": "هل تشعر بأن المنطقة دافئة؟",
+        "reasons": [
+          "Final AI semantic review; see review-ar.json for rationale."
+        ]
+      },
+      {
+        "locale": "ar",
+        "entryId": "exam_028",
+        "before": "هل يبدو اللمس متماثلًا على كلا الجانبين؟",
+        "after": "هل تشعر باللمس بالطريقة نفسها على كلا الجانبين؟",
+        "reasons": [
+          "Final AI semantic review; see review-ar.json for rationale."
+        ]
+      }
+    ],
+    "issueDecisions": [
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 0,
+        "entryId": "patient:/responseTypes/body/regions/9/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/body/regions/9/label",
+          "type": "terminology_comprehension_note",
+          "explanation": "Translated 'Groin' as 'الأُرْبِيَّة' (standard MSA anatomical term with diacritics to avoid visual confusion with 'الأوروبية' / European). Lay comprehension of 'الأُرْبِيَّة' can vary across Arabic dialects, so clinician/patient review is advised alongside the body-map visual."
+        },
+        "decision": "correct",
+        "rationale": "Replace specialist groin label with a plain anatomical location.",
+        "finalDisplayedText": "منطقة التقاء الفخذ بالبطن",
+        "residualNote": "Regional comprehension remains unvalidated; requires human linguistic review."
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 1,
+        "entryId": "patient:/responseTypes/body/regions/19/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/body/regions/19/label",
+          "type": "terminology_comprehension_note",
+          "explanation": "Translated 'Right lower leg' as 'الساق اليمنى', which denotes the lower leg (knee to ankle) in standard MSA anatomy, distinct from thigh ('الفخذ') and foot ('القدم'); however, in informal speech some Arabic speakers use 'الساق' for the whole leg. Relies on body-map context to keep lower leg distinct from thigh."
+        },
+        "decision": "correct",
+        "rationale": "Explicit lower-leg boundaries prevent whole-leg interpretation.",
+        "finalDisplayedText": "الجزء من الساق اليمنى بين الركبة والكاحل",
+        "residualNote": "Regional comprehension remains unvalidated; requires human linguistic review."
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 2,
+        "entryId": "patient:/responseTypes/body/regions/31/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/body/regions/31/label",
+          "type": "terminology_comprehension_note",
+          "explanation": "Translated 'Left lower leg' as 'الساق اليسرى', which denotes the lower leg (knee to ankle) in standard MSA anatomy, distinct from thigh ('الفخذ') and foot ('القدم'); however, in informal speech some Arabic speakers use 'الساق' for the whole leg. Relies on body-map context to keep lower leg distinct from thigh."
+        },
+        "decision": "correct",
+        "rationale": "Explicit lower-leg boundaries prevent whole-leg interpretation.",
+        "finalDisplayedText": "الجزء من الساق اليسرى بين الركبة والكاحل",
+        "residualNote": "Regional comprehension remains unvalidated; requires human linguistic review."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 0,
+        "entryId": "ui:importWarning",
+        "originalIssue": {
+          "entryId": "ui:importWarning",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English refers to 'event IDs' while Danish refers to 'svar-id'er' ('answer IDs', which matches ui:conflict). Translated canonical English faithfully as 'معرّفات الأحداث'."
+        },
+        "decision": "accept",
+        "rationale": "Event identifiers follows canonical English; the Danish answer-ID wording does not change the displayed source meaning.",
+        "finalDisplayedText": "تحقق من أن هذه الإجابات تخص المريض نفسه. يؤدي الاستبدال إلى مسح الإجابات الحالية. لا يمكن دمج معرّفات الأحداث المتعارضة.",
+        "residualNote": "No human or clinical validation."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 1,
+        "entryId": "navigation:toxic",
+        "originalIssue": {
+          "entryId": "navigation:toxic",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy and ambiguity: English 'Substances' is broader than Danish 'Rusmidler' (intoxicants), while the key is 'navigation:toxic'. Translated canonical English faithfully as 'المواد' without expanding clinical content, though bare 'المواد' in Arabic can read broadly as 'materials/substances' without context."
+        },
+        "decision": "accept",
+        "rationale": "Retain the broad canonical Substances label without inventing an intoxicant restriction.",
+        "finalDisplayedText": "المواد",
+        "residualNote": "No human or clinical validation."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 2,
+        "entryId": "group:ABCDE.D",
+        "originalIssue": {
+          "entryId": "group:ABCDE.D",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English uses the ABCDE heading 'Disability' whereas Danish uses 'Bevidsthed' ('Consciousness'). Translated canonical English in its standard ABCDE neurological sense as 'D  العجز العصبي' to prevent confusion with general physical disability."
+        },
+        "decision": "accept",
+        "rationale": "Retain the established neurological ABCDE sense of Disability; no patient finding is inferred.",
+        "finalDisplayedText": "D  العجز العصبي",
+        "residualNote": "No human or clinical validation."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 0,
+        "entryId": "intro_003",
+        "originalIssue": {
+          "entryId": "intro_003",
+          "type": "grammatical_gender_note",
+          "explanation": "Arabic marks grammatical gender on occupational nouns ('طبيب' masculine / 'طبيبة' feminine). Both forms are included ('أنا طبيب/طبيبة.') because the clinician's gender is not specified in the source."
+        },
+        "decision": "accept",
+        "rationale": "Retain both grammatical occupational gender forms because clinician gender is unspecified.",
+        "finalDisplayedText": "أنا طبيب/طبيبة.",
+        "residualNote": "No human or clinical validation."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 1,
+        "entryId": "intro_004",
+        "originalIssue": {
+          "entryId": "intro_004",
+          "type": "grammatical_gender_note",
+          "explanation": "Arabic marks grammatical gender on occupational nouns ('ممرض' masculine / 'ممرضة' feminine). Both forms are included ('أنا ممرض/ممرضة.') because the clinician's gender is not specified in the source."
+        },
+        "decision": "accept",
+        "rationale": "Retain both grammatical occupational gender forms because clinician gender is unspecified.",
+        "finalDisplayedText": "أنا ممرض/ممرضة.",
+        "residualNote": "No human or clinical validation."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 2,
+        "entryId": "general_001",
+        "originalIssue": {
+          "entryId": "general_001",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English asks 'Do you feel unwell?' while Danish asks 'Føler du dig syg?' ('Do you feel sick?'). Translated canonical English faithfully as 'هل تشعر بتوعك؟'."
+        },
+        "decision": "accept",
+        "rationale": "Retain unwell as canonical English; wording conveys feeling unwell.",
+        "finalDisplayedText": "هل تشعر بتوعك؟",
+        "residualNote": "No human or clinical validation."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 3,
+        "entryId": "pain_023",
+        "originalIssue": {
+          "entryId": "pain_023",
+          "type": "source_discrepancy",
+          "explanation": "Minor source difference: English specifies 'sharp or stabbing' whereas Danish specifies only 'stikkende' ('stabbing'). Translated canonical English faithfully as 'حاد أو طاعن'."
+        },
+        "decision": "accept",
+        "rationale": "Retain both sharp and stabbing, as specified in canonical English.",
+        "finalDisplayedText": "هل تشعر أن الألم حاد أو طاعن؟",
+        "residualNote": "No human or clinical validation."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 0,
+        "entryId": "urinary_008",
+        "originalIssue": {
+          "entryId": "urinary_008",
+          "type": "terminology_comprehension_note",
+          "explanation": "Translated 'groin' as 'الأُرْبِيَّة' for consistency with the body-map label. Lay comprehension of 'الأُرْبِيَّة' varies across Arabic dialects, particularly without a visual map."
+        },
+        "decision": "correct",
+        "rationale": "Replace technical groin wording with the same plain location used on the body map.",
+        "finalDisplayedText": "هل ينتشر الألم نحو منطقة التقاء الفخذ بالبطن؟",
+        "residualNote": "Regional comprehension remains unvalidated; requires human linguistic review."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 1,
+        "entryId": "limbs_009",
+        "originalIssue": {
+          "entryId": "limbs_009",
+          "type": "regional_terminology_note",
+          "explanation": "Translated 'calf' as 'بطة الساق', which is widely understood in modern Arabic across Levant, Egypt, and Gulf; some Maghrebi speakers may be more familiar with 'ربلة الساق'."
+        },
+        "decision": "accept",
+        "rationale": "Retain calf-specific wording; distinct from thigh and lower-leg label.",
+        "finalDisplayedText": "هل لديك ألم في بطة الساق؟",
+        "residualNote": "Regional comprehension remains unvalidated; requires human linguistic review."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 2,
+        "entryId": "allergy_004",
+        "originalIssue": {
+          "entryId": "allergy_004",
+          "type": "source_discrepancy",
+          "explanation": "Minor source difference: English uses 'aspirin' whereas Danish uses 'acetylsalicylsyre'. Translated canonical English faithfully as 'الأسبرين'."
+        },
+        "decision": "accept",
+        "rationale": "Retain aspirin, the canonical English drug name.",
+        "finalDisplayedText": "هل لديك حساسية تجاه الأسبرين؟",
+        "residualNote": "No human or clinical validation."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 0,
+        "entryId": "medication_014",
+        "originalIssue": {
+          "entryId": "medication_014",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English asks 'Have you missed any of your usual medication?' (broader than forgetting), while Danish asks 'Har du glemt...' ('Have you forgotten...'). Translated canonical English faithfully as 'هل فاتك تناول أي من أدويتك المعتادة؟'."
+        },
+        "decision": "accept",
+        "rationale": "Retain missed medication without restricting it to forgotten doses.",
+        "finalDisplayedText": "هل فاتك تناول أي من أدويتك المعتادة؟",
+        "residualNote": "No human or clinical validation."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 0,
+        "entryId": "trauma_010",
+        "originalIssue": {
+          "entryId": "trauma_010",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English specifies 'when the crash occurred' while Danish says 'da ulykken skete' ('when the accident occurred'). Translated canonical English faithfully as 'عندما وقع التصادم'."
+        },
+        "decision": "accept",
+        "rationale": "Retain crash timing rather than broadening to any accident.",
+        "finalDisplayedText": "هل كنت داخل مركبة عندما وقع التصادم؟",
+        "residualNote": "No human or clinical validation."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 1,
+        "entryId": "psych_005_voices",
+        "originalIssue": {
+          "entryId": "psych_005_voices",
+          "type": "lexical_distinction_note",
+          "explanation": "Arabic uses the same noun ('أصوات') for both 'sounds' and 'voices'. Rendered as 'أصواتًا بشرية' ('human voices') to preserve the clinical distinction from psych_005_sounds ('أصواتًا')."
+        },
+        "decision": "accept",
+        "rationale": "Human voices explicitly distinguishes voices from the separate general sounds question.",
+        "finalDisplayedText": "هل تسمع أصواتًا بشرية لا يسمعها الآخرون؟",
+        "residualNote": "No human or clinical validation."
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 0,
+        "entryId": "treatment_001",
+        "originalIssue": {
+          "entryId": "treatment_001",
+          "type": "terminology_comprehension_note",
+          "explanation": "Translated 'small plastic cannula' into plain patient-facing MSA as 'أنبوب بلاستيكي صغير' ('small plastic tube') rather than the more technical MSA term 'قنية' or loanword 'كانيولا', to maximize cross-dialect lay comprehension. Clinical review advised if the technical term is preferred."
+        },
+        "decision": "accept",
+        "rationale": "Small plastic tube in a vein preserves the patient-facing cannula description.",
+        "finalDisplayedText": "أود وضع أنبوب بلاستيكي صغير في الوريد.",
+        "residualNote": "Regional comprehension remains unvalidated; requires human linguistic review."
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 1,
+        "entryId": "transport_016",
+        "originalIssue": {
+          "entryId": "transport_016",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English asks 'what happens next?' whereas Danish asks 'hvad der sker nu?' ('what happens now?'). Translated canonical English faithfully as 'ما سيحدث بعد ذلك'."
+        },
+        "decision": "accept",
+        "rationale": "Retain what happens next, as specified by canonical English.",
+        "finalDisplayedText": "هل ترغب في أن نشرح لك ما سيحدث بعد ذلك؟",
+        "residualNote": "No human or clinical validation."
+      }
+    ],
+    "residualUncertainty": [
+      "Modern Standard Arabic wording is an AI draft. Cross-dialect comprehension, occupational gender slash forms and regional anatomical vocabulary require human review.",
+      "Canonical English wins differences in source phrasing. Existing source hashes are preserved; this review does not make stale packets importable or bypass release gates."
+    ],
+    "displayDecisionDate": "2026-11-30",
+    "displayDecision": "Use reviewed wording without inline uncertainty markers; internal limitations retained."
+  },
+  "additionalCopy": {
+    "provider": "OpenAI",
+    "humanReviewed": false,
+    "clinicalValidation": false,
+    "date": "2026-11-28",
+    "keys": [
+      "aboutPurpose",
+      "aboutTranslations",
+      "noResults",
+      "introLanguage",
+      "introExplanation",
+      "introLanguageName"
+    ]
+  }
+}

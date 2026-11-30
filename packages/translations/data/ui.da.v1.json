@@ -87,5 +87,10 @@
   "Asia": "Asien",
   "Americas": "Amerika",
   "Oceania": "Oceanien",
-  "bodyRegions": "Kropsområder"
+  "bodyRegions": "Kropsområder",
+  "aboutPurpose": "Kommunikationshjælp med faste formuleringer til sundhedspersonale og patienter. Ikke et redskab til diagnostik eller triage.",
+  "aboutTranslations": "Appen indeholder AI-oversatte spørgsmål, svar og brugerfladetekster. Den uafhængige sproglige gennemgang er ikke afsluttet, og oversættelserne kan indeholde fejl.",
+  "noResults": "Ingen resultater",
+  "worldMap": "Verdenskort",
+  "countries": "Lande"
 }

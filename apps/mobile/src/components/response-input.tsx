@@ -1,20 +1,24 @@
 import { useState } from 'react';
-import { View, Text } from 'react-native';
-import Svg, { Circle, Path } from 'react-native-svg';
-import { Host, Switch, Slider } from '@expo/ui';
+import { View, Text, useWindowDimensions } from 'react-native';
+import { Host, Switch } from '@expo/ui';
+import { Slider } from '@expo/ui/community/slider';
 import type { Answer, BodyPoint, Locale } from '../../../../packages/schema/types';
 import { patientResponseTypes, patientNonanswers } from '../../../../packages/translations/patient';
 import { validateAnswer } from '../../../../packages/schema/answer';
 import { ui } from '../../../../packages/translations/ui';
 import { useApp } from '../state/app-state';
-import { Button, Field, Label, Notice, Stack } from './ui';
+import { Button, Field, Label, Notice, Stack, IconButton } from './ui';
 import { BodyMap } from './body-map';
+import { parseNumberInput } from '../../../../packages/schema/number-input';
+import { localeDirection } from '../../../../packages/translations/locales';
 export function ResponseInput({
   type,
+  allowedUnits,
   locale,
   onAnswer,
 }: {
   type: string;
+  allowedUnits?: readonly string[];
   locale: Locale;
   onAnswer: (answer: Answer) => void;
 }) {
@@ -26,17 +30,18 @@ export function ResponseInput({
     [absolute, setAbsolute] = useState(false),
     [error, setError] = useState(false);
   const { colors, isDark } = useApp();
+  const { fontScale } = useWindowDimensions();
   const t = ui[locale];
   const spec = patientResponseTypes[type]!;
+  const units = spec.units?.filter((option) => !allowedUnits || allowedUnits.includes(option.id));
   const answer = (): Answer => {
     if (type === 'onset_interval') return { kind: 'choice', code: code ?? '' };
     if (type === 'body') return { kind: 'body', points };
     if (type === 'date') return { kind: 'date', value, approximate };
     if (absolute) return { kind: 'datetime', value, approximate };
-    if (!value.trim() || !/^-?\d+(?:[.,]\d+)?$/.test(value)) throw Error('Value required');
     return {
       kind: 'number',
-      value: Number(value.replace(',', '.')),
+      value: parseNumberInput(value),
       ...(unit ? { unit } : {}),
       ...(spec.allowApproximate ? { approximate } : {}),
     };
@@ -44,16 +49,25 @@ export function ResponseInput({
   function confirm() {
     try {
       const a = answer();
-      validateAnswer(type, a);
+      validateAnswer(type, a, allowedUnits);
       onAnswer(a);
+    } catch {
+      setError(true);
+    }
+  }
+  function adjustValue(change: number) {
+    try {
+      const current = value.trim() ? parseNumberInput(value) : 0;
+      setValue(String(Math.min(spec.max ?? Infinity, Math.max(spec.min ?? 0, current + change))));
+      setError(false);
     } catch {
       setError(true);
     }
   }
   if (type === 'bool')
     return (
-      <Stack>
-        <Stack row>
+      <Stack style={{ gap: 32 }}>
+        <Stack row style={{ gap: 16 }}>
           {spec.options!.map((o) => (
             <Button
               big
@@ -93,32 +107,87 @@ export function ResponseInput({
         />
       ) : type === 'nrs' ? (
         <Stack>
-          <Text
-            style={{ textAlign: 'center', fontSize: 56, color: colors.text, fontWeight: '600' }}
+          <View
+            style={{
+              flexDirection: 'row',
+              direction: 'ltr',
+              alignItems: 'center',
+              justifyContent: 'space-between',
+            }}
           >
-            {value || '—'}
-            {value !== '' ? ' / 10' : ''}
-          </Text>
-          <Host colorScheme={isDark ? 'dark' : 'light'} seedColor={colors.brand} matchContents>
-            <Slider value={value === '' ? 0 : Number(value)} min={0} max={10} step={1}
-              onValueChange={(next) => { setValue(String(next)); setError(false); }} />
-          </Host>
-          <Button label="0" selected={value === '0'} onPress={() => setValue('0')} />
-          <View accessible={false} accessibilityElementsHidden importantForAccessibility="no-hide-descendants" style={{ flexDirection: 'row', justifyContent: 'space-between' }}>
-            {[0, 2, 4, 6, 8, 10].map((level) => <Svg key={level} width={40} height={40} viewBox="0 0 40 40">
-              <Circle cx={20} cy={20} r={18} fill="none" stroke={colors.secondary} strokeWidth={1.5} />
-              <Circle cx={14} cy={15} r={1.5} fill={colors.secondary} />
-              <Circle cx={26} cy={15} r={1.5} fill={colors.secondary} />
-              <Path d={`M 11 27 Q 20 ${34 - level * 1.8} 29 27`} fill="none" stroke={colors.secondary} strokeWidth={1.5} />
-            </Svg>)}
+            {fontScale <= 1.1 && (
+              <IconButton
+                label={t.decrease}
+                icon="remove-outline"
+                onPress={() => adjustValue(-1)}
+              />
+            )}
+            <Text
+              numberOfLines={1}
+              adjustsFontSizeToFit
+              minimumFontScale={0.6}
+              style={{
+                flex: 1,
+                textAlign: 'center',
+                writingDirection: 'ltr',
+                fontSize: 48,
+                color: colors.text,
+                fontWeight: '600',
+              }}
+            >
+              {value || '—'}
+              {value !== '' ? ' / 10' : ''}
+            </Text>
+            {fontScale <= 1.1 && (
+              <IconButton label={t.increase} icon="add-outline" onPress={() => adjustValue(1)} />
+            )}
           </View>
-          <Stack row>
-            {spec.anchors!.map((a) => (
-              <View key={a.value} style={{ flex: 1 }}>
-                <Label>{a.label[locale]}</Label>
-              </View>
-            ))}
-          </Stack>
+          {fontScale > 1.1 && (
+            <View
+              style={{ flexDirection: 'row', direction: 'ltr', justifyContent: 'center', gap: 24 }}
+            >
+              <IconButton
+                label={t.decrease}
+                icon="remove-outline"
+                onPress={() => adjustValue(-1)}
+              />
+              <IconButton label={t.increase} icon="add-outline" onPress={() => adjustValue(1)} />
+            </View>
+          )}
+          <View style={{ direction: 'ltr' }}>
+            <Slider
+              value={value === '' ? 0 : Number(value)}
+              minimumValue={0}
+              maximumValue={10}
+              step={1}
+              accessibilityLabel={t.value}
+              minimumTrackTintColor={colors.brand}
+              maximumTrackTintColor={colors.border}
+              thumbTintColor={colors.brand}
+              style={{ width: '100%', height: 48 }}
+              onValueChange={(next) => {
+                setValue(String(Math.round(next)));
+                setError(false);
+              }}
+            />
+            <View style={{ flexDirection: 'row', gap: 24, justifyContent: 'space-between' }}>
+              {spec.anchors!.map((anchor, index) => (
+                <Text
+                  key={anchor.value}
+                  style={{
+                    flex: 1,
+                    color: colors.secondary,
+                    fontSize: 16,
+                    lineHeight: 24,
+                    writingDirection: localeDirection(locale),
+                    textAlign: index === 0 ? 'left' : 'right',
+                  }}
+                >
+                  {anchor.label[locale]}
+                </Text>
+              ))}
+            </View>
+          </View>
         </Stack>
       ) : (
         <Stack>
@@ -153,6 +222,7 @@ export function ResponseInput({
               }}
               autoCapitalize="none"
               maxLength={absolute ? 16 : 10}
+              style={{ writingDirection: 'ltr', textAlign: 'left' }}
             />
           ) : (
             <Stack>
@@ -166,25 +236,26 @@ export function ResponseInput({
                 }}
                 keyboardType="decimal-pad"
                 maxLength={16}
-                style={{ fontSize: 40, textAlign: 'center', minHeight: 88 }}
+                style={{
+                  fontSize: 40,
+                  textAlign: 'center',
+                  writingDirection: 'ltr',
+                  minHeight: 88,
+                }}
               />
               {['count', 'weeks'].includes(type) && (
                 <Stack row>
                   <Button
                     label={t.decrease}
                     icon="remove-outline"
-                    onPress={() => setValue(String(Math.max(0, (Number(value) || 0) - 1)))}
+                    onPress={() => adjustValue(-1)}
                   />
-                  <Button
-                    label={t.increase}
-                    icon="add-outline"
-                    onPress={() => setValue(String((Number(value) || 0) + 1))}
-                  />
+                  <Button label={t.increase} icon="add-outline" onPress={() => adjustValue(1)} />
                 </Stack>
               )}
-              {spec.units && (
+              {units && (
                 <Stack>
-                  {spec.units.map((u) => (
+                  {units.map((u) => (
                     <Button
                       key={u.id}
                       label={u.label[locale]}
@@ -216,12 +287,12 @@ function Nonanswers({ locale, onAnswer }: { locale: Locale; onAnswer: (answer: A
   return (
     <Stack row>
       {patientNonanswers.map((o) => (
-        <View key={o.id} style={{ flex: 1 }}>
-          <Button
-            label={o.label[locale]}
-            onPress={() => onAnswer({ kind: 'choice', code: o.id })}
-          />
-        </View>
+        <Button
+          key={o.id}
+          fill
+          label={o.label[locale]}
+          onPress={() => onAnswer({ kind: 'choice', code: o.id })}
+        />
       ))}
     </Stack>
   );

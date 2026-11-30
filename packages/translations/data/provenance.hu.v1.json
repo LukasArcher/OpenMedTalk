@@ -1,0 +1,804 @@
+{
+  "version": "1.0.0-draft",
+  "locale": "hu",
+  "status": "ai_generated",
+  "sourceHash": "b78a5847631a11e09b4651ea5300d7541b89a65fce37a964e22419c6756b3467",
+  "translatedSourceHash": "19438fbaedc1b64005046613c87317e5e1afbabb19777ea02242fcf99b81ca2e",
+  "humanReviewed": false,
+  "clinicalValidation": false,
+  "batches": [
+    {
+      "batchId": "00-shared-01",
+      "candidateSha256": "a370d5df404a5a57cd8b7ef351d721816c247c7dff6a67dabbe7c34538758d6f",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Hungarian (Magyar), Latin script (Latn), clear and respectful polite patient-facing register (Ön/Maga formal address where applicable; concise functional UI labels and singular grammatical unit forms).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "patient:/responseTypes/body/regions/2/label",
+          "type": "source_discrepancy",
+          "explanation": "English source uses \"Neck\" whereas Danish specifies \"Hals/nakke\" (front of neck / nape). Translated canonical English \"Neck\" as \"Nyak\", which covers the whole neck in Hungarian."
+        },
+        {
+          "entryId": "patient:/responseTypes/body/regions/22/label",
+          "type": "terminology_nuance",
+          "explanation": "\"Flank\" lacks a single widely recognized lay patient-facing Hungarian noun (the exact anatomical term \"horpasz\" is uncommon in everyday speech). Translated as \"Jobb oldali deréktáj\" to remain comprehensible to patients and distinct from \"Alsó hát\" (\"Lower back\")."
+        },
+        {
+          "entryId": "patient:/responseTypes/body/regions/34/label",
+          "type": "terminology_nuance",
+          "explanation": "\"Flank\" lacks a single widely recognized lay patient-facing Hungarian noun (the exact anatomical term \"horpasz\" is uncommon in everyday speech). Translated as \"Bal oldali deréktáj\" to remain comprehensible to patients and distinct from \"Alsó hát\" (\"Lower back\")."
+        }
+      ]
+    },
+    {
+      "batchId": "00-shared-02",
+      "candidateSha256": "fc843bd43dc3eb955d90698aededaffdda8ae965b83ea41e01126e999d43adca",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Hungarian (Magyar), Latin script (Latn), clear and respectful polite patient-facing register (Ön/Maga formal address where applicable; concise functional UI labels and singular grammatical unit forms).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "ui:merge",
+          "type": "source_discrepancy",
+          "explanation": "English source uses \"Merge answers\" whereas Danish uses \"Tilføj svar\" (\"Add answers\"). Translated canonical English \"Merge answers\" as \"Válaszok egyesítése\"."
+        },
+        {
+          "entryId": "ui:importWarning",
+          "type": "source_discrepancy",
+          "explanation": "English source refers to \"event IDs\" whereas Danish refers to \"svar-id'er\" (\"answer IDs\"). Translated canonical English \"event IDs\" as \"eseményazonosítók\"."
+        },
+        {
+          "entryId": "ui:transferError",
+          "type": "source_discrepancy",
+          "explanation": "English source says \"a different transfer\" whereas Danish says \"et andet forløb\" (\"a different session\"). Translated canonical English as \"egy másik átvitel\"."
+        },
+        {
+          "entryId": "navigation:toxic",
+          "type": "source_discrepancy",
+          "explanation": "English source uses broad \"Substances\" whereas Danish specifies \"Rusmidler\" (\"intoxicants\"). Translated canonical English as \"Szerek\", which may be slightly less specific as a standalone navigation label in Hungarian without context."
+        },
+        {
+          "entryId": "group:ABCDE.D",
+          "type": "source_discrepancy",
+          "explanation": "English uses standard ABCDE term \"Disability\" whereas Danish uses \"Bevidsthed\" (\"Consciousness\"). Translated as \"D  Tudatállapot\" (\"Consciousness\") to align with Hungarian clinical usage and Danish co-reference while keeping the \"D  \" prefix."
+        }
+      ]
+    },
+    {
+      "batchId": "00-shared-03",
+      "candidateSha256": "72a9039205ded3b2de1ba7dcba110ae08689d89220819b1914f029823ada7bd8",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Hungarian (Magyar), Latin script (Latn), clear and respectful polite patient-facing register (Ön/Maga formal address where applicable; concise functional UI labels and singular grammatical unit forms).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "group:OPQRST.S",
+          "type": "source_discrepancy",
+          "explanation": "English uses \"Severity\" whereas Danish uses \"Intensitet\" (\"Intensity\"). Translated canonical English \"Severity\" as \"S  Súlyosság\" while keeping the \"S  \" prefix."
+        }
+      ]
+    },
+    {
+      "batchId": "01-clinical",
+      "candidateSha256": "14890f3cb8843f2f4185349ddd429ac0e2d3e27a419fbc47a7413aae5561062d",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Hungarian (Magyar), Latin script (Latn), clear and respectful polite patient-facing register (Ön/Maga formal address where applicable; concise functional UI labels and singular grammatical unit forms).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "general_001",
+          "type": "source_discrepancy",
+          "explanation": "English source uses \"feel unwell\" whereas Danish uses \"Føler du dig syg?\" (\"feel sick/ill\"). Translated canonical English \"unwell\" as \"Rosszul érzi magát?\"."
+        },
+        {
+          "entryId": "pain_023",
+          "type": "source_discrepancy",
+          "explanation": "English source asks \"sharp or stabbing\" whereas Danish only asks \"stikkende\" (\"stabbing\"). Translated canonical English \"sharp or stabbing\" as \"Éles vagy szúró jellegűnek érzi a fájdalmat?\"."
+        }
+      ]
+    },
+    {
+      "batchId": "02-clinical",
+      "candidateSha256": "6b583a6dfd3167a159b5b06591b5b6ad5e44f40e4e072c3dbf117283b9f38a56",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Hungarian (Magyar), Latin script (Latn), clear and respectful polite patient-facing register (Ön/Maga formal address where applicable; concise functional UI labels and singular grammatical unit forms).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "heart_010",
+          "type": "source_discrepancy",
+          "explanation": "English asks \"Have you been diagnosed with...\" whereas Danish asks \"Har du kendt...\" (\"Do you have known...\"). Translated canonical English."
+        },
+        {
+          "entryId": "heart_011",
+          "type": "source_discrepancy",
+          "explanation": "English asks \"Have you been diagnosed with...\" whereas Danish asks \"Har du en kendt...\" (\"Do you have a known...\"). Translated canonical English."
+        },
+        {
+          "entryId": "heart_012",
+          "type": "source_discrepancy",
+          "explanation": "English asks \"Have you been diagnosed with...\" whereas Danish asks \"Har du kendt...\" (\"Do you have known...\"). Translated canonical English."
+        },
+        {
+          "entryId": "lungs_013",
+          "type": "source_discrepancy",
+          "explanation": "English asks \"Have you been diagnosed with...\" whereas Danish asks \"Har du kendt...\" (\"Do you have known...\"). Translated canonical English."
+        },
+        {
+          "entryId": "lungs_014",
+          "type": "source_discrepancy",
+          "explanation": "English asks \"Have you been diagnosed with chronic obstructive pulmonary disease (COPD)?\" whereas Danish asks \"Har du kendt KOL?\". Translated canonical English including \"(COPD)\"."
+        },
+        {
+          "entryId": "neuro_024",
+          "type": "source_discrepancy",
+          "explanation": "English asks \"Have you been diagnosed with...\" whereas Danish asks \"Har du kendt...\" (\"Do you have known...\"). Translated canonical English."
+        }
+      ]
+    },
+    {
+      "batchId": "03-clinical",
+      "candidateSha256": "d3a07a120448bc8700ced18769b4cca21252dafe006da5a90f80a1cd6d0de014",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Hungarian (Magyar), Latin script (Latn), clear and respectful polite patient-facing register (Ön/Maga formal address where applicable; concise functional UI labels and singular grammatical unit forms).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "pregnancy_005",
+          "type": "source_discrepancy",
+          "explanation": "English asks \"When is your expected due date?\" whereas Danish asks \"Hvornår forventer du at føde?\" (\"When do you expect to give birth?\"). Translated canonical English as \"Mikorra várható a szülés időpontja?\"."
+        },
+        {
+          "entryId": "allergy_004",
+          "type": "source_discrepancy",
+          "explanation": "English uses \"aspirin\" (common/brand name) whereas Danish uses the generic chemical name \"acetylsalicylsyre\". Translated canonical English \"aspirin\" as \"aszpirinre\"."
+        }
+      ]
+    },
+    {
+      "batchId": "04-clinical",
+      "candidateSha256": "790de4ed1148a94b2fa85ca31351f0c3a6ad1599935e886f4af1daebaf75ed75",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Hungarian (Magyar), Latin script (Latn), clear and respectful polite patient-facing register (Ön/Maga formal address where applicable; concise functional UI labels and singular grammatical unit forms).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "medication_014",
+          "type": "source_discrepancy",
+          "explanation": "English uses neutral \"missed\" whereas Danish uses \"glemt\" (\"forgotten\"). Translated canonical English neutrally as \"Kimaradt valamelyik szokásos gyógyszere?\"."
+        },
+        {
+          "entryId": "history_005",
+          "type": "source_discrepancy",
+          "explanation": "English asks \"Have you been diagnosed with...\" whereas Danish asks \"Har du kendt...\" (\"Do you have known...\"). Translated canonical English."
+        },
+        {
+          "entryId": "history_008",
+          "type": "source_discrepancy",
+          "explanation": "English asks \"Have you been diagnosed with...\" whereas Danish asks \"Har du kendt...\" (\"Do you have known...\"). Translated canonical English."
+        },
+        {
+          "entryId": "history_009",
+          "type": "source_discrepancy",
+          "explanation": "English asks \"Have you been diagnosed with...\" whereas Danish asks \"Har du en kendt...\" (\"Do you have a known...\"). Translated canonical English."
+        },
+        {
+          "entryId": "history_016",
+          "type": "source_discrepancy",
+          "explanation": "English asks \"Have you been diagnosed with...\" whereas Danish asks \"Har du en kendt...\" (\"Do you have a known...\"). Translated canonical English."
+        },
+        {
+          "entryId": "history_017",
+          "type": "source_discrepancy",
+          "explanation": "English asks \"Have you been diagnosed with...\" whereas Danish asks \"Har du en kendt...\" (\"Do you have a known...\"). Translated canonical English."
+        }
+      ]
+    },
+    {
+      "batchId": "05-clinical",
+      "candidateSha256": "9bb5f431b29df36201255187a75f8bf471e5c160d3a3e86ff2519ba601eacd23",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Hungarian (Magyar), Latin script (Latn), clear and respectful polite patient-facing register (Ön/Maga formal address where applicable; concise functional UI labels and singular grammatical unit forms).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "trauma_010",
+          "type": "source_discrepancy",
+          "explanation": "English uses \"crash\" whereas Danish uses \"ulykken\" (\"accident\"). Translated canonical English \"crash\" as \"ütközés\"."
+        },
+        {
+          "entryId": "toxic_007",
+          "type": "source_discrepancy",
+          "explanation": "English specifies \"swallowed\" whereas Danish uses broader \"indtaget\" (\"ingested/taken\"). Translated canonical English \"swallowed\" as \"Nyelt le\"."
+        },
+        {
+          "entryId": "psych_003",
+          "type": "linguistic_nuance",
+          "explanation": "Hungarian lacks a single common non-negative patient-facing adjective equivalent to \"unsafe\"; rendered as \"Úgy érzi, nincs biztonságban most?\", where negative clause polarity in a Yes/No question may warrant clinical review."
+        },
+        {
+          "entryId": "psych_005_voices",
+          "type": "terminology_nuance",
+          "explanation": "In Hungarian, \"hang\" translates both \"sound\" and \"voice\". Used \"emberi hangokat\" (\"human voices\") here to preserve the clinical distinction from \"psych_005_sounds\" (\"hangokat\")."
+        }
+      ]
+    },
+    {
+      "batchId": "06-clinical",
+      "candidateSha256": "9b3b297b5a7d1925c444fd01265e5fa2e6ee7eedf1a5541c9ac7f861645294f1",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Hungarian (Magyar), Latin script (Latn), clear and respectful polite patient-facing register (Ön/Maga formal address where applicable; concise functional UI labels and singular grammatical unit forms).",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "treatment_019",
+          "type": "source_discrepancy",
+          "explanation": "English asks \"Have you developed new symptoms after the treatment?\" whereas Danish asks \"Har du nye symptomer efter behandlingen?\" (\"Do you have new symptoms after the treatment?\"). Translated canonical English."
+        },
+        {
+          "entryId": "transport_016",
+          "type": "source_discrepancy",
+          "explanation": "English asks \"what happens next\" whereas Danish asks \"hvad der sker nu\" (\"what is happening now\"). Translated canonical English \"what happens next\" as \"mi történik ezután\"."
+        }
+      ]
+    }
+  ],
+  "aiReview": {
+    "reviewer": {
+      "provider": "OpenAI",
+      "humanReviewed": false,
+      "clinicalValidation": false
+    },
+    "scope": "Complete AI semantic entry and issue review; source/candidate provenance preserved. Independent human/clinical validation incomplete.",
+    "corrections": [
+      {
+        "locale": "hu",
+        "entryId": "group:ABCDE.D",
+        "before": "D  Tudatállapot",
+        "after": "D  Neurológiai állapot",
+        "reasons": [
+          "Final AI semantic review; see review-hu.json for rationale."
+        ]
+      },
+      {
+        "locale": "hu",
+        "entryId": "neuro_020",
+        "before": "Volt ma görcsrohama?",
+        "after": "Volt ma epilepsziás rohama?",
+        "reasons": [
+          "Final AI semantic review; see review-hu.json for rationale."
+        ]
+      },
+      {
+        "locale": "hu",
+        "entryId": "pediatric_014",
+        "before": "Volt görcsrohama a gyermeknek?",
+        "after": "Volt epilepsziás rohama a gyermeknek?",
+        "reasons": [
+          "Final AI semantic review; see review-hu.json for rationale."
+        ]
+      },
+      {
+        "locale": "hu",
+        "entryId": "transport_001",
+        "before": "Szeretnénk segíteni Önnek a hordágyra feküdni.",
+        "after": "Szeretnénk segíteni Önnek a hordágyra kerülni.",
+        "reasons": [
+          "Final AI semantic review; see review-hu.json for rationale."
+        ]
+      }
+    ],
+    "issueDecisions": [
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 0,
+        "entryId": "patient:/responseTypes/body/regions/2/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/body/regions/2/label",
+          "type": "source_discrepancy",
+          "explanation": "English source uses \"Neck\" whereas Danish specifies \"Hals/nakke\" (front of neck / nape). Translated canonical English \"Neck\" as \"Nyak\", which covers the whole neck in Hungarian."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Nyak",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 1,
+        "entryId": "patient:/responseTypes/body/regions/22/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/body/regions/22/label",
+          "type": "terminology_nuance",
+          "explanation": "\"Flank\" lacks a single widely recognized lay patient-facing Hungarian noun (the exact anatomical term \"horpasz\" is uncommon in everyday speech). Translated as \"Jobb oldali deréktáj\" to remain comprehensible to patients and distinct from \"Alsó hát\" (\"Lower back\")."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Jobb oldali deréktáj",
+        "residualNote": "Independent native-language and clinical validation remain incomplete. The lay flank term is retained; regional anatomical comprehension needs native review."
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 2,
+        "entryId": "patient:/responseTypes/body/regions/34/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/body/regions/34/label",
+          "type": "terminology_nuance",
+          "explanation": "\"Flank\" lacks a single widely recognized lay patient-facing Hungarian noun (the exact anatomical term \"horpasz\" is uncommon in everyday speech). Translated as \"Bal oldali deréktáj\" to remain comprehensible to patients and distinct from \"Alsó hát\" (\"Lower back\")."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Bal oldali deréktáj",
+        "residualNote": "Independent native-language and clinical validation remain incomplete. The lay flank term is retained; regional anatomical comprehension needs native review."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 0,
+        "entryId": "ui:merge",
+        "originalIssue": {
+          "entryId": "ui:merge",
+          "type": "source_discrepancy",
+          "explanation": "English source uses \"Merge answers\" whereas Danish uses \"Tilføj svar\" (\"Add answers\"). Translated canonical English \"Merge answers\" as \"Válaszok egyesítése\"."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Válaszok egyesítése",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 1,
+        "entryId": "ui:importWarning",
+        "originalIssue": {
+          "entryId": "ui:importWarning",
+          "type": "source_discrepancy",
+          "explanation": "English source refers to \"event IDs\" whereas Danish refers to \"svar-id'er\" (\"answer IDs\"). Translated canonical English \"event IDs\" as \"eseményazonosítók\"."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Ellenőrizze, hogy ezek a válaszok ugyanarra a betegre vonatkoznak-e. A csere törli a jelenlegi válaszokat. Az ütköző eseményazonosítók nem egyesíthetők.",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 2,
+        "entryId": "ui:transferError",
+        "originalIssue": {
+          "entryId": "ui:transferError",
+          "type": "source_discrepancy",
+          "explanation": "English source says \"a different transfer\" whereas Danish says \"et andet forløb\" (\"a different session\"). Translated canonical English as \"egy másik átvitel\"."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Az átvitel elutasítva. Ellenőrizze a verziót, a részeket és az értékeket; állítsa vissza egy másik átvitel beolvasásához.",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 3,
+        "entryId": "navigation:toxic",
+        "originalIssue": {
+          "entryId": "navigation:toxic",
+          "type": "source_discrepancy",
+          "explanation": "English source uses broad \"Substances\" whereas Danish specifies \"Rusmidler\" (\"intoxicants\"). Translated canonical English as \"Szerek\", which may be slightly less specific as a standalone navigation label in Hungarian without context."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Szerek",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 4,
+        "entryId": "group:ABCDE.D",
+        "originalIssue": {
+          "entryId": "group:ABCDE.D",
+          "type": "source_discrepancy",
+          "explanation": "English uses standard ABCDE term \"Disability\" whereas Danish uses \"Bevidsthed\" (\"Consciousness\"). Translated as \"D  Tudatállapot\" (\"Consciousness\") to align with Hungarian clinical usage and Danish co-reference while keeping the \"D  \" prefix."
+        },
+        "decision": "revise",
+        "rationale": "Preserve the ABCDE neurological status concept rather than consciousness alone.",
+        "finalDisplayedText": "D  Neurológiai állapot",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 0,
+        "entryId": "group:OPQRST.S",
+        "originalIssue": {
+          "entryId": "group:OPQRST.S",
+          "type": "source_discrepancy",
+          "explanation": "English uses \"Severity\" whereas Danish uses \"Intensitet\" (\"Intensity\"). Translated canonical English \"Severity\" as \"S  Súlyosság\" while keeping the \"S  \" prefix."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "S  Súlyosság",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 0,
+        "entryId": "general_001",
+        "originalIssue": {
+          "entryId": "general_001",
+          "type": "source_discrepancy",
+          "explanation": "English source uses \"feel unwell\" whereas Danish uses \"Føler du dig syg?\" (\"feel sick/ill\"). Translated canonical English \"unwell\" as \"Rosszul érzi magát?\"."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Rosszul érzi magát?",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 1,
+        "entryId": "pain_023",
+        "originalIssue": {
+          "entryId": "pain_023",
+          "type": "source_discrepancy",
+          "explanation": "English source asks \"sharp or stabbing\" whereas Danish only asks \"stikkende\" (\"stabbing\"). Translated canonical English \"sharp or stabbing\" as \"Éles vagy szúró jellegűnek érzi a fájdalmat?\"."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Éles vagy szúró jellegűnek érzi a fájdalmat?",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 0,
+        "entryId": "heart_010",
+        "originalIssue": {
+          "entryId": "heart_010",
+          "type": "source_discrepancy",
+          "explanation": "English asks \"Have you been diagnosed with...\" whereas Danish asks \"Har du kendt...\" (\"Do you have known...\"). Translated canonical English."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Állapítottak meg Önnél szívelégtelenséget?",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 1,
+        "entryId": "heart_011",
+        "originalIssue": {
+          "entryId": "heart_011",
+          "type": "source_discrepancy",
+          "explanation": "English asks \"Have you been diagnosed with...\" whereas Danish asks \"Har du en kendt...\" (\"Do you have a known...\"). Translated canonical English."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Állapítottak meg Önnél szívritmuszavart?",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 2,
+        "entryId": "heart_012",
+        "originalIssue": {
+          "entryId": "heart_012",
+          "type": "source_discrepancy",
+          "explanation": "English asks \"Have you been diagnosed with...\" whereas Danish asks \"Har du kendt...\" (\"Do you have known...\"). Translated canonical English."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Állapítottak meg Önnél magas vérnyomást?",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 3,
+        "entryId": "lungs_013",
+        "originalIssue": {
+          "entryId": "lungs_013",
+          "type": "source_discrepancy",
+          "explanation": "English asks \"Have you been diagnosed with...\" whereas Danish asks \"Har du kendt...\" (\"Do you have known...\"). Translated canonical English."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Állapítottak meg Önnél asztmát?",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 4,
+        "entryId": "lungs_014",
+        "originalIssue": {
+          "entryId": "lungs_014",
+          "type": "source_discrepancy",
+          "explanation": "English asks \"Have you been diagnosed with chronic obstructive pulmonary disease (COPD)?\" whereas Danish asks \"Har du kendt KOL?\". Translated canonical English including \"(COPD)\"."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Állapítottak meg Önnél krónikus obstruktív tüdőbetegséget (COPD)?",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 5,
+        "entryId": "neuro_024",
+        "originalIssue": {
+          "entryId": "neuro_024",
+          "type": "source_discrepancy",
+          "explanation": "English asks \"Have you been diagnosed with...\" whereas Danish asks \"Har du kendt...\" (\"Do you have known...\"). Translated canonical English."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Állapítottak meg Önnél epilepsziát?",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 0,
+        "entryId": "pregnancy_005",
+        "originalIssue": {
+          "entryId": "pregnancy_005",
+          "type": "source_discrepancy",
+          "explanation": "English asks \"When is your expected due date?\" whereas Danish asks \"Hvornår forventer du at føde?\" (\"When do you expect to give birth?\"). Translated canonical English as \"Mikorra várható a szülés időpontja?\"."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Mikorra várható a szülés időpontja?",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 1,
+        "entryId": "allergy_004",
+        "originalIssue": {
+          "entryId": "allergy_004",
+          "type": "source_discrepancy",
+          "explanation": "English uses \"aspirin\" (common/brand name) whereas Danish uses the generic chemical name \"acetylsalicylsyre\". Translated canonical English \"aspirin\" as \"aszpirinre\"."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Allergiás az aszpirinre?",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 0,
+        "entryId": "medication_014",
+        "originalIssue": {
+          "entryId": "medication_014",
+          "type": "source_discrepancy",
+          "explanation": "English uses neutral \"missed\" whereas Danish uses \"glemt\" (\"forgotten\"). Translated canonical English neutrally as \"Kimaradt valamelyik szokásos gyógyszere?\"."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Kimaradt valamelyik szokásos gyógyszere?",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 1,
+        "entryId": "history_005",
+        "originalIssue": {
+          "entryId": "history_005",
+          "type": "source_discrepancy",
+          "explanation": "English asks \"Have you been diagnosed with...\" whereas Danish asks \"Har du kendt...\" (\"Do you have known...\"). Translated canonical English."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Állapítottak meg Önnél vesebetegséget?",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 2,
+        "entryId": "history_008",
+        "originalIssue": {
+          "entryId": "history_008",
+          "type": "source_discrepancy",
+          "explanation": "English asks \"Have you been diagnosed with...\" whereas Danish asks \"Har du kendt...\" (\"Do you have known...\"). Translated canonical English."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Állapítottak meg Önnél májbetegséget?",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 3,
+        "entryId": "history_009",
+        "originalIssue": {
+          "entryId": "history_009",
+          "type": "source_discrepancy",
+          "explanation": "English asks \"Have you been diagnosed with...\" whereas Danish asks \"Har du en kendt...\" (\"Do you have a known...\"). Translated canonical English."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Állapítottak meg Önnél vérzési rendellenességet?",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 4,
+        "entryId": "history_016",
+        "originalIssue": {
+          "entryId": "history_016",
+          "type": "source_discrepancy",
+          "explanation": "English asks \"Have you been diagnosed with...\" whereas Danish asks \"Har du en kendt...\" (\"Do you have a known...\"). Translated canonical English."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Állapítottak meg Önnél mentális betegséget?",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 5,
+        "entryId": "history_017",
+        "originalIssue": {
+          "entryId": "history_017",
+          "type": "source_discrepancy",
+          "explanation": "English asks \"Have you been diagnosed with...\" whereas Danish asks \"Har du en kendt...\" (\"Do you have a known...\"). Translated canonical English."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Állapítottak meg Önnél neurológiai betegséget?",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 0,
+        "entryId": "trauma_010",
+        "originalIssue": {
+          "entryId": "trauma_010",
+          "type": "source_discrepancy",
+          "explanation": "English uses \"crash\" whereas Danish uses \"ulykken\" (\"accident\"). Translated canonical English \"crash\" as \"ütközés\"."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Járműben ült, amikor az ütközés történt?",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 1,
+        "entryId": "toxic_007",
+        "originalIssue": {
+          "entryId": "toxic_007",
+          "type": "source_discrepancy",
+          "explanation": "English specifies \"swallowed\" whereas Danish uses broader \"indtaget\" (\"ingested/taken\"). Translated canonical English \"swallowed\" as \"Nyelt le\"."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Nyelt le olyan anyagot, amely mérgező lehet?",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 2,
+        "entryId": "psych_003",
+        "originalIssue": {
+          "entryId": "psych_003",
+          "type": "linguistic_nuance",
+          "explanation": "Hungarian lacks a single common non-negative patient-facing adjective equivalent to \"unsafe\"; rendered as \"Úgy érzi, nincs biztonságban most?\", where negative clause polarity in a Yes/No question may warrant clinical review."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Úgy érzi, nincs biztonságban most?",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 3,
+        "entryId": "psych_005_voices",
+        "originalIssue": {
+          "entryId": "psych_005_voices",
+          "type": "terminology_nuance",
+          "explanation": "In Hungarian, \"hang\" translates both \"sound\" and \"voice\". Used \"emberi hangokat\" (\"human voices\") here to preserve the clinical distinction from \"psych_005_sounds\" (\"hangokat\")."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Hall olyan emberi hangokat, amelyeket mások nem hallanak?",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 0,
+        "entryId": "treatment_019",
+        "originalIssue": {
+          "entryId": "treatment_019",
+          "type": "source_discrepancy",
+          "explanation": "English asks \"Have you developed new symptoms after the treatment?\" whereas Danish asks \"Har du nye symptomer efter behandlingen?\" (\"Do you have new symptoms after the treatment?\"). Translated canonical English."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Jelentkeztek Önnél új tünetek a kezelés után?",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 1,
+        "entryId": "transport_016",
+        "originalIssue": {
+          "entryId": "transport_016",
+          "type": "source_discrepancy",
+          "explanation": "English asks \"what happens next\" whereas Danish asks \"hvad der sker nu\" (\"what is happening now\"). Translated canonical English \"what happens next\" as \"mi történik ezután\"."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it preserves canonical English meaning in context; the reported source nuance or grammatical choice does not require a different display.",
+        "finalDisplayedText": "Szeretné, hogy elmagyarázzuk, mi történik ezután?",
+        "residualNote": "Independent native-language and clinical validation remain incomplete."
+      }
+    ],
+    "residualUncertainty": [
+      "AI-only wording review; independent native-language and clinical validation remain incomplete.",
+      "Seizure wording describes the seizure event, including nonconvulsive events; it does not establish a diagnosis of epilepsy.",
+      "Source clinical-release status and generator provenance remain unchanged."
+    ],
+    "displayDecisionDate": "2026-11-30",
+    "displayDecision": "Use reviewed wording without inline uncertainty markers; internal limitations retained."
+  },
+  "additionalCopy": {
+    "provider": "OpenAI",
+    "humanReviewed": false,
+    "clinicalValidation": false,
+    "date": "2026-11-28",
+    "keys": [
+      "aboutPurpose",
+      "aboutTranslations",
+      "noResults",
+      "introLanguage",
+      "introExplanation",
+      "introLanguageName"
+    ]
+  }
+}

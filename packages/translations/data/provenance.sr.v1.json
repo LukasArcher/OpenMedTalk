@@ -1,0 +1,952 @@
+{
+  "version": "1.0.0-draft",
+  "locale": "sr",
+  "status": "ai_generated",
+  "sourceHash": "b78a5847631a11e09b4651ea5300d7541b89a65fce37a964e22419c6756b3467",
+  "translatedSourceHash": "19438fbaedc1b64005046613c87317e5e1afbabb19777ea02242fcf99b81ca2e",
+  "humanReviewed": false,
+  "clinicalValidation": false,
+  "batches": [
+    {
+      "batchId": "00-shared-01",
+      "candidateSha256": "555a454e33b0ba1b441db9b7c812d0a6dde493ae7674218aab1ad514d72151fb",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Serbian (Cyrillic script), formal Ви",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": []
+    },
+    {
+      "batchId": "00-shared-02",
+      "candidateSha256": "b9c0d087168595b4fa8a614d1504592500bb73930a14551a60f4307b0795ced6",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Serbian (Cyrillic script), formal Ви",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "ui:importWarning",
+          "type": "source_discrepancy",
+          "explanation": "English says 'event IDs' while Danish says 'svar-id'er' ('answer IDs'). Translated following canonical English ('идентификатори догађаја')."
+        },
+        {
+          "entryId": "navigation:toxic",
+          "type": "source_discrepancy",
+          "explanation": "English uses broader 'Substances' while Danish uses narrower 'Rusmidler' ('Intoxicants'). Translated following canonical English ('Супстанце')."
+        },
+        {
+          "entryId": "group:ABCDE.D",
+          "type": "terminology_adaptation",
+          "explanation": "English uses the ABCDE heading 'Disability' while Danish uses 'Bevidsthed' ('Consciousness'). A literal Serbian translation ('инвалидитет') would be clinically misleading in ABCDE context, so the standard Serbian ABCDE heading 'D  Неуролошки статус' was used."
+        }
+      ]
+    },
+    {
+      "batchId": "00-shared-03",
+      "candidateSha256": "c6f0030bc1c7421121838a49a52ab2c48c8caced5bd6f5c60054b5e3aca35a17",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Serbian (Cyrillic script), formal Ви",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": []
+    },
+    {
+      "batchId": "01-clinical",
+      "candidateSha256": "57798459b8f085ca587dd31f6d253405104b4b26bf4e81b4f651efb095e322be",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Serbian (Cyrillic script), formal Ви",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "intro_004",
+          "type": "grammatical_gender",
+          "explanation": "Serbian distinguishes grammatical gender for nurse ('медицинска сестра' feminine vs. 'медицински техничар' masculine). Rendered as 'Ја сам медицинска сестра / техничар.' to stay gender-inclusive for clinicians."
+        },
+        {
+          "entryId": "general_001",
+          "type": "source_discrepancy",
+          "explanation": "English says 'feel unwell' while Danish says 'føler du dig syg' ('feel sick/ill'). Translated following canonical English ('Да ли се осећате лоше?')."
+        },
+        {
+          "entryId": "pain_023",
+          "type": "source_discrepancy",
+          "explanation": "English asks 'sharp or stabbing' while Danish asks only 'stikkende' ('stabbing'). Translated following canonical English ('Да ли је бол оштар или пробадајући?')."
+        }
+      ]
+    },
+    {
+      "batchId": "02-clinical",
+      "candidateSha256": "4bfba9e81ad7e90d83ef095393fc72f68109a0af86dc29297994ad02527a6008",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Serbian (Cyrillic script), formal Ви",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "heart_010",
+          "type": "source_discrepancy",
+          "explanation": "Minor source phrasing difference: EN asks 'Have you been diagnosed with heart failure?' while DA asks 'Har du kendt hjertesvigt?' ('Do you have known heart failure?'). Translated from canonical EN."
+        },
+        {
+          "entryId": "heart_011",
+          "type": "source_discrepancy",
+          "explanation": "Minor source phrasing difference: EN asks 'Have you been diagnosed with a heart rhythm disorder?' while DA asks 'Har du en kendt hjerterytmeforstyrrelse?' ('Do you have a known heart rhythm disorder?'). Translated from canonical EN."
+        },
+        {
+          "entryId": "heart_012",
+          "type": "source_discrepancy",
+          "explanation": "Minor source phrasing difference: EN asks 'Have you been diagnosed with high blood pressure?' while DA asks 'Har du kendt forhøjet blodtryk?' ('Do you have known high blood pressure?'). Translated from canonical EN."
+        },
+        {
+          "entryId": "lungs_013",
+          "type": "source_discrepancy",
+          "explanation": "Minor source phrasing difference: EN asks 'Have you been diagnosed with asthma?' while DA asks 'Har du kendt astma?' ('Do you have known asthma?'). Translated from canonical EN."
+        },
+        {
+          "entryId": "lungs_014",
+          "type": "source_discrepancy",
+          "explanation": "Minor source phrasing difference: EN asks 'Have you been diagnosed with chronic obstructive pulmonary disease (COPD)?' while DA asks 'Har du kendt KOL?'. Translated from canonical EN using the standard Serbian Cyrillic acronym ХОБП."
+        },
+        {
+          "entryId": "neuro_020",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy/specificity: EN 'seizure' covers both convulsive and non-convulsive seizures, whereas DA 'krampeanfald' refers specifically to a convulsive seizure. Serbian 'напад грчева' follows the convulsive sense because unqualified 'напад' ('attack') is clinically ambiguous in Serbian."
+        },
+        {
+          "entryId": "neuro_024",
+          "type": "source_discrepancy",
+          "explanation": "Minor source phrasing difference: EN asks 'Have you been diagnosed with epilepsy?' while DA asks 'Har du kendt epilepsi?' ('Do you have known epilepsy?'). Translated from canonical EN."
+        }
+      ]
+    },
+    {
+      "batchId": "03-clinical",
+      "candidateSha256": "a16935866dab5badf5d311d30162999ecc5c7bf97bee1b28fb2ddfbdc6d66e02",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Serbian (Cyrillic script), formal Ви",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "urinary_003",
+          "type": "source_discrepancy",
+          "explanation": "Minor source phrasing difference: EN asks 'Have you seen blood in your urine?' while DA asks 'Har du blod i urinen?' ('Do you have blood in your urine?'). Translated from canonical EN."
+        },
+        {
+          "entryId": "pregnancy_005",
+          "type": "source_discrepancy",
+          "explanation": "Minor source phrasing difference: EN asks 'When is your expected due date?' while DA asks 'Hvornår forventer du at føde?' ('When do you expect to give birth?'). Translated from canonical EN."
+        },
+        {
+          "entryId": "back_007",
+          "type": "source_discrepancy",
+          "explanation": "Source phrasing difference: EN refers to 'your bladder' while DA refers to 'din vandladning' ('your urination'). Translated from canonical EN ('мокраћном бешиком')."
+        },
+        {
+          "entryId": "allergy_004",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: EN uses 'aspirin' while DA uses the generic active substance 'acetylsalicylsyre'. Translated from canonical EN as 'аспирин'."
+        }
+      ]
+    },
+    {
+      "batchId": "04-clinical",
+      "candidateSha256": "5d80b78361674ff036577650010dbe94f75f894624094a832b15626c5bc6185f",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Serbian (Cyrillic script), formal Ви",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "medication_004",
+          "type": "source_discrepancy",
+          "explanation": "Minor source phrasing difference: EN uses 'to reduce blood clotting' while DA uses 'blodfortyndende' ('blood-thinning'). Translated faithfully to canonical EN."
+        },
+        {
+          "entryId": "medication_011",
+          "type": "source_discrepancy",
+          "explanation": "Minor source phrasing difference: EN specifies 'sleepy or sedated' while DA uses the single adjective 'sløvende' ('sedating/drowsy'). Translated faithfully to canonical EN."
+        },
+        {
+          "entryId": "medication_014",
+          "type": "source_discrepancy",
+          "explanation": "Source phrasing difference: EN asks 'Have you missed...' (which includes inability to take) while DA asks 'Har du glemt...' ('Have you forgotten...'). Translated faithfully to canonical EN ('пропустили')."
+        },
+        {
+          "entryId": "history_005",
+          "type": "source_discrepancy",
+          "explanation": "Minor source phrasing difference: EN asks 'Have you been diagnosed with kidney disease?' while DA asks 'Har du kendt nyresygdom?' ('Do you have known kidney disease?'). Translated from canonical EN."
+        },
+        {
+          "entryId": "history_008",
+          "type": "source_discrepancy",
+          "explanation": "Minor source phrasing difference: EN asks 'Have you been diagnosed with liver disease?' while DA asks 'Har du kendt leversygdom?' ('Do you have known liver disease?'). Translated from canonical EN."
+        },
+        {
+          "entryId": "history_009",
+          "type": "source_discrepancy",
+          "explanation": "Minor source phrasing difference: EN asks 'Have you been diagnosed with a bleeding disorder?' while DA asks 'Har du en kendt blødningssygdom?' ('Do you have a known bleeding disorder?'). Translated from canonical EN."
+        },
+        {
+          "entryId": "history_016",
+          "type": "source_discrepancy",
+          "explanation": "Minor source phrasing difference: EN asks 'Have you been diagnosed with a mental health condition?' while DA asks 'Har du en kendt psykisk lidelse?' ('Do you have a known mental illness?'). Translated from canonical EN."
+        },
+        {
+          "entryId": "history_017",
+          "type": "source_discrepancy",
+          "explanation": "Minor source phrasing difference: EN asks 'Have you been diagnosed with a neurological condition?' while DA asks 'Har du en kendt neurologisk sygdom?' ('Do you have a known neurological disease?'). Translated from canonical EN."
+        },
+        {
+          "entryId": "intake_008",
+          "type": "cultural_or_linguistic_ambiguity",
+          "explanation": "Cultural/linguistic ambiguity in target language: Serbian 'постити' ('to fast') commonly denotes religious dietary restriction (avoiding meat/dairy rather than total caloric abstinence). Translated as 'Да ли сте се уздржавали од хране?' ('Have you been abstaining from food?') to preserve clinical meaning without ambiguity."
+        }
+      ]
+    },
+    {
+      "batchId": "05-clinical",
+      "candidateSha256": "49fa7e292b0d1d917b79f90940cfd938dd4fd36b8bd241e1c349553fd46599ed",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Serbian (Cyrillic script), formal Ви",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "trauma_010",
+          "type": "source_discrepancy",
+          "explanation": "Minor source phrasing difference: EN specifies 'when the crash occurred' while DA uses 'da ulykken skete' ('when the accident occurred'). Translated faithfully to canonical EN ('судар')."
+        },
+        {
+          "entryId": "toxic_005",
+          "type": "source_discrepancy",
+          "explanation": "Source phrasing difference: EN specifies 'recreational drugs' while DA uses 'rusmidler' (broader term for intoxicants). Translated faithfully to canonical EN ('рекреативне дроге')."
+        },
+        {
+          "entryId": "toxic_007",
+          "type": "source_discrepancy",
+          "explanation": "Minor source phrasing difference: EN asks 'Have you swallowed...' while DA asks 'Har du indtaget...' ('Have you ingested/taken...'). Translated faithfully to canonical EN ('прогутали')."
+        },
+        {
+          "entryId": "psych_016",
+          "type": "source_discrepancy",
+          "explanation": "Minor source phrasing difference: EN asks 'Are you currently receiving care from a mental health professional?' while DA asks 'Er du i kontakt med en psykiatrisk behandler?' ('Are you in contact with a psychiatric practitioner?'). Translated faithfully to canonical EN."
+        },
+        {
+          "entryId": "pediatric_014",
+          "type": "source_discrepancy",
+          "explanation": "Source phrasing difference: EN asks 'Has the child had a seizure?' (includes non-convulsive) while DA asks 'Har barnet haft kramper?' ('convulsions'). Serbian 'напад грчева' follows the convulsive sense consistently with neuro_020 because unqualified 'напад' is clinically ambiguous in Serbian."
+        }
+      ]
+    },
+    {
+      "batchId": "06-clinical",
+      "candidateSha256": "914f5fddf6a0f8599e2b5621d46ceab3bd0bf97239377e6089d9af084d2093fd",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Serbian (Cyrillic script), formal Ви",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "treatment_001",
+          "type": "source_discrepancy",
+          "explanation": "Minor source specificity difference: EN specifies 'a vein' while DA uses 'en blodåre' ('a blood vessel'). Translated faithfully to canonical EN ('у вену')."
+        },
+        {
+          "entryId": "treatment_004",
+          "type": "source_discrepancy",
+          "explanation": "Minor source specificity difference: EN specifies 'a vein' while DA uses 'en blodåre' ('a blood vessel'). Translated faithfully to canonical EN ('преко вене')."
+        },
+        {
+          "entryId": "transport_016",
+          "type": "source_discrepancy",
+          "explanation": "Minor source phrasing difference: EN asks 'what happens next' while DA asks 'hvad der sker nu' ('what happens now'). Translated faithfully to canonical EN ('шта се даље дешава')."
+        }
+      ]
+    }
+  ],
+  "aiReview": {
+    "reviewer": {
+      "provider": "OpenAI",
+      "humanReviewed": false,
+      "clinicalValidation": false
+    },
+    "scope": "Complete AI semantic entry and issue review; source/candidate provenance preserved. Independent human/clinical validation incomplete.",
+    "corrections": [
+      {
+        "locale": "sr",
+        "entryId": "neuro_020",
+        "before": "Да ли сте данас имали напад грчева?",
+        "after": "Да ли сте данас имали епилептички напад?",
+        "reasons": [
+          "Final AI semantic review; see review-sr.json for rationale."
+        ]
+      },
+      {
+        "locale": "sr",
+        "entryId": "abdomen_018",
+        "before": "Да ли сте могли да задржите течност?",
+        "after": "Да ли сте могли да задржите попијену течност без повраћања?",
+        "reasons": [
+          "Final AI semantic review; see review-sr.json for rationale."
+        ]
+      },
+      {
+        "locale": "sr",
+        "entryId": "trauma_008",
+        "before": "Да ли сте повраћали од повреде?",
+        "after": "Да ли сте повраћали откако сте се повредили?",
+        "reasons": [
+          "Final AI semantic review; see review-sr.json for rationale."
+        ]
+      },
+      {
+        "locale": "sr",
+        "entryId": "pediatric_014",
+        "before": "Да ли је дете имало напад грчева?",
+        "after": "Да ли је дете имало епилептички напад?",
+        "reasons": [
+          "Final AI semantic review; see review-sr.json for rationale."
+        ]
+      },
+      {
+        "locale": "sr",
+        "entryId": "witness_008",
+        "before": "Да ли је та особа била збуњена од догађаја?",
+        "after": "Да ли је та особа била збуњена откако се догађај десио?",
+        "reasons": [
+          "Final AI semantic review; see review-sr.json for rationale."
+        ]
+      },
+      {
+        "locale": "sr",
+        "entryId": "treatment_017",
+        "before": "Да ли сте се осећали боље од третмана?",
+        "after": "Да ли сте се осећали боље откако сте примили третман?",
+        "reasons": [
+          "Final AI semantic review; see review-sr.json for rationale."
+        ]
+      },
+      {
+        "locale": "sr",
+        "entryId": "treatment_018",
+        "before": "Да ли сте се осећали лошије од третмана?",
+        "after": "Да ли сте се осећали лошије откако сте примили третман?",
+        "reasons": [
+          "Final AI semantic review; see review-sr.json for rationale."
+        ]
+      }
+    ],
+    "issueDecisions": [
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 0,
+        "entryId": "ui:importWarning",
+        "originalIssue": {
+          "entryId": "ui:importWarning",
+          "type": "source_discrepancy",
+          "explanation": "English says 'event IDs' while Danish says 'svar-id'er' ('answer IDs'). Translated following canonical English ('идентификатори догађаја')."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "Проверите да ли се ови одговори односе на истог пацијента. Замена брише тренутне одговоре. Сукобљени идентификатори догађаја не могу да се споје.",
+        "literalDisplay": "Проверите да ли се ови одговори односе на истог пацијента. Замена брише тренутне одговоре. Сукобљени идентификатори догађаја не могу да се споје.",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 1,
+        "entryId": "navigation:toxic",
+        "originalIssue": {
+          "entryId": "navigation:toxic",
+          "type": "source_discrepancy",
+          "explanation": "English uses broader 'Substances' while Danish uses narrower 'Rusmidler' ('Intoxicants'). Translated following canonical English ('Супстанце')."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "Супстанце",
+        "literalDisplay": "Супстанце",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 2,
+        "entryId": "group:ABCDE.D",
+        "originalIssue": {
+          "entryId": "group:ABCDE.D",
+          "type": "terminology_adaptation",
+          "explanation": "English uses the ABCDE heading 'Disability' while Danish uses 'Bevidsthed' ('Consciousness'). A literal Serbian translation ('инвалидитет') would be clinically misleading in ABCDE context, so the standard Serbian ABCDE heading 'D  Неуролошки статус' was used."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: the reported grammatical or linguistic adaptation is acceptable for this context; no uncertainty is added to the patient text.",
+        "reason": "Retain the concrete wording: the reported grammatical or linguistic adaptation is acceptable for this context; no uncertainty is added to the patient text.",
+        "finalDisplayedText": "D  Неуролошки статус",
+        "literalDisplay": "D  Неуролошки статус",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 0,
+        "entryId": "intro_004",
+        "originalIssue": {
+          "entryId": "intro_004",
+          "type": "grammatical_gender",
+          "explanation": "Serbian distinguishes grammatical gender for nurse ('медицинска сестра' feminine vs. 'медицински техничар' masculine). Rendered as 'Ја сам медицинска сестра / техничар.' to stay gender-inclusive for clinicians."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: the reported grammatical or linguistic adaptation is acceptable for this context; no uncertainty is added to the patient text.",
+        "reason": "Retain the concrete wording: the reported grammatical or linguistic adaptation is acceptable for this context; no uncertainty is added to the patient text.",
+        "finalDisplayedText": "Ја сам медицинска сестра / техничар.",
+        "literalDisplay": "Ја сам медицинска сестра / техничар.",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 1,
+        "entryId": "general_001",
+        "originalIssue": {
+          "entryId": "general_001",
+          "type": "source_discrepancy",
+          "explanation": "English says 'feel unwell' while Danish says 'føler du dig syg' ('feel sick/ill'). Translated following canonical English ('Да ли се осећате лоше?')."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "Да ли се осећате лоше?",
+        "literalDisplay": "Да ли се осећате лоше?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 2,
+        "entryId": "pain_023",
+        "originalIssue": {
+          "entryId": "pain_023",
+          "type": "source_discrepancy",
+          "explanation": "English asks 'sharp or stabbing' while Danish asks only 'stikkende' ('stabbing'). Translated following canonical English ('Да ли је бол оштар или пробадајући?')."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "Да ли је бол оштар или пробадајући?",
+        "literalDisplay": "Да ли је бол оштар или пробадајући?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 0,
+        "entryId": "heart_010",
+        "originalIssue": {
+          "entryId": "heart_010",
+          "type": "source_discrepancy",
+          "explanation": "Minor source phrasing difference: EN asks 'Have you been diagnosed with heart failure?' while DA asks 'Har du kendt hjertesvigt?' ('Do you have known heart failure?'). Translated from canonical EN."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "Да ли Вам је дијагностикована срчана слабост?",
+        "literalDisplay": "Да ли Вам је дијагностикована срчана слабост?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 1,
+        "entryId": "heart_011",
+        "originalIssue": {
+          "entryId": "heart_011",
+          "type": "source_discrepancy",
+          "explanation": "Minor source phrasing difference: EN asks 'Have you been diagnosed with a heart rhythm disorder?' while DA asks 'Har du en kendt hjerterytmeforstyrrelse?' ('Do you have a known heart rhythm disorder?'). Translated from canonical EN."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "Да ли Вам је дијагностикован поремећај срчаног ритма?",
+        "literalDisplay": "Да ли Вам је дијагностикован поремећај срчаног ритма?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 2,
+        "entryId": "heart_012",
+        "originalIssue": {
+          "entryId": "heart_012",
+          "type": "source_discrepancy",
+          "explanation": "Minor source phrasing difference: EN asks 'Have you been diagnosed with high blood pressure?' while DA asks 'Har du kendt forhøjet blodtryk?' ('Do you have known high blood pressure?'). Translated from canonical EN."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "Да ли Вам је дијагностикован висок крвни притисак?",
+        "literalDisplay": "Да ли Вам је дијагностикован висок крвни притисак?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 3,
+        "entryId": "lungs_013",
+        "originalIssue": {
+          "entryId": "lungs_013",
+          "type": "source_discrepancy",
+          "explanation": "Minor source phrasing difference: EN asks 'Have you been diagnosed with asthma?' while DA asks 'Har du kendt astma?' ('Do you have known asthma?'). Translated from canonical EN."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "Да ли Вам је дијагностикована астма?",
+        "literalDisplay": "Да ли Вам је дијагностикована астма?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 4,
+        "entryId": "lungs_014",
+        "originalIssue": {
+          "entryId": "lungs_014",
+          "type": "source_discrepancy",
+          "explanation": "Minor source phrasing difference: EN asks 'Have you been diagnosed with chronic obstructive pulmonary disease (COPD)?' while DA asks 'Har du kendt KOL?'. Translated from canonical EN using the standard Serbian Cyrillic acronym ХОБП."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "Да ли Вам је дијагностикована хронична опструктивна болест плућа (ХОБП)?",
+        "literalDisplay": "Да ли Вам је дијагностикована хронична опструктивна болест плућа (ХОБП)?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 5,
+        "entryId": "neuro_020",
+        "originalIssue": {
+          "entryId": "neuro_020",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy/specificity: EN 'seizure' covers both convulsive and non-convulsive seizures, whereas DA 'krampeanfald' refers specifically to a convulsive seizure. Serbian 'напад грчева' follows the convulsive sense because unqualified 'напад' ('attack') is clinically ambiguous in Serbian."
+        },
+        "decision": "correct",
+        "rationale": "Canonical EN seizure includes non-convulsive seizures; do not narrow it to convulsions from the Danish co-reference.",
+        "reason": "Canonical EN seizure includes non-convulsive seizures; do not narrow it to convulsions from the Danish co-reference.",
+        "finalDisplayedText": "Да ли сте данас имали епилептички напад?",
+        "literalDisplay": "Да ли сте данас имали епилептички напад?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 6,
+        "entryId": "neuro_024",
+        "originalIssue": {
+          "entryId": "neuro_024",
+          "type": "source_discrepancy",
+          "explanation": "Minor source phrasing difference: EN asks 'Have you been diagnosed with epilepsy?' while DA asks 'Har du kendt epilepsi?' ('Do you have known epilepsy?'). Translated from canonical EN."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "Да ли Вам је дијагностикована епилепсија?",
+        "literalDisplay": "Да ли Вам је дијагностикована епилепсија?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 0,
+        "entryId": "urinary_003",
+        "originalIssue": {
+          "entryId": "urinary_003",
+          "type": "source_discrepancy",
+          "explanation": "Minor source phrasing difference: EN asks 'Have you seen blood in your urine?' while DA asks 'Har du blod i urinen?' ('Do you have blood in your urine?'). Translated from canonical EN."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "Да ли сте видели крв у мокраћи?",
+        "literalDisplay": "Да ли сте видели крв у мокраћи?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 1,
+        "entryId": "pregnancy_005",
+        "originalIssue": {
+          "entryId": "pregnancy_005",
+          "type": "source_discrepancy",
+          "explanation": "Minor source phrasing difference: EN asks 'When is your expected due date?' while DA asks 'Hvornår forventer du at føde?' ('When do you expect to give birth?'). Translated from canonical EN."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "Када је Ваш очекивани термин порођаја?",
+        "literalDisplay": "Када је Ваш очекивани термин порођаја?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 2,
+        "entryId": "back_007",
+        "originalIssue": {
+          "entryId": "back_007",
+          "type": "source_discrepancy",
+          "explanation": "Source phrasing difference: EN refers to 'your bladder' while DA refers to 'din vandladning' ('your urination'). Translated from canonical EN ('мокраћном бешиком')."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "Да ли сте недавно изгубили контролу над мокраћном бешиком?",
+        "literalDisplay": "Да ли сте недавно изгубили контролу над мокраћном бешиком?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 3,
+        "entryId": "allergy_004",
+        "originalIssue": {
+          "entryId": "allergy_004",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: EN uses 'aspirin' while DA uses the generic active substance 'acetylsalicylsyre'. Translated from canonical EN as 'аспирин'."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "Да ли сте алергични на аспирин?",
+        "literalDisplay": "Да ли сте алергични на аспирин?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 0,
+        "entryId": "medication_004",
+        "originalIssue": {
+          "entryId": "medication_004",
+          "type": "source_discrepancy",
+          "explanation": "Minor source phrasing difference: EN uses 'to reduce blood clotting' while DA uses 'blodfortyndende' ('blood-thinning'). Translated faithfully to canonical EN."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "Да ли узимате лекове који смањују згрушавање крви?",
+        "literalDisplay": "Да ли узимате лекове који смањују згрушавање крви?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 1,
+        "entryId": "medication_011",
+        "originalIssue": {
+          "entryId": "medication_011",
+          "type": "source_discrepancy",
+          "explanation": "Minor source phrasing difference: EN specifies 'sleepy or sedated' while DA uses the single adjective 'sløvende' ('sedating/drowsy'). Translated faithfully to canonical EN."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "Да ли узимате лекове који изазивају поспаност или омамљеност?",
+        "literalDisplay": "Да ли узимате лекове који изазивају поспаност или омамљеност?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 2,
+        "entryId": "medication_014",
+        "originalIssue": {
+          "entryId": "medication_014",
+          "type": "source_discrepancy",
+          "explanation": "Source phrasing difference: EN asks 'Have you missed...' (which includes inability to take) while DA asks 'Har du glemt...' ('Have you forgotten...'). Translated faithfully to canonical EN ('пропустили')."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "Да ли сте пропустили да узмете неки од својих уобичајених лекова?",
+        "literalDisplay": "Да ли сте пропустили да узмете неки од својих уобичајених лекова?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 3,
+        "entryId": "history_005",
+        "originalIssue": {
+          "entryId": "history_005",
+          "type": "source_discrepancy",
+          "explanation": "Minor source phrasing difference: EN asks 'Have you been diagnosed with kidney disease?' while DA asks 'Har du kendt nyresygdom?' ('Do you have known kidney disease?'). Translated from canonical EN."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "Да ли Вам је дијагностикована болест бубрега?",
+        "literalDisplay": "Да ли Вам је дијагностикована болест бубрега?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 4,
+        "entryId": "history_008",
+        "originalIssue": {
+          "entryId": "history_008",
+          "type": "source_discrepancy",
+          "explanation": "Minor source phrasing difference: EN asks 'Have you been diagnosed with liver disease?' while DA asks 'Har du kendt leversygdom?' ('Do you have known liver disease?'). Translated from canonical EN."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "Да ли Вам је дијагностикована болест јетре?",
+        "literalDisplay": "Да ли Вам је дијагностикована болест јетре?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 5,
+        "entryId": "history_009",
+        "originalIssue": {
+          "entryId": "history_009",
+          "type": "source_discrepancy",
+          "explanation": "Minor source phrasing difference: EN asks 'Have you been diagnosed with a bleeding disorder?' while DA asks 'Har du en kendt blødningssygdom?' ('Do you have a known bleeding disorder?'). Translated from canonical EN."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "Да ли Вам је дијагностикован поремећај крварења?",
+        "literalDisplay": "Да ли Вам је дијагностикован поремећај крварења?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 6,
+        "entryId": "history_016",
+        "originalIssue": {
+          "entryId": "history_016",
+          "type": "source_discrepancy",
+          "explanation": "Minor source phrasing difference: EN asks 'Have you been diagnosed with a mental health condition?' while DA asks 'Har du en kendt psykisk lidelse?' ('Do you have a known mental illness?'). Translated from canonical EN."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "Да ли Вам је дијагностиковано неко стање менталног здравља?",
+        "literalDisplay": "Да ли Вам је дијагностиковано неко стање менталног здравља?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 7,
+        "entryId": "history_017",
+        "originalIssue": {
+          "entryId": "history_017",
+          "type": "source_discrepancy",
+          "explanation": "Minor source phrasing difference: EN asks 'Have you been diagnosed with a neurological condition?' while DA asks 'Har du en kendt neurologisk sygdom?' ('Do you have a known neurological disease?'). Translated from canonical EN."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "Да ли Вам је дијагностиковано неко неуролошко стање?",
+        "literalDisplay": "Да ли Вам је дијагностиковано неко неуролошко стање?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 8,
+        "entryId": "intake_008",
+        "originalIssue": {
+          "entryId": "intake_008",
+          "type": "cultural_or_linguistic_ambiguity",
+          "explanation": "Cultural/linguistic ambiguity in target language: Serbian 'постити' ('to fast') commonly denotes religious dietary restriction (avoiding meat/dairy rather than total caloric abstinence). Translated as 'Да ли сте се уздржавали од хране?' ('Have you been abstaining from food?') to preserve clinical meaning without ambiguity."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: the reported grammatical or linguistic adaptation is acceptable for this context; no uncertainty is added to the patient text.",
+        "reason": "Retain the concrete wording: the reported grammatical or linguistic adaptation is acceptable for this context; no uncertainty is added to the patient text.",
+        "finalDisplayedText": "Да ли сте се уздржавали од хране?",
+        "literalDisplay": "Да ли сте се уздржавали од хране?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 0,
+        "entryId": "trauma_010",
+        "originalIssue": {
+          "entryId": "trauma_010",
+          "type": "source_discrepancy",
+          "explanation": "Minor source phrasing difference: EN specifies 'when the crash occurred' while DA uses 'da ulykken skete' ('when the accident occurred'). Translated faithfully to canonical EN ('судар')."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "Да ли сте били у возилу када је дошло до судара?",
+        "literalDisplay": "Да ли сте били у возилу када је дошло до судара?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 1,
+        "entryId": "toxic_005",
+        "originalIssue": {
+          "entryId": "toxic_005",
+          "type": "source_discrepancy",
+          "explanation": "Source phrasing difference: EN specifies 'recreational drugs' while DA uses 'rusmidler' (broader term for intoxicants). Translated faithfully to canonical EN ('рекреативне дроге')."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "Да ли сте данас користили рекреативне дроге?",
+        "literalDisplay": "Да ли сте данас користили рекреативне дроге?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 2,
+        "entryId": "toxic_007",
+        "originalIssue": {
+          "entryId": "toxic_007",
+          "type": "source_discrepancy",
+          "explanation": "Minor source phrasing difference: EN asks 'Have you swallowed...' while DA asks 'Har du indtaget...' ('Have you ingested/taken...'). Translated faithfully to canonical EN ('прогутали')."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "Да ли сте прогутали супстанцу која може бити отровна?",
+        "literalDisplay": "Да ли сте прогутали супстанцу која може бити отровна?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 3,
+        "entryId": "psych_016",
+        "originalIssue": {
+          "entryId": "psych_016",
+          "type": "source_discrepancy",
+          "explanation": "Minor source phrasing difference: EN asks 'Are you currently receiving care from a mental health professional?' while DA asks 'Er du i kontakt med en psykiatrisk behandler?' ('Are you in contact with a psychiatric practitioner?'). Translated faithfully to canonical EN."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "Да ли сте тренутно под бригом стручњака за ментално здравље?",
+        "literalDisplay": "Да ли сте тренутно под бригом стручњака за ментално здравље?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 4,
+        "entryId": "pediatric_014",
+        "originalIssue": {
+          "entryId": "pediatric_014",
+          "type": "source_discrepancy",
+          "explanation": "Source phrasing difference: EN asks 'Has the child had a seizure?' (includes non-convulsive) while DA asks 'Har barnet haft kramper?' ('convulsions'). Serbian 'напад грчева' follows the convulsive sense consistently with neuro_020 because unqualified 'напад' is clinically ambiguous in Serbian."
+        },
+        "decision": "correct",
+        "rationale": "Canonical EN seizure includes non-convulsive seizures; do not narrow it to convulsions from the Danish co-reference.",
+        "reason": "Canonical EN seizure includes non-convulsive seizures; do not narrow it to convulsions from the Danish co-reference.",
+        "finalDisplayedText": "Да ли је дете имало епилептички напад?",
+        "literalDisplay": "Да ли је дете имало епилептички напад?",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 0,
+        "entryId": "treatment_001",
+        "originalIssue": {
+          "entryId": "treatment_001",
+          "type": "source_discrepancy",
+          "explanation": "Minor source specificity difference: EN specifies 'a vein' while DA uses 'en blodåre' ('a blood vessel'). Translated faithfully to canonical EN ('у вену')."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "Желим да Вам поставим малу пластичну канилу у вену.",
+        "literalDisplay": "Желим да Вам поставим малу пластичну канилу у вену.",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 1,
+        "entryId": "treatment_004",
+        "originalIssue": {
+          "entryId": "treatment_004",
+          "type": "source_discrepancy",
+          "explanation": "Minor source specificity difference: EN specifies 'a vein' while DA uses 'en blodåre' ('a blood vessel'). Translated faithfully to canonical EN ('преко вене')."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "Желим да Вам дам течност преко вене.",
+        "literalDisplay": "Желим да Вам дам течност преко вене.",
+        "residualNote": "Independent native-language review remains required."
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 2,
+        "entryId": "transport_016",
+        "originalIssue": {
+          "entryId": "transport_016",
+          "type": "source_discrepancy",
+          "explanation": "Minor source phrasing difference: EN asks 'what happens next' while DA asks 'hvad der sker nu' ('what happens now'). Translated faithfully to canonical EN ('шта се даље дешава')."
+        },
+        "decision": "accept",
+        "rationale": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "reason": "Retain the concrete wording: it conveys canonical English in context; the reported Danish nuance does not override English.",
+        "finalDisplayedText": "Да ли желите да Вам објаснимо шта се даље дешава?",
+        "literalDisplay": "Да ли желите да Вам објаснимо шта се даље дешава?",
+        "residualNote": "Independent native-language review remains required."
+      }
+    ],
+    "residualUncertainty": [
+      "AI-only review; independent native-language and clinical validation remain incomplete. Seizure terms identify the event and do not assert an epilepsy diagnosis."
+    ],
+    "displayDecisionDate": "2026-11-30",
+    "displayDecision": "Use reviewed wording without inline uncertainty markers; internal limitations retained."
+  },
+  "additionalCopy": {
+    "provider": "OpenAI",
+    "humanReviewed": false,
+    "clinicalValidation": false,
+    "date": "2026-11-28",
+    "keys": [
+      "aboutPurpose",
+      "aboutTranslations",
+      "noResults",
+      "introLanguage",
+      "introExplanation",
+      "introLanguageName"
+    ]
+  }
+}

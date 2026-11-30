@@ -2,9 +2,9 @@ import type { ExpoConfig } from 'expo/config';
 if (process.env.OPENMEDTALK_BUILD_MODE === 'clinical')
   throw Error('Clinical builds are blocked pending source and translation review');
 const config: ExpoConfig = {
-  name: 'OpenMedTalk Internal',
+  name: 'OpenMedTalk',
   slug: 'openmedtalk-internal',
-  version: '0.1.1',
+  version: '0.2.1',
   scheme: 'openmedtalk',
   userInterfaceStyle: 'automatic',
   icon: '../../assets/brand/exports/app-icon-1024.png',
@@ -14,7 +14,7 @@ const config: ExpoConfig = {
     infoPlist: { ITSAppUsesNonExemptEncryption: false },
   },
   android: {
-    versionCode: 2,
+    versionCode: 7,
     package: 'org.openmedtalk.internal',
     allowBackup: false,
     blockedPermissions: [
@@ -47,6 +47,6 @@ const config: ExpoConfig = {
       },
     ],
   ],
-  extra: { contentMode: 'development', catalogVersion: '0.2.0-draft' },
+  extra: { contentMode: 'offline', catalogVersion: '0.2.0-draft' },
 };
 export default config;

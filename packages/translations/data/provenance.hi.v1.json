@@ -1,0 +1,636 @@
+{
+  "version": "1.0.0-draft",
+  "locale": "hi",
+  "status": "ai_generated",
+  "sourceHash": "b78a5847631a11e09b4651ea5300d7541b89a65fce37a964e22419c6756b3467",
+  "translatedSourceHash": "19438fbaedc1b64005046613c87317e5e1afbabb19777ea02242fcf99b81ca2e",
+  "humanReviewed": false,
+  "clinicalValidation": false,
+  "batches": [
+    {
+      "batchId": "00-shared-01",
+      "candidateSha256": "baf7e7929f687c67f47dd4db92340d54b07ac8b8516b295be6f392b604e3de29",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Hindi (हिन्दी) in Devanagari script, plain patient-facing register with polite/respectful address and imperatives (आप)",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "patient:/responseTypes/body/regions/2/label",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English uses general 'Neck', whereas Danish specifies 'Hals/nakke' (anterior/throat and posterior neck). Translated with standard Hindi 'गर्दन', which covers the whole neck region."
+        },
+        {
+          "entryId": "ui:system",
+          "type": "source_discrepancy",
+          "explanation": "Minor phrasing difference: English is 'System', whereas Danish is 'Følg system' ('Follow system'). Translated canonical English 'System' concisely as 'सिस्टम'."
+        }
+      ]
+    },
+    {
+      "batchId": "00-shared-02",
+      "candidateSha256": "e1c6f6b969dd0c60e4dcb76a3d42ff28c0d6129b2ba2d05aa0402bcbf24d6221",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Hindi (हिन्दी) in Devanagari script, plain patient-facing register with polite/respectful address and imperatives (आप)",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "ui:merge",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English is 'Merge answers', whereas Danish is 'Tilføj svar' ('Add answers'). Translated canonical English 'Merge answers'."
+        },
+        {
+          "entryId": "ui:importWarning",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: English refers to 'Conflicting event IDs', whereas Danish refers to 'Modstridende svar-id'er' ('Conflicting answer IDs'). Translated canonical English 'event IDs'."
+        },
+        {
+          "entryId": "ui:transferError",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: English says 'a different transfer', whereas Danish says 'et andet forløb' ('another session'). Translated canonical English 'a different transfer'."
+        },
+        {
+          "entryId": "navigation:toxic",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English 'Substances' is broader than Danish 'Rusmidler' ('Intoxicants'). Translated canonical English 'Substances' literally as 'पदार्थ' to avoid adding unstated specificity, though this may be vague in navigation without context."
+        },
+        {
+          "entryId": "group:ABCDE.D",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English uses the standard ABCDE heading 'D  Disability', whereas Danish uses 'D  Bevidsthed' ('D  Consciousness'). Translated canonical English 'Disability' literally as 'अक्षमता'; reviewers should verify whether a neurological/consciousness term is preferred in clinical Hindi."
+        }
+      ]
+    },
+    {
+      "batchId": "00-shared-03",
+      "candidateSha256": "8331d7bf78bc5260f035b112fe0ec4a4b77dfecd6d4e45a1b1f3650b41f5be79",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Hindi (हिन्दी) in Devanagari script, plain patient-facing register with polite/respectful address and imperatives (आप)",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "group:OPQRST.S",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English uses 'Severity', whereas Danish uses 'Intensitet' ('Intensity'). Translated canonical English 'Severity' as 'गंभीरता'."
+        },
+        {
+          "entryId": "group:OTHER.care_preferences",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: English uses 'Care preferences', whereas Danish uses 'Ønsker til behandling' ('Treatment wishes'). Translated canonical English 'Care preferences' as 'देखभाल संबंधी प्राथमिकताएँ'."
+        },
+        {
+          "entryId": "group:OTHER.exam_response",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English 'Examination response' is broader than Danish 'Svar ved undersøgelse' ('Answers during examination'). Translated canonical English as 'जाँच के दौरान प्रतिक्रिया'."
+        }
+      ]
+    },
+    {
+      "batchId": "01-clinical",
+      "candidateSha256": "812cf98892873bfe93dded6465eb476193dba08eba49405a6964074915407124",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Hindi (हिन्दी) in Devanagari script, plain patient-facing register with polite/respectful address and imperatives (आप)",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "general_001",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English uses 'unwell', whereas Danish uses 'syg' ('sick/ill'). Translated canonical English 'unwell' as 'तबीयत ठीक नहीं लग रही है'."
+        },
+        {
+          "entryId": "pain_023",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English uses 'sharp or stabbing', whereas Danish uses only 'stikkende' ('stabbing'). Translated canonical English 'sharp or stabbing' as 'तेज़ या चुभने जैसा'."
+        }
+      ]
+    },
+    {
+      "batchId": "02-clinical",
+      "candidateSha256": "291ed9c57a62aca496d1fffe74952be406b7d531a760553f6fd2da6766cd9174",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Hindi (हिन्दी) in Devanagari script, plain patient-facing register with polite/respectful address and imperatives (आप)",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "heart_010",
+          "type": "source_discrepancy",
+          "explanation": "Minor source phrasing difference: English asks 'Have you been diagnosed with...' whereas Danish asks 'Har du kendt...' ('Do you have known...'). Translated canonical English 'diagnosed with'. Also applies similarly to heart_011, heart_012, lungs_013, lungs_014, and neuro_024."
+        },
+        {
+          "entryId": "abdomen_010",
+          "type": "cultural_adaptation_note",
+          "explanation": "Cultural/linguistic note: 'coffee grounds' ('कॉफ़ी के बारीक चूरे (कॉफ़ी ग्राउंड्स)') may be unfamiliar to Hindi-speaking patients who do not prepare brewed/ground coffee; kept faithful without substituting another item."
+        }
+      ]
+    },
+    {
+      "batchId": "03-clinical",
+      "candidateSha256": "f1ebf9f7ce60b83d4cd1b02680fb15759d503888f3900f0cd7e48d01378999a5",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Hindi (हिन्दी) in Devanagari script, plain patient-facing register with polite/respectful address and imperatives (आप)",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "pregnancy_005",
+          "type": "source_discrepancy",
+          "explanation": "Minor source phrasing difference: English uses 'expected due date', whereas Danish asks 'Hvornår forventer du at føde?' ('When do you expect to give birth?'). Translated canonical English 'expected due date' as 'संभावित प्रसव तिथि (डिलीवरी की तारीख़)'."
+        },
+        {
+          "entryId": "allergy_004",
+          "type": "source_discrepancy",
+          "explanation": "Minor source phrasing difference: English uses the common/brand name 'aspirin', whereas Danish uses the generic chemical name 'acetylsalicylsyre'. Preserved canonical English 'aspirin' as 'एस्पिरिन'."
+        }
+      ]
+    },
+    {
+      "batchId": "04-clinical",
+      "candidateSha256": "923be658a0fe3b3f119fa9f4827d4ceebda6342c5f5527ecf850bd305c81cf00",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Hindi (हिन्दी) in Devanagari script, plain patient-facing register with polite/respectful address and imperatives (आप)",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "history_005",
+          "type": "source_discrepancy",
+          "explanation": "Minor source phrasing difference: English asks 'Have you been diagnosed with...' whereas Danish asks 'Har du kendt...' ('Do you have known...'). Translated canonical English 'diagnosed with'. Also applies similarly to history_008, history_009, history_016, and history_017."
+        }
+      ]
+    },
+    {
+      "batchId": "05-clinical",
+      "candidateSha256": "7b1184a8d675af884539f2f5415aaa5ad4f439ed28036fc117d9fe4a90b3ff65",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Hindi (हिन्दी) in Devanagari script, plain patient-facing register with polite/respectful address and imperatives (आप)",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "toxic_005",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English uses 'recreational drugs', whereas Danish uses 'rusmidler' ('intoxicants'). Translated as 'नशीला पदार्थ (ड्रग्स)'."
+        },
+        {
+          "entryId": "psych_016",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English uses 'mental health professional', whereas Danish uses 'psykiatrisk behandler' ('psychiatric treatment provider'). Translated canonical English as 'मानसिक स्वास्थ्य विशेषज्ञ'."
+        },
+        {
+          "entryId": "pediatric_014",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English asks about 'a seizure' (singular), whereas Danish uses 'kramper' ('convulsions', plural). Translated canonical English consistently with neuro_020."
+        }
+      ]
+    },
+    {
+      "batchId": "06-clinical",
+      "candidateSha256": "51308714ecd9aa70cea9e074c14139b4ade721c3e35ad5f46a6da6287747ee35",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-28",
+        "register": "Standard Hindi (हिन्दी) in Devanagari script, plain patient-facing register with polite/respectful address and imperatives (आप)",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "exam_001",
+          "type": "register_or_gender_note",
+          "explanation": "Gender agreement note: Hindi first-person 'मैं ... करना चाहता हूँ' uses standard generic masculine singular verb agreement because clinician gender is unspecified in the source; also applies to exam_002–exam_010 and treatment_001, treatment_003–treatment_011."
+        },
+        {
+          "entryId": "treatment_014_food",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English specifies 'until we have agreed that you may', whereas Danish says 'indtil vi har aftalt det' ('until we have agreed on it'). Translated canonical English without implying patient consent. Same applies to treatment_014_drink."
+        },
+        {
+          "entryId": "transport_016",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English asks 'what happens next', whereas Danish asks 'hvad der sker nu' ('what is happening now'). Translated canonical English 'what happens next' as 'आगे क्या होगा'."
+        }
+      ]
+    }
+  ],
+  "aiReview": {
+    "reviewer": {
+      "provider": "OpenAI",
+      "humanReviewed": false,
+      "clinicalValidation": false
+    },
+    "scope": "Complete AI semantic entry and issue review; source/candidate provenance preserved. Independent human/clinical validation incomplete.",
+    "corrections": [
+      {
+        "locale": "hi",
+        "entryId": "group:ABCDE.D",
+        "before": "D  अक्षमता",
+        "after": "D  चेतना",
+        "reasons": [
+          "Final AI semantic review; see review-hi.json for rationale."
+        ]
+      },
+      {
+        "locale": "hi",
+        "entryId": "group:ABCDE.E",
+        "before": "E  एक्सपोज़र",
+        "after": "E  शरीर का अनावरण",
+        "reasons": [
+          "Final AI semantic review; see review-hi.json for rationale."
+        ]
+      },
+      {
+        "locale": "hi",
+        "entryId": "pain_023",
+        "before": "क्या दर्द तेज़ या चुभने जैसा महसूस होता है?",
+        "after": "क्या दर्द तीखा या छुरा चुभने जैसा महसूस होता है?",
+        "reasons": [
+          "Final AI semantic review; see review-hi.json for rationale."
+        ]
+      },
+      {
+        "locale": "hi",
+        "entryId": "metabolic_013",
+        "before": "क्या पिछले कुछ दिनों में आपको सामान्य से अधिक बार पेशाब आया है?",
+        "after": "क्या पिछले कुछ दिनों में आपको सामान्य से अधिक पेशाब आया है?",
+        "reasons": [
+          "Final AI semantic review; see review-hi.json for rationale."
+        ]
+      },
+      {
+        "locale": "hi",
+        "entryId": "treatment_002",
+        "before": "आपको सुई की हल्की चुभन महसूस हो सकती है।",
+        "after": "सुई से आपको क्षणभर की चुभन महसूस हो सकती है।",
+        "reasons": [
+          "Final AI semantic review; see review-hi.json for rationale."
+        ]
+      }
+    ],
+    "issueDecisions": [
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 0,
+        "entryId": "patient:/responseTypes/body/regions/2/label",
+        "originalIssue": {
+          "entryId": "patient:/responseTypes/body/regions/2/label",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English uses general 'Neck', whereas Danish specifies 'Hals/nakke' (anterior/throat and posterior neck). Translated with standard Hindi 'गर्दन', which covers the whole neck region."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "गर्दन"
+      },
+      {
+        "batchId": "00-shared-01",
+        "issueIndex": 1,
+        "entryId": "ui:system",
+        "originalIssue": {
+          "entryId": "ui:system",
+          "type": "source_discrepancy",
+          "explanation": "Minor phrasing difference: English is 'System', whereas Danish is 'Følg system' ('Follow system'). Translated canonical English 'System' concisely as 'सिस्टम'."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "सिस्टम"
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 0,
+        "entryId": "ui:merge",
+        "originalIssue": {
+          "entryId": "ui:merge",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English is 'Merge answers', whereas Danish is 'Tilføj svar' ('Add answers'). Translated canonical English 'Merge answers'."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "उत्तर मिलाएँ"
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 1,
+        "entryId": "ui:importWarning",
+        "originalIssue": {
+          "entryId": "ui:importWarning",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: English refers to 'Conflicting event IDs', whereas Danish refers to 'Modstridende svar-id'er' ('Conflicting answer IDs'). Translated canonical English 'event IDs'."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "जाँच लें कि ये उत्तर उसी मरीज़ से संबंधित हैं। बदलने से वर्तमान उत्तर साफ़ हो जाते हैं। परस्पर विरोधी इवेंट ID को मिलाया नहीं जा सकता।"
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 2,
+        "entryId": "ui:transferError",
+        "originalIssue": {
+          "entryId": "ui:transferError",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: English says 'a different transfer', whereas Danish says 'et andet forløb' ('another session'). Translated canonical English 'a different transfer'."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "स्थानांतरण अस्वीकार किया गया। संस्करण, भाग और मान जाँचें; कोई दूसरा स्थानांतरण स्कैन करने के लिए रीसेट करें।"
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 3,
+        "entryId": "navigation:toxic",
+        "originalIssue": {
+          "entryId": "navigation:toxic",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English 'Substances' is broader than Danish 'Rusmidler' ('Intoxicants'). Translated canonical English 'Substances' literally as 'पदार्थ' to avoid adding unstated specificity, though this may be vague in navigation without context."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "पदार्थ"
+      },
+      {
+        "batchId": "00-shared-02",
+        "issueIndex": 4,
+        "entryId": "group:ABCDE.D",
+        "originalIssue": {
+          "entryId": "group:ABCDE.D",
+          "type": "source_discrepancy",
+          "explanation": "Source discrepancy: English uses the standard ABCDE heading 'D  Disability', whereas Danish uses 'D  Bevidsthed' ('D  Consciousness'). Translated canonical English 'Disability' literally as 'अक्षमता'; reviewers should verify whether a neurological/consciousness term is preferred in clinical Hindi."
+        },
+        "decision": "revise",
+        "reason": "Use consciousness as the Danish co-reference and acute ABCDE meaning; avoid generic chronic disability.",
+        "literalDisplay": "D  चेतना"
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 0,
+        "entryId": "group:OPQRST.S",
+        "originalIssue": {
+          "entryId": "group:OPQRST.S",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English uses 'Severity', whereas Danish uses 'Intensitet' ('Intensity'). Translated canonical English 'Severity' as 'गंभीरता'."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "S  गंभीरता"
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 1,
+        "entryId": "group:OTHER.care_preferences",
+        "originalIssue": {
+          "entryId": "group:OTHER.care_preferences",
+          "type": "source_discrepancy",
+          "explanation": "Minor source discrepancy: English uses 'Care preferences', whereas Danish uses 'Ønsker til behandling' ('Treatment wishes'). Translated canonical English 'Care preferences' as 'देखभाल संबंधी प्राथमिकताएँ'."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "देखभाल संबंधी प्राथमिकताएँ"
+      },
+      {
+        "batchId": "00-shared-03",
+        "issueIndex": 2,
+        "entryId": "group:OTHER.exam_response",
+        "originalIssue": {
+          "entryId": "group:OTHER.exam_response",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English 'Examination response' is broader than Danish 'Svar ved undersøgelse' ('Answers during examination'). Translated canonical English as 'जाँच के दौरान प्रतिक्रिया'."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "जाँच के दौरान प्रतिक्रिया"
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 0,
+        "entryId": "general_001",
+        "originalIssue": {
+          "entryId": "general_001",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English uses 'unwell', whereas Danish uses 'syg' ('sick/ill'). Translated canonical English 'unwell' as 'तबीयत ठीक नहीं लग रही है'."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "क्या आपकी तबीयत ठीक नहीं लग रही है?"
+      },
+      {
+        "batchId": "01-clinical",
+        "issueIndex": 1,
+        "entryId": "pain_023",
+        "originalIssue": {
+          "entryId": "pain_023",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English uses 'sharp or stabbing', whereas Danish uses only 'stikkende' ('stabbing'). Translated canonical English 'sharp or stabbing' as 'तेज़ या चुभने जैसा'."
+        },
+        "decision": "revise",
+        "reason": "Preserve sharp/stabbing quality rather than substituting pain intensity.",
+        "literalDisplay": "क्या दर्द तीखा या छुरा चुभने जैसा महसूस होता है?"
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 0,
+        "entryId": "heart_010",
+        "originalIssue": {
+          "entryId": "heart_010",
+          "type": "source_discrepancy",
+          "explanation": "Minor source phrasing difference: English asks 'Have you been diagnosed with...' whereas Danish asks 'Har du kendt...' ('Do you have known...'). Translated canonical English 'diagnosed with'. Also applies similarly to heart_011, heart_012, lungs_013, lungs_014, and neuro_024."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "क्या आपको हार्ट फेल्योर (हृदय विफलता) का निदान हुआ है?"
+      },
+      {
+        "batchId": "02-clinical",
+        "issueIndex": 1,
+        "entryId": "abdomen_010",
+        "originalIssue": {
+          "entryId": "abdomen_010",
+          "type": "cultural_adaptation_note",
+          "explanation": "Cultural/linguistic note: 'coffee grounds' ('कॉफ़ी के बारीक चूरे (कॉफ़ी ग्राउंड्स)') may be unfamiliar to Hindi-speaking patients who do not prepare brewed/ground coffee; kept faithful without substituting another item."
+        },
+        "decision": "accept",
+        "reason": "Retain the concrete Hindi wording in context: it preserves the source concept. The culturally specific image or grammatical register remains draft wording, without independent validation.",
+        "literalDisplay": "क्या आपकी उल्टी कॉफ़ी के बारीक चूरे (कॉफ़ी ग्राउंड्स) जैसी दिखी है?"
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 0,
+        "entryId": "pregnancy_005",
+        "originalIssue": {
+          "entryId": "pregnancy_005",
+          "type": "source_discrepancy",
+          "explanation": "Minor source phrasing difference: English uses 'expected due date', whereas Danish asks 'Hvornår forventer du at føde?' ('When do you expect to give birth?'). Translated canonical English 'expected due date' as 'संभावित प्रसव तिथि (डिलीवरी की तारीख़)'."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "आपकी संभावित प्रसव तिथि (डिलीवरी की तारीख़) कब है?"
+      },
+      {
+        "batchId": "03-clinical",
+        "issueIndex": 1,
+        "entryId": "allergy_004",
+        "originalIssue": {
+          "entryId": "allergy_004",
+          "type": "source_discrepancy",
+          "explanation": "Minor source phrasing difference: English uses the common/brand name 'aspirin', whereas Danish uses the generic chemical name 'acetylsalicylsyre'. Preserved canonical English 'aspirin' as 'एस्पिरिन'."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "क्या आपको एस्पिरिन से एलर्जी है?"
+      },
+      {
+        "batchId": "04-clinical",
+        "issueIndex": 0,
+        "entryId": "history_005",
+        "originalIssue": {
+          "entryId": "history_005",
+          "type": "source_discrepancy",
+          "explanation": "Minor source phrasing difference: English asks 'Have you been diagnosed with...' whereas Danish asks 'Har du kendt...' ('Do you have known...'). Translated canonical English 'diagnosed with'. Also applies similarly to history_008, history_009, history_016, and history_017."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "क्या आपको गुर्दे (किडनी) की बीमारी का निदान हुआ है?"
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 0,
+        "entryId": "toxic_005",
+        "originalIssue": {
+          "entryId": "toxic_005",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English uses 'recreational drugs', whereas Danish uses 'rusmidler' ('intoxicants'). Translated as 'नशीला पदार्थ (ड्रग्स)'."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "क्या आपने आज कोई नशीला पदार्थ (ड्रग्स) लिया है?"
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 1,
+        "entryId": "psych_016",
+        "originalIssue": {
+          "entryId": "psych_016",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English uses 'mental health professional', whereas Danish uses 'psykiatrisk behandler' ('psychiatric treatment provider'). Translated canonical English as 'मानसिक स्वास्थ्य विशेषज्ञ'."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "क्या वर्तमान में आप किसी मानसिक स्वास्थ्य विशेषज्ञ से देखभाल या उपचार ले रहे हैं?"
+      },
+      {
+        "batchId": "05-clinical",
+        "issueIndex": 2,
+        "entryId": "pediatric_014",
+        "originalIssue": {
+          "entryId": "pediatric_014",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English asks about 'a seizure' (singular), whereas Danish uses 'kramper' ('convulsions', plural). Translated canonical English consistently with neuro_020."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "क्या बच्चे को झटकों या ऐंठन का दौरा (सीज़र) पड़ा है?"
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 0,
+        "entryId": "exam_001",
+        "originalIssue": {
+          "entryId": "exam_001",
+          "type": "register_or_gender_note",
+          "explanation": "Gender agreement note: Hindi first-person 'मैं ... करना चाहता हूँ' uses standard generic masculine singular verb agreement because clinician gender is unspecified in the source; also applies to exam_002–exam_010 and treatment_001, treatment_003–treatment_011."
+        },
+        "decision": "accept",
+        "reason": "Retain the concrete Hindi wording in context: it preserves the source concept. The culturally specific image or grammatical register remains draft wording, without independent validation.",
+        "literalDisplay": "मैं आपका रक्तचाप (ब्लड प्रेशर) मापना चाहता हूँ।"
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 1,
+        "entryId": "treatment_014_food",
+        "originalIssue": {
+          "entryId": "treatment_014_food",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English specifies 'until we have agreed that you may', whereas Danish says 'indtil vi har aftalt det' ('until we have agreed on it'). Translated canonical English without implying patient consent. Same applies to treatment_014_drink."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "जब तक हम यह तय न कर लें कि आप खा सकते हैं, तब तक खाने से पहले रुकें।"
+      },
+      {
+        "batchId": "06-clinical",
+        "issueIndex": 2,
+        "entryId": "transport_016",
+        "originalIssue": {
+          "entryId": "transport_016",
+          "type": "source_discrepancy",
+          "explanation": "Minor source nuance: English asks 'what happens next', whereas Danish asks 'hvad der sker nu' ('what is happening now'). Translated canonical English 'what happens next' as 'आगे क्या होगा'."
+        },
+        "decision": "accept",
+        "reason": "Canonical English meaning is retained; the Danish nuance does not require a different displayed wording.",
+        "literalDisplay": "क्या आप चाहेंगे कि हम समझाएँ कि आगे क्या होगा?"
+      }
+    ],
+    "residualUncertainty": [
+      "First-person clinician statements retain generic masculine Hindi agreement from the candidate; clinician gender is unspecified in the source.",
+      "Anatomical and clinical loanword comprehension remain independently unvalidated."
+    ],
+    "displayDecisionDate": "2026-11-30",
+    "displayDecision": "Use reviewed wording without inline uncertainty markers; internal limitations retained."
+  },
+  "additionalCopy": {
+    "provider": "OpenAI",
+    "humanReviewed": false,
+    "clinicalValidation": false,
+    "date": "2026-11-28",
+    "keys": [
+      "aboutPurpose",
+      "aboutTranslations",
+      "noResults",
+      "introLanguage",
+      "introExplanation"
+    ]
+  }
+}

@@ -1,0 +1,476 @@
+{
+  "version": "1.0.0-draft",
+  "locale": "bs",
+  "status": "ai_generated",
+  "sourceHash": "b78a5847631a11e09b4651ea5300d7541b89a65fce37a964e22419c6756b3467",
+  "translatedSourceHash": "19438fbaedc1b64005046613c87317e5e1afbabb19777ea02242fcf99b81ca2e",
+  "humanReviewed": false,
+  "clinicalValidation": false,
+  "batches": [
+    {
+      "batchId": "00-shared-01",
+      "candidateSha256": "c2ba4b683084bca948a2744bbc7a8e0ca4d3e22697ff71369a016946d1fcf4ea",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Bosnian (Latin script), polite/formal (Vi)",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": []
+    },
+    {
+      "batchId": "00-shared-02",
+      "candidateSha256": "37292a85a92a26e4e9ff9c080722c5555407ebbeec4dd1c3ecb79f316efdda89",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Bosnian (Latin script), polite/formal (Vi)",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "ui:importWarning",
+          "type": "source_discrepancy",
+          "explanation": "English canonical says 'Conflicting event IDs', whereas Danish says 'Modstridende svar-id'er' ('Conflicting answer IDs'). Translated following English canonical ('Sukobljeni ID-ovi događaja')."
+        },
+        {
+          "entryId": "navigation:toxic",
+          "type": "source_discrepancy",
+          "explanation": "English canonical uses the broader term 'Substances', whereas Danish uses 'Rusmidler' (intoxicants/recreational drugs). Translated following English canonical ('Supstance')."
+        },
+        {
+          "entryId": "group:ABCDE.D",
+          "type": "source_discrepancy",
+          "explanation": "English canonical says 'D  Disability' (ABCDE neurological status), whereas Danish says 'D  Bevidsthed' ('Consciousness'). Translated as 'D  Neurološki status' to capture clinical ABCDE meaning in Bosnian and avoid literal 'invaliditet' (permanent disability)."
+        }
+      ]
+    },
+    {
+      "batchId": "00-shared-03",
+      "candidateSha256": "0cedf25840f8113154bbf90d80112612360ed78a3faaa2dac623694753030af5",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Bosnian (Latin script), polite/formal (Vi)",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": []
+    },
+    {
+      "batchId": "01-clinical",
+      "candidateSha256": "60e5a8184d1e5c80a0cdf69cee8dae2382dee2a9d940de97f52aad674e5e2ff8",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Bosnian (Latin script), polite/formal (Vi)",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "intro_004",
+          "type": "gender_specificity",
+          "explanation": "Bosnian has no single gender-neutral noun for 'nurse' ('medicinska sestra' is feminine, 'medicinski tehničar' is masculine). Both forms are included ('Ja sam medicinska sestra / medicinski tehničar.') so clinicians of any gender can use the prompt accurately."
+        },
+        {
+          "entryId": "general_001",
+          "type": "source_discrepancy",
+          "explanation": "English canonical asks 'Do you feel unwell?', whereas Danish asks 'Føler du dig syg?' ('Do you feel sick/ill?'). Translated following English canonical ('Osjećate li se loše?')."
+        }
+      ]
+    },
+    {
+      "batchId": "02-clinical",
+      "candidateSha256": "dc45b0be835d9877330647a083e256a0a30dac16a7f6c5afe859281619017b9a",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Bosnian (Latin script), polite/formal (Vi)",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "neuro_020",
+          "type": "linguistic_nuance",
+          "explanation": "Translated 'seizure' (DA 'krampeanfald') in plain Bosnian as 'napad grčeva' to avoid assuming an epilepsy diagnosis; note that this phrasing primarily conveys convulsive seizures rather than non-convulsive seizures."
+        }
+      ]
+    },
+    {
+      "batchId": "03-clinical",
+      "candidateSha256": "e611ac1771a32c5241153d938475ac4473e871c21df0e27856126e813a921146",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Bosnian (Latin script), polite/formal (Vi)",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "allergy_004",
+          "type": "source_discrepancy",
+          "explanation": "English canonical uses 'aspirin', whereas Danish uses the generic chemical name 'acetylsalicylsyre'. Translated following English canonical as 'aspirin' (widely recognized in Bosnian; clinicians should note that generic 'acetilsalicilna kiselina' is also used locally)."
+        }
+      ]
+    },
+    {
+      "batchId": "04-clinical",
+      "candidateSha256": "1a22796025a768a064d39542397fa0cd623794d6a85e91706d20f3e4e4d09d95",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Bosnian (Latin script), polite/formal (Vi)",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "medication_014",
+          "type": "source_discrepancy",
+          "explanation": "English canonical asks 'Have you missed any of your usual medication?' (broader), whereas Danish asks 'Har du glemt...' ('Have you forgotten...'). Translated following English canonical ('propustili' = missed)."
+        }
+      ]
+    },
+    {
+      "batchId": "05-clinical",
+      "candidateSha256": "422749b617ba5d67fa6a635f50c495b75c1be36e5cb7100026da8df5e9f69005",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Bosnian (Latin script), polite/formal (Vi)",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "trauma_010",
+          "type": "source_discrepancy",
+          "explanation": "English canonical says 'when the crash occurred', whereas Danish says 'da ulykken skete' ('when the accident occurred'). Translated following English canonical ('sudar' = crash)."
+        },
+        {
+          "entryId": "trauma_014",
+          "type": "source_discrepancy",
+          "explanation": "English canonical says 'Were you trapped?', whereas Danish says 'Var du fastklemt?' ('Were you pinned/wedged?'). Translated following English canonical ('zarobljeni' = trapped)."
+        },
+        {
+          "entryId": "toxic_005",
+          "type": "source_discrepancy",
+          "explanation": "English canonical says 'recreational drugs', whereas Danish uses the broader term 'rusmidler' (intoxicants). Translated following English canonical ('rekreativne droge')."
+        },
+        {
+          "entryId": "pediatric_014",
+          "type": "linguistic_nuance",
+          "explanation": "Translated 'seizure' (DA 'kramper') in plain Bosnian as 'napad grčeva' to avoid assuming an epilepsy diagnosis; note that this phrasing primarily conveys convulsive seizures."
+        }
+      ]
+    },
+    {
+      "batchId": "06-clinical",
+      "candidateSha256": "109d970b4a3a3d183afbeb0583cda94ebf2a2a8b8d4c782d67492cf32dbe2317",
+      "generation": {
+        "provider": "gemini",
+        "model": "Gemini 4",
+        "generatedDate": "2026-11-27",
+        "register": "Standard Bosnian (Latin script), polite/formal (Vi)",
+        "independentFromOtherCandidates": true,
+        "humanReviewed": false,
+        "clinicalValidation": false
+      },
+      "issues": [
+        {
+          "entryId": "witness_010",
+          "type": "terminology_note",
+          "explanation": "Translated 'CPR' (DA 'hjertelungeredning') as the full standard Bosnian term 'kardiopulmonalnu reanimaciju' because the abbreviation 'KPR' is less widely recognized by lay speakers than 'CPR' in English."
+        }
+      ]
+    }
+  ],
+  "aiReview": {
+    "reviewer": {
+      "provider": "OpenAI",
+      "humanReviewed": false,
+      "clinicalValidation": false
+    },
+    "scope": "Complete AI semantic entry and issue review; source/candidate provenance preserved. Independent human/clinical validation incomplete.",
+    "corrections": [],
+    "issueDecisions": [
+      {
+        "file": "bs_gemini_00-shared-02.json",
+        "issueIndex": 0,
+        "entryId": "ui:importWarning",
+        "originalIssue": {
+          "entryId": "ui:importWarning",
+          "type": "source_discrepancy",
+          "explanation": "English canonical says 'Conflicting event IDs', whereas Danish says 'Modstridende svar-id'er' ('Conflicting answer IDs'). Translated following English canonical ('Sukobljeni ID-ovi događaja')."
+        },
+        "source": {
+          "en": "Verify that these answers concern the same patient. Replace clears current answers. Conflicting event IDs cannot be merged.",
+          "da": "Kontrollér, at svarene vedrører samme patient. Erstatning rydder nuværende svar. Modstridende svar-id'er kan ikke flettes."
+        },
+        "decision": "accept",
+        "reason": "Same-patient verification, replacement clearing current answers and conflicting event-ID rejection are retained; event IDs follows canonical EN.",
+        "displayedText": "Provjerite da se ovi odgovori odnose na istog pacijenta. Zamjena briše trenutne odgovore. Sukobljeni ID-ovi događaja ne mogu se spojiti.",
+        "residualUncertainty": null
+      },
+      {
+        "file": "bs_gemini_00-shared-02.json",
+        "issueIndex": 1,
+        "entryId": "navigation:toxic",
+        "originalIssue": {
+          "entryId": "navigation:toxic",
+          "type": "source_discrepancy",
+          "explanation": "English canonical uses the broader term 'Substances', whereas Danish uses 'Rusmidler' (intoxicants/recreational drugs). Translated following English canonical ('Supstance')."
+        },
+        "source": {
+          "en": "Substances",
+          "da": "Rusmidler"
+        },
+        "decision": "accept",
+        "reason": "The target preserves broad Substances, including toxic chemicals; it does not restrict the category to intoxicants or addictive drugs.",
+        "displayedText": "Supstance",
+        "residualUncertainty": null
+      },
+      {
+        "file": "bs_gemini_00-shared-02.json",
+        "issueIndex": 2,
+        "entryId": "group:ABCDE.D",
+        "originalIssue": {
+          "entryId": "group:ABCDE.D",
+          "type": "source_discrepancy",
+          "explanation": "English canonical says 'D  Disability' (ABCDE neurological status), whereas Danish says 'D  Bevidsthed' ('Consciousness'). Translated as 'D  Neurološki status' to capture clinical ABCDE meaning in Bosnian and avoid literal 'invaliditet' (permanent disability)."
+        },
+        "source": {
+          "en": "D  Disability",
+          "da": "D  Bevidsthed"
+        },
+        "decision": "accept",
+        "reason": "Neurological status conveys ABCDE Disability in context; a literal permanent-disability term would misrepresent the grouping. No finding is asserted.",
+        "displayedText": "D  Neurološki status",
+        "residualUncertainty": null
+      },
+      {
+        "file": "bs_gemini_01-clinical.json",
+        "issueIndex": 0,
+        "entryId": "intro_004",
+        "originalIssue": {
+          "entryId": "intro_004",
+          "type": "gender_specificity",
+          "explanation": "Bosnian has no single gender-neutral noun for 'nurse' ('medicinska sestra' is feminine, 'medicinski tehničar' is masculine). Both forms are included ('Ja sam medicinska sestra / medicinski tehničar.') so clinicians of any gender can use the prompt accurately."
+        },
+        "source": {
+          "en": "I am a nurse.",
+          "da": "Jeg er sygeplejerske."
+        },
+        "decision": "accept",
+        "reason": "The nurse role remains accurate; paired Bosnian/Czech forms or German gender-neutral Pflegefachkraft avoid assuming clinician gender.",
+        "displayedText": "Ja sam medicinska sestra / medicinski tehničar.",
+        "residualUncertainty": null
+      },
+      {
+        "file": "bs_gemini_01-clinical.json",
+        "issueIndex": 1,
+        "entryId": "general_001",
+        "originalIssue": {
+          "entryId": "general_001",
+          "type": "source_discrepancy",
+          "explanation": "English canonical asks 'Do you feel unwell?', whereas Danish asks 'Føler du dig syg?' ('Do you feel sick/ill?'). Translated following English canonical ('Osjećate li se loše?')."
+        },
+        "source": {
+          "en": "Do you feel unwell?",
+          "da": "Føler du dig syg?"
+        },
+        "decision": "accept",
+        "reason": "The target asks whether the patient feels unwell; it neither diagnoses illness nor reverses Yes/No polarity.",
+        "displayedText": "Osjećate li se loše?",
+        "residualUncertainty": null
+      },
+      {
+        "file": "bs_gemini_02-clinical.json",
+        "issueIndex": 0,
+        "entryId": "neuro_020",
+        "originalIssue": {
+          "entryId": "neuro_020",
+          "type": "linguistic_nuance",
+          "explanation": "Translated 'seizure' (DA 'krampeanfald') in plain Bosnian as 'napad grčeva' to avoid assuming an epilepsy diagnosis; note that this phrasing primarily conveys convulsive seizures rather than non-convulsive seizures."
+        },
+        "source": {
+          "en": "Have you had a seizure today?",
+          "da": "Har du haft et krampeanfald i dag?"
+        },
+        "decision": "accept",
+        "reason": "The target clearly denotes a convulsive episode rather than an unspecified panic/asthma attack. EN seizure is broader than DA krampeanfald; this source disagreement remains unresolved internally.",
+        "displayedText": "Jeste li danas imali napad grčeva?",
+        "residualUncertainty": "EN seizure includes non-convulsive events; DA uses convulsive terms. Definite target wording is chosen consistently with DA/context, but source-scope harmonization and qualified review remain necessary."
+      },
+      {
+        "file": "bs_gemini_03-clinical.json",
+        "issueIndex": 0,
+        "entryId": "allergy_004",
+        "originalIssue": {
+          "entryId": "allergy_004",
+          "type": "source_discrepancy",
+          "explanation": "English canonical uses 'aspirin', whereas Danish uses the generic chemical name 'acetylsalicylsyre'. Translated following English canonical as 'aspirin' (widely recognized in Bosnian; clinicians should note that generic 'acetilsalicilna kiselina' is also used locally)."
+        },
+        "source": {
+          "en": "Are you allergic to aspirin?",
+          "da": "Har du allergi over for acetylsalicylsyre?"
+        },
+        "decision": "accept",
+        "reason": "Aspirin is retained from canonical EN and is recognizable in the target language; it remains the same active-drug concept as DA acetylsalicylic acid, with regional brand recognition requiring qualified review.",
+        "displayedText": "Da li ste alergični na aspirin?",
+        "residualUncertainty": null
+      },
+      {
+        "file": "bs_gemini_04-clinical.json",
+        "issueIndex": 0,
+        "entryId": "medication_014",
+        "originalIssue": {
+          "entryId": "medication_014",
+          "type": "source_discrepancy",
+          "explanation": "English canonical asks 'Have you missed any of your usual medication?' (broader), whereas Danish asks 'Har du glemt...' ('Have you forgotten...'). Translated following English canonical ('propustili' = missed)."
+        },
+        "source": {
+          "en": "Have you missed any of your usual medication?",
+          "da": "Har du glemt at tage noget af din sædvanlige medicin?"
+        },
+        "decision": "accept",
+        "reason": "Neutral missed-medication wording includes intentional and accidental omission, not just forgetting.",
+        "displayedText": "Jeste li propustili uzeti neki od svojih uobičajenih lijekova?",
+        "residualUncertainty": null
+      },
+      {
+        "file": "bs_gemini_05-clinical.json",
+        "issueIndex": 0,
+        "entryId": "trauma_010",
+        "originalIssue": {
+          "entryId": "trauma_010",
+          "type": "source_discrepancy",
+          "explanation": "English canonical says 'when the crash occurred', whereas Danish says 'da ulykken skete' ('when the accident occurred'). Translated following English canonical ('sudar' = crash)."
+        },
+        "source": {
+          "en": "Were you inside a vehicle when the crash occurred?",
+          "da": "Sad du i et køretøj, da ulykken skete?"
+        },
+        "decision": "accept",
+        "reason": "Being inside a vehicle at the crash remains explicit. German Unfall naturally covers single-vehicle crashes as well as collisions.",
+        "displayedText": "Jeste li bili u vozilu kada se dogodio sudar?",
+        "residualUncertainty": null
+      },
+      {
+        "file": "bs_gemini_05-clinical.json",
+        "issueIndex": 1,
+        "entryId": "trauma_014",
+        "originalIssue": {
+          "entryId": "trauma_014",
+          "type": "source_discrepancy",
+          "explanation": "English canonical says 'Were you trapped?', whereas Danish says 'Var du fastklemt?' ('Were you pinned/wedged?'). Translated following English canonical ('zarobljeni' = trapped)."
+        },
+        "source": {
+          "en": "Were you trapped?",
+          "da": "Var du fastklemt?"
+        },
+        "decision": "accept",
+        "reason": "The target asks whether the person was trapped, following broader EN without requiring a crushing injury.",
+        "displayedText": "Jeste li bili zarobljeni?",
+        "residualUncertainty": null
+      },
+      {
+        "file": "bs_gemini_05-clinical.json",
+        "issueIndex": 2,
+        "entryId": "toxic_005",
+        "originalIssue": {
+          "entryId": "toxic_005",
+          "type": "source_discrepancy",
+          "explanation": "English canonical says 'recreational drugs', whereas Danish uses the broader term 'rusmidler' (intoxicants). Translated following English canonical ('rekreativne droge')."
+        },
+        "source": {
+          "en": "Have you used recreational drugs today?",
+          "da": "Har du brugt rusmidler i dag?"
+        },
+        "decision": "accept",
+        "reason": "Today recreational psychoactive-drug use is retained; no dose, route or diagnosis is added. Alcohol remains a separate source question.",
+        "displayedText": "Jeste li danas koristili rekreativne droge?",
+        "residualUncertainty": null
+      },
+      {
+        "file": "bs_gemini_05-clinical.json",
+        "issueIndex": 3,
+        "entryId": "pediatric_014",
+        "originalIssue": {
+          "entryId": "pediatric_014",
+          "type": "linguistic_nuance",
+          "explanation": "Translated 'seizure' (DA 'kramper') in plain Bosnian as 'napad grčeva' to avoid assuming an epilepsy diagnosis; note that this phrasing primarily conveys convulsive seizures."
+        },
+        "source": {
+          "en": "Has the child had a seizure?",
+          "da": "Har barnet haft kramper?"
+        },
+        "decision": "accept",
+        "reason": "The selected wording denotes a convulsive episode instead of ordinary isolated cramps. EN seizure versus DA convulsions remains an internal source-scope issue.",
+        "displayedText": "Da li je dijete imalo napad grčeva?",
+        "residualUncertainty": "EN seizure includes non-convulsive events; DA uses convulsive terms. Definite target wording is chosen consistently with DA/context, but source-scope harmonization and qualified review remain necessary."
+      },
+      {
+        "file": "bs_gemini_06-clinical.json",
+        "issueIndex": 0,
+        "entryId": "witness_010",
+        "originalIssue": {
+          "entryId": "witness_010",
+          "type": "terminology_note",
+          "explanation": "Translated 'CPR' (DA 'hjertelungeredning') as the full standard Bosnian term 'kardiopulmonalnu reanimaciju' because the abbreviation 'KPR' is less widely recognized by lay speakers than 'CPR' in English."
+        },
+        "source": {
+          "en": "Has anyone performed CPR on the person?",
+          "da": "Har nogen givet personen hjertelungeredning?"
+        },
+        "decision": "accept",
+        "reason": "The expanded cardiopulmonary-resuscitation term preserves CPR without inferring success, indication or a specific rescuer.",
+        "displayedText": "Da li je neko izveo kardiopulmonalnu reanimaciju nad osobom?",
+        "residualUncertainty": null
+      }
+    ],
+    "residualUncertainty": [
+      "No qualified native-speaker review, independent back-translation or clinical validation was performed. Full reading does not establish error-free translations.",
+      "Generator/model metadata is preserved as supplied, not independently verified.",
+      "EN/DA seizure-versus-convulsion terminology and general-neck-versus-nape differences require source harmonization; chosen display text contains no uncertainty annotations.",
+      "Anatomical/regional terminology, gender-inclusive forms and patient comprehension still require qualified review.",
+      "Hashes identify the original candidate upload snapshot. No source/version/release metadata was rewritten."
+    ],
+    "displayDecisionDate": "2026-11-30",
+    "displayDecision": "Use reviewed wording without inline uncertainty markers; internal limitations retained."
+  },
+  "additionalCopy": {
+    "provider": "OpenAI",
+    "humanReviewed": false,
+    "clinicalValidation": false,
+    "date": "2026-11-28",
+    "keys": [
+      "aboutPurpose",
+      "aboutTranslations",
+      "noResults",
+      "introLanguage",
+      "introExplanation"
+    ]
+  }
+}

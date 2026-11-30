@@ -17,7 +17,11 @@ function validDate(value: unknown): value is string {
     new Date(value).toISOString().slice(0, 10) === value
   );
 }
-export function validateAnswer(responseType: string, value: unknown): asserts value is Answer {
+export function validateAnswer(
+  responseType: string,
+  value: unknown,
+  allowedUnits?: readonly string[],
+): asserts value is Answer {
   const spec = catalog.responseTypes[responseType];
   if (!spec || !spec.recordsAnswer) throw Error('Answer not permitted');
   const a = record(value);
@@ -89,6 +93,8 @@ export function validateAnswer(responseType: string, value: unknown): asserts va
   if (['integer', 'integer_scale'].includes(spec.kind) && !Number.isInteger(a.value))
     throw Error('Integer required');
   if (spec.units && !spec.units.some((u) => u.id === a.unit)) throw Error('Unit required');
+  if (allowedUnits && !allowedUnits.includes(String(a.unit)))
+    throw Error('Unit not permitted for this question');
   if (!spec.units && a.unit !== undefined && a.unit !== spec.unit?.id)
     throw Error('Unexpected unit');
   if (

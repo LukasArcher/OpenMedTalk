@@ -1,7 +1,7 @@
 workflows:
   android-store:
     name: OpenMedTalk Android store
-    instance_type: linux_x2
+    instance_type: mac_mini_m2
     max_build_duration: 90
     environment:
       node: 24.15.0
@@ -41,8 +41,8 @@ workflows:
           cp apps/mobile/android/app/build/outputs/apk/release/app-release.apk artifacts/store-build/OpenMedTalk-0.3.0-store.apk
           cp apps/mobile/android/app/build/outputs/bundle/release/app-release.aab artifacts/store-build/OpenMedTalk-0.3.0-store.aab
           cd artifacts/store-build
-          sha256sum OpenMedTalk-0.3.0-store.apk > OpenMedTalk-0.3.0-store.apk.sha256
-          sha256sum OpenMedTalk-0.3.0-store.aab > OpenMedTalk-0.3.0-store.aab.sha256
+          shasum -a 256 OpenMedTalk-0.3.0-store.apk > OpenMedTalk-0.3.0-store.apk.sha256
+          shasum -a 256 OpenMedTalk-0.3.0-store.aab > OpenMedTalk-0.3.0-store.aab.sha256
     artifacts:
       - artifacts/store-build/*
   ios-store:

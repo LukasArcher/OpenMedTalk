@@ -53,6 +53,12 @@ a[aria-current="page"] { color: var(--brand); text-decoration: underline; }
 .footer-links { display: flex; align-items: start; gap: 24px; }
 .footer-links a { min-height: 48px; display: inline-flex; align-items: center; }
 .privacy-note { grid-column: 1 / -1; }
+.footer-links { flex-wrap: wrap; }
+.policy-page { max-width: 800px; }
+.policy-page > p { margin-top: 24px; }
+.policy-page section { margin-top: 40px; }
+.policy-page section p { margin-top: 16px; }
+.policy-page address { margin-top: 40px; font-style: normal; overflow-wrap: anywhere; }
 .inner-page { min-height: 65vh; padding-block: 64px 96px; }
 .inner-page h1 { max-width: 780px; }
 .inner-page .lead { max-width: 65ch; }

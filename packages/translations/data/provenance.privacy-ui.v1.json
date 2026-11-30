@@ -1,0 +1,11 @@
+{
+  "date": "2026-11-30",
+  "provider": "OpenAI",
+  "model": "Codex; exact serving revision unavailable",
+  "status": "ai_generated",
+  "humanReviewed": false,
+  "clinicalValidation": false,
+  "sourceLocale": "en",
+  "sourceText": { "privacyPolicy": "Privacy policy" },
+  "scope": "Settings navigation label in all 44 available UI locales. The policy itself is available in Danish and English. No clinical content changed."
+}

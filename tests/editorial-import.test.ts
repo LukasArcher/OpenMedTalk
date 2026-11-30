@@ -9,6 +9,8 @@ import { patientContentHash } from '../scripts/lib/patient-bundle-hash';
 it('freezes the actual source and complete question/response bundles without approval', () => {
   const result = buildEditorialImport(source, patient, ui);
   expect(result.sources).toHaveLength(579);
+  expect(result.locales).toContain('fo');
+  expect(result.translations.some((row) => row.locale === 'fo')).toBe(false);
   expect(result.translations).toHaveLength(579 * 44);
   expect(result.translations.some((row) => row.locale === 'kl')).toBe(false);
   const question = result.translations.find(

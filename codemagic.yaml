@@ -1,0 +1,94 @@
+workflows:
+  android-store:
+    name: OpenMedTalk Android store
+    instance_type: linux_x2
+    max_build_duration: 90
+    environment:
+      node: 24.15.0
+      java: 17
+      android_signing:
+        - openmedtalk_upload
+      vars:
+        OPENMEDTALK_BUILD_MODE: store
+        EXPO_NO_TELEMETRY: '1'
+        CI: '1'
+    scripts:
+      - name: Install pinned dependencies
+        script: |
+          set -eu
+          npm install --global pnpm@11.28.11
+          pnpm install --frozen-lockfile
+      - name: Validate source
+        script: |
+          set -eu
+          pnpm check
+          pnpm editorial:check
+          pnpm editorial:verify
+      - name: Generate Android project and managed signing
+        script: |
+          set -eu
+          pnpm --dir apps/mobile exec expo prebuild --platform android --no-install
+          node scripts/configure-android-signing.mjs
+      - name: Build signed app bundle and APK
+        script: |
+          set -eu
+          cd apps/mobile/android
+          ./gradlew :app:bundleRelease :app:assembleRelease --no-daemon --max-workers=2
+      - name: Hash release artifacts
+        script: |
+          set -eu
+          mkdir -p artifacts/store-build
+          cp apps/mobile/android/app/build/outputs/apk/release/app-release.apk artifacts/store-build/OpenMedTalk-0.3.0-store.apk
+          cp apps/mobile/android/app/build/outputs/bundle/release/app-release.aab artifacts/store-build/OpenMedTalk-0.3.0-store.aab
+          cd artifacts/store-build
+          sha256sum OpenMedTalk-0.3.0-store.apk > OpenMedTalk-0.3.0-store.apk.sha256
+          sha256sum OpenMedTalk-0.3.0-store.aab > OpenMedTalk-0.3.0-store.aab.sha256
+    artifacts:
+      - artifacts/store-build/*
+  ios-store:
+    name: OpenMedTalk iOS App Store
+    instance_type: mac_mini_m2
+    max_build_duration: 90
+    environment:
+      node: 24.15.0
+      xcode: latest
+      cocoapods: default
+      ios_signing:
+        distribution_type: app_store
+        bundle_identifier: org.openmedtalk.app
+      vars:
+        OPENMEDTALK_BUILD_MODE: store
+        EXPO_NO_TELEMETRY: '1'
+        CI: '1'
+    scripts:
+      - name: Install pinned dependencies
+        script: |
+          set -eu
+          npm install --global pnpm@11.28.11
+          pnpm install --frozen-lockfile
+      - name: Validate source
+        script: |
+          set -eu
+          pnpm check
+          pnpm editorial:check
+          pnpm editorial:verify
+      - name: Generate iOS project
+        script: |
+          set -eu
+          pnpm --dir apps/mobile exec expo prebuild --platform ios --no-install
+          cd apps/mobile/ios
+          pod install
+      - name: Apply managed provisioning profiles
+        script: xcode-project use-profiles
+      - name: Build signed IPA
+        script: |
+          set -eu
+          xcode-project build-ipa --workspace apps/mobile/ios/OpenMedTalk.xcworkspace --scheme OpenMedTalk
+      - name: Hash IPA
+        script: |
+          set -eu
+          find build/ios/ipa -name '*.ipa' -type f -exec shasum -a 256 {} \; > build/ios/ipa/SHA256SUMS
+    artifacts:
+      - build/ios/ipa/*.ipa
+      - build/ios/ipa/SHA256SUMS
+      - /tmp/xcodebuild_logs/*.log

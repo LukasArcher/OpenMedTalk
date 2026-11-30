@@ -17,7 +17,7 @@ import type { Locale } from '../packages/schema/types';
 import { createEvent, answerText } from '../packages/clinical/session';
 import { assertRelease, catalog } from '../packages/clinical/catalog';
 const integratedLocales = locales
-  .filter((locale) => !['en', 'da', 'kl'].includes(locale.id))
+  .filter((locale) => locale.developmentAvailable && !['en', 'da'].includes(locale.id))
   .map((locale) => locale.id);
 it('bundles all complete candidate locales and excludes partial candidates', () => {
   expect(availableLocales.map((locale) => locale.id).sort()).toEqual(

@@ -623,5 +623,18 @@
       "Nepal"
     ],
     "developmentAvailable": true
+  },
+  {
+    "id": "fo",
+    "name": "Faroese",
+    "autonym": "Føroyskt",
+    "direction": "ltr",
+    "regions": [
+      "Europe"
+    ],
+    "countries": [
+      "Faroe Islands"
+    ],
+    "developmentAvailable": false
   }
 ]

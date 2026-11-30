@@ -7,7 +7,7 @@ import { locales } from '../../packages/translations/locales';
 import type { Locale } from '../../packages/schema/types';
 
 const targets = locales
-  .filter((locale) => !['en', 'da', 'kl'].includes(locale.id))
+  .filter((locale) => locale.developmentAvailable && !['en', 'da'].includes(locale.id))
   .map((locale) => locale.id as Locale);
 for (const locale of targets) {
   test(`${locale}: localized patient screen and literal Danish log without routine disclosure`, async ({

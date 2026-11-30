@@ -21,9 +21,9 @@ describe('v0.2 clinical foundation', () => {
     expect(() => validateCatalog(catalog)).not.toThrow();
     expect(catalog.items).toHaveLength(579);
     expect(catalog.categories).toHaveLength(30);
-    expect(locales).toHaveLength(45);
+    expect(locales).toHaveLength(46);
     expect(locales.find((l) => l.id === 'ar')?.direction).toBe('rtl');
-    expect(new Set(locales.map((l) => l.id)).size).toBe(45);
+    expect(new Set(locales.map((l) => l.id)).size).toBe(46);
   });
   it('blocks every draft from clinical release', () =>
     expect(() => assertRelease(catalog)).toThrow());

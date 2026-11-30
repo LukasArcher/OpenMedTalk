@@ -92,5 +92,6 @@
   "aboutTranslations": "應用程式入面嘅問題、回答同介面文字由 AI 翻譯。獨立語言審核仲未完成，翻譯可能有錯。",
   "noResults": "冇結果",
   "worldMap": "世界地圖",
-  "countries": "國家"
+  "countries": "國家",
+  "privacyPolicy": "私隱政策"
 }

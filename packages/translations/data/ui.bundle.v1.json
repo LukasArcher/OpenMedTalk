@@ -93,7 +93,8 @@
     "aboutTranslations": "መተግበሪያው በሰው ሰራሽ አስተዋይነት (AI) የተተረጎሙ ጥያቄዎችን፣ መልሶችን እና የበይነገጽ ጽሑፎችን ይዟል። ገለልተኛ የቋንቋ ግምገማ አልተጠናቀቀም፣ እና ትርጉሞቹ ስህተቶች ሊኖሩባቸው ይችላሉ።",
     "noResults": "ምንም ውጤት የለም",
     "worldMap": "የዓለም ካርታ",
-    "countries": "አገሮች"
+    "countries": "አገሮች",
+    "privacyPolicy": "የግላዊነት ፖሊሲ"
   },
   "ar": {
     "appLanguage": "لغة التطبيق",
@@ -189,7 +190,8 @@
     "aboutTranslations": "يحتوي التطبيق على أسئلة وإجابات ونصوص واجهة مترجمة بالذكاء الاصطناعي. المراجعة اللغوية المستقلة غير مكتملة، وقد تحتوي الترجمات على أخطاء.",
     "noResults": "لا توجد نتائج",
     "worldMap": "خريطة العالم",
-    "countries": "البلدان"
+    "countries": "البلدان",
+    "privacyPolicy": "سياسة الخصوصية"
   },
   "bg": {
     "appLanguage": "Език на приложението",
@@ -285,7 +287,8 @@
     "aboutTranslations": "Приложението съдържа въпроси, отговори и текст на интерфейса, преведени с помощта на изкуствен интелект. Независимият езиков преглед е непълен и преводите може да съдържат грешки.",
     "noResults": "Няма резултати",
     "worldMap": "Карта на света",
-    "countries": "Държави"
+    "countries": "Държави",
+    "privacyPolicy": "Политика за поверителност"
   },
   "bn": {
     "appLanguage": "অ্যাপের ভাষা",
@@ -381,7 +384,8 @@
     "aboutTranslations": "অ্যাপটিতে কৃত্রিম বুদ্ধিমত্তা দিয়ে অনূদিত প্রশ্ন, উত্তর ও ইন্টারফেসের লেখা রয়েছে। স্বাধীন ভাষাগত পর্যালোচনা অসম্পূর্ণ, এবং অনুবাদে ভুল থাকতে পারে।",
     "noResults": "কোনো ফলাফল নেই",
     "worldMap": "বিশ্ব মানচিত্র",
-    "countries": "দেশ"
+    "countries": "দেশ",
+    "privacyPolicy": "গোপনীয়তা নীতি"
   },
   "bs": {
     "appLanguage": "Jezik aplikacije",
@@ -477,7 +481,8 @@
     "aboutTranslations": "Aplikacija sadrži pitanja, odgovore i tekst interfejsa prevedene pomoću umjetne inteligencije. Nezavisna jezička provjera nije završena i prijevodi mogu sadržavati greške.",
     "noResults": "Nema rezultata",
     "worldMap": "Karta svijeta",
-    "countries": "Države"
+    "countries": "Države",
+    "privacyPolicy": "Politika privatnosti"
   },
   "ckb": {
     "appLanguage": "زمانی ئەپ",
@@ -573,7 +578,8 @@
     "aboutTranslations": "ئەپەکە پرسیار، وەڵام و دەقی ڕووکار لەخۆ دەگرێت کە بە زیرەکیی دەستکرد وەرگێڕدراون. پێداچوونەوەی زمانیی سەربەخۆ تەواو نەبووە و لەوانەیە وەرگێڕانەکان هەڵەیان تێدا بێت.",
     "noResults": "هیچ ئەنجامێک نییە",
     "worldMap": "نەخشەی جیهان",
-    "countries": "وڵاتەکان"
+    "countries": "وڵاتەکان",
+    "privacyPolicy": "سیاسەتی تایبەتمەندی"
   },
   "cs": {
     "appLanguage": "Jazyk aplikace",
@@ -669,7 +675,8 @@
     "aboutTranslations": "Aplikace obsahuje otázky, odpovědi a texty rozhraní přeložené pomocí umělé inteligence. Nezávislá jazyková kontrola není dokončena a překlady mohou obsahovat chyby.",
     "noResults": "Žádné výsledky",
     "worldMap": "Mapa světa",
-    "countries": "Země"
+    "countries": "Země",
+    "privacyPolicy": "Zásady ochrany osobních údajů"
   },
   "da": {
     "appLanguage": "Appens sprog",
@@ -765,7 +772,8 @@
     "aboutTranslations": "Appen indeholder AI-oversatte spørgsmål, svar og brugerfladetekster. Den uafhængige sproglige gennemgang er ikke afsluttet, og oversættelserne kan indeholde fejl.",
     "noResults": "Ingen resultater",
     "worldMap": "Verdenskort",
-    "countries": "Lande"
+    "countries": "Lande",
+    "privacyPolicy": "Privatlivspolitik"
   },
   "de": {
     "appLanguage": "App-Sprache",
@@ -861,7 +869,8 @@
     "aboutTranslations": "Die App enthält mit künstlicher Intelligenz übersetzte Fragen, Antworten und Oberflächentexte. Die unabhängige sprachliche Prüfung ist noch nicht abgeschlossen; die Übersetzungen können Fehler enthalten.",
     "noResults": "Keine Ergebnisse",
     "worldMap": "Weltkarte",
-    "countries": "Länder"
+    "countries": "Länder",
+    "privacyPolicy": "Datenschutzerklärung"
   },
   "el": {
     "appLanguage": "Γλώσσα εφαρμογής",
@@ -957,7 +966,8 @@
     "aboutTranslations": "Η εφαρμογή περιέχει ερωτήσεις, απαντήσεις και κείμενο διεπαφής μεταφρασμένα με τεχνητή νοημοσύνη. Ο ανεξάρτητος γλωσσικός έλεγχος δεν έχει ολοκληρωθεί και οι μεταφράσεις ενδέχεται να περιέχουν λάθη.",
     "noResults": "Κανένα αποτέλεσμα",
     "worldMap": "Παγκόσμιος χάρτης",
-    "countries": "Χώρες"
+    "countries": "Χώρες",
+    "privacyPolicy": "Πολιτική απορρήτου"
   },
   "en": {
     "appLanguage": "App language",
@@ -1053,7 +1063,8 @@
     "aboutTranslations": "The app contains AI-translated questions, answers and interface text. Independent linguistic review is incomplete, and translations may contain errors.",
     "noResults": "No results",
     "worldMap": "World map",
-    "countries": "Countries"
+    "countries": "Countries",
+    "privacyPolicy": "Privacy policy"
   },
   "es": {
     "appLanguage": "Idioma de la aplicación",
@@ -1149,7 +1160,8 @@
     "aboutTranslations": "La aplicación contiene preguntas, respuestas y textos de interfaz traducidos mediante inteligencia artificial. La revisión lingüística independiente está incompleta y las traducciones pueden contener errores.",
     "noResults": "Sin resultados",
     "worldMap": "Mapa del mundo",
-    "countries": "Países"
+    "countries": "Países",
+    "privacyPolicy": "Política de privacidad"
   },
   "fa-IR": {
     "appLanguage": "زبان برنامه",
@@ -1245,7 +1257,8 @@
     "aboutTranslations": "برنامه شامل پرسش‌ها، پاسخ‌ها و متن رابط کاربری ترجمه‌شده با هوش مصنوعی است. بازبینی مستقل زبانی کامل نشده است و ترجمه‌ها ممکن است خطا داشته باشند.",
     "noResults": "نتیجه‌ای یافت نشد",
     "worldMap": "نقشهٔ جهان",
-    "countries": "کشورها"
+    "countries": "کشورها",
+    "privacyPolicy": "سیاست حفظ حریم خصوصی"
   },
   "fr": {
     "appLanguage": "Langue de l'application",
@@ -1341,7 +1354,8 @@
     "aboutTranslations": "L'application contient des questions, des réponses et des textes d'interface traduits par intelligence artificielle. La révision linguistique indépendante est incomplète et les traductions peuvent contenir des erreurs.",
     "noResults": "Aucun résultat",
     "worldMap": "Carte du monde",
-    "countries": "Pays"
+    "countries": "Pays",
+    "privacyPolicy": "Politique de confidentialité"
   },
   "hi": {
     "appLanguage": "ऐप की भाषा",
@@ -1437,7 +1451,8 @@
     "aboutTranslations": "ऐप में प्रश्न, उत्तर और इंटरफ़ेस का पाठ शामिल हैं जिनका अनुवाद कृत्रिम बुद्धिमत्ता से किया गया है। स्वतंत्र भाषायी समीक्षा अधूरी है और अनुवाद में त्रुटियाँ हो सकती हैं।",
     "noResults": "कोई परिणाम नहीं",
     "worldMap": "विश्व मानचित्र",
-    "countries": "देश"
+    "countries": "देश",
+    "privacyPolicy": "गोपनीयता नीति"
   },
   "hr": {
     "appLanguage": "Jezik aplikacije",
@@ -1533,7 +1548,8 @@
     "aboutTranslations": "Aplikacija sadrži pitanja, odgovore i tekst sučelja prevedene umjetnom inteligencijom. Neovisna jezična provjera nije dovršena i prijevodi mogu sadržavati pogreške.",
     "noResults": "Nema rezultata",
     "worldMap": "Karta svijeta",
-    "countries": "Države"
+    "countries": "Države",
+    "privacyPolicy": "Pravila privatnosti"
   },
   "hu": {
     "appLanguage": "Alkalmazás nyelve",
@@ -1629,7 +1645,8 @@
     "aboutTranslations": "Az alkalmazás mesterséges intelligenciával fordított kérdéseket, válaszokat és felületi szövegeket tartalmaz. A független nyelvi ellenőrzés még nem teljes, és a fordítások hibákat tartalmazhatnak.",
     "noResults": "Nincs találat",
     "worldMap": "Világtérkép",
-    "countries": "Országok"
+    "countries": "Országok",
+    "privacyPolicy": "Adatvédelmi szabályzat"
   },
   "it": {
     "appLanguage": "Lingua dell'app",
@@ -1725,7 +1742,8 @@
     "aboutTranslations": "L'app contiene domande, risposte e testi dell'interfaccia tradotti mediante intelligenza artificiale. La revisione linguistica indipendente è incompleta e le traduzioni possono contenere errori.",
     "noResults": "Nessun risultato",
     "worldMap": "Mappa del mondo",
-    "countries": "Paesi"
+    "countries": "Paesi",
+    "privacyPolicy": "Informativa sulla privacy"
   },
   "ka": {
     "appLanguage": "აპლიკაციის ენა",
@@ -1821,7 +1839,8 @@
     "aboutTranslations": "აპლიკაცია შეიცავს ხელოვნური ინტელექტის მიერ თარგმნილ კითხვებს, პასუხებსა და ინტერფეისის ტექსტს. დამოუკიდებელი ენობრივი შემოწმება დასრულებული არ არის და თარგმანები შეიძლება შეცდომებს შეიცავდეს.",
     "noResults": "შედეგები არ არის",
     "worldMap": "მსოფლიო რუკა",
-    "countries": "ქვეყნები"
+    "countries": "ქვეყნები",
+    "privacyPolicy": "კონფიდენციალურობის პოლიტიკა"
   },
   "kmr": {
     "appLanguage": "Zimanê sepanê",
@@ -1917,7 +1936,8 @@
     "aboutTranslations": "Di sepanê de pirs, bersiv û nivîsên navrûyê hene ku bi zîrekiya çêkirî hatine wergerandin. Nirxandina zimanî ya serbixwe hêj temam nebûye, û dibe ku di wergeran de xeletî hebin.",
     "noResults": "Encam tune ne",
     "worldMap": "Nexşeya cîhanê",
-    "countries": "Welat"
+    "countries": "Welat",
+    "privacyPolicy": "Siyaseta nepenîtiyê"
   },
   "lt": {
     "appLanguage": "Programėlės kalba",
@@ -2013,7 +2033,8 @@
     "aboutTranslations": "Programėlėje yra dirbtinio intelekto išverstų klausimų, atsakymų ir sąsajos tekstų. Nepriklausoma kalbinė peržiūra dar nebaigta, o vertimuose gali būti klaidų.",
     "noResults": "Rezultatų nėra",
     "worldMap": "Pasaulio žemėlapis",
-    "countries": "Šalys"
+    "countries": "Šalys",
+    "privacyPolicy": "Privatumo politika"
   },
   "lv": {
     "appLanguage": "Lietotnes valoda",
@@ -2109,7 +2130,8 @@
     "aboutTranslations": "Lietotnē ir ar mākslīgo intelektu tulkoti jautājumi, atbildes un saskarnes teksts. Neatkarīga lingvistiskā pārbaude nav pabeigta, un tulkojumos var būt kļūdas.",
     "noResults": "Nav rezultātu",
     "worldMap": "Pasaules karte",
-    "countries": "Valstis"
+    "countries": "Valstis",
+    "privacyPolicy": "Privātuma politika"
   },
   "my": {
     "appLanguage": "အက်ပ်ဘာသာစကား",
@@ -2205,7 +2227,8 @@
     "aboutTranslations": "ဤအက်ပ်တွင် AI ဖြင့် ဘာသာပြန်ထားသော မေးခွန်းများ၊ အဖြေများနှင့် အသုံးပြုသူမျက်နှာပြင် စာသားများ ပါဝင်ပါသည်။ သီးခြားဘာသာစကားဆိုင်ရာ စစ်ဆေးသုံးသပ်မှု မပြီးစီးသေးဘဲ ဘာသာပြန်များတွင် အမှားများ ပါဝင်နိုင်ပါသည်။",
     "noResults": "ရလဒ်မရှိပါ",
     "worldMap": "ကမ္ဘာ့မြေပုံ",
-    "countries": "နိုင်ငံများ"
+    "countries": "နိုင်ငံများ",
+    "privacyPolicy": "ကိုယ်ရေးအချက်အလက် မူဝါဒ"
   },
   "ne": {
     "appLanguage": "एपको भाषा",
@@ -2301,7 +2324,8 @@
     "aboutTranslations": "यस एपमा AI ले अनुवाद गरेका प्रश्न, उत्तर र प्रयोगकर्ता इन्टरफेसका पाठ समावेश छन्। स्वतन्त्र भाषिक समीक्षा अपूर्ण छ र अनुवादहरूमा त्रुटि हुन सक्छन्।",
     "noResults": "कुनै नतिजा छैन",
     "worldMap": "विश्व नक्सा",
-    "countries": "देशहरू"
+    "countries": "देशहरू",
+    "privacyPolicy": "गोपनीयता नीति"
   },
   "pl": {
     "appLanguage": "Język aplikacji",
@@ -2397,7 +2421,8 @@
     "aboutTranslations": "Aplikacja zawiera pytania, odpowiedzi i tekst interfejsu przetłumaczone przez AI. Niezależna weryfikacja językowa jest niepełna, a tłumaczenia mogą zawierać błędy.",
     "noResults": "Brak wyników",
     "worldMap": "Mapa świata",
-    "countries": "Kraje"
+    "countries": "Kraje",
+    "privacyPolicy": "Polityka prywatności"
   },
   "prs": {
     "appLanguage": "زبان برنامه",
@@ -2493,7 +2518,8 @@
     "aboutTranslations": "این برنامه شامل سوالات، پاسخ‌ها و نوشته‌های رابط کاربری است که با هوش مصنوعی ترجمه شده‌اند. بازبینی مستقل زبانی تکمیل نشده است و ترجمه‌ها ممکن است اشتباه داشته باشند.",
     "noResults": "نتیجه‌ای یافت نشد",
     "worldMap": "نقشهٔ جهان",
-    "countries": "کشورها"
+    "countries": "کشورها",
+    "privacyPolicy": "پالیسی حفظ حریم خصوصی"
   },
   "ps": {
     "appLanguage": "د اپلیکیشن ژبه",
@@ -2589,7 +2615,8 @@
     "aboutTranslations": "په اپلیکیشن کې د مصنوعي ځیرکتیا په وسیله ژباړل شوې پوښتنې، ځوابونه او د کارن‌مخ لیکنې شته. خپلواکه ژبنۍ بیاکتنه لا بشپړه شوې نه ده او په ژباړو کې تېروتنې کېدای شي.",
     "noResults": "پایلې نشته",
     "worldMap": "د نړۍ نقشه",
-    "countries": "هېوادونه"
+    "countries": "هېوادونه",
+    "privacyPolicy": "د محرمیت تګلاره"
   },
   "pt": {
     "appLanguage": "Idioma da aplicação",
@@ -2685,7 +2712,8 @@
     "aboutTranslations": "A aplicação contém perguntas, respostas e texto da interface traduzidos por inteligência artificial. A revisão linguística independente está incompleta e as traduções podem conter erros.",
     "noResults": "Sem resultados",
     "worldMap": "Mapa do mundo",
-    "countries": "Países"
+    "countries": "Países",
+    "privacyPolicy": "Política de privacidade"
   },
   "ro": {
     "appLanguage": "Limba aplicației",
@@ -2781,7 +2809,8 @@
     "aboutTranslations": "Aplicația conține întrebări, răspunsuri și texte de interfață traduse cu inteligență artificială. Revizuirea lingvistică independentă este incompletă, iar traducerile pot conține erori.",
     "noResults": "Niciun rezultat",
     "worldMap": "Harta lumii",
-    "countries": "Țări"
+    "countries": "Țări",
+    "privacyPolicy": "Politica de confidențialitate"
   },
   "ru": {
     "appLanguage": "Язык приложения",
@@ -2877,7 +2906,8 @@
     "aboutTranslations": "Приложение содержит вопросы, ответы и текст интерфейса, переведённые ИИ. Независимая лингвистическая проверка не завершена, и переводы могут содержать ошибки.",
     "noResults": "Нет результатов",
     "worldMap": "Карта мира",
-    "countries": "Страны"
+    "countries": "Страны",
+    "privacyPolicy": "Политика конфиденциальности"
   },
   "sk": {
     "appLanguage": "Jazyk aplikácie",
@@ -2973,7 +3003,8 @@
     "aboutTranslations": "Aplikácia obsahuje otázky, odpovede a text rozhrania preložené umelou inteligenciou. Nezávislá jazyková kontrola nie je dokončená a preklady môžu obsahovať chyby.",
     "noResults": "Žiadne výsledky",
     "worldMap": "Mapa sveta",
-    "countries": "Krajiny"
+    "countries": "Krajiny",
+    "privacyPolicy": "Zásady ochrany osobných údajov"
   },
   "so": {
     "appLanguage": "Luqadda barnaamijka",
@@ -3069,7 +3100,8 @@
     "aboutTranslations": "Barnaamijku wuxuu ka kooban yahay su’aalo, jawaabo iyo qoraalka isticmaalka oo ay tarjuntay sirdoon macmal ah. Dib-u-eegista luqadeed ee madax-bannaan weli ma dhammaystirna, tarjumaaduhuna waxay yeelan karaan khaladaad.",
     "noResults": "Natiijooyin ma jiraan",
     "worldMap": "Khariidadda adduunka",
-    "countries": "Dalalka"
+    "countries": "Dalalka",
+    "privacyPolicy": "Siyaasadda asturnaanta"
   },
   "sq": {
     "appLanguage": "Gjuha e aplikacionit",
@@ -3165,7 +3197,8 @@
     "aboutTranslations": "Aplikacioni përmban pyetje, përgjigje dhe tekst të ndërfaqes të përkthyera me inteligjencë artificiale. Rishikimi i pavarur gjuhësor është i papërfunduar dhe përkthimet mund të përmbajnë gabime.",
     "noResults": "Asnjë rezultat",
     "worldMap": "Harta e botës",
-    "countries": "Shtetet"
+    "countries": "Shtetet",
+    "privacyPolicy": "Politika e privatësisë"
   },
   "sr": {
     "appLanguage": "Језик апликације",
@@ -3261,7 +3294,8 @@
     "aboutTranslations": "Апликација садржи питања, одговоре и текст интерфејса преведене помоћу вештачке интелигенције. Независна језичка провера није завршена и преводи могу садржати грешке.",
     "noResults": "Нема резултата",
     "worldMap": "Карта света",
-    "countries": "Државе"
+    "countries": "Државе",
+    "privacyPolicy": "Политика приватности"
   },
   "sw": {
     "appLanguage": "Lugha ya programu",
@@ -3357,7 +3391,8 @@
     "aboutTranslations": "Programu ina maswali, majibu na maandishi ya kiolesura yaliyotafsiriwa na akili bandia. Mapitio huru ya lugha hayajakamilika, na tafsiri zinaweza kuwa na makosa.",
     "noResults": "Hakuna matokeo",
     "worldMap": "Ramani ya dunia",
-    "countries": "Nchi"
+    "countries": "Nchi",
+    "privacyPolicy": "Sera ya faragha"
   },
   "ta": {
     "appLanguage": "செயலி மொழி",
@@ -3453,7 +3488,8 @@
     "aboutTranslations": "இந்தச் செயலியில் செயற்கை நுண்ணறிவால் மொழிபெயர்க்கப்பட்ட கேள்விகள், பதில்கள் மற்றும் இடைமுக உரைகள் உள்ளன. சுயாதீன மொழியியல் ஆய்வு இன்னும் நிறைவடையவில்லை; மொழிபெயர்ப்புகளில் பிழைகள் இருக்கலாம்.",
     "noResults": "முடிவுகள் இல்லை",
     "worldMap": "உலக வரைபடம்",
-    "countries": "நாடுகள்"
+    "countries": "நாடுகள்",
+    "privacyPolicy": "தனியுரிமைக் கொள்கை"
   },
   "th": {
     "appLanguage": "ภาษาของแอป",
@@ -3549,7 +3585,8 @@
     "aboutTranslations": "แอปนี้มีคำถาม คำตอบ และข้อความส่วนติดต่อผู้ใช้ที่แปลโดย AI การตรวจทานทางภาษาอย่างเป็นอิสระยังไม่เสร็จสมบูรณ์ และคำแปลอาจมีข้อผิดพลาด",
     "noResults": "ไม่พบผลลัพธ์",
     "worldMap": "แผนที่โลก",
-    "countries": "ประเทศ"
+    "countries": "ประเทศ",
+    "privacyPolicy": "นโยบายความเป็นส่วนตัว"
   },
   "ti": {
     "appLanguage": "ቋንቋ ኣፕ",
@@ -3645,7 +3682,8 @@
     "aboutTranslations": "እዚ ኣፕ ብሰብ ሰርሖ ብልሒ (AI) ዝተተርጎሙ ሕቶታት፣ መልስታትን ጽሑፍ መተሓላለፊ ተጠቃሚን ይሓዝ። ናጻ ቋንቋዊ ግምገማ ኣይተዛዘመን፣ እቶም ትርጉማት እውን ጌጋታት ክህልዎም ይኽእል እዩ።",
     "noResults": "ውጽኢት የለን",
     "worldMap": "ካርታ ዓለም",
-    "countries": "ሃገራት"
+    "countries": "ሃገራት",
+    "privacyPolicy": "ፖሊሲ ብሕታውነት"
   },
   "tr": {
     "appLanguage": "Uygulama dili",
@@ -3741,7 +3779,8 @@
     "aboutTranslations": "Uygulama, yapay zekâ tarafından çevrilmiş sorular, yanıtlar ve arayüz metinleri içerir. Bağımsız dil incelemesi tamamlanmamıştır ve çeviriler hata içerebilir.",
     "noResults": "Sonuç yok",
     "worldMap": "Dünya haritası",
-    "countries": "Ülkeler"
+    "countries": "Ülkeler",
+    "privacyPolicy": "Gizlilik politikası"
   },
   "uk": {
     "appLanguage": "Мова застосунку",
@@ -3837,7 +3876,8 @@
     "aboutTranslations": "Застосунок містить запитання, відповіді та текст інтерфейсу, перекладені ШІ. Незалежна мовна перевірка не завершена, і переклади можуть містити помилки.",
     "noResults": "Немає результатів",
     "worldMap": "Карта світу",
-    "countries": "Країни"
+    "countries": "Країни",
+    "privacyPolicy": "Політика конфіденційності"
   },
   "ur": {
     "appLanguage": "ایپ کی زبان",
@@ -3933,7 +3973,8 @@
     "aboutTranslations": "ایپ میں مصنوعی ذہانت سے ترجمہ کیے گئے سوالات، جوابات اور انٹرفیس کا متن شامل ہے۔ آزادانہ لسانی جائزہ نامکمل ہے اور تراجم میں غلطیاں ہو سکتی ہیں۔",
     "noResults": "کوئی نتائج نہیں",
     "worldMap": "دنیا کا نقشہ",
-    "countries": "ممالک"
+    "countries": "ممالک",
+    "privacyPolicy": "رازداری کی پالیسی"
   },
   "vi": {
     "appLanguage": "Ngôn ngữ ứng dụng",
@@ -4029,7 +4070,8 @@
     "aboutTranslations": "Ứng dụng chứa các câu hỏi, câu trả lời và văn bản giao diện do AI dịch. Việc rà soát ngôn ngữ độc lập chưa hoàn tất và các bản dịch có thể có lỗi.",
     "noResults": "Không có kết quả",
     "worldMap": "Bản đồ thế giới",
-    "countries": "Quốc gia"
+    "countries": "Quốc gia",
+    "privacyPolicy": "Chính sách quyền riêng tư"
   },
   "yue-Hant": {
     "appLanguage": "應用程式語言",
@@ -4125,7 +4167,8 @@
     "aboutTranslations": "應用程式入面嘅問題、回答同介面文字由 AI 翻譯。獨立語言審核仲未完成，翻譯可能有錯。",
     "noResults": "冇結果",
     "worldMap": "世界地圖",
-    "countries": "國家"
+    "countries": "國家",
+    "privacyPolicy": "私隱政策"
   },
   "zh-Hans": {
     "appLanguage": "应用语言",
@@ -4221,6 +4264,7 @@
     "aboutTranslations": "本应用中的问题、回答和界面文字由 AI 翻译。独立语言审核尚未完成，译文可能存在错误。",
     "noResults": "无结果",
     "worldMap": "世界地图",
-    "countries": "国家"
+    "countries": "国家",
+    "privacyPolicy": "隐私政策"
   }
 }

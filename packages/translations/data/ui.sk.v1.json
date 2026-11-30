@@ -92,5 +92,6 @@
   "aboutTranslations": "Aplikácia obsahuje otázky, odpovede a text rozhrania preložené umelou inteligenciou. Nezávislá jazyková kontrola nie je dokončená a preklady môžu obsahovať chyby.",
   "noResults": "Žiadne výsledky",
   "worldMap": "Mapa sveta",
-  "countries": "Krajiny"
+  "countries": "Krajiny",
+  "privacyPolicy": "Zásady ochrany osobných údajov"
 }

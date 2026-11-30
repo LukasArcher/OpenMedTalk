@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/brand/lockup.svg" alt="OpenMedTalk — Clinical communication without barriers" width="420"></p>
+<p align="center"><img src="assets/brand/lockup.svg" alt="OpenMedTalk â€” Clinical communication without barriers" width="420"></p>
 
 # OpenMedTalk
 
@@ -21,7 +21,7 @@ For contributors and coding agents, read [AGENTS.md](AGENTS.md) first, then:
 | [Product specification](docs/PRODUCT.md) | Agreed workflow, screens, log and scope |
 | [Design system](docs/DESIGN.md) | UI rules, accessibility and palette |
 | [Architecture](docs/ARCHITECTURE.md) | Mobile, data, QR and editorial portal |
-| [Clinical content](docs/CLINICAL.md) | 45 locales, human validation and release gates |
+| [Clinical content](docs/CLINICAL.md) | 46 planned locales, human validation and release gates |
 | [Implementation plan](docs/IMPLEMENTATION.md) | Ordered milestones and acceptance tests |
 | [Clinical source draft](docs/clinical/source-library-v0.2.draft.json) | 579 bilingual items; not approved (v0.1 retained as archive) |
 | [Brand assets](assets/brand/README.md) | Logo and design tokens |

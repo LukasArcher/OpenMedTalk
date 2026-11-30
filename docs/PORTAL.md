@@ -1,15 +1,15 @@
 # Editorial portal
 
-Approved direction: maintainer conversation, 2026-11-30. Maintainer-approved contract. Portal milestones P0–P7 supplement completed mobile milestones 0–4. MPL-2.0 remains unchanged.
+Approved direction: maintainer conversation, 2026-11-30. Maintainer-approved contract. Portal milestones P0â€“P7 supplement completed mobile milestones 0â€“4. MPL-2.0 remains unchanged.
 
 ## Boundaries
 
-The public website explains the free, open-source offline app and invites contributors. Accounts are only for the editorial portal. Mobile has no contributor login, backend calls, telemetry or patient storage. P0/P1 deliver the contracts and public website; database, login and editorial mutations follow in P2–P6. No invented contributor profiles, statistics or functioning-login claims.
+The public website explains the free, open-source offline app and invites contributors. Accounts are only for the editorial portal. Mobile has no contributor login, backend calls, telemetry or patient storage. P0/P1 deliver the contracts and public website; database, login and editorial mutations follow in P2â€“P6. No invented contributor profiles, statistics or functioning-login claims.
 
 ## Agreed review rules
 
 - Roles: User, Approved Reviewer, Admin. Admin manually assigns reviewer permissions per language after assessing profile and accepted contributions. Users can request assessment. No document-upload requirement initially.
-- Profile: interface language, occupation/education, languages with self-reported proficiency and optional public credit/display name. Native, Fluent, Good, Basic and A1–C2 are labels, not automatically equivalent scales or verified qualifications.
+- Profile: interface language, occupation/education, languages with self-reported proficiency and optional public credit/display name. Native, Fluent, Good, Basic and A1â€“C2 are labels, not automatically equivalent scales or verified qualifications.
 - Three distinct verified contributors can editorially approve an exact revision if each reports Native, Fluent, C1 or C2 in the target language and understands the chosen Danish/English source. Others may propose changes. Hide vote counts before submission. Never count one's own proposal.
 - One verified language-authorized Reviewer, or Admin, can approve directly. A reviewer's proposal requires another authorized Reviewer or Admin. Server checks must enforce every permission.
 - An unresolved objection blocks approval. A language-authorized Reviewer/Admin records the resolution. An objection to approved content reopens control and blocks export until resolved.
@@ -54,7 +54,7 @@ Public website
 Logo            About / Contributors / Language / Become a contributor
 Purpose + invitation             Actual source phrase with language toggle
 Equal access / Offline / Patient's language
-Contribute                       Review → Approve/suggest → App update
+Contribute                       Review â†’ Approve/suggest â†’ App update
 Interpreter/validation limitation; source/license/no-patient-data notice
 
 Profile
@@ -78,7 +78,7 @@ Source + original + proposed text + history; Approve / Resolve
 
 Admin
 Approved translations / Users and language grants / Export batches
-Select exact versions → Approve for app → Batch PR → Merge → App release
+Select exact versions â†’ Approve for app â†’ Batch PR â†’ Merge â†’ App release
 ```
 
 Public routes: `/` redirects to `/da`; `/da` and `/en` expose equivalent home/contributors/join pages. Language switching preserves the current page. Contributors remain empty until real consenting profiles exist. Join states that accounts open in P2. Prelaunch pages are not indexed. The source example is imported server-side from v0.2; the dataset is not sent to the client.
@@ -87,7 +87,7 @@ Review moves to the next task only after a confirmed save and moves accessible f
 
 ## Milestones and acceptance
 
-P3 includes all 45 backend languages, including Greenlandic even though it is not currently available in the mobile bundle. Missing Greenlandic translations are explicit source tasks, ready for creation and review. No fallback or inferred approval. Portal theme selection (System / Light / Dark) uses the existing app tokens.
+The backend includes all 46 planned languages, including Faroese and Greenlandic even though it is not currently available in the mobile bundle. Missing Greenlandic translations are explicit source tasks, ready for creation and review. No fallback or inferred approval. Portal theme selection (System / Light / Dark) uses the existing app tokens.
 
 | Milestone | Deliverable and evidence |
 | --- | --- |
@@ -105,6 +105,8 @@ After each milestone: lint, strict typecheck, unit tests, relevant UI smoke test
 ## Local development
 
 Run `pnpm install --frozen-lockfile`, then `pnpm portal`. Build with `pnpm portal:build`. Stop any dev server before `pnpm test:portal`, which starts the production build on port 3000. UI tests use installed Edge by default; `PLAYWRIGHT_CHANNEL=chrome` selects installed Chrome. Screenshots go to ignored `apps/portal/test-results`. Run `pnpm check` for lint, both app typechecks and unit tests. P1 needs no environment variables; add an example when P2 adds configuration.
+
+Faroese is awaiting manual translation, with 579 missing target bundles. Contributor profiles and language-scoped reviewer permissions use the shared locale registry; mobile availability is independent. Apply migration `006-faroese.sql` before saving profiles with all 46 languages, and rerun the catalog importer to create the missing tasks.
 
 ## P4 implementation
 

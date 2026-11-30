@@ -92,5 +92,6 @@
   "aboutTranslations": "A aplicação contém perguntas, respostas e texto da interface traduzidos por inteligência artificial. A revisão linguística independente está incompleta e as traduções podem conter erros.",
   "noResults": "Sem resultados",
   "worldMap": "Mapa do mundo",
-  "countries": "Países"
+  "countries": "Países",
+  "privacyPolicy": "Política de privacidade"
 }

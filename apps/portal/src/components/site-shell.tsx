@@ -34,6 +34,7 @@ export function SiteFooter({ locale }: { locale: Locale }) {
         <p>{t.footer}</p>
       </div>
       <div className="footer-links">
+        <Link href={`/${locale}/privacy`}>{locale === 'da' ? 'Privatlivspolitik' : 'Privacy policy'}</Link>
         <a href={repositoryUrl}>{t.source}</a>
         <a href={`${repositoryUrl}/blob/main/LICENSE`}>MPL-2.0</a>
         <ThemeSelect locale={locale} />

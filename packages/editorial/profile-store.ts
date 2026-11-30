@@ -104,7 +104,7 @@ export class ProfileStore {
     if (
       !Number.isSafeInteger(version) ||
       version < 0 ||
-      languages.length > 45 ||
+      languages.length > languageOptions.length ||
       new Set(languages).size !== languages.length ||
       languages.some((l) => !languageOptions.some((o) => o.id === l))
     )

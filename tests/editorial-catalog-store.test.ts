@@ -14,7 +14,7 @@ const packet: EditorialImport = {
   id: 'c'.repeat(64),
   sourceHash: hash,
   contentHash: translation,
-  locales: ['ar', 'kl'],
+  locales: ['ar', 'kl', 'fo'],
   sources: [{ hash, itemId: 'synthetic_001', payload: {} }],
   translations: [
     {
@@ -39,8 +39,9 @@ beforeAll(async () => {
   await db.exec(readFileSync('apps/portal/migrations/003-request-limits.sql', 'utf8'));
   await db.exec(readFileSync('apps/portal/migrations/004-catalog.sql', 'utf8'));
   await db.exec(readFileSync('apps/portal/migrations/005-reviews.sql', 'utf8'));
+  await db.exec(readFileSync('apps/portal/migrations/006-faroese.sql', 'utf8'));
   await db.query(`INSERT INTO editorial.contributor(auth_user_id,completed,languages) VALUES
-    ('arabic',true,'[{"language":"ar","proficiency":"native"},{"language":"kl","proficiency":"native"}]'),
+    ('arabic',true,'[{"language":"ar","proficiency":"native"},{"language":"kl","proficiency":"native"},{"language":"fo","proficiency":"native"}]'),
     ('german',true,'[{"language":"de","proficiency":"native"}]')`);
 }, 30000);
 afterAll(async () => db.close());
@@ -50,6 +51,7 @@ it('imports idempotently and counts only the contributor languages', async () =>
   expect((await db.query('SELECT hash FROM editorial.translation_revision')).rows).toHaveLength(1);
   expect(await store.coverage('arabic')).toEqual([
     { locale: 'ar', available: 1, missing: 0, approved: 0 },
+    { locale: 'fo', available: 0, missing: 1, approved: 0 },
     { locale: 'kl', available: 0, missing: 1, approved: 0 },
   ]);
   expect(await store.page('german', 'ar', '')).toEqual([]);
@@ -60,7 +62,11 @@ it('imports idempotently and counts only the contributor languages', async () =>
     translation_hash: null,
   });
   expect(await store.page('arabic', 'ar', 'synthetic_001')).toEqual([]);
-
+  expect((await store.page('arabic', 'fo', ''))[0]).toMatchObject({
+    translation: null,
+    translation_hash: null,
+  });
+  expect(await store.page('german', 'fo', '')).toEqual([]);
 });
 it('rolls back a broken import and preserves the previous head and immutable rows', async () => {
   const broken = structuredClone(packet);

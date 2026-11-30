@@ -92,5 +92,6 @@
   "aboutTranslations": "Az alkalmazás mesterséges intelligenciával fordított kérdéseket, válaszokat és felületi szövegeket tartalmaz. A független nyelvi ellenőrzés még nem teljes, és a fordítások hibákat tartalmazhatnak.",
   "noResults": "Nincs találat",
   "worldMap": "Világtérkép",
-  "countries": "Országok"
+  "countries": "Országok",
+  "privacyPolicy": "Adatvédelmi szabályzat"
 }

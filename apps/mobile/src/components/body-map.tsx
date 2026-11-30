@@ -1,11 +1,15 @@
 import { useState } from 'react';
 import Svg, { Circle } from 'react-native-svg';
 import { View, Pressable, Platform } from 'react-native';
-import type { BodyPoint, Locale } from '../../../../packages/schema/types';
+import type { BodyPoint, Locale, ResponseSpec } from '../../../../packages/schema/types';
 import { patientResponseTypes } from '../../../../packages/translations/patient';
 import { useApp } from '../state/app-state';
 import { ui } from '../../../../packages/translations/ui';
-import { validBodyRegion, bodyPointPosition, bodyRegionAt } from '../../../../packages/schema/body';
+import {
+  validBodyRegion,
+  bodyPointPosition,
+  bodyRegionAt,
+} from '../../../../packages/schema/body';
 import { Button, Stack, Label } from './ui';
 import { AnatomyFigure } from './anatomy-figure';
 
@@ -13,16 +17,18 @@ export function BodyMap({
   locale,
   points,
   onChange,
+  spec = patientResponseTypes.body!,
 }: {
   locale: Locale;
   points: BodyPoint[];
   onChange: (points: BodyPoint[]) => void;
+  spec?: ResponseSpec;
 }) {
   const [view, setView] = useState<'front' | 'back'>('front');
   const [showRegions, setShowRegions] = useState(false);
   const { colors } = useApp();
   const t = ui[locale];
-  const spec = patientResponseTypes.body!;
+  const viewLabel = (value: string) => spec.views!.find((v) => v.id === value)!.label[locale];
   const regions = spec.regions!.filter((r) => validBodyRegion(view, r.id));
   const toggle = (region: string) =>
     onChange(
@@ -33,14 +39,22 @@ export function BodyMap({
   return (
     <Stack>
       <Stack row>
-        <Button label={t.front} selected={view === 'front'} onPress={() => setView('front')} />
-        <Button label={t.bodyBack} selected={view === 'back'} onPress={() => setView('back')} />
+        <Button
+          label={viewLabel('front')}
+          selected={view === 'front'}
+          onPress={() => setView('front')}
+        />
+        <Button
+          label={viewLabel('back')}
+          selected={view === 'back'}
+          onPress={() => setView('back')}
+        />
       </Stack>
       <View style={{ alignItems: 'center', direction: 'ltr' }}>
         <Pressable
           testID="body-map"
           accessibilityRole="imagebutton"
-          accessibilityLabel={view === 'front' ? t.front : t.bodyBack}
+          accessibilityLabel={viewLabel(view)}
           onPress={({ nativeEvent }) => {
             const press = nativeEvent as typeof nativeEvent & {
               offsetX?: number;
@@ -57,7 +71,7 @@ export function BodyMap({
             height={405}
             pointerEvents="none"
             viewBox="0 0 200 405"
-            accessibilityLabel={view === 'front' ? t.front : t.bodyBack}
+            accessibilityLabel={viewLabel(view)}
           >
             <AnatomyFigure
               view={view}

@@ -163,3 +163,15 @@ playwright-report/
 apps/mobile/android/
 apps/mobile/ios/
 artifacts/
+.vercel/
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+*.jks
+*.dpapi
+*.enc
+*.editorial-apply-backup
+*.editorial-apply-tmp
+*.editorial-apply-committed

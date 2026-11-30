@@ -1,0 +1,68 @@
+export const locales = ['da', 'en'] as const;
+export type Locale = typeof locales[number];
+export function isLocale(value: string): value is Locale { return value === 'da' || value === 'en'; }
+
+export const content = {
+  da: {
+    skip: 'Gå til indhold', about: 'Om appen', contributors: 'Bidragydere', contribute: 'Bliv bidragyder',
+    login: 'Log ind', source: 'Kildekode', home: 'Forside',
+    headline: 'Sprog skal ikke stå i vejen for omsorg.',
+    intro: 'OpenMedTalk hjælper sundhedspersonale og patienter med at kommunikere på tværs af sprog. Ét konkret spørgsmål ad gangen, på patientens eget sprog.',
+    principlesTitle: 'Bygget til samtalen mellem mennesker',
+    principles: [
+      ['Fri adgang', 'Den officielle app er gratis og open source. Uden reklamer eller krav om en konto.'],
+      ['Tilgængelig offline', 'Spørgsmål og oversættelser ligger i appen. Samtalen kræver ingen internetforbindelse.'],
+      ['Patientens sprog', 'Sundhedspersonalet vælger spørgsmålet. Patienten ser spørgsmålet og svarmulighederne på sit eget sprog.'],
+    ],
+    contributionTitle: 'Hjælp med at gøre ordene rigtige',
+    contributionText: 'Taler du flere sprog? Gennemgå en oversættelse, eller foreslå en bedre formulering. Sproglig erfaring og sundhedsfaglig viden hjælper med at bevare betydningen.',
+    workflow: [
+      ['Gennemgå', 'Sammenlign den danske eller engelske kilde med oversættelsen.'],
+      ['Godkend eller ret', 'Godkend teksten, eller foreslå en ændring. Uenighed sendes til en reviewer.'],
+      ['Med i en opdatering', 'En admin godkender indholdet til appen. Ændringer kontrolleres i GitHub før næste appopdatering.'],
+    ],
+    limitation: 'OpenMedTalk er et kommunikationshjælpemiddel og erstatter ikke en kvalificeret tolk. Oversættelserne er under sproglig og klinisk validering.',
+    privacy: 'Ingen patientoplysninger i bidrag, fejlrapporter eller ændringsforslag.',
+    peopleTitle: 'Menneskene bag sprogene',
+    peopleIntro: 'Oversættelser bliver bedre gennem sproglig erfaring og faglig gennemgang.',
+    peopleEmpty: 'Ingen offentlige bidragyderprofiler endnu.',
+    peopleConsent: 'Bidragydere vises kun efter eget tilvalg og med et selvvalgt visningsnavn.',
+    joinTitle: 'Bidrag med dit sprog',
+    joinText: 'Som bidragyder kan du gennemgå oversættelser og foreslå ændringer. Admin tildeler reviewerrettigheder til konkrete sprog efter vurdering af profil og bidrag.',
+    accountPending: 'Kontooprettelse og login åbner i næste udviklingstrin.',
+    viewSource: 'Se projektet på GitHub',
+    footer: 'Clinical communication without barriers',
+    notFound: 'Siden findes ikke', back: 'Til forsiden',
+  },
+  en: {
+    skip: 'Skip to content', about: 'About the app', contributors: 'Contributors', contribute: 'Become a contributor',
+    login: 'Sign in', source: 'Source code', home: 'Home',
+    headline: 'Language should never stand between people and care.',
+    intro: 'OpenMedTalk helps healthcare professionals and patients communicate across languages. One specific question at a time, in the patient’s own language.',
+    principlesTitle: 'Built for a conversation between people',
+    principles: [
+      ['Equal access', 'The official app is free and open source. No advertising or account required.'],
+      ['Available offline', 'Questions and translations are bundled in the app. The conversation needs no internet connection.'],
+      ['The patient’s language', 'The healthcare professional selects the question. The patient sees the question and answer options in their own language.'],
+    ],
+    contributionTitle: 'Help get the words right',
+    contributionText: 'Speak more than one language? Review a translation or suggest clearer wording. Language skills and healthcare knowledge help preserve the meaning.',
+    workflow: [
+      ['Review', 'Compare the Danish or English source with the translation.'],
+      ['Approve or suggest', 'Approve the wording or propose a change. Disagreements go to a reviewer.'],
+      ['Included in an update', 'An admin approves content for the app. Changes are checked in GitHub before the next app update.'],
+    ],
+    limitation: 'OpenMedTalk is a communication aid and does not replace a qualified interpreter. Translations are undergoing linguistic and clinical validation.',
+    privacy: 'Do not include patient information in contributions, bug reports or proposed changes.',
+    peopleTitle: 'The people behind the languages',
+    peopleIntro: 'Translations improve through language expertise and professional review.',
+    peopleEmpty: 'No public contributor profiles yet.',
+    peopleConsent: 'Contributors appear only with their consent and a display name they choose.',
+    joinTitle: 'Contribute your language',
+    joinText: 'Contributors can review translations and propose changes. Admins grant reviewer permissions for specific languages after assessing profiles and contributions.',
+    accountPending: 'Registration and sign-in will open in the next development stage.',
+    viewSource: 'View the project on GitHub',
+    footer: 'Clinical communication without barriers',
+    notFound: 'Page not found', back: 'Back to home',
+  },
+} as const;

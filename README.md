@@ -29,6 +29,10 @@ For contributors and coding agents, read [AGENTS.md](AGENTS.md) first, then:
 
 Start with milestone 0. Do not treat the mockups as a clinical specification or the seed data as validated. The latest written requirements override the original draft and artwork.
 
+## Contributor website
+
+The Danish/English public website lives in `apps/portal`. Run `pnpm portal` locally or `pnpm portal:build` to build it. [Portal architecture and implementation milestones](docs/PORTAL.md) define the agreed editorial workflow. Contributor login, language profiles, version-bound review/proposals, reviewer queues, manual control samples and consent-based contributor credit are implemented locally. Admin app inclusion, immutable public-only draft batch PRs and checked offline update integration are implemented; the dedicated GitHub App installation and production acceptance remain pending. Production is unpublished. Mobile remains independent and offline.
+
 ## Principles
 
 One question at a time. No patient identification, patient history, remote patient data, clinical decision support or generated summaries. Patient language and clinician UI language are separate. The clinical log contains literal questions and answers. Qualified interpreters remain necessary when clinically appropriate.
@@ -38,3 +42,5 @@ One question at a time. No patient identification, patient history, remote patie
 The repository is currently under [Mozilla Public License 2.0](LICENSE). Separate licenses for data, documentation and portal code are proposed in [governance](GOVERNANCE.md), pending explicit maintainer approval. The official project name and logo are not intended to be licensed as trademarks; legal clearance remains pending.
 
 Do not submit patient information in issues, pull requests or translation submissions.
+
+Before publishing portal code or data, follow the [public-repository security review](docs/SECURITY-REVIEW.md) and [operator setup](docs/PORTAL-SETUP.md). Never push the original private development ancestry; use the sanitized public-ready snapshot.

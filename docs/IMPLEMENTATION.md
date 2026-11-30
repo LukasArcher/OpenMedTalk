@@ -185,3 +185,4 @@ Physical-device coverage is still needed for map/slider gestures, native font sc
 ## Portal build correction — 2026-11-30
 
 Account identity resolution now awaits a Next.js request connection before reading Auth configuration. CI can prerender public pages without database/Auth secrets; authenticated pages remain dynamic and fail closed if runtime configuration is missing. A local production build with DATABASE_URL and both Auth variables empty passed. The owned domain and www DNS records were configured at the external DNS host; the portal production deployment and anonymous login redirect were verified. No clinical approval or app release was performed.
+CI runner correction: pin GitHub Checks to ubuntu-24.04 because Playwright 1.58.2 rejects ubuntu-latest when it resolves to Ubuntu 26.04. Auth-free portal build and code checks passed in the preceding remote run; browser and Expo steps are rechecked on the supported runner.

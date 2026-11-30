@@ -32,7 +32,12 @@ async function handle(request: Request, context: Context) {
         const bytes = await boundedBytes(request);
         const headers = new Headers(request.headers);
         headers.set('content-length', String(bytes.byteLength));
-        request = new Request(request, { headers, body: bytes.buffer });
+        request = new Request(request.url, {
+          method: request.method,
+          headers,
+          body: bytes.buffer,
+          signal: request.signal,
+        });
       } catch {
         return json({ error: 'invalid_request' }, 413);
       }

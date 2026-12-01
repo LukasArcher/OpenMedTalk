@@ -1,0 +1,23 @@
+Name: OpenMedTalk
+Subtitle: Offline clinical communication
+Short description: Fixed-phrase communication across languages. Offline, free and without accounts.
+Keywords: medical,communication,language,offline,patient,healthcare,phrases
+
+OpenMedTalk helps healthcare professionals and patients communicate across languages, one selected question or instruction at a time.
+
+Choose the patient's language, select a question and show its translated wording with clear response controls. Tap the question to view the clinician's language. Questions and translations are included in the app, so the conversation works offline.
+
+• 44 available languages
+• Individual questions organized by topic, without a forced questionnaire
+• Clear yes/no responses, time and number inputs, pain intensity and a body map
+• A literal question, answer and time log organized under ABCDE, SAMPLER, OPQRST and Other
+• Optional offline QR transfer and explicit clipboard export
+• Favorite languages and questions, an offline country map and light/dark appearance
+
+The official app is free and open source. No advertising, subscriptions, account or usage tracking. Active conversation logs remain in device memory and are discarded when the session ends or the app process terminates. Only app preferences and favorites are saved locally.
+
+OpenMedTalk is a fixed-phrase communication aid, not a diagnostic, triage or clinical decision tool. It does not replace a qualified interpreter. Translations include AI-generated content; independent linguistic and clinical validation is incomplete, and wording may contain errors. Development and community review are ongoing. Check important communication with appropriate professional support.
+
+Privacy policy: https://openmedtalk.vercel.app/en/privacy
+Support: patrick@avalab.dk
+Source: https://github.com/LukasArcher/OpenMedTalk

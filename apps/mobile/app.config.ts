@@ -1,21 +1,23 @@
 import type { ExpoConfig } from 'expo/config';
+const storeBuild = process.env.OPENMEDTALK_BUILD_MODE === 'store';
 if (process.env.OPENMEDTALK_BUILD_MODE === 'clinical')
   throw Error('Clinical builds are blocked pending source and translation review');
 const config: ExpoConfig = {
   name: 'OpenMedTalk',
   slug: 'openmedtalk-internal',
-  version: '0.2.1',
+  version: '0.3.0',
   scheme: 'openmedtalk',
   userInterfaceStyle: 'automatic',
   icon: '../../assets/brand/exports/app-icon-1024.png',
   ios: {
     supportsTablet: true,
-    bundleIdentifier: 'org.openmedtalk.internal',
+    bundleIdentifier: storeBuild ? 'org.openmedtalk.app' : 'org.openmedtalk.internal',
+    buildNumber: '8',
     infoPlist: { ITSAppUsesNonExemptEncryption: false },
   },
   android: {
-    versionCode: 7,
-    package: 'org.openmedtalk.internal',
+    versionCode: 8,
+    package: storeBuild ? 'org.openmedtalk.app' : 'org.openmedtalk.internal',
     allowBackup: false,
     blockedPermissions: [
       'android.permission.RECORD_AUDIO',

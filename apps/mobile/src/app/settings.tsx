@@ -12,6 +12,11 @@ export default function Settings() {
         icon="information-circle-outline"
         onPress={() => router.push('/about')}
       />
+      <Button
+        label={t.privacyPolicy}
+        icon="shield-checkmark-outline"
+        onPress={() => router.push('/privacy')}
+      />
       <Stack>
         <Label large>{t.appLanguage}</Label>
         <UiLanguages />

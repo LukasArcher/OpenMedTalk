@@ -1,0 +1,23 @@
+Navn: OpenMedTalk
+Undertitel: Klinisk kommunikation offline
+Kort beskrivelse: Faste spørgsmål på tværs af sprog. Offline, gratis og uden konto.
+Søgeord: medicin,kommunikation,sprog,offline,patient,sundhed,spørgsmål
+
+OpenMedTalk hjælper sundhedspersonale og patienter med at kommunikere på tværs af sprog, ét valgt spørgsmål eller én instruktion ad gangen.
+
+Vælg patientens sprog, find et spørgsmål, og vis den oversatte tekst med tydelige svarmuligheder. Tryk på spørgsmålet for at se sundhedspersonalets sprog. Spørgsmål og oversættelser ligger i appen, så samtalen fungerer offline.
+
+• 44 tilgængelige sprog
+• Enkeltspørgsmål ordnet efter emne uden et tvunget spørgeskemaforløb
+• Tydelige ja/nej-svar, tid og tal, smerteintensitet og kropskort
+• Ordret log med spørgsmål, svar og tidspunkt under ABCDE, SAMPLER, OPQRST og Øvrige
+• Valgfri offline QR-overførsel og udtrykkelig eksport til udklipsholder
+• Favoritsprog og -spørgsmål, offline verdenskort og lyst/mørkt udseende
+
+Den officielle app er gratis og open source. Ingen reklamer, abonnementer, konto eller brugssporing. Den aktive samtalelog findes i enhedens hukommelse og kasseres, når samtalen eller appens proces afsluttes. Kun appindstillinger og favoritter gemmes lokalt.
+
+OpenMedTalk er et kommunikationshjælpemiddel med faste formuleringer, ikke et værktøj til diagnostik, triage eller kliniske beslutninger. Appen erstatter ikke en kvalificeret tolk. Oversættelserne omfatter AI-genereret indhold; uafhængig sproglig og klinisk validering er uafsluttet, og formuleringer kan indeholde fejl. Udvikling og fælles gennemgang fortsætter. Kontrollér vigtig kommunikation med relevant faglig støtte.
+
+Privatlivspolitik: https://openmedtalk.vercel.app/da/privacy
+Support: patrick@avalab.dk
+Kildekode: https://github.com/LukasArcher/OpenMedTalk

@@ -1,0 +1,7 @@
+/.github/ @LukasArcher
+/packages/editorial/ @LukasArcher
+/packages/translations/editorial.ts @LukasArcher
+/packages/translations/patient.ts @LukasArcher
+/packages/translations/data/editorial-overrides.v1.json @LukasArcher
+/editorial/ @LukasArcher
+/scripts/ @LukasArcher

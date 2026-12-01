@@ -5,10 +5,18 @@
   "packageManager": "pnpm@11.28.11",
   "scripts": {
     "lint": "eslint .",
-    "typecheck": "tsc --noEmit",
+    "typecheck": "tsc --noEmit && pnpm --dir apps/portal typecheck",
     "test": "vitest run",
     "check": "pnpm lint && pnpm typecheck && pnpm test",
     "mobile": "pnpm --dir apps/mobile start",
+    "portal": "pnpm --dir apps/portal dev",
+    "portal:build": "pnpm --dir apps/portal build",
+    "test:portal": "playwright test --config apps/portal/playwright.config.ts",
+    "test:review-ui": "node scripts/test-review-ui.mjs",
+    "editorial:check": "tsx scripts/apply-editorial-batch.ts --check-all",
+    "editorial:verify": "tsx scripts/apply-editorial-batch.ts --verify-live",
+    "editorial:apply": "tsx scripts/apply-editorial-batch.ts",
+    "security:public": "tsx scripts/check-public-repo.ts",
     "test:ui": "playwright test",
     "validate:release": "tsx scripts/validate-release.ts",
     "data:ui": "tsx scripts/sync-ui.ts && tsx scripts/hash-patient-bundle.ts",
@@ -17,13 +25,15 @@
     "data:source-drafts": "tsx scripts/sync-patient-drafts.ts"
   },
   "devDependencies": {
+    "@electric-sql/pglite": "0.6.1",
     "@eslint/js": "9.39.2",
-    "eslint": "9.39.2",
-    "typescript-eslint": "8.56.1",
-    "typescript": "5.9.3",
-    "vitest": "4.0.18",
-    "tsx": "4.21.0",
+    "@playwright/test": "1.58.2",
     "@types/node": "24.10.13",
-    "@playwright/test": "1.58.2"
+    "esbuild": "0.27.7",
+    "eslint": "9.39.2",
+    "tsx": "4.21.0",
+    "typescript": "5.9.3",
+    "typescript-eslint": "8.56.1",
+    "vitest": "4.0.18"
   }
 }

@@ -44,7 +44,8 @@
     "sw": "ስዋሂሊኛ",
     "my": "ቡርማኛ",
     "lv": "ላትቪያኛ",
-    "ne": "ኔፓሊኛ"
+    "ne": "ኔፓሊኛ",
+    "fo": "ፋሮኛ"
   },
   "ar": {
     "da": "الدانمركية",
@@ -91,7 +92,8 @@
     "sw": "السواحلية",
     "my": "البورمية",
     "lv": "اللاتفية",
-    "ne": "النيبالية"
+    "ne": "النيبالية",
+    "fo": "الفاروية"
   },
   "bg": {
     "da": "датски",
@@ -138,7 +140,8 @@
     "sw": "суахили",
     "my": "бирмански",
     "lv": "латвийски",
-    "ne": "непалски"
+    "ne": "непалски",
+    "fo": "фарьорски"
   },
   "bn": {
     "da": "ডেনিশ",
@@ -185,7 +188,8 @@
     "sw": "সোয়াহিলি",
     "my": "বর্মি",
     "lv": "লাটভিয়",
-    "ne": "নেপালি"
+    "ne": "নেপালি",
+    "fo": "ফেরোইস"
   },
   "bs": {
     "da": "danski",
@@ -232,7 +236,8 @@
     "sw": "svahili",
     "my": "burmanski",
     "lv": "latvijski",
-    "ne": "nepalski"
+    "ne": "nepalski",
+    "fo": "farski"
   },
   "ckb": {
     "da": "دانماركی",
@@ -279,7 +284,8 @@
     "sw": "سواهیلی",
     "my": "میانماری",
     "lv": "لێتۆنی",
-    "ne": "نیپالی"
+    "ne": "نیپالی",
+    "fo": "فەرۆیی"
   },
   "cs": {
     "da": "dánština",
@@ -326,7 +332,8 @@
     "sw": "svahilština",
     "my": "barmština",
     "lv": "lotyština",
-    "ne": "nepálština"
+    "ne": "nepálština",
+    "fo": "faerština"
   },
   "da": {
     "da": "dansk",
@@ -373,7 +380,8 @@
     "sw": "swahili",
     "my": "burmesisk",
     "lv": "lettisk",
-    "ne": "nepalesisk"
+    "ne": "nepalesisk",
+    "fo": "færøsk"
   },
   "de": {
     "da": "Dänisch",
@@ -420,7 +428,8 @@
     "sw": "Suaheli",
     "my": "Birmanisch",
     "lv": "Lettisch",
-    "ne": "Nepalesisch"
+    "ne": "Nepalesisch",
+    "fo": "Färöisch"
   },
   "el": {
     "da": "Δανικά",
@@ -467,7 +476,8 @@
     "sw": "Σουαχίλι",
     "my": "Βιρμανικά",
     "lv": "Λετονικά",
-    "ne": "Νεπαλικά"
+    "ne": "Νεπαλικά",
+    "fo": "Φεροϊκά"
   },
   "en": {
     "da": "Danish",
@@ -514,7 +524,8 @@
     "sw": "Swahili",
     "my": "Burmese",
     "lv": "Latvian",
-    "ne": "Nepali"
+    "ne": "Nepali",
+    "fo": "Faroese"
   },
   "es": {
     "da": "danés",
@@ -561,7 +572,8 @@
     "sw": "suajili",
     "my": "birmano",
     "lv": "letón",
-    "ne": "nepalí"
+    "ne": "nepalí",
+    "fo": "feroés"
   },
   "fa-IR": {
     "da": "دانمارکی",
@@ -608,7 +620,8 @@
     "sw": "سواحیلی",
     "my": "برمه‌ای",
     "lv": "لتونیایی",
-    "ne": "نپالی"
+    "ne": "نپالی",
+    "fo": "فارویی"
   },
   "fr": {
     "da": "danois",
@@ -655,7 +668,8 @@
     "sw": "swahili",
     "my": "birman",
     "lv": "letton",
-    "ne": "népalais"
+    "ne": "népalais",
+    "fo": "féroïen"
   },
   "hi": {
     "da": "डेनिश",
@@ -702,7 +716,8 @@
     "sw": "स्वाहिली",
     "my": "बर्मीज़",
     "lv": "लातवियाई",
-    "ne": "नेपाली"
+    "ne": "नेपाली",
+    "fo": "फ़ैरोइज़"
   },
   "hr": {
     "da": "danski",
@@ -749,7 +764,8 @@
     "sw": "svahili",
     "my": "burmanski",
     "lv": "latvijski",
-    "ne": "nepalski"
+    "ne": "nepalski",
+    "fo": "ferojski"
   },
   "hu": {
     "da": "dán",
@@ -796,7 +812,8 @@
     "sw": "szuahéli",
     "my": "burmai",
     "lv": "lett",
-    "ne": "nepáli"
+    "ne": "nepáli",
+    "fo": "feröeri"
   },
   "it": {
     "da": "danese",
@@ -843,7 +860,8 @@
     "sw": "swahili",
     "my": "birmano",
     "lv": "lettone",
-    "ne": "nepalese"
+    "ne": "nepalese",
+    "fo": "faroese"
   },
   "ka": {
     "da": "დანიური",
@@ -890,7 +908,8 @@
     "sw": "სუაჰილი",
     "my": "ბირმული",
     "lv": "ლატვიური",
-    "ne": "ნეპალური"
+    "ne": "ნეპალური",
+    "fo": "ფარერული"
   },
   "kmr": {
     "da": "danîmarkî",
@@ -937,7 +956,8 @@
     "sw": "swahîlî",
     "my": "burmayî",
     "lv": "latvîyayî",
-    "ne": "nepalî"
+    "ne": "nepalî",
+    "fo": "ferî"
   },
   "lt": {
     "da": "danų",
@@ -984,7 +1004,8 @@
     "sw": "suahilių",
     "my": "birmiečių",
     "lv": "latvių",
-    "ne": "nepaliečių"
+    "ne": "nepaliečių",
+    "fo": "farerų"
   },
   "lv": {
     "da": "dāņu",
@@ -1031,7 +1052,8 @@
     "sw": "svahili",
     "my": "birmiešu",
     "lv": "latviešu",
-    "ne": "nepāliešu"
+    "ne": "nepāliešu",
+    "fo": "fēru"
   },
   "my": {
     "da": "ဒိန်းမတ်",
@@ -1078,7 +1100,8 @@
     "sw": "ဆွာဟီလီ",
     "my": "မြန်မာ",
     "lv": "လတ်ဗီးယား",
-    "ne": "နီပေါ"
+    "ne": "နီပေါ",
+    "fo": "ဖာရို"
   },
   "ne": {
     "da": "डेनिस",
@@ -1125,7 +1148,8 @@
     "sw": "स्वाहिली",
     "my": "बर्मेली",
     "lv": "लात्भियाली",
-    "ne": "नेपाली"
+    "ne": "नेपाली",
+    "fo": "फारोज"
   },
   "pl": {
     "da": "duński",
@@ -1172,7 +1196,8 @@
     "sw": "suahili",
     "my": "birmański",
     "lv": "łotewski",
-    "ne": "nepalski"
+    "ne": "nepalski",
+    "fo": "farerski"
   },
   "prs": {
     "da": "دانمارکی",
@@ -1219,7 +1244,8 @@
     "sw": "سواحلی",
     "my": "برمه‌ای",
     "lv": "لتونیایی",
-    "ne": "نیپالی"
+    "ne": "نیپالی",
+    "fo": "فارویی"
   },
   "ps": {
     "da": "ډنمارکي",
@@ -1266,7 +1292,8 @@
     "sw": "سواهېلي",
     "my": "برمایی",
     "lv": "لېټواني",
-    "ne": "نېپالي"
+    "ne": "نېپالي",
+    "fo": "فاروئې"
   },
   "pt": {
     "da": "dinamarquês",
@@ -1313,7 +1340,8 @@
     "sw": "suaíli",
     "my": "birmanês",
     "lv": "letão",
-    "ne": "nepalês"
+    "ne": "nepalês",
+    "fo": "feroês"
   },
   "ro": {
     "da": "daneză",
@@ -1360,7 +1388,8 @@
     "sw": "swahili",
     "my": "birmană",
     "lv": "letonă",
-    "ne": "nepaleză"
+    "ne": "nepaleză",
+    "fo": "feroeză"
   },
   "ru": {
     "da": "датский",
@@ -1407,7 +1436,8 @@
     "sw": "суахили",
     "my": "бирманский",
     "lv": "латышский",
-    "ne": "непальский"
+    "ne": "непальский",
+    "fo": "фарерский"
   },
   "sk": {
     "da": "dánčina",
@@ -1454,7 +1484,8 @@
     "sw": "swahilčina",
     "my": "barmčina",
     "lv": "lotyština",
-    "ne": "nepálčina"
+    "ne": "nepálčina",
+    "fo": "faerčina"
   },
   "so": {
     "da": "Dhaanish",
@@ -1501,7 +1532,8 @@
     "sw": "Sawaaxili",
     "my": "Burmese",
     "lv": "Laatfiyaan",
-    "ne": "Nebaali"
+    "ne": "Nebaali",
+    "fo": "Farowsi"
   },
   "sq": {
     "da": "danisht",
@@ -1548,7 +1580,8 @@
     "sw": "suahilisht",
     "my": "birmanisht",
     "lv": "letonisht",
-    "ne": "nepalisht"
+    "ne": "nepalisht",
+    "fo": "faroisht"
   },
   "sr": {
     "da": "дански",
@@ -1595,7 +1628,8 @@
     "sw": "свахили",
     "my": "бурмански",
     "lv": "летонски",
-    "ne": "непалски"
+    "ne": "непалски",
+    "fo": "фарски"
   },
   "sw": {
     "da": "Kidenmaki",
@@ -1642,7 +1676,8 @@
     "sw": "Kiswahili",
     "my": "Kiburma",
     "lv": "Kilatvia",
-    "ne": "Kinepali"
+    "ne": "Kinepali",
+    "fo": "Kifaroe"
   },
   "ta": {
     "da": "டேனிஷ்",
@@ -1689,7 +1724,8 @@
     "sw": "ஸ்வாஹிலி",
     "my": "பர்மீஸ்",
     "lv": "லாட்வியன்",
-    "ne": "நேபாளி"
+    "ne": "நேபாளி",
+    "fo": "ஃபரோயிஸ்"
   },
   "th": {
     "da": "เดนมาร์ก",
@@ -1736,7 +1772,8 @@
     "sw": "สวาฮีลี",
     "my": "พม่า",
     "lv": "ลัตเวีย",
-    "ne": "เนปาล"
+    "ne": "เนปาล",
+    "fo": "แฟโร"
   },
   "ti": {
     "da": "ዳኒሽ",
@@ -1783,7 +1820,8 @@
     "sw": "ስዋሂሊ",
     "my": "በርምኛ",
     "lv": "ላትቭኛ",
-    "ne": "ኔፓሊ"
+    "ne": "ኔፓሊ",
+    "fo": "ፋሮእይና"
   },
   "tr": {
     "da": "Danca",
@@ -1830,7 +1868,8 @@
     "sw": "Svahili dili",
     "my": "Birman dili",
     "lv": "Letonca",
-    "ne": "Nepalce"
+    "ne": "Nepalce",
+    "fo": "Faroe dili"
   },
   "uk": {
     "da": "данська",
@@ -1877,7 +1916,8 @@
     "sw": "суахілі",
     "my": "бірманська",
     "lv": "латиська",
-    "ne": "непальська"
+    "ne": "непальська",
+    "fo": "фарерська"
   },
   "ur": {
     "da": "ڈینش",
@@ -1924,7 +1964,8 @@
     "sw": "سواحلی",
     "my": "برمی",
     "lv": "لیٹوین",
-    "ne": "نیپالی"
+    "ne": "نیپالی",
+    "fo": "فیروئیز"
   },
   "vi": {
     "da": "Tiếng Đan Mạch",
@@ -1971,7 +2012,8 @@
     "sw": "Tiếng Swahili",
     "my": "Tiếng Miến Điện",
     "lv": "Tiếng Latvia",
-    "ne": "Tiếng Nepal"
+    "ne": "Tiếng Nepal",
+    "fo": "Tiếng Faroe"
   },
   "yue-Hant": {
     "da": "丹麥文",
@@ -2018,7 +2060,8 @@
     "sw": "史瓦希里文",
     "my": "緬甸文",
     "lv": "拉脫維亞文",
-    "ne": "尼泊爾文"
+    "ne": "尼泊爾文",
+    "fo": "法羅文"
   },
   "zh-Hans": {
     "da": "丹麦语",
@@ -2065,6 +2108,7 @@
     "sw": "斯瓦希里语",
     "my": "缅甸语",
     "lv": "拉脱维亚语",
-    "ne": "尼泊尔语"
+    "ne": "尼泊尔语",
+    "fo": "法罗语"
   }
 }

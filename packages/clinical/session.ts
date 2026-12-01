@@ -1,7 +1,7 @@
 import { catalog, itemById } from './catalog';
 import { validateAnswer } from '../schema/answer';
 import type { Answer, AnswerEvent, Locale, Session } from '../schema/types';
-import { patientText, patientResponseTypes, patientNonanswers } from '../translations/patient';
+import { patientText, patientResponse } from '../translations/patient';
 import { ui } from '../translations/ui';
 
 export function createEvent(
@@ -51,12 +51,16 @@ export function correctEvent(
   };
 }
 export function answerText(event: AnswerEvent, locale: Locale): string {
-  const spec = patientResponseTypes[itemById(event.itemId).responseType]!;
+  const item = itemById(event.itemId);
+  const { spec, nonanswers } = patientResponse(
+    item.id,
+    event.itemVersion,
+    item.responseType,
+    locale,
+  );
   const a = event.answer;
   if (a.kind === 'choice')
-    return [...patientNonanswers, ...(spec.options ?? [])].find((o) => o.id === a.code)!.label[
-      locale
-    ];
+    return [...nonanswers, ...(spec.options ?? [])].find((o) => o.id === a.code)!.label[locale];
   const approximate = 'approximate' in a && a.approximate ? ui[locale].approximate + ' ' : '';
   if (a.kind === 'date' || a.kind === 'datetime') return approximate + a.value;
   if (a.kind === 'body')
@@ -106,7 +110,8 @@ export function mergeSessions(current: Session, incoming: Session): Session {
   const events = new Map(current.events.map((e) => [e.id, e]));
   for (const event of incoming.events) {
     const old = events.get(event.id);
-    if (old && JSON.stringify(old) !== JSON.stringify(event)) throw Error('Conflicting event ID');
+    if (old && JSON.stringify(old) !== JSON.stringify(event))
+      throw Error('Conflicting event ID');
     events.set(event.id, event);
   }
   if (events.size > 500) throw Error('Session limit');

@@ -92,5 +92,6 @@
   "aboutTranslations": "L'application contient des questions, des réponses et des textes d'interface traduits par intelligence artificielle. La révision linguistique indépendante est incomplète et les traductions peuvent contenir des erreurs.",
   "noResults": "Aucun résultat",
   "worldMap": "Carte du monde",
-  "countries": "Pays"
+  "countries": "Pays",
+  "privacyPolicy": "Politique de confidentialité"
 }

@@ -2,8 +2,12 @@ import { useState } from 'react';
 import { View, Text, useWindowDimensions } from 'react-native';
 import { Host, Switch } from '@expo/ui';
 import { Slider } from '@expo/ui/community/slider';
-import type { Answer, BodyPoint, Locale } from '../../../../packages/schema/types';
-import { patientResponseTypes, patientNonanswers } from '../../../../packages/translations/patient';
+import type { Answer, BodyPoint, Locale, Option } from '../../../../packages/schema/types';
+import {
+  patientResponseTypes,
+  patientNonanswers,
+  patientResponse,
+} from '../../../../packages/translations/patient';
 import { validateAnswer } from '../../../../packages/schema/answer';
 import { ui } from '../../../../packages/translations/ui';
 import { useApp } from '../state/app-state';
@@ -16,11 +20,15 @@ export function ResponseInput({
   allowedUnits,
   locale,
   onAnswer,
+  itemId,
+  itemVersion,
 }: {
   type: string;
   allowedUnits?: readonly string[];
   locale: Locale;
   onAnswer: (answer: Answer) => void;
+  itemId?: string;
+  itemVersion?: number;
 }) {
   const [value, setValue] = useState(''),
     [unit, setUnit] = useState<string>(),
@@ -32,8 +40,13 @@ export function ResponseInput({
   const { colors, isDark } = useApp();
   const { fontScale } = useWindowDimensions();
   const t = ui[locale];
-  const spec = patientResponseTypes[type]!;
-  const units = spec.units?.filter((option) => !allowedUnits || allowedUnits.includes(option.id));
+  const { spec, nonanswers } =
+    itemId && itemVersion
+      ? patientResponse(itemId, itemVersion, type, locale)
+      : { spec: patientResponseTypes[type]!, nonanswers: patientNonanswers };
+  const units = spec.units?.filter(
+    (option) => !allowedUnits || allowedUnits.includes(option.id),
+  );
   const answer = (): Answer => {
     if (type === 'onset_interval') return { kind: 'choice', code: code ?? '' };
     if (type === 'body') return { kind: 'body', points };
@@ -58,7 +71,9 @@ export function ResponseInput({
   function adjustValue(change: number) {
     try {
       const current = value.trim() ? parseNumberInput(value) : 0;
-      setValue(String(Math.min(spec.max ?? Infinity, Math.max(spec.min ?? 0, current + change))));
+      setValue(
+        String(Math.min(spec.max ?? Infinity, Math.max(spec.min ?? 0, current + change))),
+      );
       setError(false);
     } catch {
       setError(true);
@@ -77,7 +92,7 @@ export function ResponseInput({
             />
           ))}
         </Stack>
-        <Nonanswers locale={locale} onAnswer={onAnswer} />
+        <Nonanswers locale={locale} onAnswer={onAnswer} options={nonanswers} />
       </Stack>
     );
   return (
@@ -98,6 +113,7 @@ export function ResponseInput({
         </Stack>
       ) : type === 'body' ? (
         <BodyMap
+          spec={spec}
           locale={locale}
           points={points}
           onChange={(value) => {
@@ -139,19 +155,32 @@ export function ResponseInput({
               {value !== '' ? ' / 10' : ''}
             </Text>
             {fontScale <= 1.1 && (
-              <IconButton label={t.increase} icon="add-outline" onPress={() => adjustValue(1)} />
+              <IconButton
+                label={t.increase}
+                icon="add-outline"
+                onPress={() => adjustValue(1)}
+              />
             )}
           </View>
           {fontScale > 1.1 && (
             <View
-              style={{ flexDirection: 'row', direction: 'ltr', justifyContent: 'center', gap: 24 }}
+              style={{
+                flexDirection: 'row',
+                direction: 'ltr',
+                justifyContent: 'center',
+                gap: 24,
+              }}
             >
               <IconButton
                 label={t.decrease}
                 icon="remove-outline"
                 onPress={() => adjustValue(-1)}
               />
-              <IconButton label={t.increase} icon="add-outline" onPress={() => adjustValue(1)} />
+              <IconButton
+                label={t.increase}
+                icon="add-outline"
+                onPress={() => adjustValue(1)}
+              />
             </View>
           )}
           <View style={{ direction: 'ltr' }}>
@@ -250,7 +279,11 @@ export function ResponseInput({
                     icon="remove-outline"
                     onPress={() => adjustValue(-1)}
                   />
-                  <Button label={t.increase} icon="add-outline" onPress={() => adjustValue(1)} />
+                  <Button
+                    label={t.increase}
+                    icon="add-outline"
+                    onPress={() => adjustValue(1)}
+                  />
                 </Stack>
               )}
               {units && (
@@ -271,22 +304,38 @@ export function ResponseInput({
             </Stack>
           )}
           {(spec.allowApproximate || type === 'date') && (
-            <Host colorScheme={isDark ? 'dark' : 'light'} seedColor={colors.brand} matchContents>
-              <Switch value={approximate} onValueChange={setApproximate} label={t.approximate} />
+            <Host
+              colorScheme={isDark ? 'dark' : 'light'}
+              seedColor={colors.brand}
+              matchContents
+            >
+              <Switch
+                value={approximate}
+                onValueChange={setApproximate}
+                label={t.approximate}
+              />
             </Host>
           )}
         </Stack>
       )}
       {error && <Notice text={t.invalid} />}
       <Button label={t.confirm} primary onPress={confirm} />
-      <Nonanswers locale={locale} onAnswer={onAnswer} />
+      <Nonanswers locale={locale} onAnswer={onAnswer} options={nonanswers} />
     </Stack>
   );
 }
-function Nonanswers({ locale, onAnswer }: { locale: Locale; onAnswer: (answer: Answer) => void }) {
+function Nonanswers({
+  locale,
+  onAnswer,
+  options,
+}: {
+  locale: Locale;
+  onAnswer: (answer: Answer) => void;
+  options: Option[];
+}) {
   return (
     <Stack row>
-      {patientNonanswers.map((o) => (
+      {options.map((o) => (
         <Button
           key={o.id}
           fill

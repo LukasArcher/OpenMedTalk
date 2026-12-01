@@ -92,5 +92,6 @@
   "aboutTranslations": "Aplikacja zawiera pytania, odpowiedzi i tekst interfejsu przetłumaczone przez AI. Niezależna weryfikacja językowa jest niepełna, a tłumaczenia mogą zawierać błędy.",
   "noResults": "Brak wyników",
   "worldMap": "Mapa świata",
-  "countries": "Kraje"
+  "countries": "Kraje",
+  "privacyPolicy": "Polityka prywatności"
 }

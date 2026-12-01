@@ -15,7 +15,8 @@ export default function Patient() {
     [limit, setLimit] = useState(false);
   const answered = useRef(false);
   const patientLocale =
-    (edit ? session?.events.find((e) => e.id === edit)?.patientLocale : undefined) ?? activeLocale;
+    (edit ? session?.events.find((e) => e.id === edit)?.patientLocale : undefined) ??
+    activeLocale;
   const item = catalog.items.find((i) => i.id === id);
   const t = ui[patientLocale];
   if (!session || !item) return <Redirect href="/" />;
@@ -50,6 +51,8 @@ export default function Patient() {
         <ResponseInput
           key={`${id}:${edit ?? ''}`}
           type={item.responseType}
+          itemId={item.id}
+          itemVersion={item.sourceVersion}
           allowedUnits={item.allowedUnits}
           locale={patientLocale}
           onAnswer={answer}

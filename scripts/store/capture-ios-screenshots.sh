@@ -6,7 +6,7 @@ python3 - <<'PY' > artifacts/ios-capture-devices.tsv
 import json
 from pathlib import Path
 all_devices = [d for devices in json.loads(Path('artifacts/ios-capture-devices.json').read_text())['devices'].values() for d in devices]
-phones = ['iPhone 17 Pro', 'iPhone 16 Pro', 'iPhone 15 Pro']
+phones = ['iPhone 17 Pro', 'iPhone 17', 'iPhone 16 Pro', 'iPhone 15 Pro']
 phone = next((d for name in phones for d in all_devices if d['name'] == name), None)
 tablet = next((d for d in all_devices if 'iPad Pro' in d['name'] and '13-inch' in d['name']), None)
 if not phone or not tablet:

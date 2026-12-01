@@ -50,7 +50,13 @@ final class StoreScreenshots: XCTestCase {
         let element = app.textFields[label].firstMatch
         XCTAssertTrue(element.waitForExistence(timeout: 30), "Missing field: \\(label)")
         element.tap()
-        element.typeText(text)
+        var entered = ""
+        for character in text {
+            element.typeText(String(character))
+            entered.append(character)
+            let applied = XCTNSPredicateExpectation(predicate: NSPredicate(format: "value == %@", entered), object: element)
+            XCTAssertEqual(XCTWaiter.wait(for: [applied], timeout: 5), .completed, "Input did not settle: \\(entered)")
+        }
     }
     func snapshot(_ name: String) {
         let attachment = XCTAttachment(screenshot: app.screenshot())
@@ -73,7 +79,6 @@ final class StoreScreenshots: XCTestCase {
         snapshot("03-privacy")
         tap(t["back"]!)
         tap(t["back"]!)
-        field(t["search"]!, text: t["autonym"]!)
         tap(t["languageRow"]!)
         tap(t["yes"]!)
         tap(t["continue"]!)

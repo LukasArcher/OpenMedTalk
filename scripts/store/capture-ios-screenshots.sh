@@ -28,7 +28,7 @@ while IFS=$'\t' read -r kind device; do
     xcrun simctl io "$device" screenshot "$output/simulator-launch.png"
     result="$output/capture.xcresult"
     status=0
-    xcodebuild test -workspace apps/mobile/ios/OpenMedTalk.xcworkspace -scheme StoreScreenshots -configuration Release -destination "id=$device" -derivedDataPath build/ios-simulator -resultBundlePath "$result" -parallel-testing-enabled NO -test-timeouts-enabled YES -maximum-test-execution-time-allowance 240 -only-testing:"StoreScreenshots/StoreScreenshots/test_$locale" CODE_SIGNING_ALLOWED=NO > "$output/xcodebuild.log" 2>&1 || status=$?
+    xcodebuild test -workspace apps/mobile/ios/OpenMedTalk.xcworkspace -scheme StoreScreenshots -configuration Release -destination "id=$device" -jobs 2 -derivedDataPath build/ios-simulator -resultBundlePath "$result" -parallel-testing-enabled NO -test-timeouts-enabled YES -maximum-test-execution-time-allowance 240 -only-testing:"StoreScreenshots/StoreScreenshots/test_$locale" ARCHS=arm64 CODE_SIGNING_ALLOWED=NO > "$output/xcodebuild.log" 2>&1 || status=$?
     if [ -d "$result" ]; then
       xcrun xcresulttool export attachments --path "$result" --output-path "$output/attachments"
     fi

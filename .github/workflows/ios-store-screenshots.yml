@@ -35,6 +35,14 @@ jobs:
           cache: pnpm
       - name: Install pinned dependencies
         run: pnpm install --frozen-lockfile
+      - name: Restore native build files for this app and toolchain
+        id: native-cache
+        uses: actions/cache/restore@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
+        with:
+          path: |
+            build/ios-simulator
+            apps/mobile/ios/Pods
+          key: openmedtalk-ios-simulator-v1-xcode27.2-${{ hashFiles('pnpm-lock.yaml', 'package.json', 'apps/mobile/package.json', 'apps/mobile/app.config.ts', 'apps/mobile/src/**', 'packages/**', 'assets/**') }}
       - name: Generate simulator app and native screenshot tests
         run: |
           set -euo pipefail
@@ -56,11 +64,20 @@ jobs:
           print('Native screenshot test product settings verified')
           PY
       - name: Build unsigned Release simulator app
+        id: native-build
         run: |
           set -euo pipefail
           xcodebuild -workspace apps/mobile/ios/OpenMedTalk.xcworkspace -scheme OpenMedTalk -configuration Release -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' -jobs 2 -derivedDataPath build/ios-simulator ARCHS=arm64 CODE_SIGNING_ALLOWED=NO build > artifacts/ios-screenshots/build.log 2>&1 || { tail -n 100 artifacts/ios-screenshots/build.log; exit 1; }
       - name: Capture English and Danish on iPhone and iPad sequentially
         run: bash scripts/store/capture-ios-screenshots.sh
+      - name: Preserve successful native build even if UI capture fails
+        if: always() && steps.native-build.outcome == 'success' && steps.native-cache.outputs.cache-hit != 'true'
+        uses: actions/cache/save@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
+        with:
+          path: |
+            build/ios-simulator
+            apps/mobile/ios/Pods
+          key: ${{ steps.native-cache.outputs.cache-primary-key }}
       - name: Upload screenshots and diagnostics
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4

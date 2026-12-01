@@ -8,7 +8,7 @@ mkdirSync(directory, { recursive: true });
 const cases = (['en', 'da'] as const).map((locale) => {
   const t = ui[locale];
   const autonym = locale === 'en' ? 'English' : 'Dansk';
-  const keys = ['continue', 'light', 'done', 'search', 'settings', 'privacyPolicy', 'back', 'yes', 'no', 'log', 'all'] as const;
+  const keys = ['continue', 'light', 'done', 'search', 'settings', 'privacyPolicy', 'back', 'yes'] as const;
   const values = { ...Object.fromEntries(keys.map((key) => [key, t[key]])), autonym, languageRow: `${languageName(locale, locale)} — ${autonym}`,
     question: patientText('thorax_001', 1, locale) };
   const dictionary = Object.entries(values).map(([key, value]) => `${JSON.stringify(key)}: ${JSON.stringify(value)}`).join(',\n');
@@ -89,10 +89,6 @@ final class StoreScreenshots: XCTestCase {
         tap(t["question"]!)
         XCTAssertTrue(app.descendants(matching: .any)["patient-question"].firstMatch.waitForExistence(timeout: 30))
         snapshot("05-question")
-        tap(t["no"]!)
-        tap(t["log"]!)
-        tap(t["all"]!)
-        snapshot("06-log")
     }
     ${cases}
 }

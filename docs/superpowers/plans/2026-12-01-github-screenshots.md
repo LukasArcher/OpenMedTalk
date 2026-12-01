@@ -1,6 +1,6 @@
 # GitHub Actions screenshot capture
 
-Goal: obtain six genuine iOS screenshots for each English/Danish listing on iPhone and 13-inch iPad, using GitHub Actions as explicitly requested by the maintainer.
+Goal: obtain five genuine iOS screenshots for each English/Danish listing on iPhone and 13-inch iPad, within the maintainer's requested 4–6 images, using GitHub Actions.
 
 Architecture: reuse the existing generated XCTest UI navigation and unsigned Release simulator app. A branch-scoped workflow uses one standard hosted Mac, sequential simulators/locales, read-only repository permission and no signing/deployment credentials. Its repository-specific concurrency group never cancels a running job. Anatoloop workflows, settings, caches and runs remain untouched. No main-branch change is required: the first run is triggered by pushing the dedicated screenshot branch.
 
@@ -14,3 +14,5 @@ Architecture: reuse the existing generated XCTest UI navigation and unsigned Rel
 Resource constraint: at most one OpenMedTalk Mac job. Never cancel, rerun, edit or share a runner with Anatoloop. Existing OpenMedTalk Checks remains unchanged.
 
 Ruling: use xcode-27 with Xcode 27.2, matching the successful Codemagic app build. Xcode 26.3 fails compiling ExpoModulesJSI with a Swift actor-isolation error. Runner inventory includes iPhone 17 and 13-inch iPad Pro; capture selection now accepts iPhone 17. First run exposed an invalid combination of destination and explicit architecture; removed the redundant architecture argument. Native test product-name validation passed in both runs. Local shell syntax, generator, ESLint, TypeScript and two store-identity tests passed; the first full Checks workflow passed.
+
+Run 3 produced three valid native iPhone captures before fast synthesized keyboard input dropped characters. Run 4 verified character-paced input and produced five captures, then an iOS keyboard tutorial obstructed the optional Log navigation. Keep the five verified screens (languages, settings, privacy, topics, patient question); all production screens remain unchanged. Preserve derived data and Pods in a toolchain/source-keyed cache even after UI failure, and stream UI progress instead of hiding it until completion. Native builds have taken 23–26 minutes on the standard runner; the first XCTest invocation also compiles additional test dependencies. Do not claim complete screenshot delivery until both locales and devices are verified.

@@ -1,3 +1,4 @@
+import { log } from 'node:console';
 import { readdirSync, readFileSync, renameSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
@@ -23,4 +24,4 @@ for (const entry of readdirSync(store)) {
 }
 
 if (!patched) throw new Error('Expo autolinking 58.1.0 was not found');
-console.log(`Extended the Expo module scan timeout in ${patched} screenshot runner package copies`);
+log(`Extended the Expo module scan timeout in ${patched} screenshot runner package copies`);

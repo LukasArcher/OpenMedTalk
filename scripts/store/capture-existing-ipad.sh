@@ -28,10 +28,13 @@ PY
 )
 
 xcrun simctl bootstatus "$device" -b
-xcrun simctl ui "$device" appearance light
-xcrun simctl status_bar "$device" override --time '9:41' --dataNetwork wifi \
-  --wifiMode active --wifiBars 3 --batteryState unplugged --batteryLevel 100
+if ! xcrun simctl status_bar "$device" override --time '9:41' --dataNetwork wifi \
+  --wifiMode active --wifiBars 3 --batteryState charged --batteryLevel 100; then
+  echo 'Status bar override unavailable; continuing with the simulator defaults' >&2
+fi
+echo 'Installing the cached OpenMedTalk app'
 xcrun simctl install "$device" "$app"
+echo 'Launching OpenMedTalk on the iPad simulator'
 xcrun simctl launch "$device" "$bundle"
 sleep 12
 xcrun simctl io "$device" screenshot "$output/01-setup.png"

@@ -58,7 +58,7 @@ jobs:
       - name: Build unsigned Release simulator app
         run: |
           set -euo pipefail
-          xcodebuild -workspace apps/mobile/ios/OpenMedTalk.xcworkspace -scheme OpenMedTalk -configuration Release -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' -arch arm64 -jobs 2 -derivedDataPath build/ios-simulator CODE_SIGNING_ALLOWED=NO build > artifacts/ios-screenshots/build.log 2>&1 || { tail -n 100 artifacts/ios-screenshots/build.log; exit 1; }
+          xcodebuild -workspace apps/mobile/ios/OpenMedTalk.xcworkspace -scheme OpenMedTalk -configuration Release -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' -jobs 2 -derivedDataPath build/ios-simulator CODE_SIGNING_ALLOWED=NO build > artifacts/ios-screenshots/build.log 2>&1 || { tail -n 100 artifacts/ios-screenshots/build.log; exit 1; }
       - name: Capture English and Danish on iPhone and iPad sequentially
         run: bash scripts/store/capture-ios-screenshots.sh
       - name: Upload screenshots and diagnostics

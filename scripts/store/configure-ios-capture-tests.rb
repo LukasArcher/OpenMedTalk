@@ -15,6 +15,7 @@ target.add_dependency(app)
 target.source_build_phase.add_file_reference(project.main_group.new_group('StoreScreenshots', 'StoreScreenshots').new_file('StoreScreenshots.swift'))
 target.build_configurations.each do |config|
   config.build_settings.merge!({
+    'PRODUCT_NAME' => 'StoreScreenshots',
     'PRODUCT_BUNDLE_IDENTIFIER' => 'org.openmedtalk.screenshots',
     'GENERATE_INFOPLIST_FILE' => 'YES',
     'SWIFT_VERSION' => '5.0',

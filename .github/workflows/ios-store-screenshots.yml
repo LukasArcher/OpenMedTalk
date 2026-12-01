@@ -1,0 +1,76 @@
+name: iOS store screenshots
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [codex/ios-store-screenshots]
+    paths:
+      - .github/workflows/ios-store-screenshots.yml
+      - scripts/store/**
+
+permissions:
+  contents: read
+
+concurrency:
+  group: openmedtalk-ios-store-screenshots
+  cancel-in-progress: false
+
+jobs:
+  screenshots:
+    runs-on: macos-15
+    timeout-minutes: 60
+    env:
+      DEVELOPER_DIR: /Applications/Xcode_26.3.app/Contents/Developer
+      OPENMEDTALK_BUILD_MODE: store
+      EXPO_NO_TELEMETRY: '1'
+      CI: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - uses: pnpm/action-setup@b906affcce14559ad1aafd4ab0e942779e9f58b1 # v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: 24
+          cache: pnpm
+      - name: Install pinned dependencies
+        run: pnpm install --frozen-lockfile
+      - name: Generate simulator app and native screenshot tests
+        run: |
+          set -euo pipefail
+          mkdir -p artifacts/ios-screenshots
+          xcodebuild -version
+          pnpm --dir apps/mobile exec expo prebuild --platform ios --no-install
+          (cd apps/mobile/ios && pod install)
+          pnpm exec tsx scripts/store/create-ios-capture-tests.ts
+          ruby -c scripts/store/configure-ios-capture-tests.rb
+          ruby scripts/store/configure-ios-capture-tests.rb
+          xcodebuild -project apps/mobile/ios/OpenMedTalk.xcodeproj -target StoreScreenshots -configuration Release -showBuildSettings -json > artifacts/ios-screenshots/build-settings.json
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          targets = json.loads(Path('artifacts/ios-screenshots/build-settings.json').read_text())
+          settings = next(t['buildSettings'] for t in targets if t['target'] == 'StoreScreenshots')
+          assert settings['PRODUCT_NAME'] == 'StoreScreenshots', settings['PRODUCT_NAME']
+          assert settings['FULL_PRODUCT_NAME'] == 'StoreScreenshots.xctest', settings['FULL_PRODUCT_NAME']
+          print('Native screenshot test product settings verified')
+          PY
+      - name: Build unsigned Release simulator app
+        run: |
+          set -euo pipefail
+          xcodebuild -workspace apps/mobile/ios/OpenMedTalk.xcworkspace -scheme OpenMedTalk -configuration Release -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' -arch arm64 -jobs 2 -derivedDataPath build/ios-simulator CODE_SIGNING_ALLOWED=NO build > artifacts/ios-screenshots/build.log 2>&1 || { tail -n 100 artifacts/ios-screenshots/build.log; exit 1; }
+      - name: Capture English and Danish on iPhone and iPad sequentially
+        run: bash scripts/store/capture-ios-screenshots.sh
+      - name: Upload screenshots and diagnostics
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: openmedtalk-native-ios-screenshots-${{ github.run_number }}
+          path: |
+            artifacts/ios-screenshots/**/*.png
+            artifacts/ios-screenshots/**/*.log
+            artifacts/ios-screenshots/**/*.json
+            artifacts/ios-screenshots/**/*.txt
+            artifacts/ios-capture-devices.*
+          retention-days: 7
+          if-no-files-found: warn

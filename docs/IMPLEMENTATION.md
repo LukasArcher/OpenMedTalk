@@ -191,3 +191,8 @@ CI runner correction: pin GitHub Checks to ubuntu-24.04 because Playwright 1.58.
 ## XCTest screenshot capture — 2026-12-01
 
 The second Maestro run (6b0eeee17db6af2a2766208f) failed during driver startup; its downloaded artifact contains only an XCTest runner startup log, with no captured UI state. Replaced Maestro with a generated native XCTest target in the ephemeral iOS project. Six actual UI screenshots per English/Danish locale on iPhone and 13-inch iPad are requested, with fresh app installation per locale, retained screenshot attachments, accessibility hierarchy and bounded test duration. No production app behavior or clinical content changed. Native execution remains pending on Codemagic; no screenshot success or Apple review submission is claimed.
+
+
+## GitHub Actions screenshot capture — 2026-12-01
+
+Maintainer explicitly requested GitHub Actions and no disruption to Anatoloop. Read-only inspection found one active Anatoloop macos-26 job; no settings, workflows or runs there were changed. The Codemagic XCTest failure was duplicate output at -Runner.app/PlugIns/.xctest, caused by an empty resolved test product name. Set PRODUCT_NAME explicitly and added a pre-build resolved-settings assertion. A dedicated codex/ios-store-screenshots branch runs one standard macos-15 job with Xcode 26.3, sequential devices/locales, read-only permission, pinned actions and a repository-specific concurrency group with cancellation disabled. Existing Checks is unchanged. Screenshot execution and Apple review submission remain pending.

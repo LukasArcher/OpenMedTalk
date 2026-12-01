@@ -58,5 +58,8 @@ it('validates and preserves reviewer queue selection', async () => {
     (await GET(new Request('http://localhost:3000/api/reviews?language=ar&queue=control')))
       .status,
   ).toBe(200);
-  expect(review.next).toHaveBeenCalledWith('owner', 'ar', '', 'control');
+  expect(review.next).toHaveBeenCalledWith('owner', 'ar', '', 'control','question');
+  expect((await GET(new Request('http://localhost:3000/api/reviews?language=ar&kind=answers'))).status).toBe(200);
+  expect(review.next).toHaveBeenLastCalledWith('owner','ar','',undefined,'answers');
+  expect((await GET(new Request('http://localhost:3000/api/reviews?language=ar&kind=invalid'))).status).toBe(400);
 });

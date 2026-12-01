@@ -2,6 +2,7 @@ import bundle from './data/patient.v0.2.draft.json';
 import type { Locale, ResponseSpec, Option } from '../schema/types';
 import overrideData from './data/editorial-overrides.v1.json';
 import { mergeLocalizedLabels, type EditorialOverrides } from './editorial';
+import { answerItemId } from '../editorial/review-units';
 const overrides = overrideData as EditorialOverrides;
 export const patientResponseTypes = bundle.responseTypes as unknown as Record<
   string,
@@ -28,12 +29,14 @@ function patientOverride(id: string, version: number, locale: string) {
 }
 export function patientResponse(id: string, version: number, type: string, locale: Locale) {
   const value = patientOverride(id, version, locale);
+  const answer = patientOverride(answerItemId(type), 1, locale);
+  const nonanswer = patientOverride(answerItemId('nonanswers'), 1, locale);
   return {
-    spec: (value
-      ? mergeLocalizedLabels(patientResponseTypes[type], value.payload.response, locale)
+    spec: (answer || value
+      ? mergeLocalizedLabels(patientResponseTypes[type], answer?.payload.response ?? value?.payload.response, locale)
       : patientResponseTypes[type]) as ResponseSpec,
-    nonanswers: (value
-      ? mergeLocalizedLabels(patientNonanswers, value.payload.nonanswers, locale)
+    nonanswers: (nonanswer || value
+      ? mergeLocalizedLabels(patientNonanswers, nonanswer?.payload.nonanswers ?? value?.payload.nonanswers, locale)
       : patientNonanswers) as Option[],
   };
 }

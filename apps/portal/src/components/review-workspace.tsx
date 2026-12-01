@@ -17,6 +17,8 @@ export function ReviewWorkspace({
   direction,
   queue,
   initialHistory = [],
+  understoodSources = [],
+  kind = 'question',
 }: {
   initial: ReviewTask | null;
   locale: Locale;
@@ -24,6 +26,8 @@ export function ReviewWorkspace({
   direction: 'ltr' | 'rtl';
   queue?: ReviewQueue;
   initialHistory?: RevisionHistory[];
+  understoodSources?: ('da' | 'en')[];
+  kind?: 'question' | 'answers';
 }) {
   const t = reviewCopy[locale],
     a = accountCopy[locale];
@@ -31,23 +35,32 @@ export function ReviewWorkspace({
     [editor, setEditor] = useState(false),
     [edits, setEdits] = useState<Record<string, string>>({});
   const [history, setHistory] = useState(initialHistory);
-  const [understands, setUnderstands] = useState(false),
-    [pending, setPending] = useState(false),
+  const [sourceLanguage, setSourceLanguage] = useState<Locale>(locale);
+  const [confirmed, setConfirmed] = useState<Locale[]>(understoodSources);
+  const [acknowledged, setAcknowledged] = useState<Locale[]>(understoodSources);
+  const understands = sourceLanguage === locale || confirmed.includes(sourceLanguage);
+  const [pending,
+    setPending] = useState(false),
     [error, setError] = useState('');
   const [reason, setReason] = useState(''),
     [note, setNote] = useState<'object' | 'resolve' | null>(null),
     [objectionId, setObjectionId] = useState<string | null>(null);
   const title = useRef<HTMLHeadingElement>(null);
+  const firstField = useRef<HTMLTextAreaElement>(null);
   const attempted = useRef<{ fingerprint: string; requestId: string } | null>(null);
+  const busy = useRef(false);
   useEffect(() => {
     title.current?.focus();
   }, [task?.item_id, task?.revision_hash]);
-  async function next(after = '') {
+  useEffect(() => { if (editor || note) firstField.current?.focus(); }, [editor,note]);
+  async function next(after = '', saved = false) {
+    if (busy.current && !saved) return;
+    busy.current = true;
     setPending(true);
     setError('');
     try {
       const response = await fetch(
-        `/api/reviews?language=${encodeURIComponent(language)}&after=${encodeURIComponent(after)}${queue ? `&queue=${queue}` : ''}`,
+        `/api/reviews?language=${encodeURIComponent(language)}&kind=${kind}&after=${encodeURIComponent(after)}${queue ? `&queue=${queue}` : ''}`,
         { cache: 'no-store' },
       );
       if (!response.ok) throw Error();
@@ -58,16 +71,17 @@ export function ReviewWorkspace({
       setEdits({});
       setNote(null);
       setReason('');
-      setUnderstands(false);
       attempted.current = null;
     } catch {
       setError(t.error);
     } finally {
+      busy.current = false;
       setPending(false);
     }
   }
   async function act(action: 'approve' | 'propose' | 'object' | 'resolve') {
-    if (!task || pending || !understands) return;
+    if (!task || busy.current || !understands) return;
+    busy.current = true;
     setPending(true);
     setError('');
     try {
@@ -76,7 +90,7 @@ export function ReviewWorkspace({
         locale: language,
         sourceHash: task.source_hash,
         expectedHash: task.revision_hash,
-        sourceLanguage: locale,
+        sourceLanguage,
         understandsSource: understands,
         action,
         ...(action === 'propose' ? { edits } : {}),
@@ -96,45 +110,84 @@ export function ReviewWorkspace({
         return;
       }
       // Clear the saved task before loading another; a failed GET must not repeat a saved mutation.
+      setAcknowledged(values => values.includes(sourceLanguage) ? values : [...values,sourceLanguage]);
       setTask(null);
       setEditor(false);
       setEdits({});
       setNote(null);
       setReason('');
       attempted.current = null;
-      await next(queue ? task.item_id : '');
+      await next(queue ? task.item_id : '', true);
     } catch {
       setError(t.error);
     } finally {
+      busy.current = false;
       setPending(false);
     }
   }
-  const fields = task ? reviewFields(task.source, task.translation, locale) : [];
+  const fields = task ? reviewFields(task.source, task.translation, sourceLanguage) : [];
   function openEditor() {
     setEdits(Object.fromEntries(fields.map((field) => [field.path, field.value])));
     setEditor(true);
     setNote(null);
   }
+  async function acknowledgeSource() {
+    if (busy.current) return;
+    busy.current=true;setPending(true);setError('');
+    try {
+      const response=await fetch('/api/source-comprehension',{method:'POST',headers:{'Content-Type':'application/json'},
+        body:JSON.stringify({sourceLanguage,understandsSource:true})});
+      if (!response.ok) throw Error();
+      setConfirmed(values=>values.includes(sourceLanguage)?values:[...values,sourceLanguage]);
+      setAcknowledged(values=>values.includes(sourceLanguage)?values:[...values,sourceLanguage]);
+      title.current?.focus();
+    } catch {setError(t.error);} finally {busy.current=false;setPending(false);}
+  }
+  useEffect(() => {
+    function shortcut(event: KeyboardEvent) {
+      if (event.repeat || event.isComposing || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey ||
+          busy.current || !task || editor || note ||
+          (event.target instanceof Element && event.target.closest('input,textarea,select,button,a,[contenteditable]:not([contenteditable="false"]),[role="textbox"]'))) return;
+      if (!['1','2','3','4'].includes(event.key)) return;
+      event.preventDefault();
+      if (event.key === '1' && task.can_approve && task.translation && !task.objections.length) void act('approve');
+      if (event.key === '2') openEditor();
+      if (event.key === '3' && task.translation) { setNote('object'); setReason(''); }
+      if (event.key === '4') void next(task.item_id);
+    }
+    window.addEventListener('keydown',shortcut);
+    return () => window.removeEventListener('keydown',shortcut);
+  });
   function submit(event: FormEvent) {
     event.preventDefault();
     void act('propose');
   }
   return (
     <div className="review-workspace" aria-busy={pending}>
+      <nav className="review-tabs" aria-label={t.review}>
+        {(['question','answers'] as const).map(tab => <a key={tab} aria-current={kind === tab ? 'page' : undefined}
+          href={`/${locale}/account/review/${language}?kind=${tab}${queue ? `&queue=${queue}` : ''}`}>{tab === 'question' ? t.questions : t.answers}</a>)}
+      </nav>
       {task ? (
         <>
-          <h2 ref={title} tabIndex={-1}>
-            {task.item_id}
+          <label className="review-source-language">{t.sourceLanguage}
+            <select value={sourceLanguage} disabled={pending || editor || !!note} onChange={event => setSourceLanguage(event.target.value as Locale)}>
+              <option value="da">Dansk</option><option value="en">English</option>
+            </select>
+          </label>
+          <h2 ref={title} tabIndex={-1} className={task.source.kind ? 'review-task-title' : undefined}>
+            {task.source.kind ? (task.source.kind === 'answers' ? t.answers : t.questions) : task.item_id}
           </h2>
           {task.is_approved && task.objections.length === 0 && <p>{t.approved}</p>}
           <div className="translation-columns">
             <section>
               <h3>{a.sourceText}</h3>
               <TranslationBundle
-                text={task.source.item.source[locale]!.text}
+                text={task.source.kind === 'answers' ? '' : task.source.item.source[sourceLanguage]!.text}
                 response={task.source.response}
                 nonanswers={task.source.nonanswers}
                 locale={locale}
+                labelLocale={sourceLanguage}
                 direction="ltr"
                 allowedUnits={task.source.item.allowedUnits}
               />
@@ -144,6 +197,7 @@ export function ReviewWorkspace({
               {task.translation ? (
                 <TranslationBundle
                   {...task.translation}
+                  text={task.source.kind === 'answers' ? '' : task.translation.text}
                   locale={locale}
                   direction={direction}
                   allowedUnits={task.source.item.allowedUnits}
@@ -153,7 +207,7 @@ export function ReviewWorkspace({
               )}
             </section>
           </div>
-          <ReviewContext source={task.source} locale={locale} />
+          {task.source.kind !== 'answers' && <ReviewContext source={task.source} locale={locale} />}
           {task.direct &&
             history.find((row) => row.hash === task.revision_hash)?.parent_hash &&
             (() => {
@@ -183,15 +237,15 @@ export function ReviewWorkspace({
               direction={direction}
             />
           )}
-          <label className="checkbox-label">
+          {sourceLanguage !== locale && !acknowledged.includes(sourceLanguage) && <label className="checkbox-label">
             <input
               type="checkbox"
               checked={understands}
-              onChange={(event) => setUnderstands(event.target.checked)}
+              onChange={() => void acknowledgeSource()}
               disabled={pending}
             />
-            {t.understands}
-          </label>
+            {sourceLanguage === 'da' ? t.understandsDa : t.understandsEn}
+          </label>}
           {task.objections.map((objection) => (
             <section className="review-objection" key={objection.id}>
               <h3>{t.objection}</h3>
@@ -234,10 +288,11 @@ export function ReviewWorkspace({
           ))}
           {editor ? (
             <form className="account-form" onSubmit={submit}>
-              {fields.map((field) => (
+              {fields.map((field,index) => (
                 <label key={field.path}>
                   <bdi>{field.source}</bdi>
                   <textarea
+                    ref={index === 0 ? firstField : undefined}
                     aria-label={field.source}
                     dir={direction}
                     lang={language}
@@ -281,6 +336,7 @@ export function ReviewWorkspace({
               <label>
                 {note === 'resolve' ? t.resolution : t.reason}
                 <textarea
+                  ref={firstField}
                   required
                   maxLength={2000}
                   value={reason}
@@ -302,7 +358,7 @@ export function ReviewWorkspace({
               </div>
             </form>
           ) : (
-            <div className="account-actions">
+            <div className="account-actions review-actions">
               <button
                 className="button primary"
                 disabled={
@@ -313,30 +369,33 @@ export function ReviewWorkspace({
                   task.objections.length > 0
                 }
                 onClick={() => void act('approve')}
+                aria-keyshortcuts="1"
               >
-                {pending ? a.pending : t.approve}
+                {pending ? a.pending : t.approve}<kbd aria-hidden="true">1</kbd>
               </button>
-              <button className="button secondary" disabled={pending} onClick={openEditor}>
-                {task.translation ? t.suggest : t.create}
+              <button className="button secondary" disabled={pending} onClick={openEditor} aria-keyshortcuts="2">
+                {task.translation ? t.suggest : t.create}<kbd aria-hidden="true">2</kbd>
               </button>
               {task.translation && (
                 <button
                   className="button secondary"
                   disabled={pending}
+                  aria-keyshortcuts="3"
                   onClick={() => {
                     setNote('object');
                     setReason('');
                   }}
                 >
-                  {t.objection}
+                  {t.objection}<kbd aria-hidden="true">3</kbd>
                 </button>
               )}
               <button
                 className="button secondary"
                 disabled={pending}
                 onClick={() => void next(task.item_id)}
+                aria-keyshortcuts="4"
               >
-                {t.skip}
+                {t.skip}<kbd aria-hidden="true">4</kbd>
               </button>
             </div>
           )}

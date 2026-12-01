@@ -41,6 +41,7 @@ beforeAll(async () => {
     '008-contributor-credit',
     '009-release-batches',
     '010-batch-immutability',
+    '011-source-comprehension',
   ])
     await db.exec(readFileSync(`apps/portal/migrations/${file}.sql`, 'utf8'));
 }, 30000);

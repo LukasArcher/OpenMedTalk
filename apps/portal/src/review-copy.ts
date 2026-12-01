@@ -1,6 +1,8 @@
 export const reviewCopy = {
   da: {
     review: 'Review',
+    questions: 'Spørgsmål', answers: 'Svartekster', sourceLanguage: 'Kildesprog',
+    understandsDa: 'Jeg forstår dansk', understandsEn: 'Jeg forstår engelsk',
     approve: 'Godkend',
     suggest: 'Foreslå ændring',
     create: 'Ny oversættelse',
@@ -29,6 +31,8 @@ export const reviewCopy = {
   },
   en: {
     review: 'Review',
+    questions: 'Questions', answers: 'Answer labels', sourceLanguage: 'Source language',
+    understandsDa: 'I understand Danish', understandsEn: 'I understand English',
     approve: 'Approve',
     suggest: 'Suggest change',
     create: 'New translation',

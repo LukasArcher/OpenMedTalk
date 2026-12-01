@@ -1,4 +1,14 @@
 * { box-sizing: border-box; }
+.review-tabs { display:flex; gap:24px; border-bottom:1px solid var(--border); margin-block:24px; }
+.review-tabs a { min-height:48px; display:flex; align-items:center; text-decoration:none; border-bottom:3px solid transparent; }
+.review-tabs a[aria-current="page"] { color:var(--brand); border-bottom-color:var(--brand); font-weight:650; }
+.review-source-language { display:flex; justify-content:flex-end; align-items:center; gap:12px; margin-block:16px; }
+.review-source-language select { width:auto; max-width:240px; font:inherit; color:var(--text); background:var(--background); min-height:48px; border:1px solid var(--muted); border-radius:8px; padding:8px 12px; }
+.review-task-title { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap; }
+.review-workspace .review-actions { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); position:sticky; bottom:0; z-index:2; background:var(--background); border-top:1px solid var(--border); padding-block:16px; }
+.review-actions .button { border-radius:8px; padding-inline:16px; gap:12px; justify-content:space-between; }
+.review-actions kbd { font:inherit; font-size:.8rem; border:1px solid currentColor; border-radius:4px; padding:0 6px; }
+@media(max-width:700px) { .review-workspace .review-actions { grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; } .review-actions .button { font-size:.88rem; padding-inline:10px; } }
 html { scroll-behavior: smooth; scroll-padding-top: 24px; }
 body { margin: 0; color: var(--text); background: var(--background); font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; -webkit-font-smoothing: antialiased; }
 ::selection { color: var(--text); background: var(--mint); }

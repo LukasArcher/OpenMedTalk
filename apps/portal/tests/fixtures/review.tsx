@@ -8,6 +8,8 @@ const missing = new URLSearchParams(window.location.search).has('missing');
 const reviewer = new URLSearchParams(window.location.search).has('reviewer');
 const mode = new URLSearchParams(window.location.search).get('queue');
 const release = new URLSearchParams(window.location.search).has('release');
+const modern = new URLSearchParams(window.location.search).has('modern');
+const answers = new URLSearchParams(window.location.search).has('answers');
 const response = {
   kind: 'single_choice',
   recordsAnswer: true,
@@ -47,6 +49,15 @@ const initial: ReviewTask = {
   is_approved: reviewer,
   objections: [],
 };
+if (modern || answers) {
+  initial.source.kind = answers ? 'answers' : 'question';
+  initial.source.nonanswers = [];
+  if (!answers) initial.source.response = {kind:'info',recordsAnswer:false};
+  if (initial.translation) {
+    initial.translation.nonanswers = [];
+    if (!answers) initial.translation.response = {kind:'info',recordsAnswer:false};
+  }
+}
 createRoot(document.getElementById('root')!).render(
   <main className="inner-page wrap">
     <h1>Synthetic review fixture</h1>
@@ -74,6 +85,8 @@ createRoot(document.getElementById('root')!).render(
         language={missing ? 'kl' : 'ar'}
         direction={missing ? 'ltr' : 'rtl'}
         queue={reviewer ? (isReviewQueue(mode) ? mode : 'control') : undefined}
+        kind={answers ? 'answers' : 'question'}
+        understoodSources={new URLSearchParams(window.location.search).has('remembered') ? ['da'] : []}
         initialHistory={
           reviewer
             ? [

@@ -5,6 +5,7 @@ import locales from '../../packages/translations/data/locales.v1.json';
 import type { EditorialImport } from '../../packages/editorial/catalog-types';
 import { patientContentHash } from './patient-bundle-hash';
 import { revisionHash } from '../../packages/editorial/revision-hash';
+import { reviewUnitSources, type ReviewCatalog } from '../../packages/editorial/review-units';
 export { revisionHash } from '../../packages/editorial/revision-hash';
 
 function record(value: unknown): Record<string, unknown> {
@@ -77,25 +78,27 @@ export function buildEditorialImport(
     locales: locales.map((l) => l.id),
   };
   for (const item of sourceItems) {
+    const translated = record(items[text(item.id)]);
+    if (translated.version !== item.sourceVersion) throw Error('Import source version mismatch');
+    for (const locale of locales.filter(l => l.developmentAvailable)) {
+      const value = text(record(translated.text)[locale.id]);
+      if (['da','en'].includes(locale.id) && value !== record(record(item.source)[locale.id]).text)
+        throw Error('Source text mismatch');
+    }
+  }
+  for (const sourcePayload of reviewUnitSources(source as unknown as ReviewCatalog)) {
+    const item = sourcePayload.item;
     const itemId = text(item.id);
     if (!/^[a-zA-Z0-9_-]{1,100}$/.test(itemId)) throw Error('Invalid import item ID');
-    const translated = record(items[itemId]);
-    if (translated.version !== item.sourceVersion) throw Error('Import source version mismatch');
     const responseKey = text(item.responseType);
-    const sourcePayload = {
-      item,
-      response: record(source.responseTypes)[responseKey],
-      nonanswers: source.commonNonanswers,
-      presentationPolicy: source.presentationPolicy,
-      summaryPolicy: source.summaryPolicy,
-    };
     const hash = revisionHash(sourcePayload);
     result.sources.push({ hash, itemId, payload: sourcePayload });
     for (const locale of locales.filter((l) => l.developmentAvailable)) {
       const payload = {
-        text: text(record(translated.text)[locale.id]),
-        response: localized(responses[responseKey], locale.id),
-        nonanswers: localized(patient.commonNonanswers, locale.id),
+        text: sourcePayload.kind === 'question' ? text(record(record(items[itemId]).text)[locale.id]) : item.source.en!.text,
+        response: sourcePayload.kind === 'question' ? sourcePayload.response :
+          responseKey === 'nonanswers' ? sourcePayload.response : localized(responses[responseKey], locale.id),
+        nonanswers: responseKey === 'nonanswers' ? localized(patient.commonNonanswers, locale.id) : [],
       };
       if (!payload.response || !payload.nonanswers) throw Error('Missing response bundle');
       const origin = ['da', 'en'].includes(locale.id)

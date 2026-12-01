@@ -16,6 +16,7 @@ const store = new ProfileStore(
 );
 beforeAll(async () => {
   await db.exec(readFileSync('apps/portal/migrations/001-profiles.sql', 'utf8'));
+  await db.exec(readFileSync('apps/portal/migrations/011-source-comprehension.sql', 'utf8'));
   await db.exec(readFileSync('apps/portal/migrations/002-access-history.sql', 'utf8'));
   await db.exec(readFileSync('apps/portal/migrations/003-request-limits.sql', 'utf8'));
 }, 30000);
@@ -28,6 +29,21 @@ const input = {
   languages: [{ language: 'ar', proficiency: 'native' }],
 };
 describe('profile persistence and authorization in PostgreSQL', () => {
+  it('remembers source comprehension across tasks, isolates users and scrubs it on deletion',async()=>{
+    await store.ensure('source-reader');await store.ensure('source-other');
+    const profile=await store.get('source-reader');
+    await store.save('source-reader',input,profile!.version);
+    const declaration={sourceLanguage:'da',understandsSource:true};
+    await store.acknowledgeSource('source-reader',declaration);
+    await store.acknowledgeSource('source-reader',declaration);
+    expect((await store.get('source-reader'))?.understood_sources).toEqual(['da']);
+    expect((await store.get('source-other'))?.understood_sources).toEqual([]);
+    await expect(store.acknowledgeSource('source-other',declaration)).rejects.toThrow('forbidden');
+    await expect(store.acknowledgeSource('source-reader',{...declaration,sourceLanguage:'ar'})).rejects.toThrow('invalid_request');
+    await store.beginDeletion('source-reader');
+    expect((await store.get('source-reader'))?.understood_sources).toEqual([]);
+    await db.exec("UPDATE editorial.contributor SET status='deleted',auth_user_id=NULL WHERE auth_user_id IN ('source-reader','source-other')");
+  });
   it('enforces an atomic persistent mutation budget', async () => {
     await store.ensure('test-limit');
     await store.consume('test-limit', 'profile', 2);

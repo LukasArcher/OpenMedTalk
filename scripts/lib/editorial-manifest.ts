@@ -7,6 +7,7 @@ import {
 } from '../../packages/editorial/review-content';
 import type { PublicBatch, PublicTranslation } from '../../packages/editorial/release-types';
 import { isBatchId, isRevisionHash } from '../../packages/editorial/release-input';
+import { reviewUnitSources, type ReviewCatalog } from '../../packages/editorial/review-units';
 import type {
   EditorialOverrides,
   EditorialOverride,
@@ -102,6 +103,14 @@ export function parsePublicBatch(value: unknown, digest?: string): PublicBatch {
   return batch;
 }
 function checkEntry(source: EditorialSource, entry: PublicTranslation) {
+  const unit = reviewUnitSources(source as ReviewCatalog).find(unit => unit.item.id === entry.itemId);
+  if (unit && revisionHash(unit) === entry.sourceHash) {
+    if (unit.item.sourceVersion !== entry.sourceVersion) throw Error('release_conflict');
+    const fields = reviewFields(unit as ReviewSource,entry.payload);
+    const normalized = applyReviewEdits(unit as ReviewSource,Object.fromEntries(fields.map(f=>[f.path,f.value])));
+    if (revisionHash(normalized)!==revisionHash(entry.payload)) throw Error('invalid_manifest');
+    return normalized;
+  }
   const item = source.items.find((item) => item.id === entry.itemId);
   if (!item || item.sourceVersion !== entry.sourceVersion) throw Error('release_conflict');
   const snapshot = {

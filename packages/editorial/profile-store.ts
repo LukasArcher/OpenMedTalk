@@ -7,6 +7,7 @@ export interface StoredProfile {
   role: 'user' | 'reviewer' | 'admin';
   profession: string;
   interface_language: 'da' | 'en';
+  understood_sources?: ('da' | 'en')[];
   public_credit: boolean;
   display_name: string;
   languages: ProfileInput['languages'];
@@ -25,6 +26,17 @@ export class ProfileStore {
     private readonly query: Query,
     private readonly transaction: Transaction,
   ) {}
+  async acknowledgeSource(authId: string, value: unknown) {
+    if (!value || typeof value !== 'object' || Array.isArray(value)) throw Error('invalid_request');
+    const data = value as Record<string,unknown>;
+    if (Object.keys(data).length !== 2 || typeof data.sourceLanguage !== 'string' || !['da','en'].includes(data.sourceLanguage) || data.understandsSource !== true)
+      throw Error('invalid_request');
+    const rows = await this.query(`UPDATE editorial.contributor SET
+      understood_sources=CASE WHEN $2=ANY(understood_sources) THEN understood_sources ELSE array_append(understood_sources,$2) END
+      WHERE auth_user_id=$1 AND status='active' AND (completed OR role='admin') RETURNING id`,[authId,data.sourceLanguage]);
+    if (!rows.length) throw Error('forbidden');
+    return {saved:true};
+  }
   async consume(
     authId: string,
     action: 'profile' | 'access' | 'request' | 'delete' | 'review',
@@ -147,7 +159,7 @@ export class ProfileStore {
       },
       {
         statement: `WITH changed AS (
-      UPDATE editorial.contributor SET status='deleting',profession='',display_name='',public_credit=false,languages='[]',
+      UPDATE editorial.contributor SET status='deleting',profession='',display_name='',public_credit=false,languages='[]',understood_sources='{}',
       completed=false,reviewer_requested=false,version=version+1,updated_at=now()
       WHERE auth_user_id=$1 AND status='active' AND role<>'admin' RETURNING id
     ), removed AS (DELETE FROM editorial.reviewer_grant WHERE contributor_id IN (SELECT id FROM changed)),

@@ -5,7 +5,7 @@ export interface ReviewInput {
   sourceHash: string;
   expectedHash: string | null;
   sourceLanguage: 'da' | 'en';
-  understandsSource: true;
+  understandsSource: boolean;
   action: 'approve' | 'propose' | 'object' | 'resolve';
   edits?: unknown;
   reason?: string;
@@ -42,7 +42,7 @@ export function parseReviewInput(value: unknown): ReviewInput {
     (data.expectedHash !== null &&
       (typeof data.expectedHash !== 'string' || !/^[a-f0-9]{64}$/.test(data.expectedHash))) ||
     !['da', 'en'].includes(String(data.sourceLanguage)) ||
-    data.understandsSource !== true ||
+    typeof data.understandsSource !== 'boolean' ||
     !['approve', 'propose', 'object', 'resolve'].includes(String(data.action))
   )
     throw Error('invalid_request');

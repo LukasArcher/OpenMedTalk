@@ -45,6 +45,7 @@ beforeAll(async () => {
     '005-reviews',
     '007-review-head-lock',
     '008-contributor-credit',
+    '011-source-comprehension',
   ])
     await db.exec(readFileSync(`apps/portal/migrations/${file}.sql`, 'utf8'));
 }, 30000);
@@ -96,6 +97,29 @@ beforeEach(async () => {
     [importId, sourceHash, baseHash],
   );
   await db.query('INSERT INTO editorial.catalog_head VALUES(true,$1)', [importId]);
+});
+it('infers matching interface language and persists a different source declaration once per account',async()=>{
+  await expect(store.act('one',true,{...input(),sourceLanguage:'en',understandsSource:false})).rejects.toThrow('forbidden');
+  await store.act('one',true,input());
+  const accepted=(await query("SELECT understood_sources FROM editorial.contributor WHERE auth_user_id='one'"))[0]!;
+  expect(accepted.understood_sources).toEqual(['en']);
+  await store.act('one',true,{...input(),understandsSource:false});
+  await store.act('two',true,{...input(),sourceLanguage:'da',understandsSource:false});
+  expect((await query("SELECT understood_sources FROM editorial.contributor WHERE auth_user_id='two'"))[0]!.understood_sources).toEqual([]);
+});
+it('keeps question and answer queues and exact-version votes independent',async()=>{
+  const answerSource='d'.repeat(64),answerRevision='e'.repeat(64);
+  await query('INSERT INTO editorial.source_revision(hash,item_id,payload) VALUES ($1,$2,$3::jsonb)',
+    [answerSource,'answers_synthetic',JSON.stringify({...source,kind:'answers'})]);
+  await query("INSERT INTO editorial.translation_revision(hash,source_hash,locale,origin,payload) VALUES ($1,$2,'ar','ai_generated',$3::jsonb)",
+    [answerRevision,answerSource,JSON.stringify(payload)]);
+  await query("INSERT INTO editorial.catalog_entry(import_id,item_id,source_hash,locale,translation_hash) VALUES ($1,'answers_synthetic',$2,'ar',$3)",
+    [importId,answerSource,answerRevision]);
+  expect((await store.next('one','ar'))?.item_id).toBe('synthetic_001');
+  expect((await store.next('one','ar','',undefined,'answers'))?.item_id).toBe('answers_synthetic');
+  await store.act('one',true,{...input(),itemId:'answers_synthetic',sourceHash:answerSource,expectedHash:answerRevision});
+  expect(await store.next('one','ar','',undefined,'answers')).toBeNull();
+  expect((await store.next('one','ar'))?.item_id).toBe('synthetic_001');
 });
 afterAll(async () => db.close());
 it('scopes proposal queues and history to current reviewer grants without vote counts', async () => {

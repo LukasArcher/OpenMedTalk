@@ -28,6 +28,7 @@ export function TranslationBundle({
   locale,
   direction,
   allowedUnits,
+  labelLocale = locale,
 }: {
   text: string;
   response: unknown;
@@ -35,23 +36,24 @@ export function TranslationBundle({
   locale: Locale;
   direction: 'ltr' | 'rtl';
   allowedUnits?: unknown;
+  labelLocale?: Locale;
 }) {
   const responseRecord = response as Record<string, unknown>;
   const name =
     typeof responseRecord.displayName === 'string'
       ? responseRecord.displayName
       : responseRecord.displayName && typeof responseRecord.displayName === 'object'
-        ? (responseRecord.displayName as Record<string, unknown>)[locale]
+        ? (responseRecord.displayName as Record<string, unknown>)[labelLocale]
         : null;
   const values = [
-    ...labels(response, locale, allowedUnits),
-    ...(responseRecord.recordsAnswer === true ? labels(nonanswers, locale) : []),
+    ...labels(response, labelLocale, allowedUnits),
+    ...(responseRecord.recordsAnswer === true ? labels(nonanswers, labelLocale) : []),
   ];
   return (
     <div className="translation-bundle" dir={direction}>
-      <p className="translation-text">
+      {text && <p className="translation-text">
         <bdi>{text}</bdi>
-      </p>
+      </p>}
       {typeof name === 'string' && (
         <p>
           <bdi>{name}</bdi>

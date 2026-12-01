@@ -19,8 +19,8 @@ export class ReviewStore {
     private readonly query: Query,
     private readonly transaction: ReviewTransaction,
   ) {}
-  next(authId: string, locale: string, after = '', queue?: ReviewQueue) {
-    return nextReview(this.query, authId, locale, after, '', queue);
+  next(authId: string, locale: string, after = '', queue?: ReviewQueue, kind: 'question' | 'answers' = 'question') {
+    return nextReview(this.query, authId, locale, after, '', queue, kind);
   }
   task(authId: string, locale: string, itemId: string, queue?: ReviewQueue) {
     return nextReview(this.query, authId, locale, '', itemId, queue);
@@ -35,11 +35,17 @@ export class ReviewStore {
     return this.transaction(async (query) => {
       const actor = (
         await query(
-          `SELECT * FROM editorial.contributor WHERE auth_user_id=$1 AND status='active' AND (completed OR role='admin') FOR SHARE`,
+          `SELECT * FROM editorial.contributor WHERE auth_user_id=$1 AND status='active' AND (completed OR role='admin') FOR UPDATE`,
           [authId],
         )
       )[0] as unknown as StoredProfile | undefined;
       if (!actor) throw Error('forbidden');
+      if (actor.interface_language !== input.sourceLanguage &&
+          !actor.understood_sources?.includes(input.sourceLanguage)) {
+        if (!input.understandsSource) throw Error('forbidden');
+        await query(`UPDATE editorial.contributor SET understood_sources=array_append(understood_sources,$2)
+          WHERE id=$1 AND NOT ($2=ANY(understood_sources))`, [actor.id,input.sourceLanguage]);
+      }
       const grants = (
         await query('SELECT language FROM editorial.reviewer_grant WHERE contributor_id=$1', [
           actor.id,

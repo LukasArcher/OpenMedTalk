@@ -4,7 +4,7 @@ Keep environment-specific IDs, private contacts and credentials outside Git. Pub
 
 ## Database and authentication
 
-Create a separate development environment and production environment. Confirm service costs before provisioning. Create the openmedtalk_app login role securely with the provider, then apply migrations 001 through 010 in numeric order using a separate schema-owner/operator connection. Migration numbers can have gaps in a checkout that does not include an independent locale migration.
+Create a separate development environment and production environment. Confirm service costs before provisioning. Create the openmedtalk_app login role securely with the provider, then apply migrations 001 through 011 in numeric order using a separate schema-owner/operator connection. Migration numbers can have gaps in a checkout that does not include an independent locale migration.
 
 The runtime needs editorial schema usage; SELECT/INSERT/UPDATE on contributor and request_limit; SELECT/INSERT/UPDATE/DELETE on reviewer_grant; SELECT/INSERT on audit and USAGE on its identity sequence. The catalog/review/release migrations grant their narrower table permissions. Audit UPDATE/DELETE, immutable revision UPDATE/DELETE and frozen export manifest/digest/identity UPDATE must stay revoked. Never give the runtime auth-schema or provider control-plane access.
 
@@ -51,3 +51,8 @@ backup-restore-smoke.ts captures a consistent read-only snapshot of editorial ta
 ## Publication
 
 Do not push the original development ancestry containing private operator notes. Use the separately sanitized public-ready branch after security:public has inspected both index/working files and its new Git ancestry. Existing public upstream commit metadata is not rewritten. Require owner review and CI on protected production branches. Production deployment, domain cutover, production Auth isolation and live provider/abuse-control acceptance require the maintainer's explicit launch approval.
+
+
+## Separate question and answer review units
+
+Apply 011-source-comprehension.sql before deploying review v2. After deploying the server, rerun the operator catalog importer. It adds 14 shared answer-label tasks and creates text-only versions of the 579 questions/instructions. Older combined revisions and votes remain in history and do not approve newly split units. Source-language declarations are saved immediately by the verified account through the bounded, same-origin source-comprehension endpoint and are scrubbed on deletion.

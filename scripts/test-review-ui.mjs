@@ -65,6 +65,56 @@ const next = {
   objections: [],
 };
 try {
+  for (const width of [1440,390]) {
+    const page=await browser.newPage({viewport:{width,height:900}});
+    const posted=[];let loads=0;
+    await page.route('**/api/source-comprehension',route=>route.fulfill({json:{saved:true}}));
+    await page.route('**/api/reviews**',async route=>{
+      if(route.request().method()==='POST') {posted.push(route.request().postDataJSON());await route.fulfill({json:{saved:true}});}
+      else {loads++;await route.fulfill({json:{task:{...next,item_id:`synthetic_next_${loads}`}}});}
+    });
+    await page.goto(`${origin}/?modern`);
+    await expect(page.getByRole('checkbox')).toHaveCount(0);
+    await expect(page.getByText('Target A',{exact:true})).toHaveCount(0);
+    await expect(page.getByText('Revision history',{exact:true})).toHaveCount(0);
+    await page.keyboard.press('2');
+    await expect(page.getByRole('textbox')).toHaveCount(1);
+    await page.getByRole('textbox').fill('1234 synthetic edit');
+    await page.keyboard.press('1');
+    assert.equal(posted.length,0);
+    await page.getByRole('button',{name:'Cancel',exact:true}).click();
+    await page.getByRole('combobox',{name:'Source language',exact:true}).selectOption('da');
+    await expect(page.getByRole('button',{name:'Approve',exact:true})).toBeDisabled();
+    await page.getByRole('checkbox',{name:'I understand Danish',exact:true}).click();
+    await expect(page.getByRole('checkbox')).toHaveCount(0);
+    await page.getByRole('heading',{name:'Questions',exact:true}).focus();
+    await page.keyboard.press('1');
+    await expect(page.getByText('Synthetic next target',{exact:true})).toBeVisible();
+    assert.equal(posted[0].sourceLanguage,'da');
+    await expect(page.getByRole('checkbox')).toHaveCount(0);
+    await page.keyboard.press('3');
+    await expect(page.getByRole('textbox')).toHaveCount(1);
+    await page.getByRole('textbox').fill('Synthetic objection');
+    await page.getByRole('button',{name:'Submit objection',exact:true}).click();
+    await expect.poll(()=>posted.length).toBe(2);
+    await expect(page.getByRole('heading',{name:/synthetic_next_/})).toBeFocused();
+    await page.keyboard.press('4');
+    await expect.poll(()=>loads).toBe(3);
+    await page.screenshot({path:`artifacts/portal-review-v2-${width}.png`,fullPage:true});
+    assert.equal(await page.evaluate(()=>globalThis.document.documentElement.scrollWidth<=globalThis.innerWidth),true);
+    await page.close();
+  }
+  const answersPage=await browser.newPage();
+  await answersPage.goto(`${origin}/?answers&remembered`);
+  await answersPage.getByRole('combobox',{name:'Source language',exact:true}).selectOption('da');
+  await expect(answersPage.getByRole('checkbox')).toHaveCount(0);
+  await expect(answersPage.getByText('Syntetisk A',{exact:true})).toBeVisible();
+  await expect(answersPage.getByText('Synthetic source',{exact:true})).toHaveCount(0);
+  await answersPage.getByRole('heading',{name:'Answer labels',exact:true}).focus();
+  await answersPage.keyboard.press('2');
+  await expect(answersPage.getByRole('textbox')).toHaveCount(2);
+  await answersPage.screenshot({path:'artifacts/portal-review-answers.png',fullPage:true});
+  await answersPage.close();
   for (const width of [1440, 390]) {
     const page = await browser.newPage({ viewport: { width, height: 900 } });
     const attempts = [];
@@ -85,14 +135,11 @@ try {
       page.getByRole('heading', { name: 'synthetic_001', exact: true }),
     ).toBeVisible();
     await expect(page.getByRole('textbox')).toHaveCount(0);
-    await expect(page.getByRole('button', { name: 'Approve', exact: true })).toBeDisabled();
+    await expect(page.getByRole('button', { name: 'Approve', exact: true })).toBeEnabled();
     await page.getByRole('button', { name: 'Suggest change', exact: true }).click();
     await page
       .getByRole('textbox', { name: 'Synthetic source', exact: true })
       .fill('Changed synthetic target');
-    await page
-      .getByRole('checkbox', { name: 'I understand the English source text', exact: true })
-      .check();
     await page.getByRole('button', { name: 'Submit proposal', exact: true }).click();
     await expect(page.getByRole('alert')).toBeVisible();
     await expect(
@@ -135,9 +182,6 @@ try {
     await expect(fields[index]).toHaveValue('');
     await fields[index].fill(`Synthetic translated field ${index}`);
   }
-  await missing
-    .getByRole('checkbox', { name: 'I understand the English source text', exact: true })
-    .check();
   await missing.getByRole('button', { name: 'Submit proposal', exact: true }).click();
   await expect(missing.getByRole('status')).toHaveText('No translations in your review queue.');
   assert.equal(submitted.expectedHash, null);
@@ -153,9 +197,6 @@ try {
     held = route;
   });
   await delayed.goto(origin);
-  await delayed
-    .getByRole('checkbox', { name: 'I understand the English source text', exact: true })
-    .check();
   await delayed.getByRole('button', { name: 'Approve', exact: true }).click();
   await expect.poll(() => Boolean(held)).toBe(true);
   await expect(
@@ -206,9 +247,6 @@ try {
       } else await route.fulfill({ json: { saved: true, status: 'disputed' } });
     });
     await queuePage.goto(`${origin}/?reviewer=1&queue=${mode}`);
-    await queuePage
-      .getByRole('checkbox', { name: 'I understand the English source text', exact: true })
-      .check();
     await queuePage.getByRole('button', { name: 'Objection', exact: true }).click();
     await queuePage.getByRole('textbox').fill('Synthetic queue objection');
     await queuePage.getByRole('button', { name: 'Submit objection', exact: true }).click();

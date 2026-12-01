@@ -1,5 +1,6 @@
 import type { TranslationPayload } from './catalog-types';
 export interface ReviewSource {
+  kind?: 'question' | 'answers';
   item: {
     source: Record<string, { text: string }>;
     allowedUnits?: string[];
@@ -70,7 +71,7 @@ export function reviewFields(
   language: 'en' | 'da' = 'en',
 ): ReviewField[] {
   source = relevant(source);
-  const result: ReviewField[] = [
+  const result: ReviewField[] = source.kind === 'answers' ? [] : [
     { path: '/text', source: source.item.source[language]!.text, value: current?.text ?? '' },
   ];
   for (const key of ['response', 'nonanswers'] as const)
@@ -103,7 +104,7 @@ export function applyReviewEdits(source: ReviewSource, input: unknown): Translat
   }
   const change = (path: string) => String(edits[path]).trim();
   return {
-    text: change('/text'),
+    text: source.kind === 'answers' ? source.item.source.en!.text : change('/text'),
     response: transform(source.response, '/response', change),
     nonanswers: transform(source.nonanswers, '/nonanswers', change),
   };

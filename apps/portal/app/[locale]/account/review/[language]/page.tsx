@@ -18,7 +18,7 @@ export default async function ReviewPage({
   searchParams,
 }: {
   params: Promise<{ locale: string; language: string }>;
-  searchParams: Promise<{ item?: string; queue?: string }>;
+  searchParams: Promise<{ item?: string; queue?: string; kind?: string }>;
 }) {
   const { locale, language } = await params;
   const target = languages.find((l) => l.id === language);
@@ -39,7 +39,8 @@ export default async function ReviewPage({
     !grants.includes(language)
   )
     notFound();
-  const { item, queue } = await searchParams;
+  const { item, queue, kind = 'question' } = await searchParams;
+  if (!['question','answers'].includes(kind)) notFound();
   if (
     queue !== undefined &&
     (!isReviewQueue(queue) ||
@@ -51,7 +52,7 @@ export default async function ReviewPage({
     notFound();
   const task = (item
     ? await reviews().task(user.id, language, item, mode)
-    : await reviews().next(user.id, language, '', mode)) as unknown as ReviewTask | null;
+    : await reviews().next(user.id, language, '', mode, kind as 'question' | 'answers')) as unknown as ReviewTask | null;
   const history = task?.direct
     ? await reviewerBoard().history(user.id, language, task.item_id)
     : [];
@@ -70,12 +71,15 @@ export default async function ReviewPage({
         {reviewCopy[locale].review} · <bdi>{target.autonym}</bdi>
       </h1>
       <ReviewWorkspace
+        key={`${locale}:${language}:${kind}:${item ?? ''}`}
         initial={task}
         locale={locale}
         language={language}
         direction={target.direction as 'ltr' | 'rtl'}
         queue={mode}
         initialHistory={history as unknown as RevisionHistory[]}
+        understoodSources={profile.understood_sources ?? []}
+        kind={task?.source.kind === 'answers' ? 'answers' : kind as 'question' | 'answers'}
       />
     </main>
   );

@@ -7,6 +7,7 @@ export async function nextReview(
   after: string,
   item = '',
   queue?: ReviewQueue,
+  kind: 'question' | 'answers' = 'question',
 ) {
   const rows = await query(
     `WITH actor AS (
@@ -31,6 +32,7 @@ export async function nextReview(
     JOIN editorial.translation_revision affected ON affected.hash=issue.revision_hash
     WHERE original.item_id=e.item_id AND issue.locale=e.locale AND issue.resolved_at IS NULL) o ON true
   WHERE e.locale=$2 AND (($4='' AND e.item_id>$3) OR e.item_id=$4)
+    AND ($4<>'' OR COALESCE(s.payload->>'kind','question')=$6)
     AND ($5='' OR a.direct)
     AND ($5='' OR ($5='proposals' AND t.origin='human' AND approved.revision_hash IS NULL AND o.objections IS NULL)
       OR ($5='objections' AND o.objections IS NOT NULL)
@@ -40,7 +42,7 @@ export async function nextReview(
     AND ($4<>'' OR o.objections IS NULL OR a.direct)
     AND ($4<>'' OR $5='control' OR o.objections IS NOT NULL OR NOT EXISTS(SELECT 1 FROM editorial.review_vote v WHERE v.revision_hash=t.hash AND v.contributor_id=a.id))
   ORDER BY e.item_id LIMIT 1`,
-    [authId, locale, after, item, queue ?? ''],
+    [authId, locale, after, item, queue ?? '', kind],
   );
   return rows[0] ?? null;
 }

@@ -15,17 +15,18 @@ export async function GET(request: Request) {
       after = params.get('after') ?? '';
     const item = params.get('item') ?? '';
     const queue = params.get('queue');
+    const kind = params.get('kind') ?? 'question';
     if (
       !languageOptions.some((l) => l.id === language) ||
       !/^[-a-zA-Z0-9_]{0,100}$/.test(after) ||
       !/^[-a-zA-Z0-9_]{0,100}$/.test(item) ||
-      (queue !== null && !isReviewQueue(queue))
+      (queue !== null && !isReviewQueue(queue)) || !['question','answers'].includes(kind)
     )
       throw Error('invalid_request');
     const mode = isReviewQueue(queue) ? queue : undefined;
     const task = item
       ? await reviews().task(user.id, language, item, mode)
-      : await reviews().next(user.id, language, after, mode);
+      : await reviews().next(user.id, language, after, mode, kind as 'question' | 'answers');
     return json({
       task,
       history: task?.direct

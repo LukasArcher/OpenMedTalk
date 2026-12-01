@@ -1,6 +1,6 @@
 #!/bin/bash
 set -euo pipefail
-pnpm exec tsx scripts/store/create-ios-capture-flows.ts
+mkdir -p artifacts/ios-screenshots
 xcrun simctl list devices available --json > artifacts/ios-capture-devices.json
 python3 - <<'PY' > artifacts/ios-capture-devices.tsv
 import json
@@ -20,7 +20,22 @@ while IFS=$'\t' read -r kind device; do
   xcrun simctl status_bar "$device" override --time '9:41' --dataNetwork wifi --wifiMode active --wifiBars 3 --batteryState charged --batteryLevel 100
   xcrun simctl install "$device" build/ios-simulator/Build/Products/Release-iphonesimulator/OpenMedTalk.app
   for locale in en da; do
-    maestro --device "$device" test --test-output-dir "artifacts/ios-screenshots/$kind/$locale" "artifacts/ios-capture-flows/$locale.yaml"
+    xcrun simctl uninstall "$device" org.openmedtalk.app || true
+    xcrun simctl install "$device" build/ios-simulator/Build/Products/Release-iphonesimulator/OpenMedTalk.app
+    output="artifacts/ios-screenshots/$kind/$locale"
+    mkdir -p "$output"
+    xcrun simctl launch "$device" org.openmedtalk.app
+    xcrun simctl io "$device" screenshot "$output/simulator-launch.png"
+    result="$output/capture.xcresult"
+    status=0
+    xcodebuild test -workspace apps/mobile/ios/OpenMedTalk.xcworkspace -scheme StoreScreenshots -configuration Release -destination "id=$device" -derivedDataPath build/ios-simulator -resultBundlePath "$result" -parallel-testing-enabled NO -test-timeouts-enabled YES -maximum-test-execution-time-allowance 240 -only-testing:"StoreScreenshots/StoreScreenshots/test_$locale" CODE_SIGNING_ALLOWED=NO > "$output/xcodebuild.log" 2>&1 || status=$?
+    if [ -d "$result" ]; then
+      xcrun xcresulttool export attachments --path "$result" --output-path "$output/attachments"
+    fi
+    if [ "$status" -ne 0 ]; then
+      tail -n 100 "$output/xcodebuild.log"
+      exit "$status"
+    fi
   done
   xcrun simctl shutdown "$device"
 done < artifacts/ios-capture-devices.tsv

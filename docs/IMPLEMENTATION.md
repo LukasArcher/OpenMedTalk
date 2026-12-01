@@ -186,3 +186,8 @@ Physical-device coverage is still needed for map/slider gestures, native font sc
 
 Account identity resolution now awaits a Next.js request connection before reading Auth configuration. CI can prerender public pages without database/Auth secrets; authenticated pages remain dynamic and fail closed if runtime configuration is missing. A local production build with DATABASE_URL and both Auth variables empty passed. The owned domain and www DNS records were configured at the external DNS host; the portal production deployment and anonymous login redirect were verified. No clinical approval or app release was performed.
 CI runner correction: pin GitHub Checks to ubuntu-24.04 because Playwright 1.58.2 rejects ubuntu-latest when it resolves to Ubuntu 26.04. Auth-free portal build and code checks passed in the preceding remote run; browser and Expo steps are rechecked on the supported runner.
+
+
+## XCTest screenshot capture — 2026-12-01
+
+The second Maestro run (6b0eeee17db6af2a2766208f) failed during driver startup; its downloaded artifact contains only an XCTest runner startup log, with no captured UI state. Replaced Maestro with a generated native XCTest target in the ephemeral iOS project. Six actual UI screenshots per English/Danish locale on iPhone and 13-inch iPad are requested, with fresh app installation per locale, retained screenshot attachments, accessibility hierarchy and bounded test duration. No production app behavior or clinical content changed. Native execution remains pending on Codemagic; no screenshot success or Apple review submission is claimed.

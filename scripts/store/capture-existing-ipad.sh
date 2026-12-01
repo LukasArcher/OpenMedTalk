@@ -12,10 +12,11 @@ build=$(/usr/libexec/PlistBuddy -c 'Print CFBundleVersion' "$app/Info.plist")
 xcrun simctl list devices available --json > artifacts/ios-capture-devices.json
 device=$(python3 - <<'PY'
 import json
+import re
 from pathlib import Path
 
 devices = json.loads(Path('artifacts/ios-capture-devices.json').read_text())['devices']
-runtimes = sorted((key for key in devices if '.iOS-' in key),
+runtimes = sorted((key for key in devices if re.search(r'\.iOS-\d+(?:-\d+)*$', key)),
                   key=lambda key: tuple(map(int, key.split('.iOS-')[1].split('-'))), reverse=True)
 for runtime in runtimes:
     for device in devices[runtime]:

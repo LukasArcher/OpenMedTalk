@@ -12,7 +12,11 @@ for (const locale of ['en', 'da'] as const) {
   const capture = (name: string) => ({ takeScreenshot: { path: name } });
   const flow = [
     { launchApp: { clearState: true } },
-    { scrollUntilVisible: { element: { text: exact(autonym) }, direction: 'DOWN' } },
+    { extendedWaitUntil: { visible: { text: exact(ui.en.appLanguage) }, timeout: 30000 } },
+    { scrollUntilVisible: {
+      element: { text: exact(autonym) }, direction: 'UP',
+      visibilityPercentage: 80, waitToSettleTimeoutMs: 500, timeout: 30000,
+    } },
     tap(autonym), tap(t.continue), tap(t.light), tap(t.continue), tap(t.done),
     { assertVisible: t.patientLanguage }, capture('01-languages'),
     tap(t.settings), { assertVisible: t.privacyPolicy }, capture('02-settings'),

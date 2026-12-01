@@ -1,4 +1,41 @@
 workflows:
+  ios-screenshots:
+    name: OpenMedTalk iOS screenshots
+    instance_type: mac_mini_m2
+    max_build_duration: 60
+    environment:
+      node: 24.15.0
+      java: 17
+      xcode: latest
+      cocoapods: default
+      vars:
+        OPENMEDTALK_BUILD_MODE: store
+        EXPO_NO_TELEMETRY: '1'
+        MAESTRO_CLI_NO_ANALYTICS: '1'
+        CI: '1'
+    scripts:
+      - name: Install pinned dependencies and screenshot runner
+        script: |
+          set -eu
+          npm install --global pnpm@11.28.11
+          pnpm install --frozen-lockfile
+          export MAESTRO_VERSION=2.12.0
+          curl -fsSL https://get.maestro.mobile.dev -o /tmp/install-maestro.sh
+          bash /tmp/install-maestro.sh
+      - name: Build native iOS simulator app
+        script: |
+          set -eu
+          pnpm --dir apps/mobile exec expo prebuild --platform ios --no-install
+          (cd apps/mobile/ios && pod install)
+          xcodebuild -workspace apps/mobile/ios/OpenMedTalk.xcworkspace -scheme OpenMedTalk -configuration Release -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' -derivedDataPath build/ios-simulator CODE_SIGNING_ALLOWED=NO build
+      - name: Capture synthetic iPhone and iPad flows
+        script: |
+          export PATH="$HOME/.maestro/bin:$PATH"
+          bash scripts/store/capture-ios-screenshots.sh
+    artifacts:
+      - artifacts/ios-screenshots/**
+      - artifacts/ios-capture-devices.json
+      - artifacts/ios-capture-devices.tsv
   android-store:
     name: OpenMedTalk Android store
     instance_type: mac_mini_m2

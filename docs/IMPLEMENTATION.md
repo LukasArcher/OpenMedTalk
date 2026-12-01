@@ -190,3 +190,7 @@ CI runner correction: pin GitHub Checks to ubuntu-24.04 because Playwright 1.58.
 ## Review workspace v2 - 2026-12-01
 
 Implemented separate question/answer-template review units, reusable offline answer overrides, per-account persisted source-language comprehension, 1-4 keyboard actions, current-style tabs/sticky action bar and reviewer-only history. Prior combined reviews remain historical and are not reinterpreted as approvals of new units. Targeted domain/store/import/manifest tests and desktop/mobile UI smoke tests passed during development. Final validation, migration/import and launch results are recorded after completion.
+
+## Portal visual refinement - 2026-12-01
+
+Refined the public home/join/contributors pages and shared portal typography, controls, navigation, dashboard and tables. Retained supplied branding, both themes, all review/auth/role behavior and the literal seed phrase. Used direct product copy, an open text specimen, linear app information, compact work-page headings and real contribution counts without cards. Lint, strict typecheck and 136 unit tests passed. The final portal production build and all 14 desktop/mobile public/auth/privacy/theme scenarios passed. The isolated review-editor smoke passed. Final light/dark screenshots were visually inspected on desktop and mobile; an independent scoped code review reported no P1/P2 findings. No authentication, role, review, clinical or database behavior changed. Public history audit and live deployment acceptance follow below.

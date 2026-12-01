@@ -17,7 +17,7 @@ export default async function JoinPage({ params }: { params: Promise<{ locale: s
   if (!isLocale(locale)) notFound();
   const t = content[locale];
   return (
-    <main id="main" className="inner-page wrap">
+    <main id="main" className="inner-page wrap reading-page">
       <h1>{t.joinTitle}</h1>
       <p className="lead">{t.joinText}</p>
       <div className="actions">
@@ -26,7 +26,7 @@ export default async function JoinPage({ params }: { params: Promise<{ locale: s
         </Link>
         <Link href={`/${locale}/auth/sign-in`}>{t.login}</Link>
       </div>
-      <a href={repositoryUrl} className="button secondary">
+      <a href={repositoryUrl} className="text-link">
         {t.viewSource}
       </a>
     </main>

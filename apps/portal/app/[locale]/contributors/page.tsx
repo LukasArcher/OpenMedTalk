@@ -32,7 +32,7 @@ export default async function ContributorsPage({
     unavailable = true;
   }
   return (
-    <main id="main" className="inner-page wrap">
+    <main id="main" className="inner-page wrap reading-page">
       <h1>{t.peopleTitle}</h1>
       {unavailable ? (
         <p role="status">{reviewerCopy[locale].creditUnavailable}</p>

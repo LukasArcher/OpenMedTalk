@@ -24,7 +24,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
       </div>
     </section>
     <section className="contribution-section wrap">
-      <div><h2>{t.contributionTitle}</h2><p>{t.contributionText}</p><Link href={`/${locale}/join`} className="button primary">{t.contribute}</Link></div>
+      <div><h2>{t.contributionTitle}</h2><p>{t.contributionText}</p><Link href={`/${locale}/join`} className="text-link">{t.contribute}</Link></div>
       <ol className="workflow">{t.workflow.map(([title, description]) => <li key={title}><h3>{title}</h3><p>{description}</p></li>)}</ol>
     </section>
     <aside className="limitation wrap"><p>{t.limitation}</p></aside>

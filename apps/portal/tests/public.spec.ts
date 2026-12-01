@@ -6,7 +6,7 @@ test('public journey, language switch and actual source example', async ({ page 
   await page.goto('/');
   await expect(page).toHaveURL(/\/da$/);
   await expect(page.locator('html')).toHaveAttribute('lang', 'da');
-  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Sprog skal ikke stå i vejen for omsorg.');
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Klinisk kommunikation på patientens sprog.');
   await expect(page.getByText('I am here to help you.', { exact: true })).toBeVisible();
   await page.getByRole('button', { name: 'Dansk', exact: true }).click();
   await expect(page.getByText('Jeg er her for at hjælpe dig.', { exact: true })).toBeVisible();
@@ -14,7 +14,7 @@ test('public journey, language switch and actual source example', async ({ page 
   await page.screenshot({ path: testInfo.outputPath('home.png'), fullPage: true });
   await page.getByRole('link', { name: 'English', exact: true }).click();
   await expect(page.locator('html')).toHaveAttribute('lang', 'en');
-  await expect(page.getByRole('heading', { level: 1 })).toContainText('Language should never');
+  await expect(page.getByRole('heading', { level: 1 })).toContainText('Clinical communication');
   await page.getByRole('link', { name: 'Contributors', exact: true }).click();
   await expect(page.getByText('No public contributor profiles yet.')).toBeVisible();
   await page.getByRole('link', { name: 'Dansk', exact: true }).click();

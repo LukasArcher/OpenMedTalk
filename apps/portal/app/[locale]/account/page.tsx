@@ -26,25 +26,20 @@ export default async function AccountPage({ params }: { params: Promise<{ locale
   const contributions = await catalogStore().contributions(user.id);
   const r = reviewCopy[locale];
   return (
-    <main id="main" className="inner-page wrap">
+    <main id="main" className="inner-page wrap account-page">
+      <div className="account-overview">
       <h1>{t.account}</h1>
+      <dl className="contribution-stats" aria-label={r.contributions}>
+        <div><dt>{r.reviews}</dt><dd>{String(contributions.reviews)}</dd></div>
+        <div><dt>{r.proposals}</dt><dd>{String(contributions.proposals)}</dd></div>
+      </dl>
+      </div>
       <nav className="account-links">
         <Link href={`/${locale}/account/profile`}>{t.profile}</Link>
         {(profile.role==='reviewer'||profile.role==='admin')&&<Link href={`/${locale}/account/reviewer`}>{reviewerCopy[locale].title}</Link>}
         {profile.role === 'admin' && <Link href={`/${locale}/account/admin`}>{t.admin}</Link>}
-        <Link href={`/${locale}/account/settings`}>{t.deletion}</Link>
+        <Link href={`/${locale}/account/settings`}>{t.settings}</Link>
       </nav>
-      <h2>{r.contributions}</h2>
-      <dl className="contribution-stats">
-        <div>
-          <dt>{r.reviews}</dt>
-          <dd>{String(contributions.reviews)}</dd>
-        </div>
-        <div>
-          <dt>{r.proposals}</dt>
-          <dd>{String(contributions.proposals)}</dd>
-        </div>
-      </dl>
       <h2>{t.translations}</h2>
       <div className="coverage-table">
         <table>
@@ -93,7 +88,7 @@ export default async function AccountPage({ params }: { params: Promise<{ locale
       <ul className="profile-languages">
         {profile.languages.map((l) => (
           <li key={l.language}>
-            <bdi>{l.language}</bdi>
+            <bdi>{languageOptions.find(language => language.id === l.language)?.autonym ?? l.language}</bdi>
             <span>
               {l.proficiency === 'native'
                 ? t.native
@@ -109,7 +104,7 @@ export default async function AccountPage({ params }: { params: Promise<{ locale
         ))}
       </ul>
       <h2>{t.grants}</h2>
-      <p>{grants.join(', ') || t.noGrants}</p>
+      <p>{grants.map(grant => languageOptions.find(language=>language.id===grant)?.autonym ?? grant).join(', ') || t.noGrants}</p>
       <AccountActions
         locale={locale}
         requested={profile.role === 'admin' ? undefined : profile.reviewer_requested}

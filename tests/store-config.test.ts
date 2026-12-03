@@ -11,7 +11,7 @@ it('uses distinct store identifiers without claiming clinical validation', async
   expect(config.android?.package).toBe('org.openmedtalk.app');
   expect(config.ios?.bundleIdentifier).toBe('org.openmedtalk.app');
   expect(config.android?.versionCode).toBe(8);
-  expect(config.ios?.buildNumber).toBe('8');
+  expect(config.ios?.buildNumber).toBe('9');
   expect(config.extra?.catalogVersion).toBe('0.2.0-draft');
 });
 

@@ -1,0 +1,70 @@
+name: iOS device archive
+
+on:
+  push:
+    branches: [codex/ios-build-9]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: openmedtalk-ios-device-archive
+  cancel-in-progress: false
+
+jobs:
+  archive:
+    runs-on: xcode-27
+    timeout-minutes: 75
+    env:
+      DEVELOPER_DIR: /Applications/Xcode_27.2.app/Contents/Developer
+      OPENMEDTALK_BUILD_MODE: store
+      EXPO_NO_TELEMETRY: '1'
+      CI: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: pnpm/action-setup@b906affcce14559ad1aafd4ab0e942779e9f58b1
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: 24
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm check
+      - run: node scripts/store/extend-expo-scan-timeout.mjs
+      - name: Generate the iOS workspace
+        run: |
+          pnpm --dir apps/mobile exec expo prebuild --platform ios --no-install
+          cd apps/mobile/ios
+          pod install
+      - name: Archive and verify the unsigned iPhoneOS build
+        run: |
+          mkdir -p artifacts/ios
+          xcodebuild -workspace apps/mobile/ios/OpenMedTalk.xcworkspace \
+            -scheme OpenMedTalk -configuration Release -sdk iphoneos \
+            -destination 'generic/platform=iOS' -jobs 2 \
+            -archivePath "$PWD/artifacts/ios/OpenMedTalk.xcarchive" \
+            CODE_SIGNING_ALLOWED=NO archive > artifacts/ios/build.log 2>&1 ||
+            { tail -n 100 artifacts/ios/build.log; exit 1; }
+          cd artifacts/ios
+          plist=OpenMedTalk.xcarchive/Products/Applications/OpenMedTalk.app/Info.plist
+          test "$(plutil -extract CFBundleIdentifier raw "$plist")" = org.openmedtalk.app
+          test "$(plutil -extract CFBundleVersion raw "$plist")" = 9
+          test "$(plutil -extract CFBundleShortVersionString raw "$plist")" = 0.3.0
+          ditto -c -k --keepParent OpenMedTalk.xcarchive OpenMedTalk-0.3.0-build9-unsigned.xcarchive.zip
+          shasum -a 256 OpenMedTalk-0.3.0-build9-unsigned.xcarchive.zip > SHA256SUMS
+      - name: Preserve archive and checksum
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: OpenMedTalk-0.3.0-build9-unsigned
+          path: |
+            artifacts/ios/*.zip
+            artifacts/ios/SHA256SUMS
+          if-no-files-found: error
+      - name: Preserve build logs on failure
+        if: failure()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: OpenMedTalk-build9-diagnostics
+          path: artifacts/ios/build.log

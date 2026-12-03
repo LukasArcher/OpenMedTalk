@@ -12,7 +12,7 @@ const config: ExpoConfig = {
   ios: {
     supportsTablet: true,
     bundleIdentifier: storeBuild ? 'org.openmedtalk.app' : 'org.openmedtalk.internal',
-    buildNumber: '8',
+    buildNumber: '9',
     infoPlist: { ITSAppUsesNonExemptEncryption: false },
   },
   android: {

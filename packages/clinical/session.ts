@@ -71,12 +71,20 @@ export function answerText(event: AnswerEvent, locale: Locale): string {
       )
       .join('; ');
   const unit = spec.units?.find((u) => u.id === a.unit) ?? spec.unit;
-  const decimal =
-    new Intl.NumberFormat(locale).formatToParts(1.1).find((p) => p.type === 'decimal')?.value ??
-    '.';
+  const value = String(a.value);
+  let localizedValue = value;
+  if (value.includes('.')) {
+    const format = new Intl.NumberFormat(locale);
+    // Some native runtimes provide format() without formatToParts().
+    const decimal =
+      format.formatToParts?.(1.1).find((part) => part.type === 'decimal')?.value ??
+      new Intl.NumberFormat(locale, { numberingSystem: 'latn' }).format(1.1).match(/1([^1]+)1/)?.[1] ??
+      '.';
+    localizedValue = value.replace('.', decimal);
+  }
   return (
     approximate +
-    String(a.value).replace('.', decimal) +
+    localizedValue +
     (unit ? ' ' + unit.label[locale] : '') +
     (spec.kind === 'integer_scale' ? ' / 10' : '')
   );
